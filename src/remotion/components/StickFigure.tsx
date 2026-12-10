@@ -38,8 +38,8 @@ function rigFor(pose: Pose, f: number, fps: number): Rig {
       // Legs swing in opposite phase. A leg swinging forward bends its knee so the foot clears the ground;
       // the trailing leg is straight. Arms counter-swing with a bent elbow.
       const t = sin(f, fps, 1.1, 1);
-      const thighF = 20 * t;
-      const thighB = -20 * t;
+      const thighF = 16 * t;
+      const thighB = -16 * t;
       return {
         armF: -20 * t + 4, foreF: -20 * t + 26,
         armB: 20 * t - 4, foreB: 20 * t + 26,
@@ -198,6 +198,14 @@ export const StickFigure: React.FC<{
 
       {backpack && <rect x={-30} y={shoulder.y + 4} width={22} height={L.torso * 0.85} rx={8} fill={BACKPACK} />}
 
+      {seated && (
+        <g>
+          <rect x={-22} y={hipY + 7} width={72} height={7} rx={3} fill="#8a6240" />
+          <rect x={-16} y={hipY + 14} width={6} height={Math.max(0, -(hipY + 14))} fill="#6b4a2e" />
+          <rect x={44} y={hipY + 14} width={6} height={Math.max(0, -(hipY + 14))} fill="#6b4a2e" />
+        </g>
+      )}
+
       {/* far leg and arm, a little darker so they sit behind the body */}
       {limb(hip, kB, 11, 9, shade(LEG))}
       {limb(kB, fB, 9, 7, shade(LEG))}
@@ -211,8 +219,14 @@ export const StickFigure: React.FC<{
       <path d={`M 9 ${shoulder.y + 2} L 15 ${shoulder.y} L 13 ${hipY + 4} L 8 ${hipY + 4} Z`} fill={shade(color)} opacity={0.35} />
       <path d={`M -11 ${shoulder.y + 3} L -11 ${hipY}`} stroke="#ffffff" strokeWidth={2} strokeLinecap="round" opacity={0.35} />
 
+      {/* near leg sits UNDER the longyi: the cloth covers it from waist to ankle */}
+      {limb(hip, kF, 11, 9, LEG)}
+      {limb(kF, fF, 9, 7, LEG)}
+      <ellipse cx={fF.x + 4} cy={fF.y - 2.5} rx={9} ry={4} fill="#151515" />
+
       {/* longyi: plaid wrap from the waist down to the ankles (or thighs when seated) */}
       <path d={`M -14 ${hipY - 2} L 14 ${hipY - 2} L 19 ${hemY} L -19 ${hemY} Z`} fill={longyiBase} />
+      {seated && <>{limb(hip, kF, 30, 26, longyiBase)}</>}
       {[-10, -2, 6, 14].map((px, i) => (
         <line key={i} x1={px} y1={hipY - 2} x2={px * 1.2} y2={hemY} stroke={PLAID_LINE} strokeWidth={1.6} opacity={0.6} />
       ))}
@@ -220,10 +234,6 @@ export const StickFigure: React.FC<{
         <line key={i} x1={-19} y1={py} x2={19} y2={py + 2} stroke={PLAID_LINE} strokeWidth={1.4} opacity={0.45} />
       ))}
 
-      {/* near leg: thigh, knee, shin, foot */}
-      {limb(hip, kF, 11, 9, LEG)}
-      {limb(kF, fF, 9, 7, LEG)}
-      <ellipse cx={fF.x + 4} cy={fF.y - 2.5} rx={9} ry={4} fill="#151515" />
 
       {/* near arm: upper arm, elbow, forearm, hand */}
       {limb(shoulder, elbowF, 10, 8, shade(color))}
