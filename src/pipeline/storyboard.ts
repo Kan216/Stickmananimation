@@ -1,0 +1,135 @@
+// Stage 3: storyboard generation.
+// Turns each scene's narration into a visual plan: background, props,
+// character poses, camera move and transition. This is a deterministic
+// keyword planner so the engine runs with no API keys. Its output is plain JSON,
+// so an LLM planner can replace this file without touching the renderer.
+import type {
+  BackgroundKind, CameraMove, CharacterPlacement, Pose, PropPlacement, Scene,
+  Storyboard, Transition,
+} from "../types.js";
+import type { RawScene } from "./scenes.js";
+
+const PALETTES: Record<BackgroundKind, { base: string; accent: string }> = {
+  sky: { base: "#cfe8ff", accent: "#ffffff" },
+  night: { base: "#1d2440", accent: "#ffd66b" },
+  room: { base: "#f3e6d3", accent: "#c98b5a" },
+  street: { base: "#d9dde3", accent: "#f2b33d" },
+  plain: { base: "#f7f5f0", accent: "#3b6fd6" },
+};
+
+const CHARACTER_COLORS = ["#1f1f1f", "#d1473a", "#2f7d4f", "#6a4fc2"];
+
+// Keyword -> prop kind. First match wins per scene, up to 3 props.
+const PROP_KEYWORDS: [RegExp, string][] = [
+  [/\b(house|home|apartment)(?:s|es|ed|ing)?\b/i, "house"],
+  [/\b(tree|forest|park|nature)(?:s|es|ed|ing)?\b/i, "tree"],
+  [/\b(money|dollar|coin|cash|pay|price)(?:s|es|ed|ing)?\b/i, "coin"],
+  [/\b(phone|text|message|call|screen)(?:s|es|ed|ing)?\b/i, "phone"],
+  [/\b(car|drive|road|traffic)(?:s|es|ed|ing)?\b/i, "car"],
+  [/\b(sun|morning|bright|day)(?:s|es|ed|ing)?\b/i, "sun"],
+  [/\b(moon|night|dark|sleep)(?:s|es|ed|ing)?\b/i, "moon"],
+  [/\b(heart|love|like|care)(?:s|es|ed|ing)?\b/i, "heart"],
+  [/\b(fire|hot|burn|angry)(?:s|es|ed|ing)?\b/i, "flame"],
+  [/\b(book|learn|study|read|school)(?:s|es|ed|ing)?\b/i, "book"],
+];
+
+const POSE_KEYWORDS: [RegExp, Pose][] = [
+  [/\b(run|rush|hurry|walk|go|move|leave)(?:s|es|ed|ing)?\b/i, "walk"],
+  [/\b(think|wonder|maybe|idea|consider|guess)(?:s|es|ed|ing)?\b/i, "think"],
+  [/\b(hello|hi|hey|wave|bye|goodbye)(?:s|es|ed|ing)?\b/i, "wave"],
+  [/\b(look|see|this|here|that|point|check)(?:s|es|ed|ing)?\b/i, "point"],
+  [/\b(sad|cry|lost|alone|tired|fail|miss)(?:s|es|ed|ing)?\b/i, "sad"],
+  [/\b(happy|win|great|yes|finally|celebrate|fun)(?:s|es|ed|ing)?\b/i, "happy"],
+  [/\b(sit|rest|wait|couch|relax)(?:s|es|ed|ing)?\b/i, "sit"],
+];
+
+const BG_KEYWORDS: [RegExp, BackgroundKind][] = [
+  [/\b(night|dark|sleep|moon)\b/i, "night"],
+  [/\b(home|house|room|kitchen|bed|office)\b/i, "room"],
+  [/\b(city|street|road|car|traffic|outside)\b/i, "street"],
+];
+
+const CAMERA_CYCLE: CameraMove[] = ["push-in", "pan-right", "pull-out", "pan-left", "static"];
+const TRANSITION_CYCLE: Transition[] = ["fade", "slide-left", "fade", "slide-up"];
+
+function firstMatch<T>(text: string, table: [RegExp, T][], fallback: T): T {
+  for (const [re, value] of table) if (re.test(text)) return value;
+  return fallback;
+}
+
+function allMatches(text: string, table: [RegExp, string][], max: number): string[] {
+  const out: string[] = [];
+  for (const [re, value] of table) {
+    if (re.test(text) && !out.includes(value)) out.push(value);
+    if (out.length >= max) break;
+  }
+  return out;
+}
+
+function planScene(raw: RawScene, index: number): Scene {
+  const text = raw.segments.map((s) => s.text).join(" ");
+  const background = firstMatch(text, BG_KEYWORDS, index % 2 === 0 ? "sky" : "plain");
+  const pose = firstMatch(text, POSE_KEYWORDS, "stand");
+  const kinds = allMatches(text, PROP_KEYWORDS, 3);
+
+  // Props are placed in fixed lanes so they never stack on the protagonist.
+  const propSlots: [number, number][] = [[0.18, 0.62], [0.82, 0.58], [0.84, 0.3]];
+  const props: PropPlacement[] = kinds.map((kind, i) => ({
+    kind,
+    x: propSlots[i][0],
+    y: propSlots[i][1],
+    scale: 1,
+  }));
+
+  // Narration that talks about "we", "they", "friends" gets a second character.
+  const twoPeople = /\b(we|they|friend|people|everyone|us)\b/i.test(text);
+  const characters: CharacterPlacement[] = [
+    { id: "protagonist", x: 0.42, facing: 1, pose, color: CHARACTER_COLORS[0] },
+  ];
+  if (twoPeople) {
+    characters.push({ id: "companion", x: 0.62, facing: -1, pose: "stand", color: CHARACTER_COLORS[1] });
+  }
+
+  const camera = { move: CAMERA_CYCLE[index % CAMERA_CYCLE.length], amount: 0.12 };
+  const transitionIn: Transition = index === 0 ? "fade" : TRANSITION_CYCLE[index % TRANSITION_CYCLE.length];
+
+  return {
+    id: `scene-${String(index + 1).padStart(2, "0")}`,
+    start: raw.start,
+    end: raw.end,
+    narration: text,
+    background,
+    palette: PALETTES[background],
+    props,
+    characters,
+    camera,
+    transitionIn,
+    transitionDuration: 0.5,
+  };
+}
+
+export function buildStoryboard(params: {
+  title: string;
+  fps: number;
+  width: number;
+  height: number;
+  durationSec: number;
+  audioSrc: string;
+  musicSrc?: string;
+  musicVolume?: number;
+  segments: Storyboard["segments"];
+  rawScenes: RawScene[];
+}): Storyboard {
+  return {
+    title: params.title,
+    fps: params.fps,
+    width: params.width,
+    height: params.height,
+    durationSec: params.durationSec,
+    audioSrc: params.audioSrc,
+    musicSrc: params.musicSrc,
+    musicVolume: params.musicVolume ?? 0.12,
+    segments: params.segments,
+    scenes: params.rawScenes.map((r, i) => planScene(r, i)),
+  };
+}

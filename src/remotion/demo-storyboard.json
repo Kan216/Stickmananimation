@@ -1,0 +1,185 @@
+{
+  "title": "Sam's Coffee Walk",
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "durationSec": 30,
+  "audioSrc": "projects/sample/audio.wav",
+  "musicVolume": 0.12,
+  "segments": [
+    {
+      "start": 0.5,
+      "end": 4,
+      "text": "Every morning, Sam walks out the door to get a coffee."
+    },
+    {
+      "start": 4.6,
+      "end": 8,
+      "text": "But the coffee shop is across town, and the bus is late."
+    },
+    {
+      "start": 9.5,
+      "end": 13,
+      "text": "Sam thinks about the money in the jar at home."
+    },
+    {
+      "start": 13.8,
+      "end": 17.5,
+      "text": "Maybe today, the walk is worth it."
+    },
+    {
+      "start": 19,
+      "end": 23,
+      "text": "Then Sam sees a friend waving from the street."
+    },
+    {
+      "start": 23.6,
+      "end": 27.5,
+      "text": "They finally laugh together, and the day gets bright."
+    }
+  ],
+  "scenes": [
+    {
+      "id": "scene-01",
+      "start": 0,
+      "end": 9.5,
+      "narration": "Every morning, Sam walks out the door to get a coffee. But the coffee shop is across town, and the bus is late.",
+      "background": "sky",
+      "palette": {
+        "base": "#cfe8ff",
+        "accent": "#ffffff"
+      },
+      "props": [
+        {
+          "kind": "sun",
+          "x": 0.18,
+          "y": 0.62,
+          "scale": 1
+        }
+      ],
+      "characters": [
+        {
+          "id": "protagonist",
+          "x": 0.42,
+          "facing": 1,
+          "pose": "walk",
+          "color": "#1f1f1f"
+        }
+      ],
+      "camera": {
+        "move": "push-in",
+        "amount": 0.12
+      },
+      "transitionIn": "fade",
+      "transitionDuration": 0.5
+    },
+    {
+      "id": "scene-02",
+      "start": 9.5,
+      "end": 13.8,
+      "narration": "Sam thinks about the money in the jar at home.",
+      "background": "room",
+      "palette": {
+        "base": "#f3e6d3",
+        "accent": "#c98b5a"
+      },
+      "props": [
+        {
+          "kind": "house",
+          "x": 0.18,
+          "y": 0.62,
+          "scale": 1
+        },
+        {
+          "kind": "coin",
+          "x": 0.82,
+          "y": 0.58,
+          "scale": 1
+        }
+      ],
+      "characters": [
+        {
+          "id": "protagonist",
+          "x": 0.42,
+          "facing": 1,
+          "pose": "think",
+          "color": "#1f1f1f"
+        }
+      ],
+      "camera": {
+        "move": "pan-right",
+        "amount": 0.12
+      },
+      "transitionIn": "slide-left",
+      "transitionDuration": 0.5
+    },
+    {
+      "id": "scene-03",
+      "start": 13.8,
+      "end": 19,
+      "narration": "Maybe today, the walk is worth it.",
+      "background": "sky",
+      "palette": {
+        "base": "#cfe8ff",
+        "accent": "#ffffff"
+      },
+      "props": [],
+      "characters": [
+        {
+          "id": "protagonist",
+          "x": 0.42,
+          "facing": 1,
+          "pose": "walk",
+          "color": "#1f1f1f"
+        }
+      ],
+      "camera": {
+        "move": "pull-out",
+        "amount": 0.12
+      },
+      "transitionIn": "fade",
+      "transitionDuration": 0.5
+    },
+    {
+      "id": "scene-04",
+      "start": 19,
+      "end": 30,
+      "narration": "Then Sam sees a friend waving from the street. They finally laugh together, and the day gets bright.",
+      "background": "street",
+      "palette": {
+        "base": "#d9dde3",
+        "accent": "#f2b33d"
+      },
+      "props": [
+        {
+          "kind": "sun",
+          "x": 0.18,
+          "y": 0.62,
+          "scale": 1
+        }
+      ],
+      "characters": [
+        {
+          "id": "protagonist",
+          "x": 0.42,
+          "facing": 1,
+          "pose": "point",
+          "color": "#1f1f1f"
+        },
+        {
+          "id": "companion",
+          "x": 0.62,
+          "facing": -1,
+          "pose": "stand",
+          "color": "#d1473a"
+        }
+      ],
+      "camera": {
+        "move": "pan-left",
+        "amount": 0.12
+      },
+      "transitionIn": "slide-up",
+      "transitionDuration": 0.5
+    }
+  ]
+}

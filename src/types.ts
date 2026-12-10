@@ -1,0 +1,66 @@
+// Shared data contracts between the pipeline (audio -> storyboard) and the
+// Remotion renderer (storyboard -> frames). The storyboard JSON is the only
+// thing the two halves exchange, so either side can be swapped out.
+
+export interface Word {
+  start: number; // seconds, absolute on the audio timeline
+  end: number;
+  word: string;
+}
+
+export interface Segment {
+  start: number; // seconds, absolute
+  end: number;
+  text: string;
+  words?: Word[];
+}
+
+export type Pose = "stand" | "walk" | "point" | "think" | "wave" | "sad" | "happy" | "sit";
+
+export type CameraMove = "static" | "push-in" | "pull-out" | "pan-left" | "pan-right";
+
+export type Transition = "fade" | "slide-left" | "slide-up" | "cut";
+
+export type BackgroundKind = "sky" | "night" | "room" | "street" | "plain";
+
+export interface PropPlacement {
+  kind: string; // key into the prop library (house, tree, coin, phone, ...)
+  x: number; // 0..1 of frame width
+  y: number; // 0..1 of frame height
+  scale: number;
+}
+
+export interface CharacterPlacement {
+  id: string;
+  x: number; // 0..1 of frame width
+  facing: 1 | -1;
+  pose: Pose;
+  color: string;
+}
+
+export interface Scene {
+  id: string;
+  start: number; // seconds, absolute
+  end: number;
+  narration: string;
+  background: BackgroundKind;
+  palette: { base: string; accent: string };
+  props: PropPlacement[];
+  characters: CharacterPlacement[];
+  camera: { move: CameraMove; amount: number };
+  transitionIn: Transition;
+  transitionDuration: number; // seconds
+}
+
+export interface Storyboard {
+  title: string;
+  fps: number;
+  width: number;
+  height: number;
+  durationSec: number;
+  audioSrc: string; // path under public/, e.g. projects/<name>/audio.mp3
+  musicSrc?: string; // optional background music under public/
+  musicVolume: number;
+  segments: Segment[]; // absolute-time subtitle segments
+  scenes: Scene[];
+}

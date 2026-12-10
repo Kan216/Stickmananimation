@@ -1,0 +1,10 @@
+{
+  "segments": [
+    { "start": 0.5, "end": 4.0, "text": "Every morning, Sam walks out the door to get a coffee." },
+    { "start": 4.6, "end": 8.0, "text": "But the coffee shop is across town, and the bus is late." },
+    { "start": 9.5, "end": 13.0, "text": "Sam thinks about the money in the jar at home." },
+    { "start": 13.8, "end": 17.5, "text": "Maybe today, the walk is worth it." },
+    { "start": 19.0, "end": 23.0, "text": "Then Sam sees a friend waving from the street." },
+    { "start": 23.6, "end": 27.5, "text": "They finally laugh together, and the day gets bright." }
+  ]
+}

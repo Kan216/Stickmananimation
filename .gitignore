@@ -1,0 +1,9 @@
+node_modules/
+out/
+.cache/
+# Generated per-project media and storyboards (regenerate with the pipeline)
+public/projects/
+# Audio inputs are not committed; generate the placeholder with examples/sample/make_placeholder.py
+*.wav
+*.mp3
+*.m4a
