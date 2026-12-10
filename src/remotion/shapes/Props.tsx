@@ -6,8 +6,8 @@ import { interpolate, spring, useCurrentFrame, useVideoConfig } from "remotion";
 const SHAPES: Record<string, (accent: string) => React.ReactNode> = {
   house: () => (
     <>
-      <rect x={-55} y={-10} width={110} height={80} fill="#fff" stroke="#222" strokeWidth={5} />
-      <polygon points="-70,-8 0,-62 70,-8" fill="#d1473a" stroke="#222" strokeWidth={5} strokeLinejoin="round" />
+      <rect x={-55} y={-10} width={110} height={80} fill="#fff" />
+      <polygon points="-70,-8 0,-62 70,-8" fill="#d1473a" />
       <rect x={-14} y={30} width={28} height={40} fill="#8a6a4a" />
     </>
   ),
@@ -19,7 +19,7 @@ const SHAPES: Record<string, (accent: string) => React.ReactNode> = {
   ),
   coin: (accent) => (
     <>
-      <circle r={40} fill={accent} stroke="#222" strokeWidth={5} />
+      <circle r={40} fill={accent} />
       <text x={0} y={14} textAnchor="middle" fontSize={44} fontWeight={700} fill="#222" fontFamily="sans-serif">$</text>
     </>
   ),
@@ -31,8 +31,8 @@ const SHAPES: Record<string, (accent: string) => React.ReactNode> = {
   ),
   car: () => (
     <>
-      <rect x={-70} y={-5} width={140} height={44} rx={10} fill="#3b6fd6" stroke="#222" strokeWidth={5} />
-      <path d="M -40 -5 L -24 -36 L 28 -36 L 44 -5 Z" fill="#9fd3ff" stroke="#222" strokeWidth={5} strokeLinejoin="round" />
+      <rect x={-70} y={-5} width={140} height={44} rx={10} fill="#3b6fd6" />
+      <path d="M -40 -5 L -24 -36 L 28 -36 L 44 -5 Z" fill="#9fd3ff" />
       <circle cx={-38} cy={44} r={14} fill="#222" />
       <circle cx={40} cy={44} r={14} fill="#222" />
     </>
@@ -51,9 +51,9 @@ const SHAPES: Record<string, (accent: string) => React.ReactNode> = {
   flame: () => <path d="M 0 -60 C 30 -20 40 10 25 40 C 10 60 -25 60 -35 35 C -45 10 -20 -10 0 -60 Z" fill="#f2723d" />,
   truck: () => (
     <>
-      <rect x={-150} y={-70} width={190} height={120} rx={6} fill="#f4f1ea" stroke="#222" strokeWidth={5} />
+      <rect x={-150} y={-70} width={190} height={120} rx={6} fill="#f4f1ea" />
       <rect x={-150} y={20} width={190} height={8} fill="#d8553b" />
-      <rect x={44} y={-40} width={70} height={90} rx={10} fill="#d8553b" stroke="#222" strokeWidth={5} />
+      <rect x={44} y={-40} width={70} height={90} rx={10} fill="#d8553b" />
       <rect x={58} y={-28} width={36} height={28} rx={4} fill="#9fd3ff" />
       <circle cx={-100} cy={56} r={24} fill="#222" />
       <circle cx={70} cy={56} r={24} fill="#222" />
@@ -61,8 +61,8 @@ const SHAPES: Record<string, (accent: string) => React.ReactNode> = {
   ),
   book: () => (
     <>
-      <rect x={-50} y={-38} width={100} height={76} rx={4} fill="#2f7d4f" stroke="#222" strokeWidth={4} />
-      <line x1={0} y1={-38} x2={0} y2={38} stroke="#fff" strokeWidth={4} />
+      <rect x={-50} y={-38} width={100} height={76} rx={4} fill="#2f7d4f" />
+      <line x1={0} y1={-38} x2={0} y2={38} stroke="#ffffff" strokeWidth={3} />
     </>
   ),
 };

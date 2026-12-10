@@ -13,10 +13,9 @@ export const Background: React.FC<{
   height: number;
   pan: number; // camera pan in px (positive = camera moved right)
 }> = ({ kind, palette, width: W, height: H, pan }) => {
-  const layer = (factor: number, children: React.ReactNode, blur = 0) => (
-    <g transform={`translate(${-pan * factor} 0)`} style={blur ? { filter: `blur(${blur}px)` } : undefined}>
-      {children}
-    </g>
+  // Crisp layers: no blur or vignette, which made the earlier frames look muddy.
+  const layer = (factor: number, children: React.ReactNode) => (
+    <g transform={`translate(${-pan * factor} 0)`}>{children}</g>
   );
 
   return (
@@ -33,8 +32,8 @@ export const Background: React.FC<{
             <stop offset="100%" stopColor="#fbe3b2" />
           </linearGradient>
           <linearGradient id="bg-wood" x1="0" y1="0" x2="0" y2="1">
-            <stop offset="0%" stopColor="#c98a52" />
-            <stop offset="100%" stopColor="#a86a3c" />
+            <stop offset="0%" stopColor="#f2d2ae" />
+            <stop offset="100%" stopColor="#e6b88c" />
           </linearGradient>
           <linearGradient id="bg-gold" x1="0" y1="0" x2="0" y2="1">
             <stop offset="0%" stopColor="#ffe08a" />
@@ -55,7 +54,6 @@ export const Background: React.FC<{
         {kind === "sunset" && <Sunset W={W} H={H} layer={layer} />}
         {kind === "sky" && <Park W={W} H={H} layer={layer} />}
 
-        <rect x={0} y={0} width={W} height={H} fill="url(#bg-vignette)" />
       </svg>
     </AbsoluteFill>
   );
@@ -73,7 +71,7 @@ const Room: React.FC<{ W: number; H: number; layer: LayerFn }> = ({ W, H, layer 
         <>
           <rect x={-W} y={0} width={W * 3} height={floorY} fill="url(#bg-wood)" />
           {Array.from({ length: 30 }, (_, i) => (
-            <rect key={i} x={-W + i * (W * 3 / 30)} y={0} width={3} height={floorY} fill="#8a5a33" opacity={0.35} />
+            <rect key={i} x={-W + i * (W * 3 / 30)} y={0} width={3} height={floorY} fill="#d9a77a" opacity={0.35} />
           ))}
           <rect x={W * 0.62} y={H * 0.12} width={W * 0.2} height={H * 0.34} rx={6} fill="#e9d6a8" stroke="#7a4c28" strokeWidth={10} />
           <rect x={W * 0.64} y={H * 0.14} width={W * 0.16} height={H * 0.3} fill="url(#bg-sky-day)" />
@@ -84,14 +82,13 @@ const Room: React.FC<{ W: number; H: number; layer: LayerFn }> = ({ W, H, layer 
       {layer(0.7, (
         <>
           <rect x={-W} y={floorY - H * 0.05} width={W * 3} height={H * 0.05} fill="#8a5a33" opacity={0.6} />
-          <circle cx={W * 0.9} cy={floorY - H * 0.2} r={H * 0.22} fill="url(#bg-glow)" />
         </>
       ))}
       {layer(1, (
         <>
-          <rect x={-W} y={floorY} width={W * 3} height={H - floorY} fill="#b47a46" />
+          <rect x={-W} y={floorY} width={W * 3} height={H - floorY} fill="#d9a77a" />
           {Array.from({ length: 14 }, (_, i) => (
-            <line key={i} x1={-W + i * W * 0.3} y1={H} x2={W * 0.5 + (i - 7) * W * 0.05} y2={floorY} stroke="#9a6638" strokeWidth={3} opacity={0.5} />
+            <line key={i} x1={-W + i * W * 0.3} y1={H} x2={W * 0.5 + (i - 7) * W * 0.05} y2={floorY} stroke="#c4935f" strokeWidth={3} opacity={0.5} />
           ))}
         </>
       ))}
@@ -124,7 +121,7 @@ const City: React.FC<{ W: number; H: number; night: boolean; layer: LayerFn }> =
             </g>
           ))}
         </>
-      ), 2)}
+      ))}
       {layer(0.6, (
         <>
           <rect x={-W} y={ground - H * 0.02} width={W * 3} height={H * 0.04} fill="#9fb9a0" />

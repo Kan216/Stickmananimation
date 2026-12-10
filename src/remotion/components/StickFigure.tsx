@@ -12,7 +12,8 @@ const SKIN = "#141414";
 const LEG = "#2a2f3c";
 const PLAID = "#2f6b4f";
 const PLAID_LINE = "#8fc08e";
-const BACKPACK = "#7a5a3a";
+const BACKPACK = "#8a6240";
+const SLEEVE_FAR = "#d9c08f";
 
 interface Angles {
   armF: number; armB: number; legF: number; legB: number; bob: number; headTilt: number;
@@ -38,6 +39,26 @@ function poseAngles(pose: Pose, f: number, fps: number): Angles {
     default:
       return { armF: 12 + s(0.4, 2), armB: -12 - s(0.4, 2), legF: 6, legB: -6, bob: s(0.5, 1), headTilt: 0 };
   }
+}
+
+
+// A slim tapered limb as a filled shape (no outline): wide at the joint,
+// narrower at the far end, with round ends. Clean, like the reference.
+function limb(x0: number, y0: number, x1: number, y1: number, w0: number, w1: number, fill: string, opacity = 1) {
+  const dx = x1 - x0, dy = y1 - y0;
+  const len = Math.hypot(dx, dy) || 1;
+  const nx = -dy / len, ny = dx / len;
+  const p = [
+    [x0 + nx * w0 / 2, y0 + ny * w0 / 2], [x1 + nx * w1 / 2, y1 + ny * w1 / 2],
+    [x1 - nx * w1 / 2, y1 - ny * w1 / 2], [x0 - nx * w0 / 2, y0 - ny * w0 / 2],
+  ];
+  return (
+    <g opacity={opacity}>
+      <polygon points={p.map((q) => q.join(",")).join(" ")} fill={fill} />
+      <circle cx={x0} cy={y0} r={w0 / 2} fill={fill} />
+      <circle cx={x1} cy={y1} r={w1 / 2} fill={fill} />
+    </g>
+  );
 }
 
 const vec = (len: number, deg: number) => {
@@ -75,51 +96,37 @@ export const StickFigure: React.FC<{
 
   return (
     <g transform={`translate(${x} ${groundY}) scale(${facing * scale} ${scale})`}>
-      <ellipse cx={0} cy={0} rx={shadowRx} ry={6} fill="rgba(0,0,0,0.2)" />
+      <ellipse cx={0} cy={0} rx={shadowRx} ry={6} fill="rgba(0,0,0,0.16)" />
 
       {/* backpack sits behind the body */}
-      {backpack && (
-        <rect x={-30} y={shoulderY + 4} width={22} height={L.torso * 0.85} rx={8} fill={BACKPACK} stroke="#3a2a1a" strokeWidth={2} />
-      )}
+      {backpack && <rect x={-30} y={shoulderY + 4} width={22} height={L.torso * 0.85} rx={8} fill={BACKPACK} />}
 
-      {/* far limbs */}
-      <path d={`M 0 ${hipY} l ${legB.x} ${legB.y}`} stroke={LEG} strokeWidth={10} strokeLinecap="round" opacity={0.7} fill="none" />
-      <path d={`M 0 ${shoulderY + 4} l ${armB.x} ${armB.y}`} stroke="#d8c08a" strokeWidth={12} strokeLinecap="round" opacity={0.8} fill="none" />
-      <circle cx={armB.x} cy={shoulderY + 4 + armB.y} r={5.5} fill={SKIN} opacity={0.8} />
+      {/* far limbs, a touch darker so they sit behind the body */}
+      {limb(0, hipY, legB.x, hipY + legB.y, 9, 7, LEG, 0.55)}
+      {limb(0, shoulderY + 4, armB.x, shoulderY + 4 + armB.y, 11, 8, shade(color), 0.85)}
+      <circle cx={armB.x} cy={shoulderY + 4 + armB.y} r={4.5} fill={SKIN} opacity={0.8} />
 
-      {/* shirt */}
-      <path
-        d={`M -15 ${shoulderY} L 15 ${shoulderY} L 13 ${hipY + 4} L -13 ${hipY + 4} Z`}
-        fill={color}
-        stroke="#b99a62"
-        strokeWidth={1.8}
-        strokeLinejoin="round"
-      />
+      {/* shirt: clean flat shape, one soft shadow edge */}
+      <path d={`M -15 ${shoulderY} L 15 ${shoulderY} L 13 ${hipY + 4} L -13 ${hipY + 4} Z`} fill={color} />
+      <path d={`M 9 ${shoulderY + 2} L 15 ${shoulderY} L 13 ${hipY + 4} L 8 ${hipY + 4} Z`} fill={shade(color)} opacity={0.35} />
 
       {/* longyi: plaid wrap from the waist to above the knees */}
-      <path
-        d={`M -14 ${hipY - 2} L 14 ${hipY - 2} L 19 ${hemY} L -19 ${hemY} Z`}
-        fill={longyiBase}
-        stroke="#1f4a36"
-        strokeWidth={1.5}
-        strokeLinejoin="round"
-      />
+      <path d={`M -14 ${hipY - 2} L 14 ${hipY - 2} L 19 ${hemY} L -19 ${hemY} Z`} fill={longyiBase} />
       {[-10, -2, 6, 14].map((px, i) => (
-        <line key={i} x1={px} y1={hipY - 2} x2={px * 1.2} y2={hemY} stroke={PLAID_LINE} strokeWidth={2} opacity={0.75} />
+        <line key={i} x1={px} y1={hipY - 2} x2={px * 1.2} y2={hemY} stroke={PLAID_LINE} strokeWidth={1.6} opacity={0.6} />
       ))}
-      {[hipY + 6, hipY + 14].map((py, i) => (
-        <line key={i} x1={-19} y1={py} x2={19} y2={py + 2} stroke={PLAID_LINE} strokeWidth={2} opacity={0.6} />
+      {[hipY + 7, hipY + 14].map((py, i) => (
+        <line key={i} x1={-19} y1={py} x2={19} y2={py + 2} stroke={PLAID_LINE} strokeWidth={1.4} opacity={0.45} />
       ))}
 
-      {/* near legs and feet, below the longyi hem */}
-      <path d={`M 0 ${hipY} l ${legF.x} ${legF.y}`} stroke={LEG} strokeWidth={10} strokeLinecap="round" fill="none" />
-      <ellipse cx={legF.x + 6} cy={legF.y + 2} rx={9} ry={4.5} fill="#151515" />
-      <ellipse cx={legB.x + 6} cy={legB.y + 2} rx={9} ry={4.5} fill="#151515" opacity={0.6} />
+      {/* near legs and shoes, below the longyi hem */}
+      {limb(0, hipY, legF.x, hipY + legF.y, 10, 7, LEG)}
+      <ellipse cx={legF.x + 5} cy={legF.y + 2} rx={8} ry={4} fill="#151515" />
+      <ellipse cx={legB.x + 5} cy={hipY + legB.y + 2} rx={8} ry={4} fill="#151515" opacity={0.55} />
 
-      {/* near arm (cream sleeve) and hand */}
-      <path d={`M 0 ${shoulderY + 4} l ${armF.x} ${armF.y}`} stroke="#141414" strokeWidth={14} strokeLinecap="round" fill="none" />
-      <path d={`M 0 ${shoulderY + 4} l ${armF.x} ${armF.y}`} stroke={lighten(color)} strokeWidth={10} strokeLinecap="round" fill="none" />
-      <circle cx={armF.x} cy={shoulderY + 4 + armF.y} r={6} fill={SKIN} />
+      {/* near arm: same shirt colour, lighter tone so it reads against the torso */}
+      {limb(0, shoulderY + 4, armF.x, shoulderY + 4 + armF.y, 12, 9, shade(color))}
+      <circle cx={armF.x} cy={shoulderY + 4 + armF.y} r={4.5} fill={SKIN} />
 
       {/* head: black disc, white eyes with pupils looking forward */}
       <g transform={`translate(0 ${headY}) rotate(${a.headTilt})`}>
@@ -135,6 +142,13 @@ export const StickFigure: React.FC<{
     </g>
   );
 };
+
+// Darker variant of a hex colour, for soft shadow edges.
+function shade(hex: string): string {
+  const n = parseInt(hex.replace("#", ""), 16);
+  const f = (c: number) => Math.round(c * 0.8);
+  return `rgb(${f((n >> 16) & 255)},${f((n >> 8) & 255)},${f(n & 255)})`;
+}
 
 // Lighter variant of a hex colour, so sleeves stand off from the shirt.
 function lighten(hex: string): string {
