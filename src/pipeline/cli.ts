@@ -95,7 +95,10 @@ async function main() {
     });
   }
   await writeFile(sbPath, JSON.stringify(storyboard, null, 2));
-  console.log(`      wrote ${sbPath}`);
+  // The composition imports this file (see src/remotion/Root.tsx), so the
+  // storyboard being rendered is always the one you built.
+  await writeFile(resolve("src/remotion/active-storyboard.json"), JSON.stringify(storyboard, null, 2));
+  console.log(`      wrote ${sbPath} and src/remotion/active-storyboard.json`);
 
   // Stage 4: render (optional)
   if (args.render) {
@@ -104,7 +107,7 @@ async function main() {
     const out = resolve("out", `${args.name}.mp4`);
     await run(
       "npx",
-      ["remotion", "render", "src/remotion/index.ts", "Explainer", out, `--props=${sbPath}`],
+      ["remotion", "render", "src/remotion/index.ts", "Explainer", out],
       { maxBuffer: 64 * 1024 * 1024 },
     );
     console.log(`      rendered ${out}`);

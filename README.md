@@ -35,6 +35,8 @@ npm run pipeline -- my-narration.mp3 --name my-video --render
 Options: `--music <file>` adds background music (volume is set in `storyboard.json`).
 Re-running without `--transcript` reuses the existing storyboard, so hand edits survive.
 
+Each run also writes the storyboard to `src/remotion/active-storyboard.json`, which the composition imports. Remotion does not reliably pass `--props` into compositions in this version, so the file is the hand-off point. Renders are not safe to run in parallel for different projects.
+
 Transcript format:
 
 ```json

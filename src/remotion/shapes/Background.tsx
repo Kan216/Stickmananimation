@@ -27,9 +27,10 @@ export const Background: React.FC<{
             <stop offset="100%" stopColor="#e9f5f9" />
           </linearGradient>
           <linearGradient id="bg-sky-sunset" x1="0" y1="0" x2="0" y2="1">
-            <stop offset="0%" stopColor="#f29a6b" />
-            <stop offset="55%" stopColor="#f7c788" />
-            <stop offset="100%" stopColor="#fbe3b2" />
+            <stop offset="0%" stopColor="#e9825e" />
+            <stop offset="45%" stopColor="#f5a86e" />
+            <stop offset="80%" stopColor="#fbd38f" />
+            <stop offset="100%" stopColor="#ffe9b8" />
           </linearGradient>
           <linearGradient id="bg-wood" x1="0" y1="0" x2="0" y2="1">
             <stop offset="0%" stopColor="#f2d2ae" />
@@ -167,19 +168,39 @@ const Sunset: React.FC<{ W: number; H: number; layer: LayerFn }> = ({ W, H, laye
           {Array.from({ length: 9 }, (_, i) => (
             <path key={i} d={`M ${-W * 0.2 + i * W * 0.2} ${ground} q ${W * 0.05} ${-H * (0.05 + (i % 3) * 0.03)} ${W * 0.1} 0 t ${W * 0.1} 0 Z`} fill="#c98b6a" opacity={0.5} />
           ))}
-          {spire(W * 0.7, ground, 1.1)}
-          {spire(W * 1.05, ground, 0.6)}
+          {Array.from({ length: 10 }, (_, i) => (
+            <rect key={i} x={-W * 0.1 + i * W * 0.13} y={ground - H * (0.1 + ((i * 29) % 7) / 60)} width={W * 0.09} height={H * 0.3} fill="#b9685a" opacity={0.6} />
+          ))}
+          <g transform={`translate(${W * 0.7} 0)`}>{pagodaShape(ground)}</g>
         </>
       ))}
       {layer(1, (
         <>
-          <rect x={-W} y={ground} width={W * 3} height={H - ground} fill="#e6a46c" />
-          <rect x={-W} y={ground + H * 0.03} width={W * 3} height={H * 0.02} fill="#ffd38a" opacity={0.6} />
+          <rect x={-W} y={ground} width={W * 3} height={H - ground} fill="#e89c62" />
+          {Array.from({ length: 16 }, (_, i) => (
+            <rect key={i} x={W * 0.2 + ((i * 97) % 60) * W * 0.012} y={ground + H * 0.03 + i * H * 0.012} width={W * (0.04 + (i % 4) * 0.02)} height={H * 0.004} rx={2} fill="#ffd27a" opacity={0.7} />
+          ))}
         </>
       ))}
     </>
   );
 };
+
+// Golden Shwedagon-style pagoda: stacked gold tiers with a spire, drawn on the
+// ground line at x=0. Used in the sunset scene like the board's Yangon skyline.
+function pagodaShape(ground: number) {
+  return (
+    <g transform={`translate(0 ${ground}) scale(1.6)`}>
+      <rect x={-70} y={-30} width={140} height={30} fill="#e9a52e" />
+      <rect x={-56} y={-62} width={112} height={32} fill="#f2b33d" />
+      <rect x={-44} y={-92} width={88} height={30} fill="#f4c24f" />
+      <rect x={-30} y={-118} width={60} height={26} fill="#f2b33d" />
+      <rect x={-18} y={-140} width={36} height={22} fill="#f4c24f" />
+      <polygon points="-6,-140 6,-140 0,-200" fill="url(#bg-gold)" />
+      <circle cx={0} cy={-206} r={6} fill="#ffe9a8" />
+    </g>
+  );
+}
 
 // Open park: sky, soft clouds, rounded trees and a grass lawn.
 const Park: React.FC<{ W: number; H: number; layer: LayerFn }> = ({ W, H, layer }) => {

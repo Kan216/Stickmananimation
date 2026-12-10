@@ -80,7 +80,9 @@ export const StickFigure: React.FC<{
   const { fps } = useVideoConfig();
   const a = poseAngles(pose, frame, fps);
 
-  const hipY = -L.leg - a.bob;
+  // A seated figure lowers the hip so the legs stretch out near the ground.
+  const seat = pose === "sit" ? L.leg * 0.5 : 0;
+  const hipY = -L.leg + seat - a.bob;
   const shoulderY = hipY - L.torso;
   const neckY = shoulderY - L.neck;
   const headY = neckY - L.head;
@@ -92,7 +94,8 @@ export const StickFigure: React.FC<{
 
   const shadowRx = 34 + a.bob * 0.5;
   const longyiBase = lower ?? PLAID;
-  const hemY = hipY + L.leg * 0.45; // longyi hem, above the knees
+  // Longyi reaches the ankles when standing, and covers only the thighs when seated.
+  const hemY = pose === "sit" ? hipY + 16 : hipY + L.leg * 0.84;
 
   return (
     <g transform={`translate(${x} ${groundY}) scale(${facing * scale} ${scale})`}>
@@ -102,7 +105,7 @@ export const StickFigure: React.FC<{
       {backpack && <rect x={-30} y={shoulderY + 4} width={22} height={L.torso * 0.85} rx={8} fill={BACKPACK} />}
 
       {/* far limbs, a touch darker so they sit behind the body */}
-      {limb(0, hipY, legB.x, hipY + legB.y, 9, 7, LEG, 0.55)}
+      {limb(0, hipY, legB.x, hipY + legB.y, 7, 5, LEG, 0.55)}
       {limb(0, shoulderY + 4, armB.x, shoulderY + 4 + armB.y, 11, 8, shade(color), 0.85)}
       <circle cx={armB.x} cy={shoulderY + 4 + armB.y} r={4.5} fill={SKIN} opacity={0.8} />
 
@@ -120,9 +123,20 @@ export const StickFigure: React.FC<{
       ))}
 
       {/* near legs and shoes, below the longyi hem */}
-      {limb(0, hipY, legF.x, hipY + legF.y, 10, 7, LEG)}
-      <ellipse cx={legF.x + 5} cy={legF.y + 2} rx={8} ry={4} fill="#151515" />
-      <ellipse cx={legB.x + 5} cy={hipY + legB.y + 2} rx={8} ry={4} fill="#151515" opacity={0.55} />
+      {pose === "sit" ? (
+        <>
+          {/* seated: thigh forward, shin down to the ground, shoe at the foot */}
+          {limb(0, hipY, L.leg * 0.85, hipY, 7, 6, LEG)}
+          {limb(L.leg * 0.85, hipY, L.leg * 0.85, 0, 6, 5, LEG)}
+          <ellipse cx={L.leg * 0.85 + 7} cy={1} rx={9} ry={4} fill="#151515" />
+        </>
+      ) : (
+        <>
+          {limb(0, hipY, legF.x, hipY + legF.y, 7, 5, LEG)}
+          <ellipse cx={legF.x + 5} cy={legF.y + 2} rx={8} ry={4} fill="#151515" />
+          <ellipse cx={legB.x + 5} cy={hipY + legB.y + 2} rx={8} ry={4} fill="#151515" opacity={0.55} />
+        </>
+      )}
 
       {/* near arm: same shirt colour, lighter tone so it reads against the torso */}
       {limb(0, shoulderY + 4, armF.x, shoulderY + 4 + armF.y, 12, 9, shade(color))}
