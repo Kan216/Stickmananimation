@@ -60,7 +60,29 @@ for i, par in enumerate(paras):
             "camera": {"move": cam, "amount": 0.08},
             "transitionIn": "fade", "transitionDuration": 0.5,
         })
-        segments.append({"start": round(s, 2), "end": round(e, 2), "text": g})
+        # subtitles: one sentence per caption, timed by character count inside the group
+        sents = [x.strip() for x in re.split(r'(?<=[။?!])\s+|(?<=\.\.\.)\s+', g) if x.strip()]
+        # keep each caption to about two lines: split long sentences at Burmese commas
+        split = []
+        for x in sents:
+            if len(x) > 90:
+                parts = [q.strip() for q in re.split(r'(?<=၊)\s*', x) if q.strip()]
+                cur = ''
+                for q in parts:
+                    if cur and len(cur) + len(q) > 90:
+                        split.append(cur); cur = q
+                    else:
+                        cur = (cur + ' ' + q).strip()
+                if cur: split.append(cur)
+            else:
+                split.append(x)
+        sents = split
+        slen = [len(x) for x in sents]; stot = sum(slen) or 1
+        ss = s
+        for k, x in enumerate(sents):
+            se = e if k == len(sents) - 1 else ss + (e - s) * slen[k] / stot
+            segments.append({"start": round(ss, 2), "end": round(se, 2), "text": x})
+            ss = se
         s = e
 
 sb = {"title": "ကိုဗစ်သာ မဖြစ်ခဲ့ရင်", "fps": 30, "width": 1920, "height": 1080,

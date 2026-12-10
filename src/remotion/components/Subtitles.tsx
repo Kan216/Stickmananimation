@@ -31,16 +31,16 @@ export const Subtitles: React.FC<{ segments: Segment[] }> = ({ segments }) => {
     >
       <div
         style={{
-          maxWidth: width * 0.72,
-          padding: `${height * 0.016}px ${height * 0.03}px`,
+          maxWidth: width * 0.86,
+          padding: `${height * 0.022}px ${height * 0.04}px`,
           borderRadius: height * 0.025,
-          background: "rgba(255, 250, 238, 0.94)",
+          background: "rgba(255, 252, 244, 0.97)",
           boxShadow: "0 6px 18px rgba(60, 40, 20, 0.18)",
           color: "#2b2b2b",
           fontFamily: FONT,
-          fontWeight: 500,
-          fontSize: Math.round(height * 0.034),
-          lineHeight: 1.45,
+          fontWeight: 600,
+          fontSize: Math.round(height * 0.046),
+          lineHeight: 1.4,
           textAlign: "center",
         }}
       >
