@@ -81,7 +81,8 @@ export const StickFigure: React.FC<{
 
       {/* far limbs, slightly darker so they read as behind the body */}
       <path d={`M 0 ${hipY} l ${legB.x} ${legB.y}`} {...limb("#2a3040", 12, 0.85)} />
-      <path d={`M 0 ${shoulderY + 4} l ${armB.x} ${armB.y}`} {...limb(shade(color), 11)} />
+      <path d={`M 0 ${shoulderY + 4} l ${armB.x} ${armB.y}`} {...limb("#141414", 15, 0.8)} />
+      <path d={`M 0 ${shoulderY + 4} l ${armB.x} ${armB.y}`} {...limb(shade(color), 10)} />
       <circle cx={armB.x} cy={shoulderY + 4 + armB.y} r={6} fill={SKIN} />
 
       {/* torso: tapered clothing shape */}
@@ -99,16 +100,17 @@ export const StickFigure: React.FC<{
       <ellipse cx={legB.x + 6} cy={legB.y + 2} rx={9} ry={4.5} fill="#151515" opacity={0.7} />
 
       {/* near arm and hand */}
-      <path d={`M 0 ${shoulderY + 4} l ${armF.x} ${armF.y}`} {...limb(color, 11)} />
+      <path d={`M 0 ${shoulderY + 4} l ${armF.x} ${armF.y}`} {...limb("#141414", 15)} />
+      <path d={`M 0 ${shoulderY + 4} l ${armF.x} ${armF.y}`} {...limb(lighten(color), 10)} />
       <circle cx={armF.x} cy={shoulderY + 4 + armF.y} r={6} fill={SKIN} />
 
       {/* head: black disc, white eyes with pupils looking forward */}
       <g transform={`translate(0 ${headY}) rotate(${tilt})`}>
         <circle cx={0} cy={0} r={L.head} fill={SKIN} />
-        <circle cx={5} cy={-3} r={6.5} fill="#ffffff" />
-        <circle cx={12} cy={-3} r={6.5} fill="#ffffff" />
-        <circle cx={6.5} cy={-2} r={2.8} fill="#111" />
-        <circle cx={13.5} cy={-2} r={2.8} fill="#111" />
+        <circle cx={2} cy={-3} r={6} fill="#ffffff" />
+        <circle cx={10} cy={-3} r={6} fill="#ffffff" />
+        <circle cx={3.6} cy={-2.5} r={2.6} fill="#111" />
+        <circle cx={11.6} cy={-2.5} r={2.6} fill="#111" />
       </g>
       <g transform={`translate(0 ${neckY})`}>
         <rect x={-4} y={-2} width={8} height={L.neck + 2} fill={SKIN} />
@@ -116,6 +118,13 @@ export const StickFigure: React.FC<{
     </g>
   );
 };
+
+// Lighter variant of a hex colour, so sleeves stand off from the torso.
+function lighten(hex: string): string {
+  const n = parseInt(hex.replace("#", ""), 16);
+  const f = (c: number) => Math.round(c + (255 - c) * 0.35);
+  return `rgb(${f((n >> 16) & 255)},${f((n >> 8) & 255)},${f(n & 255)})`;
+}
 
 // Darker variant of a hex colour, for seams and far limbs.
 function shade(hex: string): string {

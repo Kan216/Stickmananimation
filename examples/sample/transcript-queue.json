@@ -1,0 +1,10 @@
+{
+  "segments": [
+    { "start": 0.5, "end": 4.0, "text": "Sam joins the queue at the bank, waiting for the line to move." },
+    { "start": 4.6, "end": 8.0, "text": "The people ahead look tired, but Sam thinks about the sound of the lobby." },
+    { "start": 9.5, "end": 13.0, "text": "Then a truck rumbles past outside, and the sound waves reach the window." },
+    { "start": 13.8, "end": 17.5, "text": "Maybe today, the wait is worth it." },
+    { "start": 19.0, "end": 23.0, "text": "Then Sam sees a friend waving from the street." },
+    { "start": 23.6, "end": 27.5, "text": "They finally laugh together, and the day gets bright." }
+  ]
+}

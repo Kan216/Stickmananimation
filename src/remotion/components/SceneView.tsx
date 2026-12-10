@@ -2,6 +2,7 @@ import { AbsoluteFill, interpolate, useCurrentFrame, useVideoConfig } from "remo
 import type { Scene } from "../../types";
 import { Background } from "../shapes/Background";
 import { Prop, WaveArcs } from "../shapes/Props";
+import { Crowd } from "../shapes/Crowd";
 import { StickFigure } from "./StickFigure";
 
 // One scene: background, props, characters, camera move and the entrance
@@ -56,6 +57,8 @@ export const SceneView: React.FC<{ scene: Scene; width: number; height: number }
             {scene.props.map((p, i) =>
               p.kind === "waves" ? (
                 <WaveArcs key={`waves-${i}`} x={p.x * width} y={p.y * height} scale={p.scale * 1.6} delay={i * 6} />
+              ) : p.kind === "crowd" ? (
+                <Crowd key={`crowd-${i}`} x={p.x * width - 150} groundY={height * 0.84} count={4} spacing={120} scale={1.8} />
               ) : (
                 <Prop key={`${p.kind}-${i}`} kind={p.kind} x={p.x * width} y={p.y * height} scale={p.scale * 1.6} accent={scene.palette.accent} delay={i * 4} />
               ),

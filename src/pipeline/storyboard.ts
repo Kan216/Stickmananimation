@@ -26,6 +26,7 @@ const CHARACTER_COLORS = ["#d9c49a", "#d8553b", "#5c6b86", "#c9783d"];
 const PROP_KEYWORDS: [RegExp, string][] = [
   [/\b(sound|wave|waves|vibrat|echo|noise|listen|hear)(?:s|es|ed|ing)?\b/i, "waves"],
   [/\b(truck|van|delivery|lorry)(?:s|es|ed|ing)?\b/i, "truck"],
+  [/\b(queue|line|crowd|people|everyone|waiting)(?:s|es|ed|ing)?\b/i, "crowd"],
   [/\b(house|home|apartment)(?:s|es|ed|ing)?\b/i, "house"],
   [/\b(tree|forest|park|nature)(?:s|es|ed|ing)?\b/i, "tree"],
   [/\b(money|dollar|coin|cash|pay|price)(?:s|es|ed|ing)?\b/i, "coin"],
