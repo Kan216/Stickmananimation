@@ -1,5 +1,6 @@
 import { Composition, type CalculateMetadataFunction } from "remotion";
 import { Explainer, type ExplainerProps } from "./Explainer";
+import { Thumbnail } from "./Thumbnail";
 // The pipeline writes the storyboard being rendered to active-storyboard.json.
 // Remotion does not reliably pass --props into compositions in this version, so
 // the composition reads the file directly.
@@ -22,6 +23,7 @@ const calculateMetadata: CalculateMetadataFunction<ExplainerProps> = ({ props })
 const storyboard: Storyboard = demo as Storyboard;
 
 export const RemotionRoot = () => (
+  <>
   <Composition
     id="Explainer"
     component={Explainer}
@@ -32,4 +34,6 @@ export const RemotionRoot = () => (
     defaultProps={{ storyboard }}
     calculateMetadata={calculateMetadata}
   />
+  <Composition id="Thumbnail" component={Thumbnail} durationInFrames={1} fps={30} width={1280} height={720} />
+  </>
 );
