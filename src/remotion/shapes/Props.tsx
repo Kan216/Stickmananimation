@@ -14,6 +14,7 @@ const SHAPES: Record<string, (accent: string) => React.ReactNode> = {
   coin: (accent) => (
     <>
       <circle r={40} fill={accent} />
+      <path d="M -26 -18 A 30 30 0 0 1 -6 -30" stroke="#ffffff" strokeWidth={5} strokeLinecap="round" fill="none" opacity={0.7} />
       <text x={0} y={14} textAnchor="middle" fontSize={44} fontWeight={700} fill="#222" fontFamily="sans-serif">$</text>
     </>
   ),
@@ -21,12 +22,15 @@ const SHAPES: Record<string, (accent: string) => React.ReactNode> = {
     <>
       <rect x={-34} y={-58} width={68} height={116} rx={12} fill="#222" />
       <rect x={-27} y={-46} width={54} height={92} rx={4} fill="#9fd3ff" />
+      <path d="M -20 -40 L -4 -40 L -22 2 L -28 2 Z" fill="#ffffff" opacity={0.55} />
     </>
   ),
   car: () => (
     <>
       <rect x={-70} y={-5} width={140} height={44} rx={10} fill="#3b6fd6" />
       <path d="M -40 -5 L -24 -36 L 28 -36 L 44 -5 Z" fill="#9fd3ff" />
+      <path d="M -26 -8 L -14 -32 L -4 -32 L -16 -8 Z" fill="#ffffff" opacity={0.5} />
+      <rect x={-70} y={-5} width={140} height={5} fill="#ffffff" opacity={0.35} />
       <circle cx={-38} cy={44} r={14} fill="#222" />
       <circle cx={40} cy={44} r={14} fill="#222" />
     </>
@@ -65,6 +69,7 @@ const SHAPES: Record<string, (accent: string) => React.ReactNode> = {
   table: () => (
     <>
       <rect x={-90} y={-6} width={180} height={14} rx={4} fill="#f4e6cc" />
+      <rect x={-80} y={-6} width={160} height={3} rx={1.5} fill="#ffffff" opacity={0.8} />
       <rect x={-78} y={8} width={12} height={70} fill="#8a5a33" />
       <rect x={66} y={8} width={12} height={70} fill="#8a5a33" />
     </>

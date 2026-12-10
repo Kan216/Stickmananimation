@@ -112,6 +112,7 @@ export const StickFigure: React.FC<{
       {/* shirt: clean flat shape, one soft shadow edge */}
       <path d={`M -15 ${shoulderY} L 15 ${shoulderY} L 13 ${hipY + 4} L -13 ${hipY + 4} Z`} fill={color} />
       <path d={`M 9 ${shoulderY + 2} L 15 ${shoulderY} L 13 ${hipY + 4} L 8 ${hipY + 4} Z`} fill={shade(color)} opacity={0.35} />
+      <path d={`M -11 ${shoulderY + 3} L -11 ${hipY}`} stroke="#ffffff" strokeWidth={2} strokeLinecap="round" opacity={0.35} />
 
       {/* longyi: plaid wrap from the waist to above the knees */}
       <path d={`M -14 ${hipY - 2} L 14 ${hipY - 2} L 19 ${hemY} L -19 ${hemY} Z`} fill={longyiBase} />
@@ -145,6 +146,7 @@ export const StickFigure: React.FC<{
       {/* head: black disc, white eyes with pupils looking forward */}
       <g transform={`translate(0 ${headY}) rotate(${a.headTilt})`}>
         <circle cx={0} cy={0} r={L.head} fill={SKIN} />
+        <path d={`M ${-L.head * 0.7} ${-L.head * 0.2} A ${L.head * 0.85} ${L.head * 0.85} 0 0 1 ${-L.head * 0.2} ${-L.head * 0.85}`} stroke="#ffffff" strokeWidth={2.2} strokeLinecap="round" fill="none" opacity={0.3} />
         <circle cx={2} cy={-3} r={6} fill="#ffffff" />
         <circle cx={10} cy={-3} r={6} fill="#ffffff" />
         <circle cx={3.6} cy={-2.5} r={2.6} fill="#111" />

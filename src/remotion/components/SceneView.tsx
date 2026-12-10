@@ -47,38 +47,63 @@ export const SceneView: React.FC<{ scene: Scene; width: number; height: number }
       break;
   }
   const camTransform = `scale(${zoom})`;
+  const groundY = height * 0.84;
 
   return (
     <AbsoluteFill style={{ opacity, transform: translate }}>
       <AbsoluteFill style={{ transform: camTransform, transformOrigin: "50% 50%" }}>
         <Background kind={scene.background} palette={scene.palette} width={width} height={height} pan={pan} />
         <svg width={width} height={height} viewBox={`0 0 ${width} ${height}`} style={{ position: "absolute", inset: 0 }}>
+          <defs>
+            <linearGradient id={`fade-${scene.id}`} gradientUnits="userSpaceOnUse" x1={0} y1={groundY} x2={0} y2={groundY + height * 0.22}>
+              <stop offset="0%" stopColor="#fff" stopOpacity="1" />
+              <stop offset="100%" stopColor="#fff" stopOpacity="0" />
+            </linearGradient>
+            <mask id={`refl-${scene.id}`} maskUnits="userSpaceOnUse" x={0} y={0} width={width} height={height}>
+              <rect x={0} y={groundY} width={width} height={height - groundY} fill={`url(#fade-${scene.id})`} />
+            </mask>
+          </defs>
           <g transform={`translate(${-pan} 0)`}>
-            {scene.props.map((p, i) =>
-              p.kind === "waves" ? (
-                <WaveArcs key={`waves-${i}`} x={p.x * width} y={p.y * height} scale={p.scale * 1.6} delay={i * 6} />
-              ) : p.kind === "crowd" ? (
-                <Crowd key={`crowd-${i}`} x={p.x * width - 150} groundY={height * 0.84} count={4} spacing={120} scale={1.8} />
-              ) : (
-                <Prop key={`${p.kind}-${i}`} kind={p.kind} x={p.x * width} y={p.y * height} scale={p.scale * 1.6} accent={scene.palette.accent} delay={i * 4} />
-              ),
-            )}
-            {scene.characters.map((c) => (
-              <StickFigure
-                key={c.id}
-                x={c.x * width}
-                groundY={height * 0.84}
-                facing={c.facing}
-                pose={c.pose}
-                color={c.color}
-                lower={c.lower}
-                backpack={c.backpack}
-                scale={2.4}
-              />
-            ))}
+            {/* glossy-floor reflection: the same props and figures mirrored below the ground line, fading out */}
+            <g mask={`url(#refl-${scene.id})`}>
+              <g transform={`translate(0 ${2 * groundY}) scale(1 -1)`} opacity={0.32}>
+                {renderContent(scene, width, height, groundY)}
+              </g>
+            </g>
+            {renderContent(scene, width, height, groundY)}
           </g>
         </svg>
       </AbsoluteFill>
     </AbsoluteFill>
   );
 };
+
+// Props and figures for a scene, shared by the scene and its floor reflection.
+function renderContent(scene: Scene, width: number, height: number, groundY: number) {
+  return (
+    <>
+      {scene.props.map((p, i) =>
+        p.kind === "waves" ? (
+          <WaveArcs key={`waves-${i}`} x={p.x * width} y={p.y * height} scale={p.scale * 1.6} delay={i * 6} />
+        ) : p.kind === "crowd" ? (
+          <Crowd key={`crowd-${i}`} x={p.x * width - 150} groundY={groundY} count={4} spacing={120} scale={1.8} />
+        ) : (
+          <Prop key={`${p.kind}-${i}`} kind={p.kind} x={p.x * width} y={p.y * height} scale={p.scale * 1.6} accent={scene.palette.accent} delay={i * 4} />
+        ),
+      )}
+      {scene.characters.map((c) => (
+        <StickFigure
+          key={c.id}
+          x={c.x * width}
+          groundY={groundY}
+          facing={c.facing}
+          pose={c.pose}
+          color={c.color}
+          lower={c.lower}
+          backpack={c.backpack}
+          scale={2.4}
+        />
+      ))}
+    </>
+  );
+}

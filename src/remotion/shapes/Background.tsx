@@ -76,6 +76,8 @@ const Room: React.FC<{ W: number; H: number; layer: LayerFn }> = ({ W, H, layer 
           ))}
           <rect x={W * 0.62} y={H * 0.12} width={W * 0.2} height={H * 0.34} rx={6} fill="#e9d6a8" stroke="#7a4c28" strokeWidth={10} />
           <rect x={W * 0.64} y={H * 0.14} width={W * 0.16} height={H * 0.3} fill="url(#bg-sky-day)" />
+          <polygon points={`${W * 0.66},${H * 0.14} ${W * 0.7},${H * 0.14} ${W * 0.66},${H * 0.3} ${W * 0.62},${H * 0.3}`} fill="#ffffff" opacity={0.35} />
+          <polygon points={`${W * 0.72},${H * 0.14} ${W * 0.74},${H * 0.14} ${W * 0.7},${H * 0.44} ${W * 0.68},${H * 0.44}`} fill="#ffffff" opacity={0.18} />
           <rect x={W * 0.15} y={H * 0.16} width={W * 0.11} height={H * 0.16} fill="#f2e6c8" stroke="#7a4c28" strokeWidth={8} />
           <circle cx={W * 0.205} cy={H * 0.24} r={H * 0.045} fill="#b9a68a" />
         </>
@@ -177,6 +179,10 @@ const Sunset: React.FC<{ W: number; H: number; layer: LayerFn }> = ({ W, H, laye
       {layer(1, (
         <>
           <rect x={-W} y={ground} width={W * 3} height={H - ground} fill="#e89c62" />
+          {/* water reflection: the pagoda mirrored below the river line, faded */}
+          <g transform={`translate(${W * 0.7} 0)`} opacity={0.3}>
+            <g transform={`translate(0 ${2 * ground}) scale(1 -1)`}>{pagodaShape(ground)}</g>
+          </g>
           {Array.from({ length: 16 }, (_, i) => (
             <rect key={i} x={W * 0.2 + ((i * 97) % 60) * W * 0.012} y={ground + H * 0.03 + i * H * 0.012} width={W * (0.04 + (i % 4) * 0.02)} height={H * 0.004} rx={2} fill="#ffd27a" opacity={0.7} />
           ))}
