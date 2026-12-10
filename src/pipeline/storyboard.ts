@@ -9,18 +9,23 @@ import type {
 } from "../types.js";
 import type { RawScene } from "./scenes.js";
 
+// Warm, low-saturation palettes modelled on the reference: orange interiors,
+// teal accents, purple-blue city buildings.
 const PALETTES: Record<BackgroundKind, { base: string; accent: string }> = {
-  sky: { base: "#cfe8ff", accent: "#ffffff" },
-  night: { base: "#1d2440", accent: "#ffd66b" },
-  room: { base: "#f3e6d3", accent: "#c98b5a" },
-  street: { base: "#d9dde3", accent: "#f2b33d" },
-  plain: { base: "#f7f5f0", accent: "#3b6fd6" },
+  sky: { base: "#9fc7e0", accent: "#6fae6a" },
+  night: { base: "#2a2f4a", accent: "#f2c14e" },
+  room: { base: "#c98656", accent: "#2f7d6b" },
+  street: { base: "#b9a6d6", accent: "#3e9a6a" },
+  plain: { base: "#e8dcc4", accent: "#3b6fd6" },
 };
 
-const CHARACTER_COLORS = ["#1f1f1f", "#d1473a", "#2f7d4f", "#6a4fc2"];
+// Clothing colours for characters (the head is always black, as in the reference).
+const CHARACTER_COLORS = ["#d9c49a", "#d8553b", "#5c6b86", "#c9783d"];
 
 // Keyword -> prop kind. First match wins per scene, up to 3 props.
 const PROP_KEYWORDS: [RegExp, string][] = [
+  [/\b(sound|wave|waves|vibrat|echo|noise|listen|hear)(?:s|es|ed|ing)?\b/i, "waves"],
+  [/\b(truck|van|delivery|lorry)(?:s|es|ed|ing)?\b/i, "truck"],
   [/\b(house|home|apartment)(?:s|es|ed|ing)?\b/i, "house"],
   [/\b(tree|forest|park|nature)(?:s|es|ed|ing)?\b/i, "tree"],
   [/\b(money|dollar|coin|cash|pay|price)(?:s|es|ed|ing)?\b/i, "coin"],
@@ -117,6 +122,7 @@ export function buildStoryboard(params: {
   audioSrc: string;
   musicSrc?: string;
   musicVolume?: number;
+  letterbox: number;
   segments: Storyboard["segments"];
   rawScenes: RawScene[];
 }): Storyboard {
@@ -129,6 +135,7 @@ export function buildStoryboard(params: {
     audioSrc: params.audioSrc,
     musicSrc: params.musicSrc,
     musicVolume: params.musicVolume ?? 0.12,
+    letterbox: params.letterbox,
     segments: params.segments,
     scenes: params.rawScenes.map((r, i) => planScene(r, i)),
   };

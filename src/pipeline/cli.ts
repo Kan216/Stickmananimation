@@ -89,6 +89,7 @@ async function main() {
       durationSec: analysis.durationSec,
       audioSrc,
       musicSrc,
+      letterbox: 0.058,
       segments: analysis.segments,
       rawScenes,
     });

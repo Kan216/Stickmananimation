@@ -21,6 +21,11 @@ export type CameraMove = "static" | "push-in" | "pull-out" | "pan-left" | "pan-r
 
 export type Transition = "fade" | "slide-left" | "slide-up" | "cut";
 
+// room   = interior with perspective floor, counter, hanging lamps (bank/waiting room look)
+// street = city block with buildings, road and bike lane
+// night  = same street at dusk, darker palette
+// sky    = open outdoor, flat ground
+// plain  = flat colour only
 export type BackgroundKind = "sky" | "night" | "room" | "street" | "plain";
 
 export interface PropPlacement {
@@ -61,6 +66,8 @@ export interface Storyboard {
   audioSrc: string; // path under public/, e.g. projects/<name>/audio.mp3
   musicSrc?: string; // optional background music under public/
   musicVolume: number;
+  // Letterbox bar height as a fraction of frame height, top and bottom (reference uses ~0.058).
+  letterbox: number;
   segments: Segment[]; // absolute-time subtitle segments
   scenes: Scene[];
 }

@@ -32,6 +32,10 @@ export const Explainer: React.FC<ExplainerProps> = ({ storyboard: sb }) => {
 
       <Subtitles segments={sb.segments} />
 
+      {/* letterbox bars, as in the reference */}
+      <div style={{ position: "absolute", left: 0, right: 0, top: 0, height: sb.height * (sb.letterbox ?? 0.058), background: "#000", zIndex: 2000 }} />
+      <div style={{ position: "absolute", left: 0, right: 0, bottom: 0, height: sb.height * (sb.letterbox ?? 0.058), background: "#000", zIndex: 2000 }} />
+
       <Audio src={staticFile(sb.audioSrc)} />
       {sb.musicSrc && <Audio src={staticFile(sb.musicSrc)} volume={sb.musicVolume} loop />}
     </AbsoluteFill>

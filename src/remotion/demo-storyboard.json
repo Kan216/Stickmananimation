@@ -6,6 +6,7 @@
   "durationSec": 30,
   "audioSrc": "projects/sample/audio.wav",
   "musicVolume": 0.12,
+  "letterbox": 0.058,
   "segments": [
     {
       "start": 0.5,
@@ -46,8 +47,8 @@
       "narration": "Every morning, Sam walks out the door to get a coffee. But the coffee shop is across town, and the bus is late.",
       "background": "sky",
       "palette": {
-        "base": "#cfe8ff",
-        "accent": "#ffffff"
+        "base": "#9fc7e0",
+        "accent": "#6fae6a"
       },
       "props": [
         {
@@ -63,7 +64,7 @@
           "x": 0.42,
           "facing": 1,
           "pose": "walk",
-          "color": "#1f1f1f"
+          "color": "#d9c49a"
         }
       ],
       "camera": {
@@ -80,8 +81,8 @@
       "narration": "Sam thinks about the money in the jar at home.",
       "background": "room",
       "palette": {
-        "base": "#f3e6d3",
-        "accent": "#c98b5a"
+        "base": "#c98656",
+        "accent": "#2f7d6b"
       },
       "props": [
         {
@@ -103,7 +104,7 @@
           "x": 0.42,
           "facing": 1,
           "pose": "think",
-          "color": "#1f1f1f"
+          "color": "#d9c49a"
         }
       ],
       "camera": {
@@ -120,8 +121,8 @@
       "narration": "Maybe today, the walk is worth it.",
       "background": "sky",
       "palette": {
-        "base": "#cfe8ff",
-        "accent": "#ffffff"
+        "base": "#9fc7e0",
+        "accent": "#6fae6a"
       },
       "props": [],
       "characters": [
@@ -130,7 +131,7 @@
           "x": 0.42,
           "facing": 1,
           "pose": "walk",
-          "color": "#1f1f1f"
+          "color": "#d9c49a"
         }
       ],
       "camera": {
@@ -147,8 +148,8 @@
       "narration": "Then Sam sees a friend waving from the street. They finally laugh together, and the day gets bright.",
       "background": "street",
       "palette": {
-        "base": "#d9dde3",
-        "accent": "#f2b33d"
+        "base": "#b9a6d6",
+        "accent": "#3e9a6a"
       },
       "props": [
         {
@@ -164,14 +165,14 @@
           "x": 0.42,
           "facing": 1,
           "pose": "point",
-          "color": "#1f1f1f"
+          "color": "#d9c49a"
         },
         {
           "id": "companion",
           "x": 0.62,
           "facing": -1,
           "pose": "stand",
-          "color": "#d1473a"
+          "color": "#d8553b"
         }
       ],
       "camera": {

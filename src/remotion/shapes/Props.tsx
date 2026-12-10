@@ -37,18 +37,28 @@ const SHAPES: Record<string, (accent: string) => React.ReactNode> = {
       <circle cx={40} cy={44} r={14} fill="#222" />
     </>
   ),
-  sun: (accent) => (
+  sun: () => (
     <>
       {Array.from({ length: 8 }, (_, i) => {
         const a = (i * Math.PI) / 4;
-        return <line key={i} x1={Math.cos(a) * 52} y1={Math.sin(a) * 52} x2={Math.cos(a) * 72} y2={Math.sin(a) * 72} stroke={accent} strokeWidth={7} strokeLinecap="round" />;
+        return <line key={i} x1={Math.cos(a) * 52} y1={Math.sin(a) * 52} x2={Math.cos(a) * 72} y2={Math.sin(a) * 72} stroke="#f2c14e" strokeWidth={7} strokeLinecap="round" />;
       })}
-      <circle r={42} fill={accent} />
+      <circle r={42} fill="#f2c14e" />
     </>
   ),
   moon: (accent) => <path d="M 0 -45 A 45 45 0 1 0 0 45 A 34 34 0 1 1 0 -45 Z" fill={accent} />,
   heart: () => <path d="M 0 40 C -70 -10 -40 -60 0 -25 C 40 -60 70 -10 0 40 Z" fill="#d1473a" />,
   flame: () => <path d="M 0 -60 C 30 -20 40 10 25 40 C 10 60 -25 60 -35 35 C -45 10 -20 -10 0 -60 Z" fill="#f2723d" />,
+  truck: () => (
+    <>
+      <rect x={-150} y={-70} width={190} height={120} rx={6} fill="#f4f1ea" stroke="#222" strokeWidth={5} />
+      <rect x={-150} y={20} width={190} height={8} fill="#d8553b" />
+      <rect x={44} y={-40} width={70} height={90} rx={10} fill="#d8553b" stroke="#222" strokeWidth={5} />
+      <rect x={58} y={-28} width={36} height={28} rx={4} fill="#9fd3ff" />
+      <circle cx={-100} cy={56} r={24} fill="#222" />
+      <circle cx={70} cy={56} r={24} fill="#222" />
+    </>
+  ),
   book: () => (
     <>
       <rect x={-50} y={-38} width={100} height={76} rx={4} fill="#2f7d4f" stroke="#222" strokeWidth={4} />
@@ -57,7 +67,36 @@ const SHAPES: Record<string, (accent: string) => React.ReactNode> = {
   ),
 };
 
-export const PROP_KINDS = Object.keys(SHAPES);
+export const PROP_KINDS = [...Object.keys(SHAPES), "waves"];
+
+// Sound-wave arcs: thin white arcs that expand and fade out from a point,
+// the reference's recurring motif for showing sound travelling through air.
+export const WaveArcs: React.FC<{ x: number; y: number; scale: number; delay: number }> = ({ x, y, scale, delay }) => {
+  const frame = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const period = fps * 0.9;
+  return (
+    <g transform={`translate(${x} ${y}) scale(${scale})`}>
+      {[0, 1, 2].map((k) => {
+        const t = (((frame - delay - k * (period / 3)) % period) + period) % period / period;
+        const r = 30 + t * 110;
+        const op = Math.sin(Math.PI * t);
+        if (frame - delay - k * (period / 3) < 0) return null;
+        return (
+          <path
+            key={k}
+            d={`M ${r * Math.cos(-0.9)} ${r * Math.sin(-0.9)} A ${r} ${r} 0 0 1 ${r * Math.cos(0.9)} ${r * Math.sin(0.9)}`}
+            stroke="#ffffff"
+            strokeWidth={6}
+            strokeLinecap="round"
+            fill="none"
+            opacity={op * 0.9}
+          />
+        );
+      })}
+    </g>
+  );
+};
 
 export const Prop: React.FC<{
   kind: string;

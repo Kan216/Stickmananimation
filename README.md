@@ -61,7 +61,9 @@ npm run pipeline -- examples/sample/narration-placeholder.wav --name sample \
 ## Status and limits
 
 - The storyboard planner is keyword-based and deterministic, so it needs no API keys. It is the seam for an LLM planner: any tool that writes the same JSON works.
-- Poses: stand, walk, point, think, wave, sad, happy, sit. 10 prop kinds, 5 backgrounds, 5 camera moves, 4 transitions.
+- Visual style follows the reference video: black round-headed characters with white eyes and clothed bodies, layered flat-vector backgrounds (waiting room with hanging lamps, city street), parallax camera pans with a defocused far layer, animated sound-wave arcs, top-left uppercase captions, and letterbox bars.
+- Poses: stand, walk, point, think, wave, sad, happy, sit. Props include truck and sound waves. 5 backgrounds, 5 camera moves, 4 transitions.
 - Transitions overlap the outgoing scene, so cuts never show an empty frame.
 - Not yet implemented: speech synthesis, character art beyond stick figures, automatic music selection, and sound effects.
-- The reference video could not be fetched from this environment (`youtu.be` is not reachable), so the visual style is based on the brief rather than on frames from it.
+- Scenes are not yet hand-composed to match the reference: the characters and sets are procedural, so the look is close in spirit but not in detail (no hair, clothing folds, crowds, or dog/bike/pigeon props).
+- Narration timing: the reference narration is speech. Real transcription needs a Whisper model, and model downloads are blocked in this environment (huggingface.co), so use `--transcript` with a hand-made or externally generated transcript.
