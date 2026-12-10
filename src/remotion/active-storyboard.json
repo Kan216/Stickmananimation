@@ -182,9 +182,9 @@
       },
       "props": [
         {
-          "kind": "moon",
-          "x": 0.78,
-          "y": 0.22
+          "kind": "sun",
+          "x": 0.2,
+          "y": 0.66
         }
       ],
       "characters": [
@@ -216,9 +216,9 @@
       },
       "props": [
         {
-          "kind": "moon",
+          "kind": "sun",
           "x": 0.78,
-          "y": 0.22
+          "y": 0.66
         }
       ],
       "characters": [
@@ -226,7 +226,7 @@
           "id": "protagonist",
           "x": 0.42,
           "facing": 1,
-          "pose": "point",
+          "pose": "sit",
           "color": "#f2dca6",
           "backpack": true
         }
@@ -284,8 +284,8 @@
       },
       "props": [
         {
-          "kind": "tree",
-          "x": 0.82,
+          "kind": "car",
+          "x": 0.78,
           "y": 0.66
         }
       ],
@@ -328,7 +328,7 @@
           "id": "protagonist",
           "x": 0.42,
           "facing": 1,
-          "pose": "walk",
+          "pose": "point",
           "color": "#f2dca6",
           "backpack": true
         }
@@ -421,8 +421,8 @@
       "props": [
         {
           "kind": "table",
-          "x": 0.5,
-          "y": 0.7
+          "x": 0.2,
+          "y": 0.66
         }
       ],
       "characters": [
@@ -430,7 +430,7 @@
           "id": "protagonist",
           "x": 0.42,
           "facing": 1,
-          "pose": "sit",
+          "pose": "walk",
           "color": "#f2dca6",
           "backpack": true
         }
@@ -454,9 +454,9 @@
       },
       "props": [
         {
-          "kind": "lamp",
-          "x": 0.16,
-          "y": 0.5
+          "kind": "table",
+          "x": 0.78,
+          "y": 0.66
         }
       ],
       "characters": [
@@ -489,8 +489,8 @@
       "props": [
         {
           "kind": "table",
-          "x": 0.5,
-          "y": 0.7
+          "x": 0.2,
+          "y": 0.66
         }
       ],
       "characters": [
@@ -522,9 +522,9 @@
       },
       "props": [
         {
-          "kind": "phone",
-          "x": 0.7,
-          "y": 0.62
+          "kind": "book",
+          "x": 0.2,
+          "y": 0.66
         }
       ],
       "characters": [
@@ -624,9 +624,9 @@
       },
       "props": [
         {
-          "kind": "truck",
-          "x": 0.78,
-          "y": 0.7
+          "kind": "sun",
+          "x": 0.2,
+          "y": 0.66
         }
       ],
       "characters": [
@@ -658,9 +658,9 @@
       },
       "props": [
         {
-          "kind": "car",
-          "x": 0.2,
-          "y": 0.72
+          "kind": "sun",
+          "x": 0.78,
+          "y": 0.66
         }
       ],
       "characters": [
@@ -668,7 +668,7 @@
           "id": "protagonist",
           "x": 0.42,
           "facing": 1,
-          "pose": "walk",
+          "pose": "stand",
           "color": "#f2dca6",
           "backpack": true
         }
@@ -693,8 +693,8 @@
       "props": [
         {
           "kind": "truck",
-          "x": 0.78,
-          "y": 0.7
+          "x": 0.2,
+          "y": 0.66
         }
       ],
       "characters": [
@@ -726,9 +726,9 @@
       },
       "props": [
         {
-          "kind": "car",
-          "x": 0.2,
-          "y": 0.72
+          "kind": "sun",
+          "x": 0.78,
+          "y": 0.66
         }
       ],
       "characters": [
@@ -760,9 +760,9 @@
       },
       "props": [
         {
-          "kind": "coin",
-          "x": 0.7,
-          "y": 0.6
+          "kind": "house",
+          "x": 0.2,
+          "y": 0.66
         }
       ],
       "characters": [
@@ -794,8 +794,8 @@
       },
       "props": [
         {
-          "kind": "house",
-          "x": 0.2,
+          "kind": "heart",
+          "x": 0.78,
           "y": 0.66
         }
       ],
@@ -828,9 +828,9 @@
       },
       "props": [
         {
-          "kind": "coin",
-          "x": 0.7,
-          "y": 0.6
+          "kind": "book",
+          "x": 0.2,
+          "y": 0.66
         }
       ],
       "characters": [
@@ -862,9 +862,9 @@
       },
       "props": [
         {
-          "kind": "heart",
-          "x": 0.72,
-          "y": 0.3
+          "kind": "house",
+          "x": 0.2,
+          "y": 0.66
         }
       ],
       "characters": [
@@ -930,9 +930,9 @@
       },
       "props": [
         {
-          "kind": "heart",
-          "x": 0.72,
-          "y": 0.3
+          "kind": "sun",
+          "x": 0.2,
+          "y": 0.66
         }
       ],
       "characters": [
@@ -940,7 +940,7 @@
           "id": "protagonist",
           "x": 0.42,
           "facing": 1,
-          "pose": "happy",
+          "pose": "stand",
           "color": "#f2dca6",
           "backpack": true
         }
@@ -964,9 +964,9 @@
       },
       "props": [
         {
-          "kind": "heart",
-          "x": 0.7,
-          "y": 0.3
+          "kind": "sun",
+          "x": 0.2,
+          "y": 0.66
         }
       ],
       "characters": [
@@ -999,8 +999,8 @@
       "props": [
         {
           "kind": "heart",
-          "x": 0.7,
-          "y": 0.3
+          "x": 0.78,
+          "y": 0.66
         }
       ],
       "characters": [
@@ -1032,9 +1032,9 @@
       },
       "props": [
         {
-          "kind": "heart",
-          "x": 0.7,
-          "y": 0.3
+          "kind": "book",
+          "x": 0.2,
+          "y": 0.66
         }
       ],
       "characters": [
@@ -1067,8 +1067,8 @@
       "props": [
         {
           "kind": "heart",
-          "x": 0.7,
-          "y": 0.3
+          "x": 0.78,
+          "y": 0.66
         }
       ],
       "characters": [
@@ -1076,7 +1076,7 @@
           "id": "protagonist",
           "x": 0.42,
           "facing": 1,
-          "pose": "sad",
+          "pose": "happy",
           "color": "#f2dca6",
           "backpack": true
         }
@@ -1100,9 +1100,9 @@
       },
       "props": [
         {
-          "kind": "tree",
-          "x": 0.8,
-          "y": 0.7
+          "kind": "plant",
+          "x": 0.2,
+          "y": 0.66
         }
       ],
       "characters": [
@@ -1134,9 +1134,9 @@
       },
       "props": [
         {
-          "kind": "plant",
-          "x": 0.2,
-          "y": 0.72
+          "kind": "heart",
+          "x": 0.78,
+          "y": 0.66
         }
       ],
       "characters": [
@@ -1144,7 +1144,7 @@
           "id": "protagonist",
           "x": 0.42,
           "facing": 1,
-          "pose": "stand",
+          "pose": "point",
           "color": "#f2dca6",
           "backpack": true
         }
@@ -1168,9 +1168,9 @@
       },
       "props": [
         {
-          "kind": "tree",
-          "x": 0.8,
-          "y": 0.7
+          "kind": "sun",
+          "x": 0.2,
+          "y": 0.66
         }
       ],
       "characters": [
@@ -1246,7 +1246,7 @@
           "id": "protagonist",
           "x": 0.42,
           "facing": 1,
-          "pose": "point",
+          "pose": "walk",
           "color": "#f2dca6",
           "backpack": true
         }

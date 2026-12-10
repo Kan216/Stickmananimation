@@ -215,8 +215,10 @@ export const StickFigure: React.FC<{
       <circle cx={handB.x} cy={handB.y} r={4.5} fill={SKIN} opacity={0.8} />
 
       {/* shirt */}
-      <path d={`M -15 ${shoulder.y} L 15 ${shoulder.y} L 13 ${hipY + 4} L -13 ${hipY + 4} Z`} fill={color} />
-      <path d={`M 9 ${shoulder.y + 2} L 15 ${shoulder.y} L 13 ${hipY + 4} L 8 ${hipY + 4} Z`} fill={shade(color)} opacity={0.35} />
+      {/* shirt: rounded shoulders, tapered waist, small collar */}
+      <path d={`M -13 ${shoulder.y + 4} Q -15 ${shoulder.y - 1} -8 ${shoulder.y} L 8 ${shoulder.y} Q 15 ${shoulder.y - 1} 13 ${shoulder.y + 4} L 12 ${hipY - 2} Q 0 ${hipY + 3} -12 ${hipY - 2} Z`} fill={color} />
+      <path d={`M 9 ${shoulder.y + 3} Q 15 ${shoulder.y} 13 ${shoulder.y + 4} L 12 ${hipY - 2} Q 8 ${hipY} 8 ${hipY - 4} Z`} fill={shade(color)} opacity={0.35} />
+      <path d={`M -6 ${shoulder.y} L 0 ${shoulder.y + 7} L 6 ${shoulder.y} Z`} fill={shade(color)} />
       <path d={`M -11 ${shoulder.y + 3} L -11 ${hipY}`} stroke="#ffffff" strokeWidth={2} strokeLinecap="round" opacity={0.35} />
 
       {/* near leg sits UNDER the longyi: the cloth covers it from waist to ankle */}

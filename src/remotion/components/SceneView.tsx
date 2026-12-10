@@ -27,21 +27,24 @@ export const SceneView: React.FC<{ scene: Scene; width: number; height: number; 
   // Camera move across the whole scene. "pan" is in pixels and drives the
   // parallax layers; the zoom moves stay centred.
   const a = scene.camera.amount;
-  let pan = 0;
+  // eased progress (smooth start and stop) plus a slow handheld drift so the camera never looks frozen
+  const e = t < 0.5 ? 2 * t * t : 1 - Math.pow(-2 * t + 2, 2) / 2;
+  const drift = Math.sin((frame / fps) * 0.9) * 6;
+  let pan = drift;
   let zoom = 1;
   switch (scene.camera.move) {
     case "push-in":
-      zoom = 1 + a * t;
+      zoom = 1 + a * e;
       break;
     case "pull-out":
-      zoom = 1 + a - a * t;
+      zoom = 1 + a - a * e;
       break;
     case "pan-left":
-      pan = width * a * (0.5 - t) * 2;
+      pan += width * a * (0.5 - e) * 2;
       zoom = 1.05;
       break;
     case "pan-right":
-      pan = width * a * (t - 0.5) * 2;
+      pan += width * a * (e - 0.5) * 2;
       zoom = 1.05;
       break;
     default:

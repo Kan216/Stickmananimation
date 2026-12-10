@@ -35,6 +35,23 @@ PALETTE = {
   "room": {"base": "#c98a52", "accent": "#6b8f4e"}, "sky": {"base": "#8ecbe8", "accent": "#8fc08e"},
   "sunset": {"base": "#e9825e", "accent": "#ffd27a"},
 }
+
+# Narration keywords -> prop and pose. The first keyword found in a caption sets the scene's
+# prop and pose, so the picture follows what is being said. Falls back to the paragraph setting.
+KEY_PROPS = [("ကား", "car"), ("ရုံး", "table"), ("အလုပ်", "table"), ("အိမ်", "house"),
+             ("ကမ္ဘာ", "sun"), ("ကျန်းမာ", "plant"), ("မိသားစု", "heart"), ("အသက်", "heart"),
+             ("လေကြောင်း", "sun"), ("ပညာ", "book"), ("အိပ်မက်", "moon"), ("ကုန်ဈေး", "coin"),
+             ("ဆိုင်", "house"), ("ခရီး", "truck"), ("တီထွင်", "book")]
+KEY_POSES = [("ဆုံးရှုံး", "sad"), ("ပျော်", "happy"), ("တွေး", "think"), ("ကြည့်", "point"),
+             ("သွား", "walk"), ("လမ်း", "walk"), ("ထိုင်", "sit"), ("ရပ်တန့်", "stand"),
+             ("သင်ခန်း", "point"), ("ဆိုင်လေး", "point")]
+
+def keyword(sentence, table):
+    for kw, val in table:
+        if kw in sentence:
+            return val
+    return None
+
 SPLIT = r'(?<=[။?!])\s+|(?<=\.\.\.)\s+'
 
 def caption_sentences(par):
@@ -73,9 +90,14 @@ for i, par in enumerate(paras):
     s = t0
     for j, (sent, secs) in enumerate(groups):
         e = t1 if j == len(groups) - 1 else s + secs
-        pose = pose_override or POSE_CYCLE[pose_i % len(POSE_CYCLE)]
+        kpose = keyword(sent, KEY_POSES)
+        kprop = keyword(sent, KEY_PROPS)
+        pose = kpose or pose_override or POSE_CYCLE[pose_i % len(POSE_CYCLE)]
         pose_i += 1
-        prop = [props[j % len(props)]] if props else []
+        if kprop:
+            prop = [{"kind": kprop, "x": 0.2 if j % 2 == 0 else 0.78, "y": 0.66}]
+        else:
+            prop = [props[j % len(props)]] if props else []
         cam = cams[j % len(cams)]
         sid = f"scene-{len(scenes)+1:03d}"
         scenes.append({
