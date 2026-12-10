@@ -1,101 +1,130 @@
 {
-  "title": "Sam's Coffee Walk",
+  "title": "ကိုဗစ်သာ မဖြစ်ခဲ့ရင်",
   "fps": 30,
   "width": 1920,
   "height": 1080,
-  "durationSec": 30,
-  "audioSrc": "projects/sample/audio.wav",
-  "musicVolume": 0.12,
+  "durationSec": 205.6,
+  "audioSrc": "projects/burmese-covid/audio.mp3",
+  "musicVolume": 0.0,
   "letterbox": 0,
   "segments": [
     {
-      "start": 0.5,
-      "end": 4,
-      "text": "Every morning, Sam walks out the door to get a coffee."
+      "start": 0.0,
+      "end": 8.51,
+      "text": "၂၀၁၉ ခုနှစ် နှစ်ကုန်ပိုင်းမှာ... ကမ္ဘာကြီးတစ်ခုလုံးကို ပြောင်းလဲသွားစေမယ့် ဗိုင်းရပ်စ်တစ်ခုသာ လုံးဝ ပေါ်မလာခဲ့ဘူးဆိုရင်..."
     },
     {
-      "start": 4.6,
-      "end": 8,
-      "text": "But the coffee shop is across town, and the bus is late."
+      "start": 8.51,
+      "end": 13.11,
+      "text": "ဒီနေ့ ကျွန်တော်တို့ နေထိုင်နေတဲ့ ကမ္ဘာကြီးက ဘယ်လိုပုံစံ ဖြစ်နေမလဲ။"
     },
     {
-      "start": 9.5,
-      "end": 13,
-      "text": "Sam thinks about the money in the jar at home."
+      "start": 13.56,
+      "end": 20.85,
+      "text": "နှာခေါင်းစည်းတွေ မလိုအပ်ခဲ့တဲ့ နှစ်ကာလတွေ... Lockdown ဆိုတဲ့ စကားလုံးကိုတောင် မကြားဖူးတဲ့ နေ့ရက်တွေ..."
     },
     {
-      "start": 13.8,
-      "end": 17.5,
-      "text": "Maybe today, the walk is worth it."
+      "start": 20.85,
+      "end": 30.0,
+      "text": "ခဏလောက် မျက်စိမှိတ်ပြီး စိတ်ကူးကြည့်လိုက်ပါ။ ကိုဗစ်-၁၉ သာ မဖြစ်ခဲ့ရင် ကျွန်တော်တို့ရဲ့ ဘဝတွေက တကယ်ပဲ အခုထက် ပိုကောင်းနေမှာလား..."
     },
     {
-      "start": 19,
-      "end": 23,
-      "text": "Then Sam sees a friend waving from the street."
+      "start": 30.0,
+      "end": 34.51,
+      "text": "ဒါမှမဟုတ် လုံးဝ မထင်မှတ်ထားတဲ့ ပုံစံတစ်ခုနဲ့ ပြောင်းလဲနေမှာလား။"
     },
     {
-      "start": 23.6,
-      "end": 27.5,
-      "text": "They finally laugh together, and the day gets bright."
+      "start": 34.96,
+      "end": 51.04,
+      "text": "ပထမဆုံး ကွာခြားသွားမှာကတော့ ကျွန်တော်တို့ရဲ့ နေ့စဉ် အလုပ်လုပ်ပုံနဲ့ နည်းပညာပါပဲ။ ကိုဗစ်သာ မရှိခဲ့ရင် \"Work From Home\" ဆိုတဲ့ အိမ်ကနေ အလုပ်လုပ်တဲ့ ယဉ်ကျေးမှုဟာ ဒီနေ့လောက် မြန်မြန်ဆန်ဆန် တွင်ကျယ်လာဦးမှာ မဟုတ်ပါဘူး။"
+    },
+    {
+      "start": 51.04,
+      "end": 59.01,
+      "text": "ရုံးခန်းတွေထဲမှာ မနက် ၉ နာရီကနေ ညနေ ၅ နာရီအထိ ထိုင်ပြီး အလုပ်လုပ်ရတဲ့ စနစ်ကပဲ ဆက်လက် လွှမ်းမိုးနေဦးမှာပါ။"
+    },
+    {
+      "start": 59.46,
+      "end": 72.75,
+      "text": "အွန်လိုင်းကနေ အစည်းအဝေးလုပ်တာတွေ၊ အွန်လိုင်းပညာရေးတွေနဲ့ Online shopping လုပ်ငန်းတွေဟာလည်း အခုလို နှစ်အနည်းငယ်အတွင်းမှာ ဆယ်စုနှစ်တစ်ခုစာလောက် ခုန်ပျံတိုးတက်လာမှာ မဟုတ်ပါဘူး။"
+    },
+    {
+      "start": 72.75,
+      "end": 84.9,
+      "text": "တကယ်တော့ ကပ်ရောဂါဟာ နာကျင်စရာတွေ ယူဆောင်လာခဲ့ပေမယ့်... လူသားတွေရဲ့ ဒစ်ဂျစ်တယ် အသွင်ကူးပြောင်းမှုကိုတော့ မယုံနိုင်လောက်အောင် အရှိန်မြှင့်တင်ပေးခဲ့တာ ဖြစ်ပါတယ်။"
+    },
+    {
+      "start": 85.35,
+      "end": 99.67,
+      "text": "နောက်တစ်ချက်ကတော့ ကမ္ဘာ့စီးပွားရေးနဲ့ ခရီးသွားလာရေးပါ။ ကိုဗစ်ကြောင့် လေကြောင်းလိုင်းတွေ ရပ်တန့်ခဲ့ရတာ၊ ကုန်စည်စီးဆင်းမှုတွေ ပြတ်တောက်ခဲ့ရတာနဲ့ စီးပွားရေးလုပ်ငန်းငယ်လေးတွေ အများကြီး ပိတ်သိမ်းခဲ့ရတာမျိုးတွေ လုံးဝ ရှိခဲ့မှာ မဟုတ်ပါဘူး။"
+    },
+    {
+      "start": 99.67,
+      "end": 114.68,
+      "text": "နိုင်ငံတကာ ခရီးသွားလုပ်ငန်းတွေဟာ အရှိန်အဟုန်မပျက် ဆက်လက် ကြီးထွားနေမှာ ဖြစ်သလို... အခုချိန်မှာ ကျွန်တော်တို့ ကြုံတွေ့နေရတဲ့ ကမ္ဘာ့ကုန်ဈေးနှုန်း မြင့်တက်မှုနဲ့ စီးပွားရေး ဖိအားတချို့ရဲ့ လမ်းကြောင်းတွေကလည်း လုံးဝ တစ်မျိုးတစ်ဖုံ ဖြစ်နေနိုင်ပါတယ်။"
+    },
+    {
+      "start": 115.13,
+      "end": 125.3,
+      "text": "အထူးသဖြင့် ကျွန်တော်တို့ ချစ်ခင်ရတဲ့ ဆိုင်လေးတွေ၊ စားသောက်ဆိုင်လေးတွေနဲ့ လုပ်ငန်းငယ်လေးတွေ အများအပြားဟာ အခုချိန်ထိ အသက်ဝင်လှုပ်ရှားနေဦးမှာ ဖြစ်သလို..."
+    },
+    {
+      "start": 125.3,
+      "end": 132.22,
+      "text": "လူငယ်တွေရဲ့ အိပ်မက်တွေ၊ ပညာသင်ကြားရေး ခရီးစဉ်တွေဟာလည်း နှစ်နဲ့ချီပြီး နောက်ကျကျန်ခဲ့စရာ မလိုတော့ပါဘူး။"
+    },
+    {
+      "start": 132.67,
+      "end": 142.5,
+      "text": "ဒါပေမဲ့... ရုပ်ဝတ္ထုပိုင်းဆိုင်ရာတွေထက် ပိုပြီး နက်ရှိုင်းတဲ့ အရာတစ်ခု ရှိပါသေးတယ်။ အဲဒါကတော့ လူသားတွေရဲ့ စိတ်နေသဘောထားနဲ့ တန်ဖိုးထားမှုပါ။"
+    },
+    {
+      "start": 142.5,
+      "end": 151.76,
+      "text": "ကိုဗစ်သာ မဖြစ်ခဲ့ရင် ကျွန်တော်တို့ဟာ တစ်ကမ္ဘာလုံး အတိုင်းအတာနဲ့ ခေတ္တရပ်တန့်ပြီး ကိုယ့်ဘဝကိုယ် ပြန်သုံးသပ်ခွင့် ရခဲ့မှာ မဟုတ်ပါဘူး။"
+    },
+    {
+      "start": 152.21,
+      "end": 162.2,
+      "text": "အရေးကြီးဆုံးကတော့... ကမ္ဘာတစ်ဝှမ်းမှာ ဆုံးရှုံးခဲ့ရတဲ့ သန်းပေါင်းများစွာသော အသက်တွေပါပဲ။ အဲဒီလူတွေသာ ဒီနေ့အထိ အသက်ရှင်နေဦးမယ်ဆိုရင်..."
+    },
+    {
+      "start": 162.2,
+      "end": 175.69,
+      "text": "သူတို့ဆီက ထွက်ပေါ်လာမယ့် တီထွင်ဖန်တီးမှုတွေ၊ အနုပညာတွေ၊ မိသားစုတွေရဲ့ ပျော်ရွှင်စရာ အမှတ်တရတွေ ဘယ်လောက်တောင် များပြားနေမလဲဆိုတာ တွေးကြည့်ရုံနဲ့တင် ရင်ထဲမှာ တစ်မျိုးကြီး ခံစားရပါတယ်။"
+    },
+    {
+      "start": 176.14,
+      "end": 187.44,
+      "text": "တစ်ဖက်မှာတော့ ကိုဗစ်-၁၉ ဟာ ကျွန်တော်တို့ကို ကျန်းမာရေး၊ တစ်ကိုယ်ရေ သန့်ရှင်းရေးနဲ့ မိသားစုအပေါ် ပိုပြီး တန်ဖိုးထားတတ်ဖို့ သင်ခန်းစာ ပေးခဲ့ပါတယ်။"
+    },
+    {
+      "start": 187.44,
+      "end": 196.7,
+      "text": "ဒါကြောင့်... ကိုဗစ်သာ မဖြစ်ခဲ့ရင် ကမ္ဘာကြီးက ပိုပြီး အေးချမ်းတည်ငြိမ်နေမလား... ဒါမှမဟုတ် အပြောင်းအလဲတွေ နောက်ကျနေမလား။"
+    },
+    {
+      "start": 197.15,
+      "end": 205.6,
+      "text": "သင့်ရဲ့ ဘဝရော... ကိုဗစ်သာ မရှိခဲ့ရင် အခုချိန်မှာ ဘယ်နေရာကို ရောက်နေမယ်လို့ ထင်ပါသလဲ။ မှတ်ချက်ထဲမှာ ဝင်ရောက် မျှဝေပေးသွားပါဦး။"
     }
   ],
   "scenes": [
     {
       "id": "scene-01",
-      "start": 0,
-      "end": 9.5,
-      "narration": "Every morning, Sam walks out the door to get a coffee. But the coffee shop is across town, and the bus is late.",
-      "background": "room",
+      "start": 0.0,
+      "end": 8.51,
+      "narration": "၂၀၁၉ ခုနှစ် နှစ်ကုန်ပိုင်းမှာ... ကမ္ဘာကြီးတစ်ခုလုံးကို ပြောင်းလဲသွားစေမယ့် ဗိုင်းရပ်စ်တစ်ခုသာ လုံးဝ ပေါ်မလာခဲ့ဘူးဆိုရင်...",
+      "background": "night",
       "palette": {
-        "base": "#c98a52",
-        "accent": "#6b8f4e"
+        "base": "#1f2a44",
+        "accent": "#f2c14e"
       },
       "props": [
         {
-          "kind": "sun",
-          "x": 0.18,
-          "y": 0.62,
-          "scale": 1
-        }
-      ],
-      "characters": [
-        {
-          "id": "protagonist",
-          "x": 0.42,
-          "facing": 1,
-          "pose": "walk",
-          "color": "#f2dca6",
-          "backpack": true
-        }
-      ],
-      "camera": {
-        "move": "push-in",
-        "amount": 0.08
-      },
-      "transitionIn": "fade",
-      "transitionDuration": 0.5
-    },
-    {
-      "id": "scene-02",
-      "start": 9.5,
-      "end": 13.8,
-      "narration": "Sam thinks about the money in the jar at home.",
-      "background": "room",
-      "palette": {
-        "base": "#c98a52",
-        "accent": "#6b8f4e"
-      },
-      "props": [
-        {
-          "kind": "house",
-          "x": 0.18,
-          "y": 0.62,
-          "scale": 1
-        },
-        {
-          "kind": "coin",
-          "x": 0.82,
-          "y": 0.58,
+          "kind": "moon",
+          "x": 0.78,
+          "y": 0.22,
           "scale": 1
         }
       ],
@@ -110,21 +139,56 @@
         }
       ],
       "camera": {
-        "move": "pan-right",
+        "move": "push-in",
         "amount": 0.08
       },
-      "transitionIn": "slide-left",
+      "transitionIn": "fade",
+      "transitionDuration": 0.5
+    },
+    {
+      "id": "scene-02",
+      "start": 8.51,
+      "end": 13.11,
+      "narration": "ဒီနေ့ ကျွန်တော်တို့ နေထိုင်နေတဲ့ ကမ္ဘာကြီးက ဘယ်လိုပုံစံ ဖြစ်နေမလဲ။",
+      "background": "night",
+      "palette": {
+        "base": "#1f2a44",
+        "accent": "#f2c14e"
+      },
+      "props": [
+        {
+          "kind": "moon",
+          "x": 0.78,
+          "y": 0.22,
+          "scale": 1
+        }
+      ],
+      "characters": [
+        {
+          "id": "protagonist",
+          "x": 0.42,
+          "facing": 1,
+          "pose": "think",
+          "color": "#f2dca6",
+          "backpack": true
+        }
+      ],
+      "camera": {
+        "move": "push-in",
+        "amount": 0.08
+      },
+      "transitionIn": "fade",
       "transitionDuration": 0.5
     },
     {
       "id": "scene-03",
-      "start": 13.8,
-      "end": 19,
-      "narration": "Maybe today, the walk is worth it.",
-      "background": "sky",
+      "start": 13.56,
+      "end": 20.85,
+      "narration": "နှာခေါင်းစည်းတွေ မလိုအပ်ခဲ့တဲ့ နှစ်ကာလတွေ... Lockdown ဆိုတဲ့ စကားလုံးကိုတောင် မကြားဖူးတဲ့ နေ့ရက်တွေ...",
+      "background": "street",
       "palette": {
-        "base": "#bfe0f2",
-        "accent": "#6fae6a"
+        "base": "#7d8ea0",
+        "accent": "#e0b04a"
       },
       "props": [],
       "characters": [
@@ -138,7 +202,7 @@
         }
       ],
       "camera": {
-        "move": "pull-out",
+        "move": "pan-right",
         "amount": 0.08
       },
       "transitionIn": "fade",
@@ -146,19 +210,309 @@
     },
     {
       "id": "scene-04",
-      "start": 19,
-      "end": 30,
-      "narration": "Then Sam sees a friend waving from the street. They finally laugh together, and the day gets bright.",
+      "start": 20.85,
+      "end": 30.0,
+      "narration": "ခဏလောက် မျက်စိမှိတ်ပြီး စိတ်ကူးကြည့်လိုက်ပါ။ ကိုဗစ်-၁၉ သာ မဖြစ်ခဲ့ရင် ကျွန်တော်တို့ရဲ့ ဘဝတွေက တကယ်ပဲ အခုထက် ပိုကောင်းနေမှာလား...",
       "background": "street",
       "palette": {
-        "base": "#b8d8ea",
-        "accent": "#e9b872"
+        "base": "#7d8ea0",
+        "accent": "#e0b04a"
+      },
+      "props": [],
+      "characters": [
+        {
+          "id": "protagonist",
+          "x": 0.42,
+          "facing": 1,
+          "pose": "walk",
+          "color": "#f2dca6",
+          "backpack": true
+        }
+      ],
+      "camera": {
+        "move": "pan-right",
+        "amount": 0.08
+      },
+      "transitionIn": "fade",
+      "transitionDuration": 0.5
+    },
+    {
+      "id": "scene-05",
+      "start": 30.0,
+      "end": 34.51,
+      "narration": "ဒါမှမဟုတ် လုံးဝ မထင်မှတ်ထားတဲ့ ပုံစံတစ်ခုနဲ့ ပြောင်းလဲနေမှာလား။",
+      "background": "street",
+      "palette": {
+        "base": "#7d8ea0",
+        "accent": "#e0b04a"
+      },
+      "props": [],
+      "characters": [
+        {
+          "id": "protagonist",
+          "x": 0.42,
+          "facing": 1,
+          "pose": "walk",
+          "color": "#f2dca6",
+          "backpack": true
+        }
+      ],
+      "camera": {
+        "move": "pan-right",
+        "amount": 0.08
+      },
+      "transitionIn": "fade",
+      "transitionDuration": 0.5
+    },
+    {
+      "id": "scene-06",
+      "start": 34.96,
+      "end": 51.04,
+      "narration": "ပထမဆုံး ကွာခြားသွားမှာကတော့ ကျွန်တော်တို့ရဲ့ နေ့စဉ် အလုပ်လုပ်ပုံနဲ့ နည်းပညာပါပဲ။ ကိုဗစ်သာ မရှိခဲ့ရင် \"Work From Home\" ဆိုတဲ့ အိမ်ကနေ အလုပ်လုပ်တဲ့ ယဉ်ကျေးမှုဟာ ဒီနေ့လောက် မြန်မြန်ဆန်ဆန် တွင်ကျယ်လာဦးမှာ မဟုတ်ပါဘူး။",
+      "background": "room",
+      "palette": {
+        "base": "#c98a52",
+        "accent": "#6b8f4e"
       },
       "props": [
         {
-          "kind": "sun",
-          "x": 0.18,
+          "kind": "table",
+          "x": 0.5,
+          "y": 0.7,
+          "scale": 1
+        },
+        {
+          "kind": "lamp",
+          "x": 0.16,
+          "y": 0.5,
+          "scale": 1
+        }
+      ],
+      "characters": [
+        {
+          "id": "protagonist",
+          "x": 0.42,
+          "facing": 1,
+          "pose": "sit",
+          "color": "#f2dca6",
+          "backpack": true
+        }
+      ],
+      "camera": {
+        "move": "static",
+        "amount": 0.08
+      },
+      "transitionIn": "fade",
+      "transitionDuration": 0.5
+    },
+    {
+      "id": "scene-07",
+      "start": 51.04,
+      "end": 59.01,
+      "narration": "ရုံးခန်းတွေထဲမှာ မနက် ၉ နာရီကနေ ညနေ ၅ နာရီအထိ ထိုင်ပြီး အလုပ်လုပ်ရတဲ့ စနစ်ကပဲ ဆက်လက် လွှမ်းမိုးနေဦးမှာပါ။",
+      "background": "room",
+      "palette": {
+        "base": "#c98a52",
+        "accent": "#6b8f4e"
+      },
+      "props": [
+        {
+          "kind": "table",
+          "x": 0.5,
+          "y": 0.7,
+          "scale": 1
+        },
+        {
+          "kind": "lamp",
+          "x": 0.16,
+          "y": 0.5,
+          "scale": 1
+        }
+      ],
+      "characters": [
+        {
+          "id": "protagonist",
+          "x": 0.42,
+          "facing": 1,
+          "pose": "sit",
+          "color": "#f2dca6",
+          "backpack": true
+        }
+      ],
+      "camera": {
+        "move": "static",
+        "amount": 0.08
+      },
+      "transitionIn": "fade",
+      "transitionDuration": 0.5
+    },
+    {
+      "id": "scene-08",
+      "start": 59.46,
+      "end": 72.75,
+      "narration": "အွန်လိုင်းကနေ အစည်းအဝေးလုပ်တာတွေ၊ အွန်လိုင်းပညာရေးတွေနဲ့ Online shopping လုပ်ငန်းတွေဟာလည်း အခုလို နှစ်အနည်းငယ်အတွင်းမှာ ဆယ်စုနှစ်တစ်ခုစာလောက် ခုန်ပျံတိုးတက်လာမှာ မဟုတ်ပါဘူး။",
+      "background": "room",
+      "palette": {
+        "base": "#c98a52",
+        "accent": "#6b8f4e"
+      },
+      "props": [
+        {
+          "kind": "phone",
+          "x": 0.7,
           "y": 0.62,
+          "scale": 1
+        }
+      ],
+      "characters": [
+        {
+          "id": "protagonist",
+          "x": 0.42,
+          "facing": 1,
+          "pose": "sit",
+          "color": "#f2dca6",
+          "backpack": true
+        }
+      ],
+      "camera": {
+        "move": "push-in",
+        "amount": 0.08
+      },
+      "transitionIn": "fade",
+      "transitionDuration": 0.5
+    },
+    {
+      "id": "scene-09",
+      "start": 72.75,
+      "end": 84.9,
+      "narration": "တကယ်တော့ ကပ်ရောဂါဟာ နာကျင်စရာတွေ ယူဆောင်လာခဲ့ပေမယ့်... လူသားတွေရဲ့ ဒစ်ဂျစ်တယ် အသွင်ကူးပြောင်းမှုကိုတော့ မယုံနိုင်လောက်အောင် အရှိန်မြှင့်တင်ပေးခဲ့တာ ဖြစ်ပါတယ်။",
+      "background": "room",
+      "palette": {
+        "base": "#c98a52",
+        "accent": "#6b8f4e"
+      },
+      "props": [
+        {
+          "kind": "phone",
+          "x": 0.7,
+          "y": 0.62,
+          "scale": 1
+        }
+      ],
+      "characters": [
+        {
+          "id": "protagonist",
+          "x": 0.42,
+          "facing": 1,
+          "pose": "sit",
+          "color": "#f2dca6",
+          "backpack": true
+        }
+      ],
+      "camera": {
+        "move": "push-in",
+        "amount": 0.08
+      },
+      "transitionIn": "fade",
+      "transitionDuration": 0.5
+    },
+    {
+      "id": "scene-10",
+      "start": 85.35,
+      "end": 99.67,
+      "narration": "နောက်တစ်ချက်ကတော့ ကမ္ဘာ့စီးပွားရေးနဲ့ ခရီးသွားလာရေးပါ။ ကိုဗစ်ကြောင့် လေကြောင်းလိုင်းတွေ ရပ်တန့်ခဲ့ရတာ၊ ကုန်စည်စီးဆင်းမှုတွေ ပြတ်တောက်ခဲ့ရတာနဲ့ စီးပွားရေးလုပ်ငန်းငယ်လေးတွေ အများကြီး ပိတ်သိမ်းခဲ့ရတာမျိုးတွေ လုံးဝ ရှိခဲ့မှာ မဟုတ်ပါဘူး။",
+      "background": "street",
+      "palette": {
+        "base": "#7d8ea0",
+        "accent": "#e0b04a"
+      },
+      "props": [
+        {
+          "kind": "truck",
+          "x": 0.78,
+          "y": 0.7,
+          "scale": 1
+        },
+        {
+          "kind": "car",
+          "x": 0.2,
+          "y": 0.72,
+          "scale": 1
+        }
+      ],
+      "characters": [
+        {
+          "id": "protagonist",
+          "x": 0.42,
+          "facing": 1,
+          "pose": "walk",
+          "color": "#f2dca6",
+          "backpack": true
+        }
+      ],
+      "camera": {
+        "move": "pan-left",
+        "amount": 0.08
+      },
+      "transitionIn": "fade",
+      "transitionDuration": 0.5
+    },
+    {
+      "id": "scene-11",
+      "start": 99.67,
+      "end": 114.68,
+      "narration": "နိုင်ငံတကာ ခရီးသွားလုပ်ငန်းတွေဟာ အရှိန်အဟုန်မပျက် ဆက်လက် ကြီးထွားနေမှာ ဖြစ်သလို... အခုချိန်မှာ ကျွန်တော်တို့ ကြုံတွေ့နေရတဲ့ ကမ္ဘာ့ကုန်ဈေးနှုန်း မြင့်တက်မှုနဲ့ စီးပွားရေး ဖိအားတချို့ရဲ့ လမ်းကြောင်းတွေကလည်း လုံးဝ တစ်မျိုးတစ်ဖုံ ဖြစ်နေနိုင်ပါတယ်။",
+      "background": "street",
+      "palette": {
+        "base": "#7d8ea0",
+        "accent": "#e0b04a"
+      },
+      "props": [
+        {
+          "kind": "truck",
+          "x": 0.78,
+          "y": 0.7,
+          "scale": 1
+        },
+        {
+          "kind": "car",
+          "x": 0.2,
+          "y": 0.72,
+          "scale": 1
+        }
+      ],
+      "characters": [
+        {
+          "id": "protagonist",
+          "x": 0.42,
+          "facing": 1,
+          "pose": "walk",
+          "color": "#f2dca6",
+          "backpack": true
+        }
+      ],
+      "camera": {
+        "move": "pan-left",
+        "amount": 0.08
+      },
+      "transitionIn": "fade",
+      "transitionDuration": 0.5
+    },
+    {
+      "id": "scene-12",
+      "start": 115.13,
+      "end": 125.3,
+      "narration": "အထူးသဖြင့် ကျွန်တော်တို့ ချစ်ခင်ရတဲ့ ဆိုင်လေးတွေ၊ စားသောက်ဆိုင်လေးတွေနဲ့ လုပ်ငန်းငယ်လေးတွေ အများအပြားဟာ အခုချိန်ထိ အသက်ဝင်လှုပ်ရှားနေဦးမှာ ဖြစ်သလို...",
+      "background": "street",
+      "palette": {
+        "base": "#7d8ea0",
+        "accent": "#e0b04a"
+      },
+      "props": [
+        {
+          "kind": "coin",
+          "x": 0.7,
+          "y": 0.6,
           "scale": 1
         }
       ],
@@ -170,20 +524,293 @@
           "pose": "point",
           "color": "#f2dca6",
           "backpack": true
-        },
-        {
-          "id": "companion",
-          "x": 0.62,
-          "facing": -1,
-          "pose": "stand",
-          "color": "#e7a7a0"
         }
       ],
       "camera": {
-        "move": "pan-left",
+        "move": "push-in",
         "amount": 0.08
       },
-      "transitionIn": "slide-up",
+      "transitionIn": "fade",
+      "transitionDuration": 0.5
+    },
+    {
+      "id": "scene-13",
+      "start": 125.3,
+      "end": 132.22,
+      "narration": "လူငယ်တွေရဲ့ အိပ်မက်တွေ၊ ပညာသင်ကြားရေး ခရီးစဉ်တွေဟာလည်း နှစ်နဲ့ချီပြီး နောက်ကျကျန်ခဲ့စရာ မလိုတော့ပါဘူး။",
+      "background": "street",
+      "palette": {
+        "base": "#7d8ea0",
+        "accent": "#e0b04a"
+      },
+      "props": [
+        {
+          "kind": "coin",
+          "x": 0.7,
+          "y": 0.6,
+          "scale": 1
+        }
+      ],
+      "characters": [
+        {
+          "id": "protagonist",
+          "x": 0.42,
+          "facing": 1,
+          "pose": "point",
+          "color": "#f2dca6",
+          "backpack": true
+        }
+      ],
+      "camera": {
+        "move": "push-in",
+        "amount": 0.08
+      },
+      "transitionIn": "fade",
+      "transitionDuration": 0.5
+    },
+    {
+      "id": "scene-14",
+      "start": 132.67,
+      "end": 142.5,
+      "narration": "ဒါပေမဲ့... ရုပ်ဝတ္ထုပိုင်းဆိုင်ရာတွေထက် ပိုပြီး နက်ရှိုင်းတဲ့ အရာတစ်ခု ရှိပါသေးတယ်။ အဲဒါကတော့ လူသားတွေရဲ့ စိတ်နေသဘောထားနဲ့ တန်ဖိုးထားမှုပါ။",
+      "background": "sky",
+      "palette": {
+        "base": "#8ecbe8",
+        "accent": "#8fc08e"
+      },
+      "props": [
+        {
+          "kind": "heart",
+          "x": 0.72,
+          "y": 0.3,
+          "scale": 1
+        }
+      ],
+      "characters": [
+        {
+          "id": "protagonist",
+          "x": 0.42,
+          "facing": 1,
+          "pose": "wave",
+          "color": "#f2dca6",
+          "backpack": true
+        }
+      ],
+      "camera": {
+        "move": "static",
+        "amount": 0.08
+      },
+      "transitionIn": "fade",
+      "transitionDuration": 0.5
+    },
+    {
+      "id": "scene-15",
+      "start": 142.5,
+      "end": 151.76,
+      "narration": "ကိုဗစ်သာ မဖြစ်ခဲ့ရင် ကျွန်တော်တို့ဟာ တစ်ကမ္ဘာလုံး အတိုင်းအတာနဲ့ ခေတ္တရပ်တန့်ပြီး ကိုယ့်ဘဝကိုယ် ပြန်သုံးသပ်ခွင့် ရခဲ့မှာ မဟုတ်ပါဘူး။",
+      "background": "sky",
+      "palette": {
+        "base": "#8ecbe8",
+        "accent": "#8fc08e"
+      },
+      "props": [
+        {
+          "kind": "heart",
+          "x": 0.72,
+          "y": 0.3,
+          "scale": 1
+        }
+      ],
+      "characters": [
+        {
+          "id": "protagonist",
+          "x": 0.42,
+          "facing": 1,
+          "pose": "wave",
+          "color": "#f2dca6",
+          "backpack": true
+        }
+      ],
+      "camera": {
+        "move": "static",
+        "amount": 0.08
+      },
+      "transitionIn": "fade",
+      "transitionDuration": 0.5
+    },
+    {
+      "id": "scene-16",
+      "start": 152.21,
+      "end": 162.2,
+      "narration": "အရေးကြီးဆုံးကတော့... ကမ္ဘာတစ်ဝှမ်းမှာ ဆုံးရှုံးခဲ့ရတဲ့ သန်းပေါင်းများစွာသော အသက်တွေပါပဲ။ အဲဒီလူတွေသာ ဒီနေ့အထိ အသက်ရှင်နေဦးမယ်ဆိုရင်...",
+      "background": "sunset",
+      "palette": {
+        "base": "#e9825e",
+        "accent": "#ffd27a"
+      },
+      "props": [
+        {
+          "kind": "heart",
+          "x": 0.7,
+          "y": 0.3,
+          "scale": 1
+        }
+      ],
+      "characters": [
+        {
+          "id": "protagonist",
+          "x": 0.42,
+          "facing": 1,
+          "pose": "sad",
+          "color": "#f2dca6",
+          "backpack": true
+        }
+      ],
+      "camera": {
+        "move": "pull-out",
+        "amount": 0.08
+      },
+      "transitionIn": "fade",
+      "transitionDuration": 0.5
+    },
+    {
+      "id": "scene-17",
+      "start": 162.2,
+      "end": 175.69,
+      "narration": "သူတို့ဆီက ထွက်ပေါ်လာမယ့် တီထွင်ဖန်တီးမှုတွေ၊ အနုပညာတွေ၊ မိသားစုတွေရဲ့ ပျော်ရွှင်စရာ အမှတ်တရတွေ ဘယ်လောက်တောင် များပြားနေမလဲဆိုတာ တွေးကြည့်ရုံနဲ့တင် ရင်ထဲမှာ တစ်မျိုးကြီး ခံစားရပါတယ်။",
+      "background": "sunset",
+      "palette": {
+        "base": "#e9825e",
+        "accent": "#ffd27a"
+      },
+      "props": [
+        {
+          "kind": "heart",
+          "x": 0.7,
+          "y": 0.3,
+          "scale": 1
+        }
+      ],
+      "characters": [
+        {
+          "id": "protagonist",
+          "x": 0.42,
+          "facing": 1,
+          "pose": "sad",
+          "color": "#f2dca6",
+          "backpack": true
+        }
+      ],
+      "camera": {
+        "move": "pull-out",
+        "amount": 0.08
+      },
+      "transitionIn": "fade",
+      "transitionDuration": 0.5
+    },
+    {
+      "id": "scene-18",
+      "start": 176.14,
+      "end": 187.44,
+      "narration": "တစ်ဖက်မှာတော့ ကိုဗစ်-၁၉ ဟာ ကျွန်တော်တို့ကို ကျန်းမာရေး၊ တစ်ကိုယ်ရေ သန့်ရှင်းရေးနဲ့ မိသားစုအပေါ် ပိုပြီး တန်ဖိုးထားတတ်ဖို့ သင်ခန်းစာ ပေးခဲ့ပါတယ်။",
+      "background": "sky",
+      "palette": {
+        "base": "#8ecbe8",
+        "accent": "#8fc08e"
+      },
+      "props": [
+        {
+          "kind": "tree",
+          "x": 0.8,
+          "y": 0.7,
+          "scale": 1
+        }
+      ],
+      "characters": [
+        {
+          "id": "protagonist",
+          "x": 0.42,
+          "facing": 1,
+          "pose": "stand",
+          "color": "#f2dca6",
+          "backpack": true
+        }
+      ],
+      "camera": {
+        "move": "pan-right",
+        "amount": 0.08
+      },
+      "transitionIn": "fade",
+      "transitionDuration": 0.5
+    },
+    {
+      "id": "scene-19",
+      "start": 187.44,
+      "end": 196.7,
+      "narration": "ဒါကြောင့်... ကိုဗစ်သာ မဖြစ်ခဲ့ရင် ကမ္ဘာကြီးက ပိုပြီး အေးချမ်းတည်ငြိမ်နေမလား... ဒါမှမဟုတ် အပြောင်းအလဲတွေ နောက်ကျနေမလား။",
+      "background": "sky",
+      "palette": {
+        "base": "#8ecbe8",
+        "accent": "#8fc08e"
+      },
+      "props": [
+        {
+          "kind": "tree",
+          "x": 0.8,
+          "y": 0.7,
+          "scale": 1
+        }
+      ],
+      "characters": [
+        {
+          "id": "protagonist",
+          "x": 0.42,
+          "facing": 1,
+          "pose": "stand",
+          "color": "#f2dca6",
+          "backpack": true
+        }
+      ],
+      "camera": {
+        "move": "pan-right",
+        "amount": 0.08
+      },
+      "transitionIn": "fade",
+      "transitionDuration": 0.5
+    },
+    {
+      "id": "scene-20",
+      "start": 197.15,
+      "end": 205.6,
+      "narration": "သင့်ရဲ့ ဘဝရော... ကိုဗစ်သာ မရှိခဲ့ရင် အခုချိန်မှာ ဘယ်နေရာကို ရောက်နေမယ်လို့ ထင်ပါသလဲ။ မှတ်ချက်ထဲမှာ ဝင်ရောက် မျှဝေပေးသွားပါဦး။",
+      "background": "sunset",
+      "palette": {
+        "base": "#e9825e",
+        "accent": "#ffd27a"
+      },
+      "props": [
+        {
+          "kind": "sun",
+          "x": 0.75,
+          "y": 0.3,
+          "scale": 1
+        }
+      ],
+      "characters": [
+        {
+          "id": "protagonist",
+          "x": 0.42,
+          "facing": 1,
+          "pose": "point",
+          "color": "#f2dca6",
+          "backpack": true
+        }
+      ],
+      "camera": {
+        "move": "static",
+        "amount": 0.08
+      },
+      "transitionIn": "fade",
       "transitionDuration": 0.5
     }
   ]
