@@ -38,13 +38,15 @@ function rigFor(pose: Pose, f: number, fps: number): Rig {
       // Legs swing in opposite phase. A leg swinging forward bends its knee so the foot clears the ground;
       // the trailing leg is straight. Arms counter-swing with a bent elbow.
       const t = sin(f, fps, 1.1, 1);
-      const thighF = 24 * t;
-      const thighB = -24 * t;
+      const thighF = 20 * t;
+      const thighB = -20 * t;
       return {
         armF: -20 * t + 4, foreF: -20 * t + 26,
         armB: 20 * t - 4, foreB: 20 * t + 26,
-        thighF, shinF: thighF - Math.max(0, thighF) * 0.9,
-        thighB, shinB: thighB - Math.max(0, thighB) * 0.9,
+        // Swinging-forward leg: knee flexes so the shin folds back and the foot clears the ground.
+        // Push-off leg: a slight extra flex as the heel lifts.
+        thighF, shinF: thighF - Math.max(0, thighF) * 1.3 - 4,
+        thighB, shinB: thighB - Math.max(0, -thighB) * 0.3,
         bob: Math.abs(sin(f, fps, 2.2, 3)), headTilt: 0, expression: "smile",
       };
     }
@@ -197,9 +199,9 @@ export const StickFigure: React.FC<{
       {backpack && <rect x={-30} y={shoulder.y + 4} width={22} height={L.torso * 0.85} rx={8} fill={BACKPACK} />}
 
       {/* far leg and arm, a little darker so they sit behind the body */}
-      {limb(hip, kB, 8, 6, LEG, 0.55)}
-      {limb(kB, fB, 6, 5, LEG, 0.55)}
-      <ellipse cx={fB.x + 5} cy={fB.y + 1} rx={7} ry={3.5} fill="#151515" opacity={0.55} />
+      {limb(hip, kB, 11, 9, shade(LEG))}
+      {limb(kB, fB, 9, 7, shade(LEG))}
+      <ellipse cx={fB.x + 4} cy={fB.y - 2.5} rx={8} ry={4} fill="#101010" />
       {limb(shoulder, elbowB, 9, 7, shade(color), 0.85)}
       {limb(elbowB, handB, 7, 6, shade(color), 0.85)}
       <circle cx={handB.x} cy={handB.y} r={4.5} fill={SKIN} opacity={0.8} />
@@ -219,9 +221,9 @@ export const StickFigure: React.FC<{
       ))}
 
       {/* near leg: thigh, knee, shin, foot */}
-      {limb(hip, kF, 8, 6, LEG)}
-      {limb(kF, fF, 6, 5, LEG)}
-      <ellipse cx={fF.x + 5} cy={fF.y + 1} rx={8} ry={4} fill="#151515" />
+      {limb(hip, kF, 11, 9, LEG)}
+      {limb(kF, fF, 9, 7, LEG)}
+      <ellipse cx={fF.x + 4} cy={fF.y - 2.5} rx={9} ry={4} fill="#151515" />
 
       {/* near arm: upper arm, elbow, forearm, hand */}
       {limb(shoulder, elbowF, 10, 8, shade(color))}
