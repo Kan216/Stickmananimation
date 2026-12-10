@@ -15,7 +15,7 @@ for y in range(H):
         t = (x / W) * 0.5 + (y / H) * 0.5
         px[x, y] = (int(20 + 60 * t), int(18 + 10 * t), int(60 + 70 * (1 - t)))
 glow = Image.new('RGB', (W, H), (0, 0, 0)); gd = ImageDraw.Draw(glow)
-cx, cy, R = 860, 360, 400
+cx, cy, R = 930, 380, 430
 for r in range(R, 0, -4):
     k = 1 - r / R
     gd.ellipse((cx - r, cy - r, cx + r, cy + r), fill=(int(255 * k**1.6), int(190 * k**1.6), int(40 * k**1.6)))
@@ -23,17 +23,19 @@ img = ImageChops.add(bg, glow.filter(ImageFilter.GaussianBlur(20)))
 
 # 2) character panel, colour-boosted, edges feathered with a radial mask
 raw = Image.open('out/thumb-raw.png').convert('RGB')
-fig = raw.crop((600, 380, 1020, 800)).resize((600, 600), Image.LANCZOS)
-fig = ImageEnhance.Color(fig).enhance(1.3)
-m = Image.new('L', (600, 600), 0); md = ImageDraw.Draw(m)
-for r in range(300, 0, -3):
-    md.ellipse((300 - r, 300 - r, 300 + r, 300 + r), fill=int(255 * min(1.0, (300 - r) / 120)))
+# tighter crop on head and torso, enlarged so the character dominates the right half
+fig = raw.crop((630, 420, 1010, 800)).resize((660, 660), Image.LANCZOS)
+fig = ImageEnhance.Color(fig).enhance(1.35)
+fig = ImageEnhance.Contrast(fig).enhance(1.1)
+m = Image.new('L', (660, 660), 0); md = ImageDraw.Draw(m)
+for r in range(330, 0, -3):
+    md.ellipse((330 - r, 330 - r, 330 + r, 330 + r), fill=int(255 * min(1.0, (330 - r) / 130)))
 m = m.filter(ImageFilter.GaussianBlur(8))
-img.paste(fig, (620, 90), m)
+img.paste(fig, (600, 40), m)
 
-# 3) crossed-out virus icon, top right (the COVID idea)
+# 3) crossed-out virus icon, bottom left under the title (the COVID idea)
 d = ImageDraw.Draw(img)
-vx, vy, vr = 1120, 110, 62
+vx, vy, vr = 185, 575, 72
 for k in range(12):
     a = k * math.pi / 6
     d.line([(vx + math.cos(a) * vr * 0.7, vy + math.sin(a) * vr * 0.7),
