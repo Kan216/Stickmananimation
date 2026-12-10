@@ -11,16 +11,19 @@ import type { RawScene } from "./scenes.js";
 
 // Warm, low-saturation palettes modelled on the reference: orange interiors,
 // teal accents, purple-blue city buildings.
+// Warm, soft palettes matching the storyboard reference: cream, wood, sunset gold, sky blue.
 const PALETTES: Record<BackgroundKind, { base: string; accent: string }> = {
-  sky: { base: "#9fc7e0", accent: "#6fae6a" },
-  night: { base: "#2a2f4a", accent: "#f2c14e" },
-  room: { base: "#c98656", accent: "#2f7d6b" },
-  street: { base: "#b9a6d6", accent: "#3e9a6a" },
-  plain: { base: "#e8dcc4", accent: "#3b6fd6" },
+  sky: { base: "#bfe0f2", accent: "#6fae6a" },
+  night: { base: "#2b2f52", accent: "#f2c14e" },
+  room: { base: "#c98a52", accent: "#6b8f4e" },
+  street: { base: "#b8d8ea", accent: "#e9b872" },
+  sunset: { base: "#f4a46a", accent: "#f7d27a" },
+  plain: { base: "#f3e8d2", accent: "#3b6fd6" },
 };
 
 // Clothing colours for characters (the head is always black, as in the reference).
-const CHARACTER_COLORS = ["#d9c49a", "#d8553b", "#5c6b86", "#c9783d"];
+// Shirt colours: the reference uses cream for the lead and warm/cool tops for others.
+const CHARACTER_COLORS = ["#f2dca6", "#e7a7a0", "#9fc4d8", "#c7b2e0"];
 
 // Keyword -> prop kind. First match wins per scene, up to 3 props.
 const PROP_KEYWORDS: [RegExp, string][] = [
@@ -51,8 +54,10 @@ const POSE_KEYWORDS: [RegExp, Pose][] = [
 
 const BG_KEYWORDS: [RegExp, BackgroundKind][] = [
   [/\b(night|dark|sleep|moon)\b/i, "night"],
-  [/\b(home|house|room|kitchen|bed|office)\b/i, "room"],
-  [/\b(city|street|road|car|traffic|outside)\b/i, "street"],
+  [/\b(sunset|temple|pagoda|river|evening|dusk|travel|thailand|bangkok|yangon)\b/i, "sunset"],
+  [/\b(home|house|room|kitchen|bed|office|cafe|coffee|laptop|study|work)\b/i, "room"],
+  [/\b(city|street|road|car|traffic|train|station|airport|outside)\b/i, "street"],
+  [/\b(park|tree|garden|walk|nature)\b/i, "sky"],
 ];
 
 const CAMERA_CYCLE: CameraMove[] = ["push-in", "pan-right", "pull-out", "pan-left", "static"];
@@ -89,14 +94,15 @@ function planScene(raw: RawScene, index: number): Scene {
 
   // Narration that talks about "we", "they", "friends" gets a second character.
   const twoPeople = /\b(we|they|friend|people|everyone|us)\b/i.test(text);
+  // The protagonist carries a backpack, as in the reference, and wears a green plaid longyi.
   const characters: CharacterPlacement[] = [
-    { id: "protagonist", x: 0.42, facing: 1, pose, color: CHARACTER_COLORS[0] },
+    { id: "protagonist", x: 0.42, facing: 1, pose, color: CHARACTER_COLORS[0], backpack: true },
   ];
   if (twoPeople) {
     characters.push({ id: "companion", x: 0.62, facing: -1, pose: "stand", color: CHARACTER_COLORS[1] });
   }
 
-  const camera = { move: CAMERA_CYCLE[index % CAMERA_CYCLE.length], amount: 0.12 };
+  const camera = { move: CAMERA_CYCLE[index % CAMERA_CYCLE.length], amount: 0.08 };
   const transitionIn: Transition = index === 0 ? "fade" : TRANSITION_CYCLE[index % TRANSITION_CYCLE.length];
 
   return {

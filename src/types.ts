@@ -24,9 +24,10 @@ export type Transition = "fade" | "slide-left" | "slide-up" | "cut";
 // room   = interior with perspective floor, counter, hanging lamps (bank/waiting room look)
 // street = city block with buildings, road and bike lane
 // night  = same street at dusk, darker palette
-// sky    = open outdoor, flat ground
+// sunset = dusk sky with a golden pagoda and river (Yangon/Bagan look)
+// sky    = open outdoor park with trees and grass
 // plain  = flat colour only
-export type BackgroundKind = "sky" | "night" | "room" | "street" | "plain";
+export type BackgroundKind = "sky" | "night" | "room" | "street" | "sunset" | "plain";
 
 export interface PropPlacement {
   kind: string; // key into the prop library (house, tree, coin, phone, ...)
@@ -40,7 +41,9 @@ export interface CharacterPlacement {
   x: number; // 0..1 of frame width
   facing: 1 | -1;
   pose: Pose;
-  color: string;
+  color: string; // shirt colour
+  lower?: string; // longyi base colour (plaid is drawn over it); default green
+  backpack?: boolean;
 }
 
 export interface Scene {

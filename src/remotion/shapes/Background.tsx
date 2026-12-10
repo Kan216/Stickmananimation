@@ -1,10 +1,11 @@
 import { AbsoluteFill } from "remotion";
 import type { BackgroundKind } from "../../types";
 
-// Layered flat-vector backgrounds in the reference style. Each layer has a
-// parallax factor: far layers move less than near ones when the camera pans,
-// and the far layer is slightly defocused, which gives depth without 3D.
-// Layers are drawn wider than the frame so pans never show an edge.
+// Flat-vector backgrounds in the Burmese storyboard style: warm gradients,
+// soft shapes, no outlines on scenery. Each layer has a parallax factor, so
+// the camera pan moves near layers more than far ones, and the far layer is
+// slightly defocused for depth. Layers are drawn wider than the frame so pans
+// never show an edge.
 export const Background: React.FC<{
   kind: BackgroundKind;
   palette: { base: string; accent: string };
@@ -22,21 +23,37 @@ export const Background: React.FC<{
     <AbsoluteFill style={{ backgroundColor: palette.base, overflow: "hidden" }}>
       <svg width={W} height={H} viewBox={`0 0 ${W} ${H}`} style={{ position: "absolute", inset: 0 }}>
         <defs>
-          <radialGradient id="bg-vignette" cx="50%" cy="50%" r="72%">
-            <stop offset="55%" stopColor="#000" stopOpacity="0" />
-            <stop offset="100%" stopColor="#000" stopOpacity="0.38" />
+          <linearGradient id="bg-sky-day" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stopColor="#a9d6ee" />
+            <stop offset="100%" stopColor="#e9f5f9" />
+          </linearGradient>
+          <linearGradient id="bg-sky-sunset" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stopColor="#f29a6b" />
+            <stop offset="55%" stopColor="#f7c788" />
+            <stop offset="100%" stopColor="#fbe3b2" />
+          </linearGradient>
+          <linearGradient id="bg-wood" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stopColor="#c98a52" />
+            <stop offset="100%" stopColor="#a86a3c" />
+          </linearGradient>
+          <linearGradient id="bg-gold" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stopColor="#ffe08a" />
+            <stop offset="100%" stopColor="#d9a23a" />
+          </linearGradient>
+          <radialGradient id="bg-glow" cx="50%" cy="50%" r="50%">
+            <stop offset="0%" stopColor="#fff3c4" stopOpacity="0.9" />
+            <stop offset="100%" stopColor="#fff3c4" stopOpacity="0" />
           </radialGradient>
-          <radialGradient id="bg-lamp" cx="50%" cy="50%" r="50%">
-            <stop offset="0%" stopColor="#ffe9a8" stopOpacity="0.85" />
-            <stop offset="100%" stopColor="#ffe9a8" stopOpacity="0" />
+          <radialGradient id="bg-vignette" cx="50%" cy="50%" r="75%">
+            <stop offset="60%" stopColor="#000" stopOpacity="0" />
+            <stop offset="100%" stopColor="#000" stopOpacity="0.18" />
           </radialGradient>
         </defs>
 
-        {kind === "room" && <Room W={W} H={H} palette={palette} layer={layer} />}
-        {(kind === "street" || kind === "night") && (
-          <Street W={W} H={H} palette={palette} night={kind === "night"} layer={layer} />
-        )}
-        {kind === "sky" && <Sky W={W} H={H} palette={palette} layer={layer} />}
+        {kind === "room" && <Room W={W} H={H} layer={layer} />}
+        {(kind === "street" || kind === "night") && <City W={W} H={H} night={kind === "night"} layer={layer} />}
+        {kind === "sunset" && <Sunset W={W} H={H} layer={layer} />}
+        {kind === "sky" && <Park W={W} H={H} layer={layer} />}
 
         <rect x={0} y={0} width={W} height={H} fill="url(#bg-vignette)" />
       </svg>
@@ -46,112 +63,152 @@ export const Background: React.FC<{
 
 type LayerFn = (factor: number, children: React.ReactNode, blur?: number) => React.ReactNode;
 
-const Room: React.FC<{ W: number; H: number; palette: { base: string; accent: string }; layer: LayerFn }> = ({ W, H, palette, layer }) => {
-  const horizon = H * 0.6;
-  const ground = H * 0.84;
-  const lamps = [0.22, 0.5, 0.8];
+// Warm wood interior: panelled wall, a window with sky, framed picture,
+// a potted plant and a wooden floor in perspective.
+const Room: React.FC<{ W: number; H: number; layer: LayerFn }> = ({ W, H, layer }) => {
+  const floorY = H * 0.74;
   return (
     <>
-      {/* far wall, defocused: lamps, clock, board, framed picture */}
-      {layer(0.3, (
+      {layer(0.35, (
         <>
-          <rect x={-W} y={0} width={W * 3} height={horizon} fill={palette.base} />
-          <rect x={-W} y={horizon - H * 0.14} width={W * 3} height={H * 0.14} fill={palette.accent} />
-          <rect x={W * 0.08} y={H * 0.17} width={W * 0.12} height={H * 0.2} fill="#3f7fa6" stroke="#6b4a2e" strokeWidth={8} />
-          <circle cx={W * 0.13} cy={H * 0.25} r={H * 0.045} fill="#f2c14e" />
-          <rect x={W * 0.42} y={H * 0.12} width={W * 0.06} height={H * 0.06} fill="#1e1e1e" />
-          <text x={W * 0.45} y={H * 0.165} textAnchor="middle" fontSize={H * 0.04} fontFamily="monospace" fill="#ff6b5b">9:14</text>
-          <rect x={W * 0.6} y={H * 0.13} width={W * 0.22} height={H * 0.2} fill="#2b3a36" stroke="#6b4a2e" strokeWidth={8} />
-          {[0.2, 0.25, 0.3].map((yy, i) => (
-            <line key={i} x1={W * 0.64} y1={H * yy} x2={W * (0.78 - i * 0.03)} y2={H * yy} stroke="#cfe8de" strokeWidth={4} opacity={0.6} />
+          <rect x={-W} y={0} width={W * 3} height={floorY} fill="url(#bg-wood)" />
+          {Array.from({ length: 30 }, (_, i) => (
+            <rect key={i} x={-W + i * (W * 3 / 30)} y={0} width={3} height={floorY} fill="#8a5a33" opacity={0.35} />
           ))}
-        </>
-      ), 2)}
-
-      {/* mid: hanging lamps with glow, counter */}
-      {layer(0.65, (
-        <>
-          {lamps.map((lx, i) => (
-            <g key={i}>
-              <line x1={W * lx} y1={0} x2={W * lx} y2={H * 0.08} stroke="#3b2a1f" strokeWidth={3} />
-              <circle cx={W * lx} cy={H * 0.2} r={H * 0.11} fill="url(#bg-lamp)" />
-              <path d={`M ${W * lx - 46} ${H * 0.12} A 46 46 0 0 1 ${W * lx + 46} ${H * 0.12} Z`} fill={palette.accent} />
-            </g>
-          ))}
-          <rect x={-W * 0.3} y={horizon - H * 0.08} width={W * 1.9} height={H * 0.03} rx={3} fill="#f4e7d3" />
-          <rect x={-W * 0.3} y={horizon - H * 0.05} width={W * 1.9} height={H * 0.14} fill="#8b5e3c" />
+          <rect x={W * 0.62} y={H * 0.12} width={W * 0.2} height={H * 0.34} rx={6} fill="#e9d6a8" stroke="#7a4c28" strokeWidth={10} />
+          <rect x={W * 0.64} y={H * 0.14} width={W * 0.16} height={H * 0.3} fill="url(#bg-sky-day)" />
+          <rect x={W * 0.15} y={H * 0.16} width={W * 0.11} height={H * 0.16} fill="#f2e6c8" stroke="#7a4c28" strokeWidth={8} />
+          <circle cx={W * 0.205} cy={H * 0.24} r={H * 0.045} fill="#b9a68a" />
         </>
       ))}
-
-      {/* near: perspective floor */}
+      {layer(0.7, (
+        <>
+          <rect x={-W} y={floorY - H * 0.05} width={W * 3} height={H * 0.05} fill="#8a5a33" opacity={0.6} />
+          <circle cx={W * 0.9} cy={floorY - H * 0.2} r={H * 0.22} fill="url(#bg-glow)" />
+        </>
+      ))}
       {layer(1, (
         <>
-          <polygon points={`${-W * 0.6},${H} ${W * 1.6},${H} ${W * 1.15},${horizon + H * 0.09} ${-W * 0.15},${horizon + H * 0.09}`} fill="#a86443" />
-          <polygon points={`${W * 0.2},${H} ${W * 0.9},${H} ${W * 0.78},${horizon + H * 0.09} ${W * 0.36},${horizon + H * 0.09}`} fill="#94563a" opacity={0.5} />
-          <line x1={-W} y1={ground} x2={W * 2} y2={ground} stroke="#7a4a31" strokeWidth={0} />
+          <rect x={-W} y={floorY} width={W * 3} height={H - floorY} fill="#b47a46" />
+          {Array.from({ length: 14 }, (_, i) => (
+            <line key={i} x1={-W + i * W * 0.3} y1={H} x2={W * 0.5 + (i - 7) * W * 0.05} y2={floorY} stroke="#9a6638" strokeWidth={3} opacity={0.5} />
+          ))}
         </>
       ))}
     </>
   );
 };
 
-const Street: React.FC<{ W: number; H: number; palette: { base: string; accent: string }; night: boolean; layer: LayerFn }> = ({ W, H, palette, night, layer }) => {
-  const ground = H * 0.84;
-  const buildingColors = night ? ["#1f2540", "#2c3457", "#3a2f4d"] : ["#e0865c", "#7f8fb8", "#b9a6d6", "#d9826b"];
-  const windowColor = night ? "#f2c14e" : "#f7e6a0";
-  const buildings = Array.from({ length: 9 }, (_, i) => ({
-    x: -W * 0.4 + i * W * 0.22,
-    w: W * (0.2 + ((i * 37) % 10) / 100),
-    h: H * (0.42 + ((i * 53) % 25) / 100),
-    c: buildingColors[i % buildingColors.length],
+// City block: pastel buildings with lit windows, a low sun, a road with a kerb.
+const City: React.FC<{ W: number; H: number; night: boolean; layer: LayerFn }> = ({ W, H, night, layer }) => {
+  const ground = H * 0.8;
+  const colors = night ? ["#2e3260", "#3b3f70", "#25294d"] : ["#e9b872", "#f2c6a0", "#c9d8e8", "#f0d9a8"];
+  const windowColor = night ? "#f2c14e" : "#fff4d6";
+  const buildings = Array.from({ length: 12 }, (_, i) => ({
+    x: -W * 0.3 + i * W * 0.17,
+    w: W * (0.11 + ((i * 37) % 7) / 100),
+    h: H * (0.32 + ((i * 53) % 22) / 100),
+    c: colors[i % colors.length],
   }));
   return (
     <>
       {layer(0.25, (
         <>
+          <rect x={-W} y={0} width={W * 3} height={ground} fill={night ? "#1b1f3e" : "url(#bg-sky-day)"} />
           {buildings.map((b, i) => (
             <g key={i}>
-              <rect x={b.x} y={H * 0.6 - b.h} width={b.w} height={b.h} fill={b.c} />
-              {Array.from({ length: 6 }, (_, k) => (
-                <rect key={k} x={b.x + b.w * 0.15 + (k % 3) * b.w * 0.28} y={H * 0.6 - b.h + H * 0.05 + Math.floor(k / 3) * H * 0.08} width={b.w * 0.14} height={H * 0.03} fill={windowColor} opacity={night ? 0.9 : 0.55} />
+              <rect x={b.x} y={ground - b.h} width={b.w} height={b.h} fill={b.c} />
+              {Array.from({ length: 8 }, (_, k) => (
+                <rect key={k} x={b.x + b.w * 0.18 + (k % 2) * b.w * 0.42} y={ground - b.h + H * 0.04 + Math.floor(k / 2) * H * 0.07} width={b.w * 0.2} height={H * 0.028} rx={2} fill={windowColor} opacity={night ? 0.85 : 0.6} />
               ))}
             </g>
           ))}
         </>
       ), 2)}
-
       {layer(0.6, (
         <>
-          <rect x={-W} y={H * 0.6} width={W * 3} height={H * 0.2} fill="#6e6f9a" />
-          {Array.from({ length: 8 }, (_, i) => (
-            <rect key={i} x={-W * 0.2 + i * W * 0.2} y={H * 0.7} width={W * 0.06} height={H * 0.012} fill="#e9e6f5" opacity={0.6} />
-          ))}
-          <rect x={-W} y={H * 0.78} width={W * 3} height={H * 0.04} fill={palette.accent} opacity={night ? 0.55 : 1} />
+          <rect x={-W} y={ground - H * 0.02} width={W * 3} height={H * 0.04} fill="#9fb9a0" />
+          <circle cx={W * 0.78} cy={ground - H * 0.08} r={H * 0.09} fill="#7fb07a" />
+          <circle cx={W * 0.86} cy={ground - H * 0.1} r={H * 0.07} fill="#8fc08e" />
         </>
       ))}
-
       {layer(1, (
         <>
-          <rect x={-W} y={ground} width={W * 3} height={H - ground} fill={night ? "#4d4a63" : "#e8d2b0"} />
-          <rect x={-W} y={ground - H * 0.012} width={W * 3} height={H * 0.012} fill="#b09877" />
-          <line x1={W * 0.88} y1={H * 0.12} x2={W * 0.88} y2={ground} stroke="#2b2f3a" strokeWidth={12} />
-          <circle cx={W * 0.88} cy={H * 0.1} r={H * 0.03} fill={night ? "#f2c14e" : "#2b2f3a"} />
+          <rect x={-W} y={ground} width={W * 3} height={H - ground} fill={night ? "#4a4d6e" : "#d8c9ae"} />
+          <rect x={-W} y={ground} width={W * 3} height={H * 0.012} fill="#b4a082" />
         </>
       ))}
     </>
   );
 };
 
-const Sky: React.FC<{ W: number; H: number; palette: { base: string; accent: string }; layer: LayerFn }> = ({ W, H, palette, layer }) => {
-  const ground = H * 0.84;
+// Dusk over the river: gradient sky, sun glow, a golden pagoda silhouette
+// and reflections on the water. The look of the storyboard's sunset scenes.
+const Sunset: React.FC<{ W: number; H: number; layer: LayerFn }> = ({ W, H, layer }) => {
+  const ground = H * 0.8;
+  const spire = (cx: number, base: number, scale: number) => (
+    <g transform={`translate(${cx} ${base}) scale(${scale})`}>
+      <rect x={-40} y={-120} width={80} height={120} fill="#e6a53b" />
+      <rect x={-60} y={-160} width={120} height={36} fill="#f0b64a" />
+      <rect x={-44} y={-200} width={88} height={34} fill="#f0b64a" />
+      <rect x={-26} y={-240} width={52} height={36} fill="#f0b64a" />
+      <polygon points="-8,-240 8,-240 0,-330" fill="url(#bg-gold)" />
+      <circle cx={0} cy={-340} r={8} fill="#ffe08a" />
+    </g>
+  );
   return (
     <>
-      {layer(0.3, <ellipse cx={W * 0.3} cy={H * 0.45} rx={W * 0.18} ry={H * 0.07} fill="#ffffff" opacity={0.7} />, 1.5)}
+      {layer(0.2, (
+        <>
+          <rect x={-W} y={0} width={W * 3} height={ground} fill="url(#bg-sky-sunset)" />
+          <circle cx={W * 0.25} cy={H * 0.46} r={H * 0.16} fill="url(#bg-glow)" />
+          <circle cx={W * 0.25} cy={H * 0.46} r={H * 0.07} fill="#ffe7a8" />
+        </>
+      ))}
+      {layer(0.5, (
+        <>
+          {Array.from({ length: 9 }, (_, i) => (
+            <path key={i} d={`M ${-W * 0.2 + i * W * 0.2} ${ground} q ${W * 0.05} ${-H * (0.05 + (i % 3) * 0.03)} ${W * 0.1} 0 t ${W * 0.1} 0 Z`} fill="#c98b6a" opacity={0.5} />
+          ))}
+          {spire(W * 0.7, ground, 1.1)}
+          {spire(W * 1.05, ground, 0.6)}
+        </>
+      ))}
       {layer(1, (
         <>
-          <rect x={-W} y={ground} width={W * 3} height={H - ground} fill={palette.accent} />
-          <rect x={-W} y={ground - H * 0.01} width={W * 3} height={H * 0.01} fill="#4f8a4c" />
+          <rect x={-W} y={ground} width={W * 3} height={H - ground} fill="#e6a46c" />
+          <rect x={-W} y={ground + H * 0.03} width={W * 3} height={H * 0.02} fill="#ffd38a" opacity={0.6} />
         </>
+      ))}
+    </>
+  );
+};
+
+// Open park: sky, soft clouds, rounded trees and a grass lawn.
+const Park: React.FC<{ W: number; H: number; layer: LayerFn }> = ({ W, H, layer }) => {
+  const ground = H * 0.8;
+  return (
+    <>
+      {layer(0.2, (
+        <>
+          <rect x={-W} y={0} width={W * 3} height={ground} fill="url(#bg-sky-day)" />
+          <ellipse cx={W * 0.3} cy={H * 0.2} rx={W * 0.12} ry={H * 0.04} fill="#ffffff" opacity={0.8} />
+          <ellipse cx={W * 0.8} cy={H * 0.28} rx={W * 0.1} ry={H * 0.035} fill="#ffffff" opacity={0.7} />
+        </>
+      ))}
+      {layer(0.55, (
+        <>
+          {[0.1, 0.45, 0.9].map((tx, i) => (
+            <g key={i}>
+              <rect x={W * tx - 10} y={ground - H * 0.26} width={20} height={H * 0.26} fill="#8a5a33" />
+              <circle cx={W * tx} cy={ground - H * 0.32} r={H * 0.14} fill="#6fae6a" />
+              <circle cx={W * tx + 40} cy={ground - H * 0.28} r={H * 0.1} fill="#8fc08e" />
+            </g>
+          ))}
+        </>
+      ))}
+      {layer(1, (
+        <rect x={-W} y={ground} width={W * 3} height={H - ground} fill="#8fc08e" />
       ))}
     </>
   );

@@ -71,6 +71,8 @@ export const SceneView: React.FC<{ scene: Scene; width: number; height: number }
                 facing={c.facing}
                 pose={c.pose}
                 color={c.color}
+                lower={c.lower}
+                backpack={c.backpack}
                 scale={2.4}
               />
             ))}

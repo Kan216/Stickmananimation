@@ -1,32 +1,32 @@
 {
-  "title": "Queue test",
+  "title": "Sam's Coffee Walk",
   "fps": 30,
   "width": 1920,
   "height": 1080,
   "durationSec": 30,
   "audioSrc": "projects/sample/audio.wav",
   "musicVolume": 0.12,
-  "letterbox": 0.058,
+  "letterbox": 0,
   "segments": [
     {
       "start": 0.5,
       "end": 4,
-      "text": "Sam joins the queue at the bank, waiting for the line to move."
+      "text": "Every morning, Sam walks out the door to get a coffee."
     },
     {
       "start": 4.6,
       "end": 8,
-      "text": "The people ahead look tired, but Sam thinks about the sound of the lobby."
+      "text": "But the coffee shop is across town, and the bus is late."
     },
     {
       "start": 9.5,
       "end": 13,
-      "text": "Then a truck rumbles past outside, and the sound waves reach the window."
+      "text": "Sam thinks about the money in the jar at home."
     },
     {
       "start": 13.8,
       "end": 17.5,
-      "text": "Maybe today, the wait is worth it."
+      "text": "Maybe today, the walk is worth it."
     },
     {
       "start": 19,
@@ -44,23 +44,17 @@
       "id": "scene-01",
       "start": 0,
       "end": 9.5,
-      "narration": "Sam joins the queue at the bank, waiting for the line to move. The people ahead look tired, but Sam thinks about the sound of the lobby.",
-      "background": "sky",
+      "narration": "Every morning, Sam walks out the door to get a coffee. But the coffee shop is across town, and the bus is late.",
+      "background": "room",
       "palette": {
-        "base": "#9fc7e0",
-        "accent": "#6fae6a"
+        "base": "#c98a52",
+        "accent": "#6b8f4e"
       },
       "props": [
         {
-          "kind": "waves",
+          "kind": "sun",
           "x": 0.18,
           "y": 0.62,
-          "scale": 1
-        },
-        {
-          "kind": "crowd",
-          "x": 0.82,
-          "y": 0.58,
           "scale": 1
         }
       ],
@@ -70,19 +64,13 @@
           "x": 0.42,
           "facing": 1,
           "pose": "walk",
-          "color": "#d9c49a"
-        },
-        {
-          "id": "companion",
-          "x": 0.62,
-          "facing": -1,
-          "pose": "stand",
-          "color": "#d8553b"
+          "color": "#f2dca6",
+          "backpack": true
         }
       ],
       "camera": {
         "move": "push-in",
-        "amount": 0.12
+        "amount": 0.08
       },
       "transitionIn": "fade",
       "transitionDuration": 0.5
@@ -91,21 +79,21 @@
       "id": "scene-02",
       "start": 9.5,
       "end": 13.8,
-      "narration": "Then a truck rumbles past outside, and the sound waves reach the window.",
-      "background": "street",
+      "narration": "Sam thinks about the money in the jar at home.",
+      "background": "room",
       "palette": {
-        "base": "#b9a6d6",
-        "accent": "#3e9a6a"
+        "base": "#c98a52",
+        "accent": "#6b8f4e"
       },
       "props": [
         {
-          "kind": "waves",
+          "kind": "house",
           "x": 0.18,
           "y": 0.62,
           "scale": 1
         },
         {
-          "kind": "truck",
+          "kind": "coin",
           "x": 0.82,
           "y": 0.58,
           "scale": 1
@@ -116,13 +104,14 @@
           "id": "protagonist",
           "x": 0.42,
           "facing": 1,
-          "pose": "wave",
-          "color": "#d9c49a"
+          "pose": "think",
+          "color": "#f2dca6",
+          "backpack": true
         }
       ],
       "camera": {
         "move": "pan-right",
-        "amount": 0.12
+        "amount": 0.08
       },
       "transitionIn": "slide-left",
       "transitionDuration": 0.5
@@ -131,10 +120,10 @@
       "id": "scene-03",
       "start": 13.8,
       "end": 19,
-      "narration": "Maybe today, the wait is worth it.",
+      "narration": "Maybe today, the walk is worth it.",
       "background": "sky",
       "palette": {
-        "base": "#9fc7e0",
+        "base": "#bfe0f2",
         "accent": "#6fae6a"
       },
       "props": [],
@@ -143,13 +132,14 @@
           "id": "protagonist",
           "x": 0.42,
           "facing": 1,
-          "pose": "think",
-          "color": "#d9c49a"
+          "pose": "walk",
+          "color": "#f2dca6",
+          "backpack": true
         }
       ],
       "camera": {
         "move": "pull-out",
-        "amount": 0.12
+        "amount": 0.08
       },
       "transitionIn": "fade",
       "transitionDuration": 0.5
@@ -161,8 +151,8 @@
       "narration": "Then Sam sees a friend waving from the street. They finally laugh together, and the day gets bright.",
       "background": "street",
       "palette": {
-        "base": "#b9a6d6",
-        "accent": "#3e9a6a"
+        "base": "#b8d8ea",
+        "accent": "#e9b872"
       },
       "props": [
         {
@@ -178,19 +168,20 @@
           "x": 0.42,
           "facing": 1,
           "pose": "point",
-          "color": "#d9c49a"
+          "color": "#f2dca6",
+          "backpack": true
         },
         {
           "id": "companion",
           "x": 0.62,
           "facing": -1,
           "pose": "stand",
-          "color": "#d8553b"
+          "color": "#e7a7a0"
         }
       ],
       "camera": {
         "move": "pan-left",
-        "amount": 0.12
+        "amount": 0.08
       },
       "transitionIn": "slide-up",
       "transitionDuration": 0.5

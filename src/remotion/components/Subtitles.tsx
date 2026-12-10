@@ -1,9 +1,11 @@
 import { useCurrentFrame, useVideoConfig } from "remotion";
 import type { Segment } from "../../types";
 
-// Captions in the reference style: a small black label in the top-left,
-// uppercase, with the word currently being spoken highlighted in cyan.
-// Times are absolute on the audio timeline.
+// Captions in the storyboard style: a clean rounded card at the bottom centre,
+// dark text on a soft cream card, with the word being spoken highlighted.
+// Uses Noto Sans Myanmar so Burmese script renders correctly. Times are absolute.
+const FONT = '"Noto Sans Myanmar", "Noto Serif Myanmar", "Inter", Helvetica, Arial, sans-serif';
+
 export const Subtitles: React.FC<{ segments: Segment[] }> = ({ segments }) => {
   const frame = useCurrentFrame();
   const { fps, width, height } = useVideoConfig();
@@ -18,30 +20,38 @@ export const Subtitles: React.FC<{ segments: Segment[] }> = ({ segments }) => {
     <div
       style={{
         position: "absolute",
-        left: width * 0.03,
-        top: height * 0.085,
-        maxWidth: width * 0.42,
-        padding: `${height * 0.008}px ${height * 0.014}px`,
-        borderRadius: height * 0.01,
-        background: "rgba(0,0,0,0.88)",
-        color: "#fff",
-        fontFamily: "Helvetica, Arial, sans-serif",
-        fontWeight: 700,
-        fontSize: Math.round(height * 0.026),
-        lineHeight: 1.3,
-        letterSpacing: 0.3,
-        textTransform: "uppercase",
+        left: 0,
+        right: 0,
+        bottom: height * 0.05,
+        display: "flex",
+        justifyContent: "center",
         pointerEvents: "none",
         zIndex: 1000, // above every scene layer
       }}
     >
-      {words
-        ? words.map((w, i) => (
-            <span key={i} style={{ color: i === activeIdx ? "#4fd1ff" : "#fff" }}>
-              {w.word}{" "}
-            </span>
-          ))
-        : seg.text}
+      <div
+        style={{
+          maxWidth: width * 0.72,
+          padding: `${height * 0.016}px ${height * 0.03}px`,
+          borderRadius: height * 0.025,
+          background: "rgba(255, 250, 238, 0.94)",
+          boxShadow: "0 6px 18px rgba(60, 40, 20, 0.18)",
+          color: "#2b2b2b",
+          fontFamily: FONT,
+          fontWeight: 500,
+          fontSize: Math.round(height * 0.034),
+          lineHeight: 1.45,
+          textAlign: "center",
+        }}
+      >
+        {words
+          ? words.map((w, i) => (
+              <span key={i} style={{ color: i === activeIdx ? "#c0612b" : "#2b2b2b", fontWeight: i === activeIdx ? 700 : 500 }}>
+                {w.word}{" "}
+              </span>
+            ))
+          : seg.text}
+      </div>
     </div>
   );
 };
