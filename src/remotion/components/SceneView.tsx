@@ -8,10 +8,11 @@ import { StickFigure } from "./StickFigure";
 // One scene: background, props, characters, camera move and the entrance
 // transition. Everything is driven by the local frame, so the animation is
 // deterministic and renders identically in studio and in the final export.
-export const SceneView: React.FC<{ scene: Scene; width: number; height: number }> = ({ scene, width, height }) => {
+export const SceneView: React.FC<{ scene: Scene; width: number; height: number; length: number }> = ({ scene, width, height, length }) => {
   const frame = useCurrentFrame();
-  const { fps, durationInFrames } = useVideoConfig();
-  const t = frame / Math.max(1, durationInFrames);
+  const { fps } = useVideoConfig();
+  // progress through THIS scene (its Sequence length), not the whole composition
+  const t = Math.min(1, frame / Math.max(1, length));
   const inFrames = Math.max(1, scene.transitionDuration * fps);
 
   // Entrance transition
@@ -47,7 +48,7 @@ export const SceneView: React.FC<{ scene: Scene; width: number; height: number }
       break;
   }
   const camTransform = `scale(${zoom})`;
-  const groundY = height * 0.84;
+  const groundY = height * 0.74; // above the caption card, on the floor line of the room and street sets
 
   return (
     <AbsoluteFill style={{ opacity, transform: translate }}>

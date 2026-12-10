@@ -24,7 +24,7 @@ export const Explainer: React.FC<ExplainerProps> = ({ storyboard: sb }) => {
         return (
           <Sequence key={scene.id} from={from} durationInFrames={length} layout="none">
             <AbsoluteFill style={{ zIndex: i }}>
-              <SceneView scene={scene} width={sb.width} height={sb.height} />
+              <SceneView scene={scene} width={sb.width} height={sb.height} length={length} />
             </AbsoluteFill>
           </Sequence>
         );
