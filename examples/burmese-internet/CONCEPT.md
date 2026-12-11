@@ -16,10 +16,12 @@ Studied from the 19-minute reference (frames sampled at every cut, 295 shots):
 
 1. One shot per narration group: 95 groups, split into 196 scenes at a maximum of 9 s.
 2. Every shot has a `meaning`: the English reading of its Burmese group.
-3. Props pop in on the Burmese word that names them (`cue`). Labels, cards and bubbles show a word copied from the narration; the lint fails if they do not.
-4. The cast is fixed (below). Each shot lists who is in it, their x position, pose and facing.
-5. At most three groups in a row share one setting; the builder fails if a shot breaks this.
-6. Every fifth paragraph starts a chapter: the scene fades through black. Three reveals flash white.
+3. **Every shot shows a subject from its sentence.** A named object (phone, radio, shutter, scales), a person doing the thing the sentence describes, or both. A bare figure on a blank wall is not allowed; a figure alone is only for lines that are about the viewer's own feeling, and even then a setting or prop must carry it.
+4. **A word card or speech bubble quotes a key narration word** wherever it helps the viewer follow (e.g. "တန်းတူ" on the equality shot). Only words present in that group's Burmese text are used; the lint fails if they are not.
+5. Props pop in on the Burmese word that names them (`cue`). Labels, cards and bubbles show a word copied from the narration.
+6. The cast is fixed (below). Each shot lists who is in it, their x position, pose and facing.
+7. Settings vary. At most three groups in a row share one setting; the builder fails if a shot breaks this. Mass lines use a crowd (`crowd`), not one figure.
+8. Every fifth paragraph starts a chapter: the scene fades through black. Three reveals flash white.
 
 ## Cast
 
@@ -35,7 +37,7 @@ Studied from the 19-minute reference (frames sampled at every cut, 295 shots):
 
 ## Settings (backgrounds)
 
-`room` (living room), `bedroom`, `kitchen`, `street`, `sky` (outdoor, sunny), `sunset`, `night`, `snow` (village), `studio` (news), `plain` (abstract ground with a light cone), `hall` (school hall; not used yet).
+`room` (living room), `bedroom`, `kitchen`, `street`, `sky` (outdoor, sunny), `sunset`, `night`, `snow` (village), `studio` (news), `plain` (abstract ground with a light cone), `hall` (school hall, for crowds and the "everyone" lines).
 
 ## Prop vocabulary
 
@@ -63,3 +65,4 @@ python3 examples/burmese-internet/lint_storyboard.py
 
 - The reference narration is Burmese and was not transcribed. The mapping follows our own Burmese script, read group by group, so the English meanings are our translation.
 - Only one frame per group is checked at review time (`out/storyboard/`); motion is checked in short test clips.
+- **Asset quality is the weak point, not the mapping.** Props are flat icons drawn in `Props.tsx`; the stick figure is the same in every shot; the sets are few (framed-window room, apartment skyline and night skyline repeat often). The narrative mapping is fixed in the spec; drawing more detail, more sets and a richer crowd is a separate art pass (`flat-explainer-art` rules) that changes `src/remotion/shapes/`.

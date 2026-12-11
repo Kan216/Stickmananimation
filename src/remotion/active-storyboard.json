@@ -1086,7 +1086,19 @@
         "base": "#a9c2e0",
         "accent": "#e8a33d"
       },
-      "props": [],
+      "props": [
+        {
+          "kind": "label",
+          "x": 0.6,
+          "y": 0.22,
+          "scale": 1,
+          "text": "လိုင်းတိုင်လေးတွေ",
+          "tx": 0.6,
+          "ty": 0.38,
+          "at": 0.22,
+          "cue": "လိုင်းတိုင်လေးတွေ"
+        }
+      ],
       "characters": [
         {
           "id": "p0",
@@ -1110,10 +1122,10 @@
       "start": 7.48,
       "end": 10.77,
       "narration": "Wi-Fi သင်္ကေတလည်း မရှိတော့ဘူး။",
-      "background": "room",
+      "background": "kitchen",
       "palette": {
-        "base": "#c98a52",
-        "accent": "#6b8f4e"
+        "base": "#e9e3d6",
+        "accent": "#3f8f5a"
       },
       "props": [
         {
@@ -1391,17 +1403,34 @@
       "props": [
         {
           "kind": "shutter",
-          "x": 0.2,
+          "x": 0.12,
           "y": 0.66,
           "scale": 1.2,
           "at": 0.0,
           "cue": "တစ်ပြိုင်နက်တည်း"
         },
         {
-          "kind": "shop",
+          "kind": "shutter",
           "x": 0.72,
           "y": 0.66,
           "scale": 1.2,
+          "at": 0.0,
+          "cue": "တစ်ပြိုင်နက်တည်း"
+        },
+        {
+          "kind": "shutter",
+          "x": 0.9,
+          "y": 0.66,
+          "scale": 1.2,
+          "at": 0.0,
+          "cue": "တစ်ပြိုင်နက်တည်း"
+        },
+        {
+          "kind": "card",
+          "x": 0.5,
+          "y": 0.2,
+          "scale": 1,
+          "text": "ရပ်တန့်သွား",
           "at": 0.84,
           "cue": "ရပ်တန့်သွား"
         }
@@ -1437,30 +1466,19 @@
       "props": [
         {
           "kind": "nosignal",
-          "x": 0.22,
-          "y": 0.4,
+          "x": 0.2,
+          "y": 0.42,
           "scale": 1.0,
-          "at": 0.0,
-          "cue": "ဖုန်းလိုင်းတွေ"
-        },
-        {
-          "kind": "label",
-          "x": 0.22,
-          "y": 0.2,
-          "scale": 1,
-          "text": "ဖုန်းလိုင်း",
-          "tx": 0.22,
-          "ty": 0.34,
           "at": 0.0,
           "cue": "ဖုန်းလိုင်းတွေ"
         },
         {
           "kind": "coin",
-          "x": 0.62,
+          "x": 0.6,
           "y": 0.42,
           "scale": 1.0,
           "at": 1.45,
-          "cue": "ငွေလွှဲ"
+          "cue": "ငွေလွှဲစနစ်တွေ"
         }
       ],
       "characters": [
@@ -1493,10 +1511,20 @@
       },
       "props": [
         {
-          "kind": "tv",
-          "x": 0.8,
-          "y": 0.62,
-          "scale": 1.1,
+          "kind": "card",
+          "x": 0.22,
+          "y": 0.2,
+          "scale": 1,
+          "text": "Facebook",
+          "at": 0.0,
+          "cue": "Facebook"
+        },
+        {
+          "kind": "card",
+          "x": 0.78,
+          "y": 0.2,
+          "scale": 1,
+          "text": "YouTube",
           "at": 0.44,
           "cue": "YouTube"
         }
@@ -1684,10 +1712,10 @@
       "start": 52.62,
       "end": 56.24,
       "narration": "ဒါပေမယ့် တကယ် စိတ်ဝင်စားဖို့ ကောင်းတဲ့ မေးခွန်းက ဖြစ်နိုင်သလား ဆိုတာထက်...",
-      "background": "plain",
+      "background": "hall",
       "palette": {
-        "base": "#d9d4c7",
-        "accent": "#8a8a8a"
+        "base": "#e9e0cf",
+        "accent": "#d1473a"
       },
       "props": [
         {
@@ -1887,6 +1915,15 @@
           "x": 0.22,
           "y": 0.46,
           "scale": 1.0,
+          "at": 2.4,
+          "cue": "မှီခိုမှု"
+        },
+        {
+          "kind": "card",
+          "x": 0.3,
+          "y": 0.2,
+          "scale": 1,
+          "text": "မှီခိုမှု",
           "at": 2.4,
           "cue": "မှီခိုမှု"
         }
@@ -2174,9 +2211,9 @@
       },
       "props": [
         {
-          "kind": "calendar",
+          "kind": "book",
           "x": 0.28,
-          "y": 0.32,
+          "y": 0.66,
           "scale": 1.0,
           "at": 0.92,
           "cue": "နောက်ခံသမိုင်း"
@@ -2218,6 +2255,14 @@
           "scale": 1.0,
           "at": 0.26,
           "cue": "ဆယ်စုနှစ်"
+        },
+        {
+          "kind": "pagoda",
+          "x": 0.74,
+          "y": 0.66,
+          "scale": 1.1,
+          "at": 1.48,
+          "cue": "မြန်မာနိုင်ငံ"
         }
       ],
       "characters": [
@@ -3006,28 +3051,36 @@
       "start": 161.78,
       "end": 165.5,
       "narration": "ဒါကြောင့် အင်တာနက်ကြိုးကို တစ်နှစ်လုံး ဖြတ်တောက်လိုက်မယ်ဆိုရင် ကျွန်တော်တို့",
-      "background": "plain",
+      "background": "street",
       "palette": {
-        "base": "#d9d4c7",
-        "accent": "#8a8a8a"
+        "base": "#7d8ea0",
+        "accent": "#e0b04a"
       },
       "props": [
         {
+          "kind": "cable",
+          "x": 0.5,
+          "y": 0.2,
+          "scale": 1.0,
+          "at": 0.29,
+          "cue": "အင်တာနက်ကြိုး"
+        },
+        {
           "kind": "nosignal",
-          "x": 0.6,
-          "y": 0.42,
+          "x": 0.62,
+          "y": 0.44,
           "scale": 1.1,
           "at": 1.71,
           "cue": "ဖြတ်တောက်လိုက်မယ်"
         },
         {
           "kind": "label",
-          "x": 0.6,
-          "y": 0.26,
+          "x": 0.62,
+          "y": 0.28,
           "scale": 1,
           "text": "ဖြတ်တောက်",
-          "tx": 0.6,
-          "ty": 0.36,
+          "tx": 0.62,
+          "ty": 0.4,
           "at": 1.71,
           "cue": "ဖြတ်တောက်လိုက်မယ်"
         }
@@ -3055,10 +3108,10 @@
       "start": 165.5,
       "end": 169.21,
       "narration": "ဆုံးရှုံးရမှာက အပျင်းပြေ ဖျော်ဖြေရေး သက်သက် မဟုတ်ပါဘူး။",
-      "background": "plain",
+      "background": "street",
       "palette": {
-        "base": "#d9d4c7",
-        "accent": "#8a8a8a"
+        "base": "#7d8ea0",
+        "accent": "#e0b04a"
       },
       "props": [],
       "characters": [
@@ -3124,8 +3177,8 @@
           "x": 0.24,
           "y": 0.34,
           "scale": 1.0,
-          "at": 0.68,
-          "cue": "ဒေါ်လာ ဘီလီယံနဲ့ချီ"
+          "at": 1.01,
+          "cue": "ဘီလီယံနဲ့ချီ"
         },
         {
           "kind": "house",
@@ -3277,6 +3330,15 @@
           "scale": 1.3,
           "at": 3.82,
           "cue": "စီးပွားရေး"
+        },
+        {
+          "kind": "card",
+          "x": 0.3,
+          "y": 0.2,
+          "scale": 1,
+          "text": "စီးပွားရေး",
+          "at": 3.82,
+          "cue": "စီးပွားရေး"
         }
       ],
       "characters": [
@@ -3344,6 +3406,15 @@
           "scale": 1.0,
           "at": 0.0,
           "cue": "အွန်လိုင်းပေါ်ကနေ"
+        },
+        {
+          "kind": "card",
+          "x": 0.3,
+          "y": 0.2,
+          "scale": 1,
+          "text": "အသက်မွေးဝမ်းကျောင်း",
+          "at": 0.45,
+          "cue": "အသက်မွေးဝမ်းကျောင်း"
         }
       ],
       "characters": [
@@ -3490,7 +3561,7 @@
       },
       "props": [
         {
-          "kind": "phone",
+          "kind": "nosignal",
           "x": 0.7,
           "y": 0.44,
           "scale": 1.0,
@@ -3598,6 +3669,14 @@
           "kind": "map",
           "x": 0.66,
           "y": 0.4,
+          "scale": 1.0,
+          "at": 0.63,
+          "cue": "မြို့ကြီးပြကြီးတွေ"
+        },
+        {
+          "kind": "pin",
+          "x": 0.8,
+          "y": 0.3,
           "scale": 1.0,
           "at": 0.63,
           "cue": "မြို့ကြီးပြကြီးတွေ"
@@ -3963,6 +4042,15 @@
           "scale": 1.1,
           "at": 1.63,
           "cue": "ငွေသား ကိုင်ဆောင်"
+        },
+        {
+          "kind": "card",
+          "x": 0.3,
+          "y": 0.2,
+          "scale": 1,
+          "text": "ငွေသား",
+          "at": 1.63,
+          "cue": "ငွေသား"
         }
       ],
       "characters": [
@@ -4199,6 +4287,15 @@
           "scale": 1.1,
           "at": 2.2,
           "cue": "ဝိရောဓိ"
+        },
+        {
+          "kind": "card",
+          "x": 0.5,
+          "y": 0.18,
+          "scale": 1,
+          "text": "စီးပွားရေးနဲ့",
+          "at": 0.39,
+          "cue": "စီးပွားရေးနဲ့"
         }
       ],
       "characters": [
@@ -4224,10 +4321,10 @@
       "start": 266.58,
       "end": 269.98,
       "narration": "အင်တာနက် မရှိတော့လို့ လူတွေ ပိုဆင်းရဲသွားသလား... ဒါမှမဟုတ် အင်တာနက် မရှိတော့လို့",
-      "background": "plain",
+      "background": "street",
       "palette": {
-        "base": "#d9d4c7",
-        "accent": "#8a8a8a"
+        "base": "#7d8ea0",
+        "accent": "#e0b04a"
       },
       "props": [
         {
@@ -4262,10 +4359,10 @@
       "start": 269.98,
       "end": 273.37,
       "narration": "လူအချင်းချင်း ပိုပြီး ရင်းနှီး ယုံကြည်လာကြသလား ဆိုတာပါပဲ။",
-      "background": "plain",
+      "background": "street",
       "palette": {
-        "base": "#d9d4c7",
-        "accent": "#8a8a8a"
+        "base": "#7d8ea0",
+        "accent": "#e0b04a"
       },
       "props": [
         {
@@ -4753,10 +4850,10 @@
       "start": 314.83,
       "end": 317.13,
       "narration": "ပုံစံပဲ ပြောင်းလဲသွားတတ်တာ ဖြစ်ပါတယ်။ လှိုင်းတို ရေဒီယို",
-      "background": "room",
+      "background": "kitchen",
       "palette": {
-        "base": "#c98a52",
-        "accent": "#6b8f4e"
+        "base": "#e9e3d6",
+        "accent": "#3f8f5a"
       },
       "props": [
         {
@@ -4791,10 +4888,10 @@
       "start": 317.13,
       "end": 319.43,
       "narration": "အသံလွှင့်ဌာနတွေကို ပြန်နားထောင်လာကြမယ်...",
-      "background": "room",
+      "background": "kitchen",
       "palette": {
-        "base": "#c98a52",
-        "accent": "#6b8f4e"
+        "base": "#e9e3d6",
+        "accent": "#3f8f5a"
       },
       "props": [],
       "characters": [
@@ -5211,10 +5308,10 @@
       "start": 347.32,
       "end": 350.74,
       "narration": "အင်တာနက် မရှိတော့တဲ့ အခါမှာတော့ တစ်ဆင့်စကား တစ်ဆင့်နားနဲ့ ပြန့်နှံ့လာတဲ့",
-      "background": "plain",
+      "background": "kitchen",
       "palette": {
-        "base": "#d9d4c7",
-        "accent": "#8a8a8a"
+        "base": "#e9e3d6",
+        "accent": "#3f8f5a"
       },
       "props": [],
       "characters": [
@@ -5247,10 +5344,10 @@
       "start": 350.74,
       "end": 354.15,
       "narration": "ကောလာဟလတွေဟာ မူလအဓိပ္ပာယ်ကနေ အဆမတန် ပုံကြီးချဲ့ ပြောင်းလဲသွားတတ်ပြီး...",
-      "background": "plain",
+      "background": "kitchen",
       "palette": {
-        "base": "#d9d4c7",
-        "accent": "#8a8a8a"
+        "base": "#e9e3d6",
+        "accent": "#3f8f5a"
       },
       "props": [
         {
@@ -5293,12 +5390,22 @@
       "start": 354.15,
       "end": 357.85,
       "narration": "သတင်းတုတွေကို စစ်ဆေးနိုင်ဖို့ ပိုခက်ခဲလာပါလိမ့်မယ်။ ဒါကြောင့် အင်တာနက် မရှိရင် သတင်းတွေက",
-      "background": "plain",
+      "background": "studio",
       "palette": {
-        "base": "#d9d4c7",
-        "accent": "#8a8a8a"
+        "base": "#1d3360",
+        "accent": "#e0523a"
       },
-      "props": [],
+      "props": [
+        {
+          "kind": "card",
+          "x": 0.3,
+          "y": 0.2,
+          "scale": 1,
+          "text": "သတင်းတုတွေ",
+          "at": 0.0,
+          "cue": "သတင်းတု"
+        }
+      ],
       "characters": [
         {
           "id": "p0",
@@ -5322,10 +5429,10 @@
       "start": 357.85,
       "end": 361.55,
       "narration": "ပိုပြီး တည်ငြိမ် ယုံကြည်ရမလား၊ ဒါမှမဟုတ် ပိုပြီး ရှုပ်ထွေး ဝေဝါးသွားမလား ဆိုတာဟာ",
-      "background": "plain",
+      "background": "studio",
       "palette": {
-        "base": "#d9d4c7",
-        "accent": "#8a8a8a"
+        "base": "#1d3360",
+        "accent": "#e0523a"
       },
       "props": [
         {
@@ -5360,10 +5467,10 @@
       "start": 361.55,
       "end": 365.25,
       "narration": "သတင်းလွတ်လပ်ခွင့်နဲ့ တာဝန်ယူမှုကြားက ခက်ခဲတဲ့ မေးခွန်းတစ်ခု ဖြစ်လာပါတယ်။",
-      "background": "plain",
+      "background": "studio",
       "palette": {
-        "base": "#d9d4c7",
-        "accent": "#8a8a8a"
+        "base": "#1d3360",
+        "accent": "#e0523a"
       },
       "props": [],
       "characters": [
@@ -5615,7 +5722,17 @@
         "base": "#8ecbe8",
         "accent": "#8fc08e"
       },
-      "props": [],
+      "props": [
+        {
+          "kind": "card",
+          "x": 0.7,
+          "y": 0.2,
+          "scale": 1,
+          "text": "အိပ်မက်တွေ",
+          "at": 0.0,
+          "cue": "အိပ်မက်တွေ"
+        }
+      ],
       "characters": [
         {
           "id": "c0",
@@ -5728,10 +5845,10 @@
       "start": 393.76,
       "end": 396.75,
       "narration": "အင်တာနက် ကောင်းကောင်း ရှိနေခဲ့တဲ့ အချိန်မှာတောင် လျှပ်စစ်မီး မရတဲ့ ကျေးရွာတွေ၊",
-      "background": "plain",
+      "background": "snow",
       "palette": {
-        "base": "#d9d4c7",
-        "accent": "#8a8a8a"
+        "base": "#dfe9f2",
+        "accent": "#f2c14e"
       },
       "props": [
         {
@@ -5775,10 +5892,10 @@
       "start": 396.75,
       "end": 399.74,
       "narration": "စမတ်ဖုန်း မဝယ်နိုင်တဲ့ မိသားစုတွေနဲ့ ဖုန်းဘေလ် မတတ်နိုင်တဲ့ ကလေးငယ်တွေဟာ",
-      "background": "plain",
+      "background": "snow",
       "palette": {
-        "base": "#d9d4c7",
-        "accent": "#8a8a8a"
+        "base": "#dfe9f2",
+        "accent": "#f2c14e"
       },
       "props": [
         {
@@ -5822,10 +5939,10 @@
       "start": 399.74,
       "end": 402.73,
       "narration": "အွန်လိုင် စာသင်ခန်းတွေရဲ့ အပြင်ဘက်မှာ ကျန်ရစ်နေခဲ့ပြီးသားပါ။",
-      "background": "plain",
+      "background": "snow",
       "palette": {
-        "base": "#d9d4c7",
-        "accent": "#8a8a8a"
+        "base": "#dfe9f2",
+        "accent": "#f2c14e"
       },
       "props": [],
       "characters": [
@@ -5860,10 +5977,10 @@
       "start": 402.73,
       "end": 406.46,
       "narration": "ဒါကြောင့် အင်တာနက် ပြတ်တောက်သွားခြင်းဟာ မညီမျှမှုကို အသစ် ဖန်တီးလိုက်တာ မဟုတ်ဘဲ...",
-      "background": "plain",
+      "background": "street",
       "palette": {
-        "base": "#d9d4c7",
-        "accent": "#8a8a8a"
+        "base": "#7d8ea0",
+        "accent": "#e0b04a"
       },
       "props": [
         {
@@ -5972,10 +6089,10 @@
       "start": 411.18,
       "end": 414.43,
       "narration": "ပိုပြီး သိသာထင်ရှားလာမယ့် အချက်ကတော့ တစ်နိုင်ငံလုံး အင်တာနက် ပြတ်တောက်သွားချိန်မှာတောင်",
-      "background": "plain",
+      "background": "hall",
       "palette": {
-        "base": "#d9d4c7",
-        "accent": "#8a8a8a"
+        "base": "#e9e0cf",
+        "accent": "#d1473a"
       },
       "props": [],
       "characters": [
@@ -6001,27 +6118,28 @@
       "start": 414.43,
       "end": 417.67,
       "narration": "လူတိုင်း တန်းတူ ဒုက္ခရောက်ကြမှာ မဟုတ်ဘူး ဆိုတာပါပဲ။",
-      "background": "plain",
+      "background": "hall",
       "palette": {
-        "base": "#d9d4c7",
-        "accent": "#8a8a8a"
+        "base": "#e9e0cf",
+        "accent": "#d1473a"
       },
       "props": [
         {
-          "kind": "coin",
-          "x": 0.22,
-          "y": 0.44,
-          "scale": 1.0,
-          "at": 0.37,
-          "cue": "တန်းတူ ဒုက္ခရောက်ကြမှာ"
-        },
-        {
-          "kind": "family",
-          "x": 0.7,
+          "kind": "crowd",
+          "x": 0.5,
           "y": 0.66,
-          "scale": 1.1,
+          "scale": 1.0,
           "at": 0.0,
           "cue": "လူတိုင်း"
+        },
+        {
+          "kind": "card",
+          "x": 0.5,
+          "y": 0.2,
+          "scale": 1,
+          "text": "တန်းတူ",
+          "at": 0.37,
+          "cue": "တန်းတူ"
         }
       ],
       "characters": [
@@ -7012,7 +7130,17 @@
         "base": "#1f2a44",
         "accent": "#f2c14e"
       },
-      "props": [],
+      "props": [
+        {
+          "kind": "card",
+          "x": 0.25,
+          "y": 0.22,
+          "scale": 1,
+          "text": "အထီးကျန်မှု",
+          "at": 0.56,
+          "cue": "အထီးကျန်မှု"
+        }
+      ],
       "characters": [
         {
           "id": "p0",
@@ -7282,6 +7410,15 @@
           "scale": 1.1,
           "at": 0.0,
           "cue": "ဆန့်ကျင်ဘက်"
+        },
+        {
+          "kind": "card",
+          "x": 0.5,
+          "y": 0.18,
+          "scale": 1,
+          "text": "အမှန်တရား",
+          "at": 0.42,
+          "cue": "အမှန်တရား"
         }
       ],
       "characters": [
@@ -7320,6 +7457,15 @@
           "scale": 1.0,
           "at": 0.44,
           "cue": "အင်တာနက်ဟာ"
+        },
+        {
+          "kind": "card",
+          "x": 0.3,
+          "y": 0.2,
+          "scale": 1,
+          "text": "အခွင့်အရေး",
+          "at": 1.82,
+          "cue": "အခွင့်အရေး"
         }
       ],
       "characters": [
@@ -7710,7 +7856,26 @@
         "base": "#d9d4c7",
         "accent": "#8a8a8a"
       },
-      "props": [],
+      "props": [
+        {
+          "kind": "card",
+          "x": 0.22,
+          "y": 0.2,
+          "scale": 1,
+          "text": "အခွင့်အရေး",
+          "at": 0.73,
+          "cue": "အခွင့်အရေး"
+        },
+        {
+          "kind": "card",
+          "x": 0.76,
+          "y": 0.2,
+          "scale": 1,
+          "text": "မှီခိုမှု",
+          "at": 1.39,
+          "cue": "မှီခိုမှု"
+        }
+      ],
       "characters": [
         {
           "id": "p0",

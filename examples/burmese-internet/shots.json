@@ -48,6 +48,16 @@
         "y": 0.42,
         "scale": 1.1,
         "cue": "ဖုန်းကို"
+      },
+      {
+        "kind": "label",
+        "x": 0.6,
+        "y": 0.22,
+        "scale": 1,
+        "cue": "လိုင်းတိုင်လေးတွေ",
+        "text": "လိုင်းတိုင်လေးတွေ",
+        "tx": 0.6,
+        "ty": 0.38
       }
     ],
     "flash": false,
@@ -55,7 +65,7 @@
   },
   {
     "meaning": "The Wi-Fi symbol is also gone.",
-    "bg": "room",
+    "bg": "kitchen",
     "characters": [
       {
         "who": "P",
@@ -215,17 +225,32 @@
     "props": [
       {
         "kind": "shutter",
-        "x": 0.2,
+        "x": 0.12,
         "y": 0.66,
         "scale": 1.2,
         "cue": "တစ်ပြိုင်နက်တည်း"
       },
       {
-        "kind": "shop",
+        "kind": "shutter",
         "x": 0.72,
         "y": 0.66,
         "scale": 1.2,
-        "cue": "ရပ်တန့်သွား"
+        "cue": "တစ်ပြိုင်နက်တည်း"
+      },
+      {
+        "kind": "shutter",
+        "x": 0.9,
+        "y": 0.66,
+        "scale": 1.2,
+        "cue": "တစ်ပြိုင်နက်တည်း"
+      },
+      {
+        "kind": "card",
+        "x": 0.5,
+        "y": 0.2,
+        "scale": 1,
+        "cue": "ရပ်တန့်သွား",
+        "text": "ရပ်တန့်သွား"
       }
     ],
     "flash": false,
@@ -245,34 +270,33 @@
     "props": [
       {
         "kind": "nosignal",
-        "x": 0.22,
-        "y": 0.4,
+        "x": 0.2,
+        "y": 0.42,
         "scale": 1.0,
         "cue": "ဖုန်းလိုင်းတွေ"
       },
       {
-        "kind": "label",
+        "kind": "coin",
+        "x": 0.6,
+        "y": 0.42,
+        "scale": 1.0,
+        "cue": "ငွေလွှဲစနစ်တွေ"
+      },
+      {
+        "kind": "card",
         "x": 0.22,
         "y": 0.2,
         "scale": 1,
-        "cue": "ဖုန်းလိုင်းတွေ",
-        "text": "ဖုန်းလိုင်း",
-        "tx": 0.22,
-        "ty": 0.34
+        "cue": "Facebook",
+        "text": "Facebook"
       },
       {
-        "kind": "coin",
-        "x": 0.62,
-        "y": 0.42,
-        "scale": 1.0,
-        "cue": "ငွေလွှဲ"
-      },
-      {
-        "kind": "tv",
-        "x": 0.8,
-        "y": 0.62,
-        "scale": 1.1,
-        "cue": "YouTube"
+        "kind": "card",
+        "x": 0.78,
+        "y": 0.2,
+        "scale": 1,
+        "cue": "YouTube",
+        "text": "YouTube"
       }
     ],
     "flash": false,
@@ -348,7 +372,7 @@
   },
   {
     "meaning": "A better question is not whether it could happen but what would change.",
-    "bg": "plain",
+    "bg": "hall",
     "characters": [
       {
         "who": "P",
@@ -473,6 +497,14 @@
         "y": 0.46,
         "scale": 1.0,
         "cue": "မှီခိုမှု"
+      },
+      {
+        "kind": "card",
+        "x": 0.3,
+        "y": 0.2,
+        "scale": 1,
+        "cue": "မှီခိုမှု",
+        "text": "မှီခိုမှု"
       }
     ],
     "flash": false,
@@ -550,9 +582,9 @@
     ],
     "props": [
       {
-        "kind": "calendar",
+        "kind": "book",
         "x": 0.28,
-        "y": 0.32,
+        "y": 0.66,
         "scale": 1.0,
         "cue": "နောက်ခံသမိုင်း"
       },
@@ -585,6 +617,13 @@
         "y": 0.3,
         "scale": 1.0,
         "cue": "ဆယ်စုနှစ်"
+      },
+      {
+        "kind": "pagoda",
+        "x": 0.74,
+        "y": 0.66,
+        "scale": 1.1,
+        "cue": "မြန်မာနိုင်ငံ"
       }
     ],
     "flash": false,
@@ -836,7 +875,7 @@
   },
   {
     "meaning": "Cut the internet cable for a whole year and we lose more than entertainment.",
-    "bg": "plain",
+    "bg": "street",
     "characters": [
       {
         "who": "P",
@@ -847,21 +886,28 @@
     ],
     "props": [
       {
+        "kind": "cable",
+        "x": 0.5,
+        "y": 0.2,
+        "scale": 1.0,
+        "cue": "အင်တာနက်ကြိုး"
+      },
+      {
         "kind": "nosignal",
-        "x": 0.6,
-        "y": 0.42,
+        "x": 0.62,
+        "y": 0.44,
         "scale": 1.1,
         "cue": "ဖြတ်တောက်လိုက်မယ်"
       },
       {
         "kind": "label",
-        "x": 0.6,
-        "y": 0.26,
+        "x": 0.62,
+        "y": 0.28,
         "scale": 1,
         "cue": "ဖြတ်တောက်လိုက်မယ်",
         "text": "ဖြတ်တောက်",
-        "tx": 0.6,
-        "ty": 0.36
+        "tx": 0.62,
+        "ty": 0.4
       }
     ],
     "flash": false,
@@ -884,7 +930,7 @@
         "x": 0.24,
         "y": 0.34,
         "scale": 1.0,
-        "cue": "ဒေါ်လာ ဘီလီယံနဲ့ချီ"
+        "cue": "ဘီလီယံနဲ့ချီ"
       },
       {
         "kind": "house",
@@ -946,6 +992,14 @@
         "y": 0.36,
         "scale": 1.3,
         "cue": "စီးပွားရေး"
+      },
+      {
+        "kind": "card",
+        "x": 0.3,
+        "y": 0.2,
+        "scale": 1,
+        "cue": "စီးပွားရေး",
+        "text": "စီးပွားရေး"
       }
     ],
     "flash": false,
@@ -969,6 +1023,14 @@
         "y": 0.5,
         "scale": 1.0,
         "cue": "အွန်လိုင်းပေါ်ကနေ"
+      },
+      {
+        "kind": "card",
+        "x": 0.3,
+        "y": 0.2,
+        "scale": 1,
+        "cue": "အသက်မွေးဝမ်းကျောင်း",
+        "text": "အသက်မွေးဝမ်းကျောင်း"
       }
     ],
     "flash": false,
@@ -1024,7 +1086,7 @@
     ],
     "props": [
       {
-        "kind": "phone",
+        "kind": "nosignal",
         "x": 0.7,
         "y": 0.44,
         "scale": 1.0,
@@ -1057,6 +1119,13 @@
         "kind": "map",
         "x": 0.66,
         "y": 0.4,
+        "scale": 1.0,
+        "cue": "မြို့ကြီးပြကြီးတွေ"
+      },
+      {
+        "kind": "pin",
+        "x": 0.8,
+        "y": 0.3,
         "scale": 1.0,
         "cue": "မြို့ကြီးပြကြီးတွေ"
       }
@@ -1201,6 +1270,14 @@
         "y": 0.66,
         "scale": 1.1,
         "cue": "ငွေသား ကိုင်ဆောင်"
+      },
+      {
+        "kind": "card",
+        "x": 0.3,
+        "y": 0.2,
+        "scale": 1,
+        "cue": "ငွေသား",
+        "text": "ငွေသား"
       }
     ],
     "flash": false,
@@ -1283,6 +1360,14 @@
         "y": 0.36,
         "scale": 1.1,
         "cue": "ဝိရောဓိ"
+      },
+      {
+        "kind": "card",
+        "x": 0.5,
+        "y": 0.18,
+        "scale": 1,
+        "cue": "စီးပွားရေးနဲ့",
+        "text": "စီးပွားရေးနဲ့"
       }
     ],
     "flash": false,
@@ -1290,7 +1375,7 @@
   },
   {
     "meaning": "Are people poorer without internet, or do they trust each other more?",
-    "bg": "plain",
+    "bg": "street",
     "characters": [
       {
         "who": "P",
@@ -1478,7 +1563,7 @@
   },
   {
     "meaning": "Shortwave radio stations are listened to again.",
-    "bg": "room",
+    "bg": "kitchen",
     "characters": [
       {
         "who": "P",
@@ -1637,7 +1722,7 @@
   },
   {
     "meaning": "Without internet, gossip spreads from ear to ear and grows far bigger than the truth.",
-    "bg": "plain",
+    "bg": "kitchen",
     "characters": [
       {
         "who": "P",
@@ -1667,7 +1752,7 @@
   },
   {
     "meaning": "Fake news becomes harder to check: calm and trustworthy, or more confusing?",
-    "bg": "plain",
+    "bg": "studio",
     "characters": [
       {
         "who": "P",
@@ -1683,6 +1768,14 @@
         "y": 0.36,
         "scale": 1.1,
         "cue": "ပိုပြီး ရှုပ်ထွေး"
+      },
+      {
+        "kind": "card",
+        "x": 0.3,
+        "y": 0.2,
+        "scale": 1,
+        "cue": "သတင်းတု",
+        "text": "သတင်းတုတွေ"
       }
     ],
     "flash": false,
@@ -1772,6 +1865,14 @@
         "y": 0.66,
         "scale": 1.0,
         "cue": "တစ်နှစ်တာ"
+      },
+      {
+        "kind": "card",
+        "x": 0.7,
+        "y": 0.2,
+        "scale": 1,
+        "cue": "အိပ်မက်တွေ",
+        "text": "အိပ်မက်တွေ"
       }
     ],
     "flash": false,
@@ -1808,7 +1909,7 @@
   },
   {
     "meaning": "Even when the internet worked, villages without power, families without smartphones and children who could not pay phone bills were left out.",
-    "bg": "plain",
+    "bg": "snow",
     "characters": [
       {
         "who": "C",
@@ -1844,7 +1945,7 @@
   },
   {
     "meaning": "So the cut does not create new inequality.",
-    "bg": "plain",
+    "bg": "street",
     "characters": [
       {
         "who": "P",
@@ -1896,7 +1997,7 @@
   },
   {
     "meaning": "Not everyone suffers equally, even when the whole country is cut off.",
-    "bg": "plain",
+    "bg": "hall",
     "characters": [
       {
         "who": "P",
@@ -1907,18 +2008,19 @@
     ],
     "props": [
       {
-        "kind": "coin",
-        "x": 0.22,
-        "y": 0.44,
+        "kind": "crowd",
+        "x": 0.5,
+        "y": 0.66,
         "scale": 1.0,
-        "cue": "တန်းတူ ဒုက္ခရောက်ကြမှာ"
+        "cue": "လူတိုင်း"
       },
       {
-        "kind": "family",
-        "x": 0.7,
-        "y": 0.66,
-        "scale": 1.1,
-        "cue": "လူတိုင်း"
+        "kind": "card",
+        "x": 0.5,
+        "y": 0.2,
+        "scale": 1,
+        "cue": "တန်းတူ",
+        "text": "တန်းတူ"
       }
     ],
     "flash": false,
@@ -2286,6 +2388,14 @@
         "y": 0.42,
         "scale": 1.1,
         "cue": "အဓမ္မ ဖြတ်တောက်ခံရခြင်း"
+      },
+      {
+        "kind": "card",
+        "x": 0.25,
+        "y": 0.22,
+        "scale": 1,
+        "cue": "အထီးကျန်မှု",
+        "text": "အထီးကျန်မှု"
       }
     ],
     "flash": false,
@@ -2375,6 +2485,14 @@
         "y": 0.36,
         "scale": 1.1,
         "cue": "ဆန့်ကျင်ဘက်"
+      },
+      {
+        "kind": "card",
+        "x": 0.5,
+        "y": 0.18,
+        "scale": 1,
+        "cue": "အမှန်တရား",
+        "text": "အမှန်တရား"
       }
     ],
     "flash": false,
@@ -2398,6 +2516,14 @@
         "y": 0.44,
         "scale": 1.0,
         "cue": "အင်တာနက်ဟာ"
+      },
+      {
+        "kind": "card",
+        "x": 0.3,
+        "y": 0.2,
+        "scale": 1,
+        "cue": "အခွင့်အရေး",
+        "text": "အခွင့်အရေး"
       }
     ],
     "flash": false,
@@ -2557,6 +2683,22 @@
         "y": 0.36,
         "scale": 1.1,
         "cue": "နှစ်ခုစလုံး"
+      },
+      {
+        "kind": "card",
+        "x": 0.22,
+        "y": 0.2,
+        "scale": 1,
+        "cue": "အခွင့်အရေး",
+        "text": "အခွင့်အရေး"
+      },
+      {
+        "kind": "card",
+        "x": 0.76,
+        "y": 0.2,
+        "scale": 1,
+        "cue": "မှီခိုမှု",
+        "text": "မှီခိုမှု"
       }
     ],
     "flash": false,
