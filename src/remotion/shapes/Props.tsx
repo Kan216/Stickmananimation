@@ -41,6 +41,52 @@ const SHAPES: Record<string, (accent: string) => React.ReactNode> = {
       <path d="M -20 -40 L -4 -40 L -22 2 L -28 2 Z" fill="#ffffff" opacity={0.55} />
     </>
   ),
+  // Internet-story props: a phone with no signal, an old radio, a telecom tower, a satellite.
+  nosignal: () => (
+    <>
+      <rect x={-34} y={-58} width={68} height={116} rx={12} fill="#222" />
+      <rect x={-27} y={-46} width={54} height={92} rx={4} fill="#d9dde3" />
+      <path d="M -18 -22 Q 0 -40 18 -22" fill="none" stroke="#9aa3ad" strokeWidth={4} strokeLinecap="round" />
+      <path d="M -10 -12 Q 0 -22 10 -12" fill="none" stroke="#9aa3ad" strokeWidth={4} strokeLinecap="round" />
+      <circle cx={0} cy={-2} r={3.5} fill="#9aa3ad" />
+      <line x1={-42} y1={-50} x2={42} y2={50} stroke="#e0523a" strokeWidth={8} strokeLinecap="round" />
+    </>
+  ),
+  radio: () => (
+    <>
+      <line x1={26} y1={-34} x2={52} y2={-86} stroke="#4a4a4a" strokeWidth={3} strokeLinecap="round" />
+      <rect x={-58} y={-34} width={116} height={68} rx={8} fill="#8a5a3c" />
+      <rect x={-46} y={-22} width={70} height={44} rx={4} fill="#e8d9b5" />
+      {[-14, -4, 6, 16].map((y, i) => (
+        <line key={`rg${i}`} x1={-40} y1={y} x2={10} y2={y} stroke="#8a5a3c" strokeWidth={3} />
+      ))}
+      <circle cx={38} cy={-4} r={13} fill="#f2c14e" />
+      <circle cx={38} cy={-4} r={4} fill="#5a3a22" />
+    </>
+  ),
+  tower: () => (
+    <>
+      <polygon points="-34,90 34,90 6,-60 -6,-60" fill="none" stroke="#5b6b7a" strokeWidth={5} />
+      <line x1={-20} y1={20} x2={20} y2={20} stroke="#5b6b7a" strokeWidth={4} />
+      <line x1={-27} y1={55} x2={27} y2={55} stroke="#5b6b7a" strokeWidth={4} />
+      <line x1={-6} y1={-60} x2={6} y2={-60} stroke="#5b6b7a" strokeWidth={5} />
+      <line x1={0} y1={-60} x2={0} y2={-86} stroke="#5b6b7a" strokeWidth={4} />
+      <circle cx={0} cy={-88} r={4} fill="#e0523a" />
+      <path d="M -22 -74 Q 0 -96 22 -74" fill="none" stroke="#e0523a" strokeWidth={4} strokeLinecap="round" opacity={0.8} />
+      <path d="M -34 -84 Q 0 -116 34 -84" fill="none" stroke="#e0523a" strokeWidth={4} strokeLinecap="round" opacity={0.5} />
+    </>
+  ),
+  satellite: () => (
+    <>
+      <rect x={-70} y={-12} width={28} height={24} rx={3} fill="#2a6fb0" />
+      <rect x={42} y={-12} width={28} height={24} rx={3} fill="#2a6fb0" />
+      <line x1={-42} y1={0} x2={-20} y2={0} stroke="#9aa3ad" strokeWidth={3} />
+      <line x1={20} y1={0} x2={42} y2={0} stroke="#9aa3ad" strokeWidth={3} />
+      <rect x={-20} y={-18} width={40} height={36} rx={6} fill="#dfe6ee" />
+      <path d="M -26 -36 Q 0 -58 26 -36" fill="none" stroke="#dfe6ee" strokeWidth={6} strokeLinecap="round" />
+      <circle cx={0} cy={-34} r={5} fill="#e0523a" />
+    </>
+  ),
   car: () => (
     <>
       <rect x={-70} y={-5} width={140} height={44} rx={10} fill="#3b6fd6" />
@@ -508,7 +554,7 @@ export const WaveArcs: React.FC<{ x: number; y: number; scale: number; delay: nu
 export const GROUNDED: Record<string, number> = {
   house: 80, truck: 50, car: 40, table: 88, lamp: 80, plant: 50, tree: 90, pagoda: 90, chair: 40, hospital: 80, closed: 60, bag: 46,
   stall: 50, shutter: 60, shop: 60, ship: 38, cart: 46, parcel: 40, candles: 60, suitcase: 40, briefcase: 40, desk: 60, family: 60, hourglass: 60, scales: 56,
-  book: 38,
+  book: 38, radio: 34, tower: 90,
 };
 
 // Gravity drop with one damped bounce and a squash on impact. Returns a vertical offset

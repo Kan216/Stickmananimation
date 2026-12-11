@@ -11,6 +11,7 @@ Run from the repo root: python3 examples/burmese-covid/make_sound.py
 Change DURATION_SEC if the narration length changes (it must match storyboard durationSec).
 """
 import subprocess
+import sys
 import tempfile
 import wave
 from pathlib import Path
@@ -177,6 +178,17 @@ def background_music(duration=DURATION_SEC, seed=3):
 
 
 def main():
+    # long-form bed for any length:  python3 examples/burmese-covid/make_sound.py --bgm OUT.mp3 SECONDS
+    if "--bgm" in sys.argv:
+        i = sys.argv.index("--bgm")
+        out_path, seconds = Path(sys.argv[i + 1]), float(sys.argv[i + 2])
+        out_path.parent.mkdir(parents=True, exist_ok=True)
+        bgm_wav = Path(tempfile.mkdtemp()) / "bgm.wav"
+        write_wav(bgm_wav, background_music(duration=seconds))
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(bgm_wav),
+                        "-codec:a", "libmp3lame", "-b:a", "128k", str(out_path)], check=True)
+        print("wrote", out_path, f"{seconds:.2f}s")
+        return
     write_wav(OUT / "pop.wav", pop())
     write_wav(OUT / "whoosh.wav", whoosh())
     bgm_wav = Path(tempfile.mkdtemp()) / "bgm.wav"
