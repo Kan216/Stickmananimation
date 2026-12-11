@@ -19,7 +19,10 @@ export type Pose = "stand" | "walk" | "point" | "think" | "wave" | "sad" | "happ
 
 export type CameraMove = "static" | "push-in" | "pull-out" | "pan-left" | "pan-right";
 
-export type Transition = "fade" | "slide-left" | "slide-up" | "cut";
+// cut   = hard cut (the default, as in the reference: most shot changes are cuts)
+// black = the outgoing scene fades to black and the new one fades up from it (chapter breaks)
+// flash = hard cut with a short white flash, for a reveal (a bulb, a sudden answer)
+export type Transition = "fade" | "slide-left" | "slide-up" | "cut" | "black" | "flash";
 
 // room   = interior with perspective floor, counter, hanging lamps (bank/waiting room look)
 // street = city block with buildings, road and bike lane
@@ -37,6 +40,10 @@ export interface PropPlacement {
   // seconds from the scene start when the prop pops in, set from the narration word it is cued to.
   // Missing = the prop is there from the start of the scene.
   at?: number;
+  // callouts: a label's text (copied from the narration) and the point it points at (0..1 of frame)
+  text?: string;
+  tx?: number;
+  ty?: number;
 }
 
 export interface CharacterPlacement {

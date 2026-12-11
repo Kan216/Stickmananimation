@@ -31,7 +31,14 @@ export const Explainer: React.FC<ExplainerProps> = ({ storyboard: sb }) => {
         return (
           <Sequence key={scene.id} from={from} durationInFrames={shown} layout="none">
             <AbsoluteFill style={{ zIndex: i }}>
-              <SceneView scene={scene} width={sb.width} height={sb.height} length={length} />
+              <SceneView
+                scene={scene}
+                width={sb.width}
+                height={sb.height}
+                length={length}
+                // a chapter break: this scene fades to black, the next one fades up from it
+                fadeOut={next && next.transitionIn === "black" ? { endFrame: toFrames(next.start) - from, frames: Math.max(1, toFrames(next.transitionDuration)) } : undefined}
+              />
             </AbsoluteFill>
           </Sequence>
         );

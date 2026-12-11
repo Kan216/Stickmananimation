@@ -20,6 +20,7 @@ TIMINGS = 'public/projects/burmese-internet/timings.json'
 SHOTS_FILE = 'examples/burmese-internet/shots.json'
 TITLE = 'အင်တာနက် တစ်နှစ် ပြတ်တောက်ရင်'
 PLAN_ONLY = '--plan' in sys.argv
+CHAPTER_EVERY = 5  # every fifth paragraph opens a chapter: the scene fades through black (reference: about one every four minutes)
 
 PALETTE = {
   "night": {"base": "#1f2a44", "accent": "#f2c14e"}, "street": {"base": "#7d8ea0", "accent": "#e0b04a"},
@@ -100,6 +101,9 @@ for gi, g in enumerate(groups):
         props = []
         for it in shot.get('props', []):
             p = {"kind": it["kind"], "x": it.get("x", 0.5), "y": it.get("y", 0.66), "scale": it.get("scale", 1)}
+            for key in ("text", "tx", "ty"):  # callouts: label text and the point it points at
+                if key in it:
+                    p[key] = it[key]
             if 'cue' in it:
                 pos = g['text'].find(it['cue'])
                 a, b = offs[k]
@@ -118,6 +122,12 @@ for gi, g in enumerate(groups):
             cam = next(c for c in ['push-in', 'pan-left', 'pan-right', 'pull-out', 'static'] if c != cam)
         pose = poses[k % len(poses)]
         bg = shot['bg']
+        # transitions: hard cut by default; a chapter break fades through black; a reveal flashes
+        trans, tdur = "cut", 0.5
+        if k == 0 and gi > 0 and g['para'] != groups[gi - 1]['para'] and g['para'] % CHAPTER_EVERY == 0:
+            trans = "black"
+        if k == 0 and shot.get('flash'):
+            trans, tdur = "flash", 0.4
         sid = f"scene-{len(scenes)+1:03d}"
         scenes.append({
             "id": sid, "start": round(s, 2), "end": round(e, 2), "narration": text,
@@ -125,7 +135,7 @@ for gi, g in enumerate(groups):
             "characters": ([{"id": "protagonist", "x": shot.get("x", 0.42), "facing": 1, "pose": pose,
                              "color": "#f2dca6", "backpack": True}] if shot.get("character", True) else []),
             "camera": {"move": cam, "amount": 0.12 if cam.startswith(("push", "pull")) else 0.06},
-            "transitionIn": "fade", "transitionDuration": 0.5,
+            "transitionIn": trans, "transitionDuration": tdur,
         })
         segments.append({"start": round(s, 2), "end": round(e, 2), "text": text})
         t = e
@@ -149,3 +159,4 @@ sb = {"title": TITLE, "fps": 30, "width": 1920, "height": 1080,
 for path in ['public/projects/burmese-internet/storyboard.json', 'src/remotion/active-storyboard.json']:
     json.dump(sb, open(path, 'w', encoding='utf-8'), ensure_ascii=False, indent=2)
 print(len(groups), 'groups,', len(scenes), 'scenes,', len(segments), 'captions, duration', round(total, 2), 's')
+print('transitions:', {t: sum(1 for x in scenes if x['transitionIn'] == t) for t in ('cut', 'black', 'flash')})

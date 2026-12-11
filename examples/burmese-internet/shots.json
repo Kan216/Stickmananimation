@@ -1,97 +1,1715 @@
 [
-  {"bg": "sky", "camera": "push-in", "pose": "stand", "props": [{"kind": "sun", "x": 0.3, "y": 0.25, "cue": "မနက်ခင်း"}]},
-  {"bg": "room", "camera": "push-in", "pose": "point", "props": [{"kind": "nosignal", "x": 0.72, "y": 0.5, "scale": 1.1, "cue": "လိုင်းတိုင်လေးတွေ"}]},
-  {"bg": "room", "camera": "static", "pose": "sad", "props": [{"kind": "nosignal", "x": 0.72, "y": 0.5, "scale": 1.1, "cue": "Wi-Fi"}]},
-  {"bg": "room", "camera": "pull-out", "pose": "sit", "props": [{"kind": "clock", "x": 0.72, "y": 0.3, "cue": "တစ်နာရီ"}]},
-  {"bg": "plain", "camera": "static", "pose": "sit", "props": [{"kind": "hourglass", "x": 0.7, "y": 0.66, "cue": "တစ်ရက်"}]},
-  {"bg": "night", "camera": "push-in", "pose": "think", "props": [{"kind": "globe", "x": 0.72, "y": 0.3, "cue": "မြန်မာနိုင်ငံ"}, {"kind": "nosignal", "x": 0.25, "y": 0.5, "scale": 1.1, "cue": "ပြတ်တောက်သွားတယ်"}]},
-  {"bg": "street", "camera": "pan-right", "pose": "stand", "props": [{"kind": "closed", "x": 0.25, "y": 0.66, "cue": "ရပ်တန့်သွား"}]},
-  {"bg": "street", "camera": "push-in", "pose": "point", "props": [{"kind": "nosignal", "x": 0.25, "y": 0.5, "scale": 1.1, "cue": "ဖုန်းလိုင်းတွေ"}, {"kind": "coin", "x": 0.75, "y": 0.4, "cue": "ငွေလွှဲ"}]},
-  {"bg": "sky", "camera": "pan-left", "pose": "think", "props": [{"kind": "ship", "x": 0.25, "y": 0.7, "cue": "ပင်လယ်ရေအောက်"}, {"kind": "tower", "x": 0.75, "y": 0.68, "scale": 0.7, "cue": "တာဝါတိုင်တွေ"}]},
-  {"bg": "plain", "camera": "static", "pose": "stand", "props": [{"kind": "dream", "x": 0.5, "y": 0.3, "cue": "စိတ်ကူးယဉ်"}]},
-  {"bg": "plain", "camera": "push-in", "pose": "think", "props": [{"kind": "bulb", "x": 0.7, "y": 0.3, "cue": "မေးခွန်း"}]},
-  {"bg": "street", "camera": "pan-right", "pose": "stand", "props": [{"kind": "family", "x": 0.72, "y": 0.66, "cue": "လူ့အဖွဲ့အစည်း"}]},
-  {"bg": "plain", "camera": "push-in", "pose": "think", "props": [{"kind": "mask", "x": 0.75, "y": 0.4, "cue": "ပုန်းကွယ်"}]},
-  {"bg": "room", "camera": "push-in", "pose": "point", "props": [{"kind": "laptop", "x": 0.72, "y": 0.5, "cue": "အင်တာနက်ဆိုတာ"}]},
-  {"bg": "sunset", "camera": "pull-out", "pose": "think", "props": [{"kind": "phone", "x": 0.75, "y": 0.6, "cue": "မှီခိုမှု"}, {"kind": "scales", "x": 0.3, "y": 0.66, "cue": "နှစ်ခုစလုံး"}]},
-  {"bg": "room", "camera": "push-in", "pose": "point", "props": [{"kind": "nosignal", "x": 0.22, "y": 0.5, "scale": 1.1, "cue": "ဖုန်းစကရင်"}, {"kind": "radio", "x": 0.64, "y": 0.66, "cue": "ရေဒီယို"}]},
-  {"bg": "night", "camera": "static", "pose": "think", "props": [{"kind": "radio", "x": 0.5, "y": 0.66, "cue": "လှိုင်းဖမ်းသံ"}]},
-  {"bg": "plain", "camera": ["pan-left", "pan-right"], "pose": ["point", "think"], "props": [{"kind": "globe", "x": 0.75, "y": 0.3, "cue": "နိုင်ငံထဲကို"}, {"kind": "hourglass", "x": 0.25, "y": 0.66, "cue": "နောက်ခံသမိုင်း"}]},
-  {"bg": "sunset", "camera": "push-in", "pose": "sad", "props": [{"kind": "clock", "x": 0.7, "y": 0.3, "cue": "ဆယ်စုနှစ်"}]},
-  {"bg": "room", "camera": "pan-left", "pose": "point", "props": [{"kind": "phone", "x": 0.3, "y": 0.6, "cue": "ဆင်းမ်ကတ်"}, {"kind": "coin", "x": 0.72, "y": 0.4, "cue": "ဒေါ်လာ"}]},
-  {"bg": "street", "camera": "pan-right", "pose": "stand", "props": [{"kind": "shop", "x": 0.72, "y": 0.66, "cue": "ကဖေးဆိုင်လေးတွေ"}]},
-  {"bg": "sky", "camera": "push-in", "pose": "happy", "props": [{"kind": "chartup", "x": 0.72, "y": 0.45, "cue": "တော်လှန်ရေး"}]},
-  {"bg": "street", "camera": "pan-left", "pose": "wave", "props": [{"kind": "phone", "x": 0.72, "y": 0.6, "cue": "စမတ်ဖုန်း"}, {"kind": "tag", "x": 0.25, "y": 0.5, "cue": "ကျပ်"}]},
-  {"bg": "sky", "camera": "push-in", "pose": "happy", "props": [{"kind": "globe", "x": 0.72, "y": 0.3, "cue": "ကမ္ဘာကြီး"}, {"kind": "phone", "x": 0.3, "y": 0.55, "cue": "လက်ဖဝါး"}]},
-  {"bg": "room", "camera": ["push-in", "pan-left"], "pose": "point", "props": [{"kind": "laptop", "x": 0.3, "y": 0.5, "cue": "ဒစ်ဂျစ်တယ်"}, {"kind": "chartdown", "x": 0.75, "y": 0.3, "cue": "ရှေးဟောင်း"}]},
-  {"bg": "street", "camera": ["pan-right", "push-in"], "pose": "walk", "props": [{"kind": "bag", "x": 0.25, "y": 0.66, "cue": "မိုဘိုင်းပိုက်ဆံအိတ်"}, {"kind": "phone", "x": 0.72, "y": 0.55, "cue": "Facebook"}]},
-  {"bg": "plain", "camera": "push-in", "pose": "sad", "props": [{"kind": "nosignal", "x": 0.5, "y": 0.5, "scale": 1.1, "cue": "ဖြတ်တောက်"}]},
-  {"bg": "street", "camera": ["pan-left", "pan-right"], "pose": "think", "props": [{"kind": "chartdown", "x": 0.72, "y": 0.35, "cue": "ဘီလီယံ"}, {"kind": "house", "x": 0.2, "y": 0.66, "cue": "ဒေသတချို့"}]},
-  {"bg": "night", "camera": "pull-out", "pose": "sad", "props": [{"kind": "hourglass", "x": 0.7, "y": 0.66, "cue": "တစ်နှစ်တိတိ"}]},
-  {"bg": "street", "camera": "pan-right", "pose": "think", "props": [{"kind": "coin", "x": 0.7, "y": 0.4, "cue": "စီးပွားရေး"}]},
-  {"bg": "room", "camera": "push-in", "pose": "sad", "props": [{"kind": "briefcase", "x": 0.28, "y": 0.66, "cue": "အသက်မွေးဝမ်းကျောင်း"}, {"kind": "laptop", "x": 0.72, "y": 0.5, "cue": "အွန်လိုင်းပေါ်ကနေ"}]},
-  {"bg": "street", "camera": ["push-in", "pan-right"], "pose": "walk", "props": [{"kind": "shop", "x": 0.2, "y": 0.66, "cue": "ဈေးဆိုင်တွေ"}, {"kind": "cart", "x": 0.72, "y": 0.66, "cue": "ပို့ဆောင်ရေး"}]},
-  {"bg": "room", "camera": ["push-in", "pull-out"], "pose": "sad", "props": [{"kind": "nosignal", "x": 0.72, "y": 0.55, "scale": 1.1, "cue": "ဆက်သွယ်လို့"}, {"kind": "coin", "x": 0.25, "y": 0.4, "cue": "ဝင်ငွေ"}]},
-  {"bg": "street", "camera": "static", "pose": "stand", "props": [{"kind": "house", "x": 0.7, "y": 0.66, "cue": "မြို့ကြီးပြကြီး"}]},
-  {"bg": "sunset", "camera": "pan-left", "pose": "stand", "props": [{"kind": "plant", "x": 0.2, "y": 0.66, "cue": "စိုက်ပျိုးရေး"}]},
-  {"bg": "sunset", "camera": ["push-in", "pan-right"], "pose": "point", "props": [{"kind": "phone", "x": 0.72, "y": 0.55, "cue": "ဖုန်းထဲကနေ"}, {"kind": "plant", "x": 0.2, "y": 0.66, "cue": "တောင်သူလယ်သမား"}]},
-  {"bg": "room", "camera": ["push-in", "pan-left"], "pose": "sad", "props": [{"kind": "nosignal", "x": 0.72, "y": 0.5, "scale": 1.1, "cue": "ဈေးကွက်"}, {"kind": "coin", "x": 0.25, "y": 0.4, "cue": "ပွဲစား"}]},
-  {"bg": "sky", "camera": "push-in", "pose": "stand", "props": [{"kind": "tree", "x": 0.8, "y": 0.66, "cue": "လိုက်လျောညီထွေ"}]},
-  {"bg": "room", "camera": "static", "pose": "point", "props": [{"kind": "coin", "x": 0.7, "y": 0.45, "cue": "ငွေသား"}]},
-  {"bg": "plain", "camera": "pull-out", "pose": "think", "props": [{"kind": "book", "x": 0.3, "y": 0.66, "cue": "စာအုပ်"}]},
-  {"bg": "street", "camera": ["pan-right", "push-in"], "pose": ["happy", "walk"], "props": [{"kind": "shop", "x": 0.2, "y": 0.66, "cue": "လက်ဖက်ရည်ဆိုင်"}, {"kind": "stall", "x": 0.72, "y": 0.66, "cue": "ဈေးတန်း"}]},
-  {"bg": "plain", "camera": "static", "pose": "think", "props": [{"kind": "scales", "x": 0.5, "y": 0.66, "cue": "ဝိရောဓိ"}]},
-  {"bg": "room", "camera": "push-in", "pose": "think", "props": [{"kind": "family", "x": 0.72, "y": 0.66, "cue": "လူအချင်းချင်း"}, {"kind": "coin", "x": 0.25, "y": 0.4, "cue": "ပိုဆင်းရဲ"}]},
-  {"bg": "sky", "camera": ["push-in", "pan-left", "static"], "pose": ["happy", "stand"], "props": [{"kind": "family", "x": 0.2, "y": 0.66, "cue": "လူသားချင်း"}, {"kind": "heart", "x": 0.72, "y": 0.3, "cue": "ယုံကြည်မှု"}]},
-  {"bg": "plain", "camera": "static", "pose": "think", "props": [{"kind": "mask", "x": 0.5, "y": 0.4, "cue": "သတင်းအချက်အလက်"}]},
-  {"bg": "night", "camera": ["push-in", "pull-out"], "pose": "sad", "props": [{"kind": "nosignal", "x": 0.6, "y": 0.5, "scale": 1.1, "cue": "ပြတ်တောက်သွား"}]},
-  {"bg": "night", "camera": ["static", "push-in"], "pose": "think", "props": [{"kind": "mask", "x": 0.3, "y": 0.4, "cue": "ဘယ်သူပြောတဲ့"}, {"kind": "globe", "x": 0.75, "y": 0.3, "cue": "တစ်ဖက်မြို့နယ်"}]},
-  {"bg": "sunset", "camera": "push-in", "pose": "think", "props": [{"kind": "hourglass", "x": 0.7, "y": 0.66, "cue": "သမိုင်းကြောင်း"}]},
-  {"bg": "room", "camera": "static", "pose": "point", "props": [{"kind": "radio", "x": 0.6, "y": 0.66, "cue": "ရေဒီယို"}]},
-  {"bg": "street", "camera": "pan-right", "pose": "walk", "props": [{"kind": "book", "x": 0.25, "y": 0.66, "cue": "စာစောင်တွေ"}, {"kind": "truck", "x": 0.75, "y": 0.66, "cue": "ယာဉ်မောင်း"}]},
-  {"bg": "sky", "camera": "push-in", "pose": "happy", "props": [{"kind": "tower", "x": 0.8, "y": 0.68, "scale": 0.7, "cue": "ဖိုင်ဘာကေဘယ်ကြိုး"}]},
-  {"bg": "night", "camera": "push-in", "pose": "sad", "props": [{"kind": "mask", "x": 0.6, "y": 0.35, "cue": "အရိပ်မည်း"}]},
-  {"bg": "room", "camera": ["pan-left", "push-in"], "pose": "think", "props": [{"kind": "laptop", "x": 0.7, "y": 0.5, "cue": "အွန်လိုင်းပေါ်မှာ"}, {"kind": "mask", "x": 0.25, "y": 0.4, "cue": "သတင်းတုတွေ"}]},
-  {"bg": "street", "camera": "pull-out", "pose": "point", "props": [{"kind": "mask", "x": 0.7, "y": 0.35, "cue": "ကောလာဟလ"}, {"kind": "house", "x": 0.25, "y": 0.66, "cue": "ကောလာဟလ"}]},
-  {"bg": "plain", "camera": ["static", "push-in", "pan-right"], "pose": "think", "props": [{"kind": "scales", "x": 0.5, "y": 0.66, "cue": "သတင်းလွတ်လပ်ခွင့်"}, {"kind": "bulb", "x": 0.75, "y": 0.3, "cue": "မေးခွန်း"}]},
-  {"bg": "room", "camera": "static", "pose": "stand", "props": [{"kind": "book", "x": 0.3, "y": 0.66, "cue": "ပညာရေး"}, {"kind": "family", "x": 0.72, "y": 0.66, "cue": "လူတန်းစား"}]},
-  {"bg": "room", "camera": ["push-in", "pan-left"], "pose": "point", "props": [{"kind": "laptop", "x": 0.7, "y": 0.5, "cue": "အွန်လိုင်းကနေ"}, {"kind": "book", "x": 0.25, "y": 0.66, "cue": "ကျောင်းသားတွေ"}]},
-  {"bg": "sunset", "camera": "pull-out", "pose": "sad", "props": [{"kind": "dream", "x": 0.7, "y": 0.3, "cue": "အိပ်မက်တွေ"}, {"kind": "hourglass", "x": 0.25, "y": 0.66, "cue": "တစ်နှစ်တာ"}]},
-  {"bg": "street", "camera": "push-in", "pose": "think", "props": [{"kind": "laptop", "x": 0.7, "y": 0.5, "cue": "ပညာရေး"}]},
-  {"bg": "sunset", "camera": ["pan-right", "push-in"], "pose": "sad", "props": [{"kind": "lamp", "x": 0.2, "y": 0.66, "cue": "လျှပ်စစ်မီး"}, {"kind": "phone", "x": 0.72, "y": 0.6, "cue": "စမတ်ဖုန်း"}]},
-  {"bg": "plain", "camera": "static", "pose": "think", "props": [{"kind": "scales", "x": 0.5, "y": 0.66, "cue": "မညီမျှမှု"}]},
-  {"bg": "street", "camera": "pan-left", "pose": "point", "props": [{"kind": "chartdown", "x": 0.6, "y": 0.35, "cue": "ကွာဟချက်ကြီး"}]},
-  {"bg": "plain", "camera": "static", "pose": "stand", "props": [{"kind": "family", "x": 0.5, "y": 0.66, "cue": "လူတိုင်း"}]},
-  {"bg": "sky", "camera": ["push-in", "pan-right"], "pose": "think", "props": [{"kind": "satellite", "x": 0.7, "y": 0.25, "cue": "ဂြိုဟ်တု"}, {"kind": "coin", "x": 0.25, "y": 0.45, "cue": "ငွေကြေး"}]},
-  {"bg": "street", "camera": "pan-left", "pose": "point", "props": [{"kind": "chartdown", "x": 0.7, "y": 0.35, "cue": "ကွာဟမှု"}]},
-  {"bg": "room", "camera": "push-in", "pose": "stand", "props": [{"kind": "heart", "x": 0.7, "y": 0.3, "cue": "ကျန်းမာရေး"}]},
-  {"bg": "plain", "camera": "push-in", "pose": "think", "props": [{"kind": "bulb", "x": 0.5, "y": 0.3, "cue": "ဦးနှောက်"}]},
-  {"bg": "room", "camera": ["pan-right", "push-in"], "pose": "sad", "props": [{"kind": "phone", "x": 0.7, "y": 0.6, "cue": "ဖုန်းမတုန်ခါဘဲ"}, {"kind": "hourglass", "x": 0.25, "y": 0.66, "cue": "ဂနာမငြိမ်"}]},
-  {"bg": "night", "camera": ["pull-out", "static"], "pose": "think", "props": [{"kind": "heart", "x": 0.5, "y": 0.3, "cue": "ခံစားချက်"}, {"kind": "phone", "x": 0.75, "y": 0.6, "cue": "အင်တာနက်ဆီ"}]},
-  {"bg": "sunset", "camera": "push-in", "pose": "happy", "props": [{"kind": "sun", "x": 0.7, "y": 0.25, "cue": "အပြောင်းအလဲ"}]},
-  {"bg": "room", "camera": "static", "pose": "happy", "props": [{"kind": "family", "x": 0.6, "y": 0.66, "cue": "မိသားစုဝင်"}, {"kind": "table", "x": 0.25, "y": 0.7, "cue": "ထမင်းဝိုင်း"}]},
-  {"bg": "street", "camera": "pan-right", "pose": "walk", "props": [{"kind": "house", "x": 0.25, "y": 0.66, "cue": "အိမ်ရှေ့"}, {"kind": "family", "x": 0.7, "y": 0.66, "cue": "အိမ်နီးချင်းတွေ"}]},
-  {"bg": "sky", "camera": ["push-in", "pan-left"], "pose": "happy", "props": [{"kind": "book", "x": 0.25, "y": 0.66, "cue": "စာအုပ်တွေကို"}, {"kind": "tree", "x": 0.75, "y": 0.66, "cue": "သစ်ပင်"}]},
-  {"bg": "plain", "camera": "static", "pose": "think", "props": [{"kind": "dream", "x": 0.5, "y": 0.3, "cue": "စိတ်ကူးယဉ်"}]},
-  {"bg": "sky", "camera": "push-in", "pose": "stand", "props": [{"kind": "phone", "x": 0.7, "y": 0.6, "cue": "ဖုန်းပိတ်"}]},
-  {"bg": "night", "camera": "pull-out", "pose": "sad", "props": [{"kind": "nosignal", "x": 0.5, "y": 0.45, "scale": 1.1, "cue": "ဖြတ်တောက်ခံရခြင်း"}]},
-  {"bg": "room", "camera": ["push-in", "pull-out"], "pose": "sad", "props": [{"kind": "airplane", "x": 0.75, "y": 0.2, "cue": "နိုင်ငံရပ်ခြား"}, {"kind": "family", "x": 0.25, "y": 0.66, "cue": "မိသားစုဝင်"}]},
-  {"bg": "night", "camera": "static", "pose": "sad", "props": [{"kind": "hourglass", "x": 0.7, "y": 0.66, "cue": "နှေးကွေးခြင်း"}]},
-  {"bg": "plain", "camera": "push-in", "pose": "think", "props": [{"kind": "scales", "x": 0.5, "y": 0.66, "cue": "ဆန့်ကျင်ဘက်"}]},
-  {"bg": "sky", "camera": "static", "pose": "happy", "props": [{"kind": "phone", "x": 0.7, "y": 0.55, "cue": "တစ်ဖက်မှာတော့ အင်တာနက်ဟာ"}]},
-  {"bg": "street", "camera": ["pan-right", "push-in"], "pose": "happy", "props": [{"kind": "briefcase", "x": 0.25, "y": 0.66, "cue": "အလုပ်အကိုင်တွေ"}, {"kind": "book", "x": 0.7, "y": 0.66, "cue": "ပညာရေး"}, {"kind": "coin", "x": 0.5, "y": 0.35, "cue": "ငွေကြေး"}]},
-  {"bg": "sunset", "camera": "pull-out", "pose": "sad", "props": [{"kind": "chartdown", "x": 0.7, "y": 0.4, "cue": "ရိုက်ချိုး"}]},
-  {"bg": "night", "camera": "push-in", "pose": "think", "props": [{"kind": "phone", "x": 0.7, "y": 0.55, "cue": "အင်တာနက်ဟာ"}]},
-  {"bg": "room", "camera": "static", "pose": "sad", "props": [{"kind": "clock", "x": 0.7, "y": 0.3, "cue": "စိတ်ရှည်"}]},
-  {"bg": "street", "camera": ["pan-right", "pan-left"], "pose": "think", "props": [{"kind": "family", "x": 0.2, "y": 0.66, "cue": "မိသားစု"}, {"kind": "tower", "x": 0.75, "y": 0.68, "scale": 0.6, "cue": "ကြိုးမဲ့"}]},
-  {"bg": "plain", "camera": "static", "pose": "think", "props": [{"kind": "scales", "x": 0.5, "y": 0.66, "cue": "အခွင့်အရေးလား"}]},
-  {"bg": "room", "camera": "push-in", "pose": "think", "props": [{"kind": "bulb", "x": 0.7, "y": 0.3, "cue": "မေးခွန်း"}]},
-  {"bg": "sky", "camera": ["push-in", "pan-left"], "pose": "point", "props": [{"kind": "house", "x": 0.25, "y": 0.66, "cue": "အုတ်မြစ်တွေကို"}, {"kind": "plant", "x": 0.75, "y": 0.66, "cue": "အခြေခံ"}]},
-  {"bg": "sky", "camera": "push-in", "pose": "stand", "props": [{"kind": "sun", "x": 0.3, "y": 0.25, "cue": "မနက်ခင်း"}]},
-  {"bg": "room", "camera": ["push-in", "static"], "pose": "sad", "props": [{"kind": "nosignal", "x": 0.6, "y": 0.5, "scale": 1.1, "cue": "လိုင်းတိုင်"}]},
-  {"bg": "night", "camera": ["pan-left", "pull-out"], "pose": "think", "props": [{"kind": "phone", "x": 0.7, "y": 0.6, "cue": "ဖန်သားပြင်"}]},
-  {"bg": "plain", "camera": ["push-in", "static"], "pose": "happy", "props": [{"kind": "heart", "x": 0.7, "y": 0.3, "cue": "တန်ဖိုးထား"}]},
-  {"bg": "room", "camera": "push-in", "pose": "point", "props": [{"kind": "bulb", "x": 0.5, "y": 0.3, "cue": "မေးခွန်းတစ်ခု"}]},
-  {"bg": "night", "camera": "pull-out", "pose": "sad", "props": [{"kind": "closed", "x": 0.5, "y": 0.66, "cue": "တံခါးဝ"}]},
-  {"bg": "sunset", "camera": "push-in", "pose": "happy", "props": [{"kind": "heart", "x": 0.7, "y": 0.3, "cue": "အရေးကြီးဆုံး"}, {"kind": "house", "x": 0.25, "y": 0.66, "cue": "တည်ဆောက်ထားတဲ့"}]}
+  {
+    "bg": "sky",
+    "camera": "push-in",
+    "pose": "stand",
+    "props": [
+      {
+        "kind": "sun",
+        "x": 0.3,
+        "y": 0.25,
+        "cue": "မနက်ခင်း"
+      }
+    ]
+  },
+  {
+    "bg": "room",
+    "camera": "push-in",
+    "pose": "point",
+    "props": [
+      {
+        "kind": "nosignal",
+        "x": 0.72,
+        "y": 0.5,
+        "scale": 1.1,
+        "cue": "လိုင်းတိုင်လေးတွေ"
+      }
+    ]
+  },
+  {
+    "bg": "room",
+    "camera": "static",
+    "pose": "sad",
+    "props": [
+      {
+        "kind": "nosignal",
+        "x": 0.72,
+        "y": 0.5,
+        "scale": 1.1,
+        "cue": "Wi-Fi"
+      },
+      {
+        "kind": "label",
+        "text": "Wi-Fi",
+        "cue": "Wi-Fi",
+        "x": 0.58,
+        "y": 0.26,
+        "scale": 1,
+        "tx": 0.72,
+        "ty": 0.42
+      }
+    ]
+  },
+  {
+    "bg": "room",
+    "camera": "pull-out",
+    "pose": "sit",
+    "props": [
+      {
+        "kind": "clock",
+        "x": 0.72,
+        "y": 0.3,
+        "cue": "တစ်နာရီ"
+      }
+    ]
+  },
+  {
+    "bg": "plain",
+    "camera": "static",
+    "pose": "sit",
+    "props": [
+      {
+        "kind": "hourglass",
+        "x": 0.7,
+        "y": 0.66,
+        "cue": "တစ်ရက်"
+      },
+      {
+        "kind": "card",
+        "text": "တစ်ရက်",
+        "cue": "တစ်ရက်",
+        "x": 0.5,
+        "y": 0.2,
+        "scale": 1
+      }
+    ]
+  },
+  {
+    "bg": "night",
+    "camera": "push-in",
+    "pose": "think",
+    "props": [
+      {
+        "kind": "globe",
+        "x": 0.72,
+        "y": 0.3,
+        "cue": "မြန်မာနိုင်ငံ"
+      },
+      {
+        "kind": "nosignal",
+        "x": 0.25,
+        "y": 0.5,
+        "scale": 1.1,
+        "cue": "ပြတ်တောက်သွားတယ်"
+      },
+      {
+        "kind": "label",
+        "text": "ပြတ်တောက်",
+        "cue": "ပြတ်တောက်သွားတယ်",
+        "x": 0.39,
+        "y": 0.26,
+        "scale": 1,
+        "tx": 0.25,
+        "ty": 0.42
+      }
+    ]
+  },
+  {
+    "bg": "street",
+    "camera": "pan-right",
+    "pose": "stand",
+    "props": [
+      {
+        "kind": "closed",
+        "x": 0.25,
+        "y": 0.66,
+        "cue": "ရပ်တန့်သွား"
+      }
+    ]
+  },
+  {
+    "bg": "street",
+    "camera": "push-in",
+    "pose": "point",
+    "props": [
+      {
+        "kind": "nosignal",
+        "x": 0.25,
+        "y": 0.5,
+        "scale": 1.1,
+        "cue": "ဖုန်းလိုင်းတွေ"
+      },
+      {
+        "kind": "coin",
+        "x": 0.75,
+        "y": 0.4,
+        "cue": "ငွေလွှဲ"
+      },
+      {
+        "kind": "label",
+        "text": "ဖုန်းလိုင်း",
+        "cue": "ဖုန်းလိုင်းတွေ",
+        "x": 0.39,
+        "y": 0.26,
+        "scale": 1,
+        "tx": 0.25,
+        "ty": 0.42
+      }
+    ]
+  },
+  {
+    "bg": "sky",
+    "camera": "pan-left",
+    "pose": "think",
+    "props": [
+      {
+        "kind": "ship",
+        "x": 0.25,
+        "y": 0.7,
+        "cue": "ပင်လယ်ရေအောက်"
+      },
+      {
+        "kind": "tower",
+        "x": 0.75,
+        "y": 0.68,
+        "scale": 0.7,
+        "cue": "တာဝါတိုင်တွေ"
+      }
+    ]
+  },
+  {
+    "bg": "plain",
+    "camera": "static",
+    "pose": "stand",
+    "props": [
+      {
+        "kind": "dream",
+        "x": 0.5,
+        "y": 0.3,
+        "cue": "စိတ်ကူးယဉ်"
+      }
+    ]
+  },
+  {
+    "bg": "plain",
+    "camera": "push-in",
+    "pose": "think",
+    "props": [
+      {
+        "kind": "bulb",
+        "x": 0.7,
+        "y": 0.3,
+        "cue": "မေးခွန်း"
+      }
+    ],
+    "flash": true
+  },
+  {
+    "bg": "street",
+    "camera": "pan-right",
+    "pose": "stand",
+    "props": [
+      {
+        "kind": "family",
+        "x": 0.72,
+        "y": 0.66,
+        "cue": "လူ့အဖွဲ့အစည်း"
+      }
+    ]
+  },
+  {
+    "bg": "plain",
+    "camera": "push-in",
+    "pose": "think",
+    "props": [
+      {
+        "kind": "mask",
+        "x": 0.75,
+        "y": 0.4,
+        "cue": "ပုန်းကွယ်"
+      }
+    ]
+  },
+  {
+    "bg": "room",
+    "camera": "push-in",
+    "pose": "point",
+    "props": [
+      {
+        "kind": "laptop",
+        "x": 0.72,
+        "y": 0.5,
+        "cue": "အင်တာနက်ဆိုတာ"
+      },
+      {
+        "kind": "label",
+        "text": "အင်တာနက်",
+        "cue": "အင်တာနက်ဆိုတာ",
+        "x": 0.58,
+        "y": 0.26,
+        "scale": 1,
+        "tx": 0.72,
+        "ty": 0.42
+      }
+    ]
+  },
+  {
+    "bg": "sunset",
+    "camera": "pull-out",
+    "pose": "think",
+    "props": [
+      {
+        "kind": "phone",
+        "x": 0.75,
+        "y": 0.6,
+        "cue": "မှီခိုမှု"
+      },
+      {
+        "kind": "scales",
+        "x": 0.3,
+        "y": 0.66,
+        "cue": "နှစ်ခုစလုံး"
+      }
+    ]
+  },
+  {
+    "bg": "room",
+    "camera": "push-in",
+    "pose": "point",
+    "props": [
+      {
+        "kind": "nosignal",
+        "x": 0.22,
+        "y": 0.5,
+        "scale": 1.1,
+        "cue": "ဖုန်းစကရင်"
+      },
+      {
+        "kind": "radio",
+        "x": 0.64,
+        "y": 0.66,
+        "cue": "ရေဒီယို"
+      }
+    ]
+  },
+  {
+    "bg": "night",
+    "camera": "static",
+    "pose": "think",
+    "props": [
+      {
+        "kind": "radio",
+        "x": 0.5,
+        "y": 0.66,
+        "cue": "လှိုင်းဖမ်းသံ"
+      }
+    ]
+  },
+  {
+    "bg": "plain",
+    "camera": [
+      "pan-left",
+      "pan-right"
+    ],
+    "pose": [
+      "point",
+      "think"
+    ],
+    "props": [
+      {
+        "kind": "globe",
+        "x": 0.75,
+        "y": 0.3,
+        "cue": "နိုင်ငံထဲကို"
+      },
+      {
+        "kind": "hourglass",
+        "x": 0.25,
+        "y": 0.66,
+        "cue": "နောက်ခံသမိုင်း"
+      }
+    ]
+  },
+  {
+    "bg": "sunset",
+    "camera": "push-in",
+    "pose": "sad",
+    "props": [
+      {
+        "kind": "clock",
+        "x": 0.7,
+        "y": 0.3,
+        "cue": "ဆယ်စုနှစ်"
+      }
+    ]
+  },
+  {
+    "bg": "room",
+    "camera": "pan-left",
+    "pose": "point",
+    "props": [
+      {
+        "kind": "phone",
+        "x": 0.3,
+        "y": 0.6,
+        "cue": "ဆင်းမ်ကတ်"
+      },
+      {
+        "kind": "coin",
+        "x": 0.72,
+        "y": 0.4,
+        "cue": "ဒေါ်လာ"
+      }
+    ]
+  },
+  {
+    "bg": "street",
+    "camera": "pan-right",
+    "pose": "stand",
+    "props": [
+      {
+        "kind": "shop",
+        "x": 0.72,
+        "y": 0.66,
+        "cue": "ကဖေးဆိုင်လေးတွေ"
+      }
+    ]
+  },
+  {
+    "bg": "sky",
+    "camera": "push-in",
+    "pose": "happy",
+    "props": [
+      {
+        "kind": "chartup",
+        "x": 0.72,
+        "y": 0.45,
+        "cue": "တော်လှန်ရေး"
+      }
+    ]
+  },
+  {
+    "bg": "street",
+    "camera": "pan-left",
+    "pose": "wave",
+    "props": [
+      {
+        "kind": "phone",
+        "x": 0.72,
+        "y": 0.6,
+        "cue": "စမတ်ဖုန်း"
+      },
+      {
+        "kind": "tag",
+        "x": 0.25,
+        "y": 0.5,
+        "cue": "ကျပ်"
+      }
+    ]
+  },
+  {
+    "bg": "sky",
+    "camera": "push-in",
+    "pose": "happy",
+    "props": [
+      {
+        "kind": "globe",
+        "x": 0.72,
+        "y": 0.3,
+        "cue": "ကမ္ဘာကြီး"
+      },
+      {
+        "kind": "phone",
+        "x": 0.3,
+        "y": 0.55,
+        "cue": "လက်ဖဝါး"
+      }
+    ]
+  },
+  {
+    "bg": "room",
+    "camera": [
+      "push-in",
+      "pan-left"
+    ],
+    "pose": "point",
+    "props": [
+      {
+        "kind": "laptop",
+        "x": 0.3,
+        "y": 0.5,
+        "cue": "ဒစ်ဂျစ်တယ်"
+      },
+      {
+        "kind": "chartdown",
+        "x": 0.75,
+        "y": 0.3,
+        "cue": "ရှေးဟောင်း"
+      }
+    ]
+  },
+  {
+    "bg": "street",
+    "camera": [
+      "pan-right",
+      "push-in"
+    ],
+    "pose": "walk",
+    "props": [
+      {
+        "kind": "bag",
+        "x": 0.25,
+        "y": 0.66,
+        "cue": "မိုဘိုင်းပိုက်ဆံအိတ်"
+      },
+      {
+        "kind": "phone",
+        "x": 0.72,
+        "y": 0.55,
+        "cue": "Facebook"
+      }
+    ]
+  },
+  {
+    "bg": "plain",
+    "camera": "push-in",
+    "pose": "sad",
+    "props": [
+      {
+        "kind": "nosignal",
+        "x": 0.5,
+        "y": 0.5,
+        "scale": 1.1,
+        "cue": "ဖြတ်တောက်"
+      },
+      {
+        "kind": "label",
+        "text": "ဖြတ်တောက်",
+        "cue": "ဖြတ်တောက်",
+        "x": 0.36,
+        "y": 0.26,
+        "scale": 1,
+        "tx": 0.5,
+        "ty": 0.42
+      }
+    ]
+  },
+  {
+    "bg": "street",
+    "camera": [
+      "pan-left",
+      "pan-right"
+    ],
+    "pose": "think",
+    "props": [
+      {
+        "kind": "chartdown",
+        "x": 0.72,
+        "y": 0.35,
+        "cue": "ဘီလီယံ"
+      },
+      {
+        "kind": "house",
+        "x": 0.2,
+        "y": 0.66,
+        "cue": "ဒေသတချို့"
+      }
+    ]
+  },
+  {
+    "bg": "night",
+    "camera": "pull-out",
+    "pose": "sad",
+    "props": [
+      {
+        "kind": "hourglass",
+        "x": 0.7,
+        "y": 0.66,
+        "cue": "တစ်နှစ်တိတိ"
+      },
+      {
+        "kind": "card",
+        "text": "တစ်နှစ်တိတိ",
+        "cue": "တစ်နှစ်တိတိ",
+        "x": 0.5,
+        "y": 0.2,
+        "scale": 1
+      }
+    ]
+  },
+  {
+    "bg": "street",
+    "camera": "pan-right",
+    "pose": "think",
+    "props": [
+      {
+        "kind": "coin",
+        "x": 0.7,
+        "y": 0.4,
+        "cue": "စီးပွားရေး"
+      }
+    ]
+  },
+  {
+    "bg": "room",
+    "camera": "push-in",
+    "pose": "sad",
+    "props": [
+      {
+        "kind": "briefcase",
+        "x": 0.28,
+        "y": 0.66,
+        "cue": "အသက်မွေးဝမ်းကျောင်း"
+      },
+      {
+        "kind": "laptop",
+        "x": 0.72,
+        "y": 0.5,
+        "cue": "အွန်လိုင်းပေါ်ကနေ"
+      }
+    ]
+  },
+  {
+    "bg": "street",
+    "camera": [
+      "push-in",
+      "pan-right"
+    ],
+    "pose": "walk",
+    "props": [
+      {
+        "kind": "shop",
+        "x": 0.2,
+        "y": 0.66,
+        "cue": "ဈေးဆိုင်တွေ"
+      },
+      {
+        "kind": "cart",
+        "x": 0.72,
+        "y": 0.66,
+        "cue": "ပို့ဆောင်ရေး"
+      }
+    ]
+  },
+  {
+    "bg": "room",
+    "camera": [
+      "push-in",
+      "pull-out"
+    ],
+    "pose": "sad",
+    "props": [
+      {
+        "kind": "nosignal",
+        "x": 0.72,
+        "y": 0.55,
+        "scale": 1.1,
+        "cue": "ဆက်သွယ်လို့"
+      },
+      {
+        "kind": "coin",
+        "x": 0.25,
+        "y": 0.4,
+        "cue": "ဝင်ငွေ"
+      }
+    ]
+  },
+  {
+    "bg": "street",
+    "camera": "static",
+    "pose": "stand",
+    "props": [
+      {
+        "kind": "house",
+        "x": 0.7,
+        "y": 0.66,
+        "cue": "မြို့ကြီးပြကြီး"
+      }
+    ]
+  },
+  {
+    "bg": "sunset",
+    "camera": "pan-left",
+    "pose": "stand",
+    "props": [
+      {
+        "kind": "plant",
+        "x": 0.2,
+        "y": 0.66,
+        "cue": "စိုက်ပျိုးရေး"
+      }
+    ]
+  },
+  {
+    "bg": "sunset",
+    "camera": [
+      "push-in",
+      "pan-right"
+    ],
+    "pose": "point",
+    "props": [
+      {
+        "kind": "phone",
+        "x": 0.72,
+        "y": 0.55,
+        "cue": "ဖုန်းထဲကနေ"
+      },
+      {
+        "kind": "plant",
+        "x": 0.2,
+        "y": 0.66,
+        "cue": "တောင်သူလယ်သမား"
+      }
+    ]
+  },
+  {
+    "bg": "room",
+    "camera": [
+      "push-in",
+      "pan-left"
+    ],
+    "pose": "sad",
+    "props": [
+      {
+        "kind": "nosignal",
+        "x": 0.72,
+        "y": 0.5,
+        "scale": 1.1,
+        "cue": "ဈေးကွက်"
+      },
+      {
+        "kind": "coin",
+        "x": 0.25,
+        "y": 0.4,
+        "cue": "ပွဲစား"
+      }
+    ]
+  },
+  {
+    "bg": "sky",
+    "camera": "push-in",
+    "pose": "stand",
+    "props": [
+      {
+        "kind": "tree",
+        "x": 0.8,
+        "y": 0.66,
+        "cue": "လိုက်လျောညီထွေ"
+      }
+    ]
+  },
+  {
+    "bg": "room",
+    "camera": "static",
+    "pose": "point",
+    "props": [
+      {
+        "kind": "coin",
+        "x": 0.7,
+        "y": 0.45,
+        "cue": "ငွေသား"
+      }
+    ]
+  },
+  {
+    "bg": "plain",
+    "camera": "pull-out",
+    "pose": "think",
+    "props": [
+      {
+        "kind": "book",
+        "x": 0.3,
+        "y": 0.66,
+        "cue": "စာအုပ်"
+      }
+    ]
+  },
+  {
+    "bg": "street",
+    "camera": [
+      "pan-right",
+      "push-in"
+    ],
+    "pose": [
+      "happy",
+      "walk"
+    ],
+    "props": [
+      {
+        "kind": "shop",
+        "x": 0.2,
+        "y": 0.66,
+        "cue": "လက်ဖက်ရည်ဆိုင်"
+      },
+      {
+        "kind": "stall",
+        "x": 0.72,
+        "y": 0.66,
+        "cue": "ဈေးတန်း"
+      }
+    ]
+  },
+  {
+    "bg": "plain",
+    "camera": "static",
+    "pose": "think",
+    "props": [
+      {
+        "kind": "scales",
+        "x": 0.5,
+        "y": 0.66,
+        "cue": "ဝိရောဓိ"
+      }
+    ]
+  },
+  {
+    "bg": "room",
+    "camera": "push-in",
+    "pose": "think",
+    "props": [
+      {
+        "kind": "family",
+        "x": 0.72,
+        "y": 0.66,
+        "cue": "လူအချင်းချင်း"
+      },
+      {
+        "kind": "coin",
+        "x": 0.25,
+        "y": 0.4,
+        "cue": "ပိုဆင်းရဲ"
+      }
+    ]
+  },
+  {
+    "bg": "sky",
+    "camera": [
+      "push-in",
+      "pan-left",
+      "static"
+    ],
+    "pose": [
+      "happy",
+      "stand"
+    ],
+    "props": [
+      {
+        "kind": "family",
+        "x": 0.2,
+        "y": 0.66,
+        "cue": "လူသားချင်း"
+      },
+      {
+        "kind": "heart",
+        "x": 0.72,
+        "y": 0.3,
+        "cue": "ယုံကြည်မှု"
+      }
+    ]
+  },
+  {
+    "bg": "plain",
+    "camera": "static",
+    "pose": "think",
+    "props": [
+      {
+        "kind": "mask",
+        "x": 0.5,
+        "y": 0.4,
+        "cue": "သတင်းအချက်အလက်"
+      }
+    ]
+  },
+  {
+    "bg": "night",
+    "camera": [
+      "push-in",
+      "pull-out"
+    ],
+    "pose": "sad",
+    "props": [
+      {
+        "kind": "nosignal",
+        "x": 0.6,
+        "y": 0.5,
+        "scale": 1.1,
+        "cue": "ပြတ်တောက်သွား"
+      }
+    ]
+  },
+  {
+    "bg": "night",
+    "camera": [
+      "static",
+      "push-in"
+    ],
+    "pose": "think",
+    "props": [
+      {
+        "kind": "mask",
+        "x": 0.3,
+        "y": 0.4,
+        "cue": "ဘယ်သူပြောတဲ့"
+      },
+      {
+        "kind": "globe",
+        "x": 0.75,
+        "y": 0.3,
+        "cue": "တစ်ဖက်မြို့နယ်"
+      }
+    ]
+  },
+  {
+    "bg": "sunset",
+    "camera": "push-in",
+    "pose": "think",
+    "props": [
+      {
+        "kind": "hourglass",
+        "x": 0.7,
+        "y": 0.66,
+        "cue": "သမိုင်းကြောင်း"
+      }
+    ]
+  },
+  {
+    "bg": "room",
+    "camera": "static",
+    "pose": "point",
+    "props": [
+      {
+        "kind": "radio",
+        "x": 0.6,
+        "y": 0.66,
+        "cue": "ရေဒီယို"
+      }
+    ]
+  },
+  {
+    "bg": "street",
+    "camera": "pan-right",
+    "pose": "walk",
+    "props": [
+      {
+        "kind": "book",
+        "x": 0.25,
+        "y": 0.66,
+        "cue": "စာစောင်တွေ"
+      },
+      {
+        "kind": "truck",
+        "x": 0.75,
+        "y": 0.66,
+        "cue": "ယာဉ်မောင်း"
+      }
+    ]
+  },
+  {
+    "bg": "sky",
+    "camera": "push-in",
+    "pose": "happy",
+    "props": [
+      {
+        "kind": "tower",
+        "x": 0.8,
+        "y": 0.68,
+        "scale": 0.7,
+        "cue": "ဖိုင်ဘာကေဘယ်ကြိုး"
+      }
+    ]
+  },
+  {
+    "bg": "night",
+    "camera": "push-in",
+    "pose": "sad",
+    "props": [
+      {
+        "kind": "mask",
+        "x": 0.6,
+        "y": 0.35,
+        "cue": "အရိပ်မည်း"
+      }
+    ]
+  },
+  {
+    "bg": "room",
+    "camera": [
+      "pan-left",
+      "push-in"
+    ],
+    "pose": "think",
+    "props": [
+      {
+        "kind": "laptop",
+        "x": 0.7,
+        "y": 0.5,
+        "cue": "အွန်လိုင်းပေါ်မှာ"
+      },
+      {
+        "kind": "mask",
+        "x": 0.25,
+        "y": 0.4,
+        "cue": "သတင်းတုတွေ"
+      },
+      {
+        "kind": "label",
+        "text": "သတင်းတု",
+        "cue": "သတင်းတုတွေ",
+        "x": 0.39,
+        "y": 0.16,
+        "scale": 1,
+        "tx": 0.25,
+        "ty": 0.32
+      }
+    ]
+  },
+  {
+    "bg": "street",
+    "camera": "pull-out",
+    "pose": "point",
+    "props": [
+      {
+        "kind": "mask",
+        "x": 0.7,
+        "y": 0.35,
+        "cue": "ကောလာဟလ"
+      },
+      {
+        "kind": "house",
+        "x": 0.25,
+        "y": 0.66,
+        "cue": "ကောလာဟလ"
+      }
+    ]
+  },
+  {
+    "bg": "plain",
+    "camera": [
+      "static",
+      "push-in",
+      "pan-right"
+    ],
+    "pose": "think",
+    "props": [
+      {
+        "kind": "scales",
+        "x": 0.5,
+        "y": 0.66,
+        "cue": "သတင်းလွတ်လပ်ခွင့်"
+      },
+      {
+        "kind": "bulb",
+        "x": 0.75,
+        "y": 0.3,
+        "cue": "မေးခွန်း"
+      }
+    ]
+  },
+  {
+    "bg": "room",
+    "camera": "static",
+    "pose": "stand",
+    "props": [
+      {
+        "kind": "book",
+        "x": 0.3,
+        "y": 0.66,
+        "cue": "ပညာရေး"
+      },
+      {
+        "kind": "family",
+        "x": 0.72,
+        "y": 0.66,
+        "cue": "လူတန်းစား"
+      }
+    ]
+  },
+  {
+    "bg": "room",
+    "camera": [
+      "push-in",
+      "pan-left"
+    ],
+    "pose": "point",
+    "props": [
+      {
+        "kind": "laptop",
+        "x": 0.7,
+        "y": 0.5,
+        "cue": "အွန်လိုင်းကနေ"
+      },
+      {
+        "kind": "book",
+        "x": 0.25,
+        "y": 0.66,
+        "cue": "ကျောင်းသားတွေ"
+      }
+    ]
+  },
+  {
+    "bg": "sunset",
+    "camera": "pull-out",
+    "pose": "sad",
+    "props": [
+      {
+        "kind": "dream",
+        "x": 0.7,
+        "y": 0.3,
+        "cue": "အိပ်မက်တွေ"
+      },
+      {
+        "kind": "hourglass",
+        "x": 0.25,
+        "y": 0.66,
+        "cue": "တစ်နှစ်တာ"
+      }
+    ]
+  },
+  {
+    "bg": "street",
+    "camera": "push-in",
+    "pose": "think",
+    "props": [
+      {
+        "kind": "laptop",
+        "x": 0.7,
+        "y": 0.5,
+        "cue": "ပညာရေး"
+      }
+    ]
+  },
+  {
+    "bg": "sunset",
+    "camera": [
+      "pan-right",
+      "push-in"
+    ],
+    "pose": "sad",
+    "props": [
+      {
+        "kind": "lamp",
+        "x": 0.2,
+        "y": 0.66,
+        "cue": "လျှပ်စစ်မီး"
+      },
+      {
+        "kind": "phone",
+        "x": 0.72,
+        "y": 0.6,
+        "cue": "စမတ်ဖုန်း"
+      },
+      {
+        "kind": "beam",
+        "cue": "လျှပ်စစ်မီး",
+        "x": 0.2,
+        "y": 0.64,
+        "scale": 1
+      }
+    ]
+  },
+  {
+    "bg": "plain",
+    "camera": "static",
+    "pose": "think",
+    "props": [
+      {
+        "kind": "scales",
+        "x": 0.5,
+        "y": 0.66,
+        "cue": "မညီမျှမှု"
+      }
+    ]
+  },
+  {
+    "bg": "street",
+    "camera": "pan-left",
+    "pose": "point",
+    "props": [
+      {
+        "kind": "chartdown",
+        "x": 0.6,
+        "y": 0.35,
+        "cue": "ကွာဟချက်ကြီး"
+      }
+    ]
+  },
+  {
+    "bg": "plain",
+    "camera": "static",
+    "pose": "stand",
+    "props": [
+      {
+        "kind": "family",
+        "x": 0.5,
+        "y": 0.66,
+        "cue": "လူတိုင်း"
+      }
+    ]
+  },
+  {
+    "bg": "sky",
+    "camera": [
+      "push-in",
+      "pan-right"
+    ],
+    "pose": "think",
+    "props": [
+      {
+        "kind": "satellite",
+        "x": 0.7,
+        "y": 0.25,
+        "cue": "ဂြိုဟ်တု"
+      },
+      {
+        "kind": "coin",
+        "x": 0.25,
+        "y": 0.45,
+        "cue": "ငွေကြေး"
+      }
+    ]
+  },
+  {
+    "bg": "street",
+    "camera": "pan-left",
+    "pose": "point",
+    "props": [
+      {
+        "kind": "chartdown",
+        "x": 0.7,
+        "y": 0.35,
+        "cue": "ကွာဟမှု"
+      }
+    ]
+  },
+  {
+    "bg": "room",
+    "camera": "push-in",
+    "pose": "stand",
+    "props": [
+      {
+        "kind": "heart",
+        "x": 0.7,
+        "y": 0.3,
+        "cue": "ကျန်းမာရေး"
+      }
+    ]
+  },
+  {
+    "bg": "plain",
+    "camera": "push-in",
+    "pose": "think",
+    "props": [
+      {
+        "kind": "bulb",
+        "x": 0.5,
+        "y": 0.3,
+        "cue": "ဦးနှောက်"
+      }
+    ],
+    "flash": true
+  },
+  {
+    "bg": "room",
+    "camera": [
+      "pan-right",
+      "push-in"
+    ],
+    "pose": "sad",
+    "props": [
+      {
+        "kind": "phone",
+        "x": 0.7,
+        "y": 0.6,
+        "cue": "ဖုန်းမတုန်ခါဘဲ"
+      },
+      {
+        "kind": "hourglass",
+        "x": 0.25,
+        "y": 0.66,
+        "cue": "ဂနာမငြိမ်"
+      }
+    ]
+  },
+  {
+    "bg": "night",
+    "camera": [
+      "pull-out",
+      "static"
+    ],
+    "pose": "think",
+    "props": [
+      {
+        "kind": "heart",
+        "x": 0.5,
+        "y": 0.3,
+        "cue": "ခံစားချက်"
+      },
+      {
+        "kind": "phone",
+        "x": 0.75,
+        "y": 0.6,
+        "cue": "အင်တာနက်ဆီ"
+      },
+      {
+        "kind": "label",
+        "text": "အင်တာနက်",
+        "cue": "အင်တာနက်ဆီ",
+        "x": 0.61,
+        "y": 0.36,
+        "scale": 1,
+        "tx": 0.75,
+        "ty": 0.52
+      }
+    ]
+  },
+  {
+    "bg": "sunset",
+    "camera": "push-in",
+    "pose": "happy",
+    "props": [
+      {
+        "kind": "sun",
+        "x": 0.7,
+        "y": 0.25,
+        "cue": "အပြောင်းအလဲ"
+      }
+    ]
+  },
+  {
+    "bg": "room",
+    "camera": "static",
+    "pose": "happy",
+    "props": [
+      {
+        "kind": "family",
+        "x": 0.6,
+        "y": 0.66,
+        "cue": "မိသားစုဝင်"
+      },
+      {
+        "kind": "table",
+        "x": 0.25,
+        "y": 0.7,
+        "cue": "ထမင်းဝိုင်း"
+      }
+    ]
+  },
+  {
+    "bg": "street",
+    "camera": "pan-right",
+    "pose": "walk",
+    "props": [
+      {
+        "kind": "house",
+        "x": 0.25,
+        "y": 0.66,
+        "cue": "အိမ်ရှေ့"
+      },
+      {
+        "kind": "family",
+        "x": 0.7,
+        "y": 0.66,
+        "cue": "အိမ်နီးချင်းတွေ"
+      }
+    ]
+  },
+  {
+    "bg": "sky",
+    "camera": [
+      "push-in",
+      "pan-left"
+    ],
+    "pose": "happy",
+    "props": [
+      {
+        "kind": "book",
+        "x": 0.25,
+        "y": 0.66,
+        "cue": "စာအုပ်တွေကို"
+      },
+      {
+        "kind": "tree",
+        "x": 0.75,
+        "y": 0.66,
+        "cue": "သစ်ပင်"
+      }
+    ]
+  },
+  {
+    "bg": "plain",
+    "camera": "static",
+    "pose": "think",
+    "props": [
+      {
+        "kind": "dream",
+        "x": 0.5,
+        "y": 0.3,
+        "cue": "စိတ်ကူးယဉ်"
+      }
+    ]
+  },
+  {
+    "bg": "sky",
+    "camera": "push-in",
+    "pose": "stand",
+    "props": [
+      {
+        "kind": "phone",
+        "x": 0.7,
+        "y": 0.6,
+        "cue": "ဖုန်းပိတ်"
+      },
+      {
+        "kind": "label",
+        "text": "ဖုန်းပိတ်",
+        "cue": "ဖုန်းပိတ်",
+        "x": 0.56,
+        "y": 0.36,
+        "scale": 1,
+        "tx": 0.7,
+        "ty": 0.52
+      }
+    ]
+  },
+  {
+    "bg": "night",
+    "camera": "pull-out",
+    "pose": "sad",
+    "props": [
+      {
+        "kind": "nosignal",
+        "x": 0.5,
+        "y": 0.45,
+        "scale": 1.1,
+        "cue": "ဖြတ်တောက်ခံရခြင်း"
+      }
+    ]
+  },
+  {
+    "bg": "room",
+    "camera": [
+      "push-in",
+      "pull-out"
+    ],
+    "pose": "sad",
+    "props": [
+      {
+        "kind": "airplane",
+        "x": 0.75,
+        "y": 0.2,
+        "cue": "နိုင်ငံရပ်ခြား"
+      },
+      {
+        "kind": "family",
+        "x": 0.25,
+        "y": 0.66,
+        "cue": "မိသားစုဝင်"
+      }
+    ]
+  },
+  {
+    "bg": "night",
+    "camera": "static",
+    "pose": "sad",
+    "props": [
+      {
+        "kind": "hourglass",
+        "x": 0.7,
+        "y": 0.66,
+        "cue": "နှေးကွေးခြင်း"
+      }
+    ]
+  },
+  {
+    "bg": "plain",
+    "camera": "push-in",
+    "pose": "think",
+    "props": [
+      {
+        "kind": "scales",
+        "x": 0.5,
+        "y": 0.66,
+        "cue": "ဆန့်ကျင်ဘက်"
+      }
+    ]
+  },
+  {
+    "bg": "sky",
+    "camera": "static",
+    "pose": "happy",
+    "props": [
+      {
+        "kind": "phone",
+        "x": 0.7,
+        "y": 0.55,
+        "cue": "တစ်ဖက်မှာတော့ အင်တာနက်ဟာ"
+      }
+    ]
+  },
+  {
+    "bg": "street",
+    "camera": [
+      "pan-right",
+      "push-in"
+    ],
+    "pose": "happy",
+    "props": [
+      {
+        "kind": "briefcase",
+        "x": 0.25,
+        "y": 0.66,
+        "cue": "အလုပ်အကိုင်တွေ"
+      },
+      {
+        "kind": "book",
+        "x": 0.7,
+        "y": 0.66,
+        "cue": "ပညာရေး"
+      },
+      {
+        "kind": "coin",
+        "x": 0.5,
+        "y": 0.35,
+        "cue": "ငွေကြေး"
+      }
+    ]
+  },
+  {
+    "bg": "sunset",
+    "camera": "pull-out",
+    "pose": "sad",
+    "props": [
+      {
+        "kind": "chartdown",
+        "x": 0.7,
+        "y": 0.4,
+        "cue": "ရိုက်ချိုး"
+      }
+    ]
+  },
+  {
+    "bg": "night",
+    "camera": "push-in",
+    "pose": "think",
+    "props": [
+      {
+        "kind": "phone",
+        "x": 0.7,
+        "y": 0.55,
+        "cue": "အင်တာနက်ဟာ"
+      }
+    ]
+  },
+  {
+    "bg": "room",
+    "camera": "static",
+    "pose": "sad",
+    "props": [
+      {
+        "kind": "clock",
+        "x": 0.7,
+        "y": 0.3,
+        "cue": "စိတ်ရှည်"
+      }
+    ]
+  },
+  {
+    "bg": "street",
+    "camera": [
+      "pan-right",
+      "pan-left"
+    ],
+    "pose": "think",
+    "props": [
+      {
+        "kind": "family",
+        "x": 0.2,
+        "y": 0.66,
+        "cue": "မိသားစု"
+      },
+      {
+        "kind": "tower",
+        "x": 0.75,
+        "y": 0.68,
+        "scale": 0.6,
+        "cue": "ကြိုးမဲ့"
+      },
+      {
+        "kind": "label",
+        "text": "ကြိုးမဲ့",
+        "cue": "ကြိုးမဲ့",
+        "x": 0.61,
+        "y": 0.44,
+        "scale": 1,
+        "tx": 0.75,
+        "ty": 0.6
+      }
+    ]
+  },
+  {
+    "bg": "plain",
+    "camera": "static",
+    "pose": "think",
+    "props": [
+      {
+        "kind": "scales",
+        "x": 0.5,
+        "y": 0.66,
+        "cue": "အခွင့်အရေးလား"
+      }
+    ]
+  },
+  {
+    "bg": "room",
+    "camera": "push-in",
+    "pose": "think",
+    "props": [
+      {
+        "kind": "bulb",
+        "x": 0.7,
+        "y": 0.3,
+        "cue": "မေးခွန်း"
+      }
+    ],
+    "flash": true
+  },
+  {
+    "bg": "sky",
+    "camera": [
+      "push-in",
+      "pan-left"
+    ],
+    "pose": "point",
+    "props": [
+      {
+        "kind": "house",
+        "x": 0.25,
+        "y": 0.66,
+        "cue": "အုတ်မြစ်တွေကို"
+      },
+      {
+        "kind": "plant",
+        "x": 0.75,
+        "y": 0.66,
+        "cue": "အခြေခံ"
+      }
+    ]
+  },
+  {
+    "bg": "sky",
+    "camera": "push-in",
+    "pose": "stand",
+    "props": [
+      {
+        "kind": "sun",
+        "x": 0.3,
+        "y": 0.25,
+        "cue": "မနက်ခင်း"
+      }
+    ]
+  },
+  {
+    "bg": "room",
+    "camera": [
+      "push-in",
+      "static"
+    ],
+    "pose": "sad",
+    "props": [
+      {
+        "kind": "nosignal",
+        "x": 0.6,
+        "y": 0.5,
+        "scale": 1.1,
+        "cue": "လိုင်းတိုင်"
+      }
+    ]
+  },
+  {
+    "bg": "night",
+    "camera": [
+      "pan-left",
+      "pull-out"
+    ],
+    "pose": "think",
+    "props": [
+      {
+        "kind": "phone",
+        "x": 0.7,
+        "y": 0.6,
+        "cue": "ဖန်သားပြင်"
+      },
+      {
+        "kind": "label",
+        "text": "ဖန်သားပြင်",
+        "cue": "ဖန်သားပြင်",
+        "x": 0.56,
+        "y": 0.36,
+        "scale": 1,
+        "tx": 0.7,
+        "ty": 0.52
+      }
+    ]
+  },
+  {
+    "bg": "plain",
+    "camera": [
+      "push-in",
+      "static"
+    ],
+    "pose": "happy",
+    "props": [
+      {
+        "kind": "heart",
+        "x": 0.7,
+        "y": 0.3,
+        "cue": "တန်ဖိုးထား"
+      }
+    ]
+  },
+  {
+    "bg": "room",
+    "camera": "push-in",
+    "pose": "point",
+    "props": [
+      {
+        "kind": "bulb",
+        "x": 0.5,
+        "y": 0.3,
+        "cue": "မေးခွန်းတစ်ခု"
+      }
+    ]
+  },
+  {
+    "bg": "night",
+    "camera": "pull-out",
+    "pose": "sad",
+    "props": [
+      {
+        "kind": "closed",
+        "x": 0.5,
+        "y": 0.66,
+        "cue": "တံခါးဝ"
+      }
+    ]
+  },
+  {
+    "bg": "sunset",
+    "camera": "push-in",
+    "pose": "happy",
+    "props": [
+      {
+        "kind": "heart",
+        "x": 0.7,
+        "y": 0.3,
+        "cue": "အရေးကြီးဆုံး"
+      },
+      {
+        "kind": "house",
+        "x": 0.25,
+        "y": 0.66,
+        "cue": "တည်ဆောက်ထားတဲ့"
+      }
+    ]
+  }
 ]

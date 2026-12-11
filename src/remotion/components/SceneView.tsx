@@ -4,12 +4,26 @@ import { Background } from "../shapes/Background";
 import { Prop, WaveArcs } from "../shapes/Props";
 import { Crowd } from "../shapes/Crowd";
 import { Ambient } from "../shapes/Ambient";
+import { Beam, Bokeh, Card, Label } from "../shapes/Callouts";
 import { StickFigure } from "./StickFigure";
 
 // One scene: background, props, characters, camera move and the entrance
 // transition. Everything is driven by the local frame, so the animation is
 // deterministic and renders identically in studio and in the final export.
-export const SceneView: React.FC<{ scene: Scene; width: number; height: number; length: number }> = ({ scene, width, height, length }) => {
+//
+// Style (from the reference study, see .claude/skills/flat-explainer-art):
+// - one warm light from the upper left, the right side in shade (a light pass over the set);
+// - far layers hazed toward the sky colour (in Background.tsx), near layers blurred particles;
+// - a thin light rim on the figures' lit side, so they separate from the set;
+// - hard cuts by default; a fade through black at chapter breaks; a white flash on a reveal.
+export const SceneView: React.FC<{
+  scene: Scene;
+  width: number;
+  height: number;
+  length: number;
+  // set when the next scene fades in from black: this scene fades out to black before it starts
+  fadeOut?: { endFrame: number; frames: number };
+}> = ({ scene, width, height, length, fadeOut }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
   // progress through THIS scene (its Sequence length), not the whole composition
@@ -20,10 +34,18 @@ export const SceneView: React.FC<{ scene: Scene; width: number; height: number; 
   const enter = interpolate(frame, [0, inFrames], [0, 1], { extrapolateRight: "clamp" });
   let opacity = 1;
   let translate = "translate(0px, 0px)";
-  if (scene.transitionIn === "fade") opacity = enter;
+  if (scene.transitionIn === "fade" || scene.transitionIn === "black") opacity = enter;
   if (scene.transitionIn === "slide-left") translate = `translateX(${(1 - enter) * 12}%)`;
   if (scene.transitionIn === "slide-up") translate = `translateY(${(1 - enter) * 12}%)`;
   if (scene.transitionIn === "cut") opacity = 1;
+  if (fadeOut) {
+    opacity *= interpolate(frame, [fadeOut.endFrame - fadeOut.frames, fadeOut.endFrame], [1, 0], {
+      extrapolateLeft: "clamp",
+      extrapolateRight: "clamp",
+    });
+  }
+  // a soft flash decays over 0.3 s from the moment the scene opens
+  const flash = scene.transitionIn === "flash" ? 0.6 * (1 - interpolate(frame, [0, 0.3 * fps], [0, 1], { extrapolateRight: "clamp" })) : 0;
 
   // Camera move across the whole scene. "pan" is in pixels and drives the
   // parallax layers; the zoom moves stay centred.
@@ -54,11 +76,15 @@ export const SceneView: React.FC<{ scene: Scene; width: number; height: number; 
   const camTransform = `scale(${zoom})`;
   // each set has its own floor line; figures and floor props stand exactly on it
   const groundY = height * (scene.background === "room" ? 0.74 : 0.8);
+  // one light, upper left: warm light on the left, shade on the right (stronger at night)
+  const night = scene.background === "night";
+  const lightPass = `radial-gradient(ellipse 85% 75% at 14% -8%, rgba(255,222,160,${night ? 0.34 : 0.16}), rgba(255,222,160,0) 62%), linear-gradient(to right, rgba(12,16,30,0) 40%, rgba(12,16,30,${night ? 0.3 : 0.16}) 100%)`;
 
   return (
     <AbsoluteFill style={{ opacity, transform: translate }}>
       <AbsoluteFill style={{ transform: camTransform, transformOrigin: "50% 50%" }}>
         <Background kind={scene.background} palette={scene.palette} width={width} height={height} pan={pan} />
+        <AbsoluteFill style={{ pointerEvents: "none", background: lightPass }} />
         <svg width={width} height={height} viewBox={`0 0 ${width} ${height}`} style={{ position: "absolute", inset: 0 }}>
           <defs>
             <linearGradient id={`fade-${scene.id}`} gradientUnits="userSpaceOnUse" x1={0} y1={groundY} x2={0} y2={groundY + height * 0.22}>
@@ -80,8 +106,11 @@ export const SceneView: React.FC<{ scene: Scene; width: number; height: number; 
             </g>
             {renderContent(scene, width, height, groundY, fps)}
           </g>
+          {/* near plane: a few blurred particles drifting past faster than the set */}
+          <Bokeh width={width} height={height} pan={pan} seed={scene.id} />
         </svg>
       </AbsoluteFill>
+      {flash > 0 && <AbsoluteFill style={{ pointerEvents: "none", background: "#fff8e6", opacity: flash }} />}
     </AbsoluteFill>
   );
 };
@@ -90,38 +119,55 @@ export const SceneView: React.FC<{ scene: Scene; width: number; height: number; 
 function renderContent(scene: Scene, width: number, height: number, groundY: number, fps: number) {
   return (
     <>
-      {scene.props.map((p, i) =>
-        p.kind === "waves" ? (
-          <WaveArcs key={`waves-${i}`} x={p.x * width} y={p.y * height} scale={p.scale * 1.6} delay={i * 6} />
-        ) : p.kind === "crowd" ? (
-          <Crowd key={`crowd-${i}`} x={p.x * width - 150} groundY={groundY} count={4} spacing={120} scale={1.8} />
-        ) : (
-          <Prop
-            key={`${p.kind}-${i}`}
-            kind={p.kind}
-            x={p.x * width}
-            y={p.y * height}
-            scale={p.scale * 1.6}
-            accent={scene.palette.accent}
-            delay={p.at !== undefined ? Math.round(p.at * fps) : i * 4}
-            cued={p.at !== undefined}
+      {scene.props.map((p, i) => {
+        const delay = p.at !== undefined ? Math.round(p.at * fps) : i * 4;
+        const cued = p.at !== undefined;
+        switch (p.kind) {
+          case "waves":
+            return <WaveArcs key={`waves-${i}`} x={p.x * width} y={p.y * height} scale={p.scale * 1.6} delay={i * 6} />;
+          case "crowd":
+            return <Crowd key={`crowd-${i}`} x={p.x * width - 150} groundY={groundY} count={4} spacing={120} scale={1.8} />;
+          case "label":
+            return (
+              <Label key={`label-${i}`} x={p.x * width} y={p.y * height} text={p.text ?? ""} scale={p.scale} delay={delay} cued={cued}
+                tx={p.tx} ty={p.ty} W={width} H={height} accent={scene.palette.accent} />
+            );
+          case "card":
+            return <Card key={`card-${i}`} x={p.x * width} y={p.y * height} text={p.text ?? ""} delay={delay} cued={cued} />;
+          case "beam":
+            return <Beam key={`beam-${i}`} x={p.x * width} y={p.y * height} width={p.scale * 260} floorY={groundY} delay={delay} cued={cued} />;
+          default:
+            return (
+              <Prop
+                key={`${p.kind}-${i}`}
+                kind={p.kind}
+                x={p.x * width}
+                y={p.y * height}
+                scale={p.scale * 1.6}
+                accent={scene.palette.accent}
+                delay={delay}
+                cued={cued}
+                groundY={groundY}
+              />
+            );
+        }
+      })}
+      {/* rim light: a pale copy of each figure offset to the lit (upper-left) side, showing behind its edge */}
+      <g style={{ filter: "drop-shadow(-2.5px -2px 0px rgba(255,238,200,0.55))" }}>
+        {scene.characters.map((c) => (
+          <StickFigure
+            key={c.id}
+            x={c.x * width}
             groundY={groundY}
+            facing={c.facing}
+            pose={c.pose}
+            color={c.color}
+            lower={c.lower}
+            backpack={c.backpack}
+            scale={2.4}
           />
-        ),
-      )}
-      {scene.characters.map((c) => (
-        <StickFigure
-          key={c.id}
-          x={c.x * width}
-          groundY={groundY}
-          facing={c.facing}
-          pose={c.pose}
-          color={c.color}
-          lower={c.lower}
-          backpack={c.backpack}
-          scale={2.4}
-        />
-      ))}
+        ))}
+      </g>
     </>
   );
 }

@@ -14,8 +14,16 @@ export const Background: React.FC<{
   pan: number; // camera pan in px (positive = camera moved right)
 }> = ({ kind, palette, width: W, height: H, pan }) => {
   // Crisp layers: no blur or vignette, which made the earlier frames look muddy.
+  // atmospheric perspective: far layers (factor < 0.5) are veiled with the sky colour so they recede;
+  // interiors are left alone, a haze there would wash out the room
+  const haze = kind === "night" ? "#34405f" : kind === "sunset" ? "#f6c99a" : "#e8f3f9";
   const layer = (factor: number, children: React.ReactNode) => (
-    <g transform={`translate(${-pan * factor} 0)`}>{children}</g>
+    <g transform={`translate(${-pan * factor} 0)`}>
+      {children}
+      {factor < 0.5 && kind !== "room" && (
+        <rect x={-W} y={-H} width={3 * W} height={3 * H} fill={haze} opacity={0.12 + (0.5 - factor) * 0.2} />
+      )}
+    </g>
   );
 
   return (

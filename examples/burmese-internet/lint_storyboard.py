@@ -5,7 +5,9 @@ import json, re, subprocess, sys
 SB = json.load(open('public/projects/burmese-internet/storyboard.json', encoding='utf-8'))
 ERRORS, WARN = [], []
 props_src = open('src/remotion/shapes/Props.tsx', encoding='utf-8').read()
-KINDS = set(re.findall(r'^  ([a-z]+): \(', props_src, re.M)) | {'waves', 'crowd'}
+KINDS = set(re.findall(r'^  ([a-z]+): \(', props_src, re.M)) | {'waves', 'crowd', 'label', 'card', 'beam'}
+CALLOUTS = {'label', 'card'}   # text pinned to a cued word; the text must be a word from that narration
+TRANSITIONS = {'cut', 'fade', 'black', 'flash', 'slide-left', 'slide-up'}
 _grounded_block = props_src[props_src.index('export const GROUNDED'):]
 GROUNDED = set(re.findall(r'([a-z]+): \d+', _grounded_block[:_grounded_block.index('};')]))
 POSES = {'stand', 'walk', 'point', 'think', 'wave', 'sad', 'happy', 'sit'}
@@ -30,10 +32,19 @@ for i, s in enumerate(scenes):
     for c in s['characters']:
         if c['pose'] not in POSES:
             ERRORS.append(f"{s['id']}: unknown pose {c['pose']}")
+    if s.get('transitionIn') not in TRANSITIONS:
+        ERRORS.append(f"{s['id']}: unknown transition {s.get('transitionIn')}")
     for p in s['props']:
         if p['kind'] not in KINDS:
             ERRORS.append(f"{s['id']}: unknown prop kind {p['kind']}")
-        if p['kind'] not in GROUNDED and p['y'] > 0.6:
+        if p['kind'] in CALLOUTS | {'beam'} and 'at' not in p:
+            ERRORS.append(f"{s['id']}: {p['kind']} has no cue, so it would show before its word is spoken")
+        if p['kind'] in CALLOUTS:
+            if not p.get('text'):
+                ERRORS.append(f"{s['id']}: {p['kind']} has no text")
+            elif p['text'] not in s['narration']:
+                ERRORS.append(f"{s['id']}: {p['kind']} text {p['text']!r} is not in the narration")
+        if p['kind'] not in GROUNDED | CALLOUTS | {'beam'} and p['y'] > 0.6:
             WARN.append(f"{s['id']}: floating {p['kind']} at y={p['y']} sits low")
         if 'at' in p:
             if not (0 <= p['at'] < d):
@@ -53,6 +64,17 @@ for a, b in zip(scenes, scenes[1:]):
     if run > 3:
         WARN.append(f"{b['id']}: {run} scenes on the {b['background']} background in a row")
 
+# chapter breaks and flashes: a few, so they stay events
+blacks = [s['id'] for s in scenes if s['transitionIn'] == 'black']
+flashes = [s['id'] for s in scenes if s['transitionIn'] == 'flash']
+if len(blacks) > 8:
+    WARN.append(f"{len(blacks)} fades to black; the reference uses about one every four minutes")
+if len(flashes) > 5:
+    WARN.append(f"{len(flashes)} flashes; keep them for reveals")
+for s in scenes:
+    if s['transitionIn'] == 'black' and s is scenes[0]:
+        ERRORS.append(f"{s['id']}: the first scene cannot fade in from black on a chapter break")
+
 # captions match scenes
 if len(SB['segments']) != len(scenes):
     ERRORS.append(f"{len(SB['segments'])} captions for {len(scenes)} scenes")
@@ -66,6 +88,12 @@ if abs(audio - SB['durationSec']) > 0.5:
 props_total = sum(len(s['props']) for s in scenes)
 cued = sum(1 for s in scenes for p in s['props'] if 'at' in p)
 print(f"scenes: {len(scenes)}  captions: {len(SB['segments'])}  duration: {SB['durationSec']}s  props: {props_total} ({cued} cued to a word)")
+kinds_used = {}
+for s in scenes:
+    for p in s['props']:
+        if p['kind'] in CALLOUTS | {'beam'}:
+            kinds_used[p['kind']] = kinds_used.get(p['kind'], 0) + 1
+print(f"transitions: cut {sum(1 for s in scenes if s['transitionIn']=='cut')}, black {len(blacks)}, flash {len(flashes)}  callouts: {kinds_used}")
 for w in WARN:
     print('warning:', w)
 for e in ERRORS:
