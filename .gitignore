@@ -7,3 +7,7 @@ public/projects/
 *.wav
 *.mp3
 *.m4a
+
+# Reference voice clip for ttsc-voxcpm2 (AI-generated, approved for commit)
+!examples/voices/
+!examples/voices/**
