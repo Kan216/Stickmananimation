@@ -1,415 +1,197 @@
 [
-  {
-    "meaning": "Late 2019: if a virus that changed the world had never appeared...",
-    "bg": "night",
-    "prop": "moon",
-    "x": 0.5,
-    "y": 0.3,
-    "scale": 1.3,
-    "character": false,
-    "pose": "think",
-    "camera": "push-in"
-  },
-  {
-    "meaning": "What would the world we live in today look like?",
-    "bg": "sky",
-    "prop": "sun",
-    "x": 0.2,
-    "y": 0.24,
-    "character": true,
-    "pose": "stand",
-    "camera": "pull-out"
-  },
-  {
-    "meaning": "Years when face masks were not needed",
-    "bg": "street",
-    "prop": "mask",
-    "x": 0.5,
-    "y": 0.3,
-    "scale": 1.3,
-    "character": false,
-    "pose": "walk",
-    "camera": "pan-right"
-  },
-  {
-    "meaning": "Days when you had never heard the word lockdown",
-    "bg": "street",
-    "prop": "closed",
-    "x": 0.5,
-    "y": 0.66,
-    "scale": 1.3,
-    "character": false,
-    "pose": "happy",
-    "camera": "pan-left"
-  },
-  {
-    "meaning": "Close your eyes for a moment and imagine",
-    "bg": "night",
-    "prop": "moon",
-    "x": 0.5,
-    "y": 0.3,
-    "scale": 1.3,
-    "character": false,
-    "pose": "think",
-    "camera": "static"
-  },
-  {
-    "meaning": "Without COVID-19, would our lives really be better than now?",
-    "bg": "sky",
-    "prop": "tree",
-    "x": 0.8,
-    "y": 0.66,
-    "character": true,
-    "pose": "think",
-    "camera": "pan-left"
-  },
-  {
-    "meaning": "Or would they change into a form we never expected?",
-    "bg": "sky",
-    "prop": "globe",
-    "x": 0.5,
-    "y": 0.3,
-    "scale": 1.3,
-    "character": false,
-    "pose": "walk",
-    "camera": "pan-right"
-  },
-  {
-    "meaning": "The first difference is how we work, and technology",
-    "bg": "room",
-    "prop": "table",
-    "x": 0.5,
-    "y": 0.66,
-    "scale": 1.3,
-    "character": false,
-    "pose": "sit",
-    "camera": "push-in"
-  },
-  {
-    "meaning": "Without COVID, working from home would not have spread this fast",
-    "bg": "room",
-    "prop": "table",
-    "x": 0.2,
-    "y": 0.66,
-    "character": true,
-    "pose": "sit",
-    "camera": "static"
-  },
-  {
-    "meaning": "...would not have spread this fast",
-    "bg": "room",
-    "prop": "chair",
-    "x": 0.78,
-    "y": 0.66,
-    "character": true,
-    "pose": "think",
-    "camera": "push-in"
-  },
-  {
-    "meaning": "Office life, sitting at work from 9 to 5, would still dominate",
-    "bg": "street",
-    "prop": "clock",
-    "x": 0.5,
-    "y": 0.3,
-    "scale": 1.3,
-    "character": false,
-    "pose": "walk",
-    "camera": "pan-right"
-  },
-  {
-    "meaning": "Online meetings and online education",
-    "bg": "room",
-    "prop": "phone",
-    "x": 0.78,
-    "y": 0.66,
-    "character": true,
-    "pose": "sit",
-    "camera": "push-in"
-  },
-  {
-    "meaning": "...and online shopping",
-    "bg": "room",
-    "prop": "bag",
-    "x": 0.5,
-    "y": 0.66,
-    "scale": 1.3,
-    "character": false,
-    "pose": "happy",
-    "camera": "pull-out"
-  },
-  {
-    "meaning": "...would not have grown by a decade's worth in a few years",
-    "bg": "sky",
-    "prop": "sun",
-    "x": 0.78,
-    "y": 0.24,
-    "character": true,
-    "pose": "point",
-    "camera": "pan-right"
-  },
-  {
-    "meaning": "The pandemic brought pain, but...",
-    "bg": "sunset",
-    "prop": "heart",
-    "x": 0.5,
-    "y": 0.3,
-    "scale": 1.3,
-    "character": false,
-    "pose": "sad",
-    "camera": "pull-out"
-  },
-  {
-    "meaning": "...it sped up humanity's digital shift beyond belief",
-    "bg": "street",
-    "prop": "phone",
-    "x": 0.5,
-    "y": 0.55,
-    "scale": 1.3,
-    "character": false,
-    "pose": "point",
-    "camera": "push-in"
-  },
-  {
-    "meaning": "Next: the global economy and travel",
-    "bg": "sky",
-    "prop": "truck",
-    "x": 0.78,
-    "y": 0.66,
-    "character": true,
-    "pose": "walk",
-    "camera": "pan-left"
-  },
-  {
-    "meaning": "COVID grounded airlines, broke supply chains, and closed small businesses",
-    "bg": "sky",
-    "prop": "airplane",
-    "x": 0.5,
-    "y": 0.3,
-    "scale": 1.3,
-    "character": false,
-    "pose": "sad",
-    "camera": "pan-left"
-  },
-  {
-    "meaning": "...such mass closures would never have happened",
-    "bg": "street",
-    "prop": "closed",
-    "x": 0.5,
-    "y": 0.66,
-    "scale": 1.3,
-    "character": false,
-    "pose": "stand",
-    "camera": "push-in"
-  },
-  {
-    "meaning": "International travel would have kept growing without slowing",
-    "bg": "sky",
-    "prop": "truck",
-    "x": 0.2,
-    "y": 0.66,
-    "character": true,
-    "pose": "walk",
-    "camera": "pan-right"
-  },
-  {
-    "meaning": "Today we face rising global prices and economic pressure",
-    "bg": "street",
-    "prop": "coin",
-    "x": 0.5,
-    "y": 0.3,
-    "scale": 1.3,
-    "character": false,
-    "pose": "sad",
-    "camera": "push-in"
-  },
-  {
-    "meaning": "...and the economic pressure may take different paths",
-    "bg": "street",
-    "prop": "coin",
-    "x": 0.2,
-    "y": 0.24,
-    "character": true,
-    "pose": "think",
-    "camera": "pan-right"
-  },
-  {
-    "meaning": "Especially the small shops we love",
-    "bg": "street",
-    "prop": "house",
-    "x": 0.5,
-    "y": 0.66,
-    "scale": 1.3,
-    "character": false,
-    "pose": "happy",
-    "camera": "push-in"
-  },
-  {
-    "meaning": "...restaurants and small businesses still alive today",
-    "bg": "sky",
-    "prop": "house",
-    "x": 0.2,
-    "y": 0.66,
-    "character": true,
-    "pose": "happy",
-    "camera": "pan-right"
-  },
-  {
-    "meaning": "Youth dreams and study journeys need not be delayed for years",
-    "bg": "room",
-    "prop": "book",
-    "x": 0.5,
-    "y": 0.66,
-    "scale": 1.3,
-    "character": false,
-    "pose": "point",
-    "camera": "push-in"
-  },
-  {
-    "meaning": "But there is something deeper than material things",
-    "bg": "sky",
-    "prop": "heart",
-    "x": 0.5,
-    "y": 0.3,
-    "scale": 1.3,
-    "character": false,
-    "pose": "think",
-    "camera": "push-in"
-  },
-  {
-    "meaning": "That is people's attitude and values",
-    "bg": "sky",
-    "prop": "heart",
-    "x": 0.78,
-    "y": 0.24,
-    "character": true,
-    "pose": "happy",
-    "camera": "pull-out"
-  },
-  {
-    "meaning": "Without COVID, the whole world would not have paused to reflect on life",
-    "bg": "night",
-    "prop": "moon",
-    "x": 0.2,
-    "y": 0.24,
-    "character": true,
-    "pose": "think",
-    "camera": "push-in"
-  },
-  {
-    "meaning": "...we would not have had the chance to review our own lives",
-    "bg": "room",
-    "prop": "lamp",
-    "x": 0.5,
-    "y": 0.66,
-    "scale": 1.3,
-    "character": false,
-    "pose": "stand",
-    "camera": "static"
-  },
-  {
-    "meaning": "Most important: millions of lives lost around the world",
-    "bg": "sunset",
-    "prop": "heart",
-    "x": 0.5,
-    "y": 0.3,
-    "scale": 1.3,
-    "character": false,
-    "pose": "sad",
-    "camera": "pull-out"
-  },
-  {
-    "meaning": "If those people were still alive today...",
-    "bg": "sunset",
-    "prop": "tree",
-    "x": 0.78,
-    "y": 0.66,
-    "character": true,
-    "pose": "stand",
-    "camera": "pan-right"
-  },
-  {
-    "meaning": "...their inventions, art and creations",
-    "bg": "room",
-    "prop": "book",
-    "x": 0.2,
-    "y": 0.66,
-    "scale": 1.3,
-    "character": false,
-    "pose": "happy",
-    "camera": "push-in"
-  },
-  {
-    "meaning": "...and the joyful family memories there would be",
-    "bg": "room",
-    "prop": "crowd",
-    "x": 0.5,
-    "y": 0.66,
-    "character": false,
-    "pose": "happy",
-    "camera": "static"
-  },
-  {
-    "meaning": "Just thinking about it gives a heavy feeling in the chest",
-    "bg": "sunset",
-    "prop": "heart",
-    "x": 0.2,
-    "y": 0.24,
-    "character": true,
-    "pose": "think",
-    "camera": "pull-out"
-  },
-  {
-    "meaning": "On the other hand, COVID-19 taught us about health and hygiene",
-    "bg": "sky",
-    "prop": "plant",
-    "x": 0.5,
-    "y": 0.66,
-    "scale": 1.3,
-    "character": false,
-    "pose": "stand",
-    "camera": "pan-right"
-  },
-  {
-    "meaning": "...and to value family more",
-    "bg": "sky",
-    "prop": "hospital",
-    "x": 0.5,
-    "y": 0.66,
-    "scale": 1.3,
-    "character": false,
-    "pose": "point",
-    "camera": "pan-left"
-  },
-  {
-    "meaning": "So, without COVID, would the world be more peaceful and stable?",
-    "bg": "sky",
-    "prop": "sun",
-    "x": 0.78,
-    "y": 0.24,
-    "character": true,
-    "pose": "stand",
-    "camera": "pan-right",
-    "scale": 1
-  },
-  {
-    "meaning": "Or would the changes simply come late?",
-    "bg": "street",
-    "prop": "clock",
-    "x": 0.5,
-    "y": 0.3,
-    "character": false,
-    "pose": "think",
-    "camera": "pan-left",
-    "scale": 1.3
-  },
-  {
-    "meaning": "And your life? Where would you be today without COVID? Share in the comments.",
-    "bg": "sunset",
-    "prop": "sun",
-    "x": 0.2,
-    "y": 0.24,
-    "character": true,
-    "pose": "wave",
-    "camera": "push-in"
-  }
+  {"meaning": "Late 2019: if a virus that changed the world had never appeared...", "bg": "night", "camera": "push-in", "character": false, "pose": "think",
+   "props": [
+     {"kind": "moon", "x": 0.2, "y": 0.25, "scale": 1.2},
+     {"kind": "virus", "x": 0.74, "y": 0.36, "scale": 1.0, "cue": "ဗိုင်းရပ်စ်"}
+   ]},
+  {"meaning": "What would the world we live in today look like?", "bg": "sky", "camera": "pull-out", "character": true, "pose": "stand",
+   "props": [
+     {"kind": "globe", "x": 0.8, "y": 0.32, "scale": 1.0, "cue": "ကမ္ဘာကြီး"},
+     {"kind": "sun", "x": 0.18, "y": 0.24}
+   ]},
+  {"meaning": "Years when face masks were not needed", "bg": "street", "camera": "pan-right", "character": false, "pose": "walk",
+   "props": [
+     {"kind": "mask", "x": 0.36, "y": 0.3, "scale": 1.2, "cue": "နှာခေါင်းစည်း"},
+     {"kind": "crowd", "x": 0.72}
+   ]},
+  {"meaning": "Days when you had never heard the word lockdown", "bg": "street", "camera": "pan-left", "character": false, "pose": "stand",
+   "props": [
+     {"kind": "shutter", "x": 0.5, "scale": 1.3, "cue": "Lockdown"},
+     {"kind": "closed", "x": 0.18, "scale": 1.1, "cue": "Lockdown"}
+   ]},
+  {"meaning": "Close your eyes for a moment and imagine", "bg": "night", "camera": "static", "character": false, "pose": "think",
+   "props": [
+     {"kind": "dream", "x": 0.5, "y": 0.3, "scale": 1.3, "cue": "စိတ်ကူး"},
+     {"kind": "moon", "x": 0.84, "y": 0.22}
+   ]},
+  {"meaning": "Without COVID-19, would our lives really be better than now?", "bg": "sky", "camera": "pan-left", "character": true, "pose": "think",
+   "props": [
+     {"kind": "virus", "x": 0.8, "y": 0.3, "scale": 1.1, "cue": "ကိုဗစ်"}
+   ]},
+  {"meaning": "Or would they change into a form we never expected?", "bg": "sky", "camera": "pan-right", "character": false, "pose": "stand",
+   "props": [
+     {"kind": "bulb", "x": 0.5, "y": 0.3, "scale": 1.2, "cue": "မထင်မှတ်"},
+     {"kind": "globe", "x": 0.18, "y": 0.34, "scale": 0.9, "cue": "ပြောင်းလဲ"}
+   ]},
+  {"meaning": "The first difference is how we work, and technology", "bg": "room", "camera": "push-in", "character": false, "pose": "sit",
+   "props": [
+     {"kind": "desk", "x": 0.5, "scale": 1.2, "cue": "အလုပ်လုပ်ပုံ"},
+     {"kind": "laptop", "x": 0.5, "y": 0.48, "scale": 1.2, "cue": "နည်းပညာ"}
+   ]},
+  {"meaning": "Without COVID, working from home would not have spread this fast", "bg": "room", "camera": "static", "character": true, "pose": "sit",
+   "props": [
+     {"kind": "desk", "x": 0.8, "scale": 1.2, "cue": "Work"},
+     {"kind": "laptop", "x": 0.8, "y": 0.48, "scale": 1.2, "cue": "Work"},
+     {"kind": "virus", "x": 0.18, "y": 0.3, "scale": 1.0, "cue": "ကိုဗစ်သာ"}
+   ]},
+  {"meaning": "...would not have spread this fast", "bg": "room", "camera": "push-in", "character": true, "pose": "think",
+   "props": [
+     {"kind": "videocall", "x": 0.8, "y": 0.3, "scale": 0.95, "cue": "မြန်မြန်ဆန်ဆန်"},
+     {"kind": "chair", "x": 0.2, "scale": 1.0}
+   ]},
+  {"meaning": "Office life, sitting at work from 9 to 5, would still dominate", "bg": "street", "camera": "pan-right", "character": false, "pose": "walk",
+   "props": [
+     {"kind": "clock", "x": 0.28, "y": 0.3, "scale": 1.2, "cue": "၉ နာရီ"},
+     {"kind": "briefcase", "x": 0.72, "scale": 1.2, "cue": "ရုံးခန်း"}
+   ]},
+  {"meaning": "Online meetings and online education", "bg": "room", "camera": "push-in", "character": true, "pose": "sit",
+   "props": [
+     {"kind": "videocall", "x": 0.8, "y": 0.3, "scale": 1.0, "cue": "အစည်းအဝေး"},
+     {"kind": "gradcap", "x": 0.18, "y": 0.3, "scale": 1.0, "cue": "ပညာရေး"}
+   ]},
+  {"meaning": "...and online shopping", "bg": "room", "camera": "pull-out", "character": false, "pose": "stand",
+   "props": [
+     {"kind": "cart", "x": 0.5, "scale": 1.2, "cue": "shopping"},
+     {"kind": "parcel", "x": 0.8, "scale": 1.1, "cue": "shopping"}
+   ]},
+  {"meaning": "...would not have grown by a decade's worth in a few years", "bg": "sky", "camera": "pan-right", "character": true, "pose": "point",
+   "props": [
+     {"kind": "chartup", "x": 0.8, "y": 0.3, "scale": 1.0, "cue": "ခုန်ပျံ"}
+   ]},
+  {"meaning": "The pandemic brought pain, but...", "bg": "sunset", "camera": "pull-out", "character": false, "pose": "stand",
+   "props": [
+     {"kind": "virus", "x": 0.5, "y": 0.3, "scale": 1.3, "cue": "ကပ်ရောဂါ"},
+     {"kind": "hospital", "x": 0.18, "scale": 1.0, "cue": "နာကျင်"}
+   ]},
+  {"meaning": "...it sped up humanity's digital shift beyond belief", "bg": "street", "camera": "push-in", "character": false, "pose": "point",
+   "props": [
+     {"kind": "phone", "x": 0.28, "y": 0.44, "scale": 1.0, "cue": "ဒစ်ဂျစ်တယ်"},
+     {"kind": "laptop", "x": 0.72, "y": 0.46, "scale": 1.1, "cue": "အရှိန်မြှင့်"}
+   ]},
+  {"meaning": "Next: the global economy and travel", "bg": "sky", "camera": "pan-left", "character": true, "pose": "walk",
+   "props": [
+     {"kind": "globe", "x": 0.8, "y": 0.3, "scale": 1.0, "cue": "ကမ္ဘာ့"},
+     {"kind": "suitcase", "x": 0.18, "scale": 1.1, "cue": "ခရီးသွား"}
+   ]},
+  {"meaning": "COVID grounded airlines, broke supply chains, and closed small businesses", "bg": "sky", "camera": "pan-left", "character": false, "pose": "sad",
+   "props": [
+     {"kind": "virus", "x": 0.18, "y": 0.3, "scale": 1.0, "cue": "ကိုဗစ်"},
+     {"kind": "airplane", "x": 0.5, "y": 0.26, "scale": 1.2, "cue": "လေကြောင်း"},
+     {"kind": "ship", "x": 0.8, "scale": 1.1, "cue": "ကုန်စည်"}
+   ]},
+  {"meaning": "...such mass closures would never have happened", "bg": "street", "camera": "push-in", "character": false, "pose": "stand",
+   "props": [
+     {"kind": "shutter", "x": 0.25, "scale": 1.2, "cue": "အများကြီး"},
+     {"kind": "shutter", "x": 0.72, "scale": 1.0, "cue": "ပိတ်သိမ်း"}
+   ]},
+  {"meaning": "International travel would have kept growing without slowing", "bg": "sky", "camera": "pan-right", "character": true, "pose": "walk",
+   "props": [
+     {"kind": "suitcase", "x": 0.18, "scale": 1.1, "cue": "နိုင်ငံတကာ"},
+     {"kind": "airplane", "x": 0.8, "y": 0.3, "scale": 1.0, "cue": "ခရီးသွားလုပ်ငန်း"}
+   ]},
+  {"meaning": "Today we face rising global prices and economic pressure", "bg": "street", "camera": "push-in", "character": false, "pose": "sad",
+   "props": [
+     {"kind": "tag", "x": 0.3, "y": 0.36, "scale": 1.2, "cue": "ကုန်ဈေးနှုန်း"},
+     {"kind": "stall", "x": 0.72, "scale": 1.1, "cue": "စီးပွားရေး"}
+   ]},
+  {"meaning": "...and the economic pressure may take different paths", "bg": "street", "camera": "pan-right", "character": true, "pose": "think",
+   "props": [
+     {"kind": "chartdown", "x": 0.8, "y": 0.3, "scale": 1.1, "cue": "ဖိအား"},
+     {"kind": "coin", "x": 0.18, "y": 0.36, "scale": 1.0, "cue": "လမ်းကြောင်း"}
+   ]},
+  {"meaning": "Especially the small shops we love", "bg": "street", "camera": "push-in", "character": false, "pose": "happy",
+   "props": [
+     {"kind": "shop", "x": 0.5, "scale": 1.3, "cue": "ဆိုင်လေး"},
+     {"kind": "tree", "x": 0.86, "scale": 1.0}
+   ]},
+  {"meaning": "...restaurants and small businesses still alive today", "bg": "sky", "camera": "pan-right", "character": true, "pose": "happy",
+   "props": [
+     {"kind": "shop", "x": 0.18, "scale": 1.1, "cue": "စားသောက်ဆိုင်"},
+     {"kind": "stall", "x": 0.8, "scale": 1.1, "cue": "လုပ်ငန်းငယ်"}
+   ]},
+  {"meaning": "Youth dreams and study journeys need not be delayed for years", "bg": "room", "camera": "push-in", "character": false, "pose": "stand",
+   "props": [
+     {"kind": "gradcap", "x": 0.22, "y": 0.34, "scale": 1.0, "cue": "ပညာသင်ကြားရေး"},
+     {"kind": "dream", "x": 0.74, "y": 0.3, "scale": 1.1, "cue": "အိပ်မက်"},
+     {"kind": "hourglass", "x": 0.5, "scale": 1.1, "cue": "နောက်ကျ"}
+   ]},
+  {"meaning": "But there is something deeper than material things", "bg": "sky", "camera": "push-in", "character": false, "pose": "think",
+   "props": [
+     {"kind": "coin", "x": 0.2, "y": 0.34, "scale": 1.0, "cue": "ရုပ်ဝတ္ထု"},
+     {"kind": "bulb", "x": 0.8, "y": 0.3, "scale": 1.2, "cue": "နက်ရှိုင်း"}
+   ]},
+  {"meaning": "That is people's attitude and values", "bg": "sky", "camera": "pull-out", "character": true, "pose": "happy",
+   "props": [
+     {"kind": "heart", "x": 0.8, "y": 0.3, "scale": 1.1, "cue": "စိတ်နေသဘော"},
+     {"kind": "scales", "x": 0.18, "scale": 1.1, "cue": "တန်ဖိုး"}
+   ]},
+  {"meaning": "Without COVID, the whole world would not have paused to reflect on life", "bg": "night", "camera": "push-in", "character": true, "pose": "think",
+   "props": [
+     {"kind": "virus", "x": 0.18, "y": 0.3, "scale": 1.0, "cue": "ကိုဗစ်"},
+     {"kind": "hourglass", "x": 0.8, "scale": 1.1, "cue": "ခေတ္တရပ်တန့်"}
+   ]},
+  {"meaning": "...we would not have had the chance to review our own lives", "bg": "room", "camera": "static", "character": false, "pose": "stand",
+   "props": [
+     {"kind": "lamp", "x": 0.2, "scale": 1.0},
+     {"kind": "bulb", "x": 0.7, "y": 0.3, "scale": 1.2, "cue": "သုံးသပ်"}
+   ]},
+  {"meaning": "Most important: millions of lives lost around the world", "bg": "sunset", "camera": "pull-out", "character": false, "pose": "sad",
+   "props": [
+     {"kind": "candles", "x": 0.5, "scale": 1.3, "cue": "ဆုံးရှုံး"},
+     {"kind": "heart", "x": 0.82, "y": 0.3, "scale": 1.0, "cue": "သန်းပေါင်း"}
+   ]},
+  {"meaning": "If those people were still alive today...", "bg": "sunset", "camera": "pan-right", "character": true, "pose": "stand",
+   "props": [
+     {"kind": "family", "x": 0.82, "scale": 1.1, "cue": "လူတွေ"},
+     {"kind": "candles", "x": 0.16, "scale": 0.9, "cue": "အသက်ရှင်"}
+   ]},
+  {"meaning": "...their inventions, art and creations", "bg": "room", "camera": "push-in", "character": false, "pose": "happy",
+   "props": [
+     {"kind": "bulb", "x": 0.3, "y": 0.32, "scale": 1.1, "cue": "တီထွင်"},
+     {"kind": "book", "x": 0.74, "y": 0.5, "scale": 1.2, "cue": "အနုပညာ"}
+   ]},
+  {"meaning": "...and the joyful family memories there would be", "bg": "room", "camera": "static", "character": false, "pose": "happy",
+   "props": [
+     {"kind": "family", "x": 0.5, "scale": 1.2, "cue": "မိသားစု"},
+     {"kind": "heart", "x": 0.82, "y": 0.3, "scale": 1.0, "cue": "ပျော်ရွှင်"}
+   ]},
+  {"meaning": "Just thinking about it gives a heavy feeling in the chest", "bg": "sunset", "camera": "pull-out", "character": true, "pose": "think",
+   "props": [
+     {"kind": "heart", "x": 0.8, "y": 0.3, "scale": 1.3, "cue": "ရင်ထဲ"},
+     {"kind": "sun", "x": 0.18, "y": 0.22, "scale": 0.9}
+   ]},
+  {"meaning": "On the other hand, COVID-19 taught us about health and hygiene", "bg": "sky", "camera": "pan-right", "character": false, "pose": "stand",
+   "props": [
+     {"kind": "virus", "x": 0.5, "y": 0.3, "scale": 1.2, "cue": "ကိုဗစ်"},
+     {"kind": "hospital", "x": 0.82, "scale": 1.1, "cue": "ကျန်းမာရေး"}
+   ]},
+  {"meaning": "...and to value family more", "bg": "sky", "camera": "pan-left", "character": false, "pose": "stand",
+   "props": [
+     {"kind": "soap", "x": 0.22, "y": 0.36, "scale": 1.1, "cue": "သန့်ရှင်းရေး"},
+     {"kind": "family", "x": 0.78, "scale": 1.1, "cue": "မိသားစု"}
+   ]},
+  {"meaning": "So, without COVID, would the world be more peaceful and stable?", "bg": "sky", "camera": "pan-right", "character": true, "pose": "stand",
+   "props": [
+     {"kind": "sun", "x": 0.82, "y": 0.24, "scale": 1.0, "cue": "အေးချမ်း"},
+     {"kind": "scales", "x": 0.18, "scale": 1.0, "cue": "တည်ငြိမ်"}
+   ]},
+  {"meaning": "Or would the changes simply come late?", "bg": "street", "camera": "pan-left", "character": false, "pose": "think",
+   "props": [
+     {"kind": "clock", "x": 0.5, "y": 0.3, "scale": 1.3, "cue": "နောက်ကျ"}
+   ]},
+  {"meaning": "And your life? Where would you be today without COVID? Share in the comments.", "bg": "sunset", "camera": "push-in", "character": true, "pose": "wave",
+   "props": [
+     {"kind": "phone", "x": 0.82, "y": 0.38, "scale": 1.1, "cue": "မှတ်ချက်"},
+     {"kind": "sun", "x": 0.18, "y": 0.24, "scale": 1.0}
+   ]}
 ]

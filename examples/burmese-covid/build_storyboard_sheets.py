@@ -98,7 +98,8 @@ def card(draw, sheet, idx, x, y):
     draw.rectangle([x, y, x + THUMB_W - 1, y + THUMB_H - 1], outline=(60, 60, 60), width=2)
     ty = y + THUMB_H + 10
     length = sc["end"] - sc["start"]
-    label = f"S{idx + 1:02d}  {sc['start']:.1f}–{sc['end']:.1f}s ({length:.1f}s)   {sc['background']} · {shot['prop']} · {shot['pose']} · {shot['camera']}"
+    kinds = "+".join(p["kind"] for p in sc["props"]) or "no props"
+    label = f"S{idx + 1:02d}  {sc['start']:.1f}s   {sc['background']} · {kinds} · {shot['camera']}"
     draw.text((x, ty), label, font=F_LABEL, fill=(20, 20, 20))
     ty += 30
     for line in wrap(draw, "Meaning: " + shot["meaning"], F_EN, THUMB_W, 2):

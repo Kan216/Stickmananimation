@@ -22,7 +22,7 @@ export const Subtitles: React.FC<{ segments: Segment[] }> = ({ segments }) => {
         position: "absolute",
         left: 0,
         right: 0,
-        bottom: height * 0.05,
+        bottom: height * 0.025, // low enough that the card does not cover the bases of floor props
         display: "flex",
         justifyContent: "center",
         pointerEvents: "none",

@@ -104,10 +104,12 @@ const SHAPES: Record<string, (accent: string) => React.ReactNode> = {
       <rect x={24} y={-18} width={6} height={60} fill="#6b4a2e" />
     </>
   ),
+  // Floor lamp: a stand from the shade down to the floor (base at y=80, see GROUNDED).
   lamp: (accent) => (
     <>
-      <line x1={0} y1={-120} x2={0} y2={-30} stroke="#3b2a1f" strokeWidth={3} />
       <circle cx={0} cy={-30} r={70} fill={accent} opacity={0.18} />
+      <rect x={-2.5} y={-4} width={5} height={84} fill="#3b2a1f" />
+      <rect x={-26} y={76} width={52} height={6} rx={3} fill="#3b2a1f" />
       <path d="M -36 -30 L 36 -30 L 22 -4 L -22 -4 Z" fill="#2f7d6b" />
     </>
   ),
@@ -199,6 +201,275 @@ const SHAPES: Record<string, (accent: string) => React.ReactNode> = {
       <rect x={-40} y={-20} width={80} height={10} fill="#d4891c" />
     </>
   ),
+  // Narration assets: each one stands for a word the narrator says (see shots.json "props").
+  // COVID-19 character: a round body with spikes and a worried face.
+  virus: () => (
+    <>
+      {Array.from({ length: 14 }, (_, i) => {
+        const a = (i * Math.PI * 2) / 14;
+        const x1 = Math.cos(a) * 50, y1 = Math.sin(a) * 50, x2 = Math.cos(a) * 84, y2 = Math.sin(a) * 84;
+        return [
+          <line key={`sp${i}`} x1={x1} y1={y1} x2={x2} y2={y2} stroke="#b8405f" strokeWidth={9} strokeLinecap="round" />,
+          <circle key={`kn${i}`} cx={x2} cy={y2} r={9} fill="#f49cb2" />,
+        ];
+      }).flat()}
+      <circle r={56} fill="#e0607e" />
+      <ellipse cx={-20} cy={-8} rx={10} ry={12} fill="#ffffff" />
+      <ellipse cx={20} cy={-8} rx={10} ry={12} fill="#ffffff" />
+      <circle cx={-18} cy={-5} r={5} fill="#3a1020" />
+      <circle cx={22} cy={-5} r={5} fill="#3a1020" />
+      <path d="M -32 -20 L -10 -28" stroke="#3a1020" strokeWidth={4} strokeLinecap="round" />
+      <path d="M 32 -20 L 10 -28" stroke="#3a1020" strokeWidth={4} strokeLinecap="round" />
+      <path d="M -18 30 Q 0 18 18 30" stroke="#3a1020" strokeWidth={5} fill="none" strokeLinecap="round" />
+    </>
+  ),
+  // Market stall with a striped awning and two empty baskets: trade has stopped.
+  stall: () => (
+    <>
+      <rect x={-70} y={-30} width={8} height={80} fill="#8a5a33" />
+      <rect x={62} y={-30} width={8} height={80} fill="#8a5a33" />
+      {Array.from({ length: 6 }, (_, i) => (
+        <rect key={`aw${i}`} x={-82 + i * 27.3} y={-62} width={27.3} height={22} fill={i % 2 ? "#ffffff" : "#d1473a"} />
+      ))}
+      {Array.from({ length: 6 }, (_, i) => (
+        <circle key={`av${i}`} cx={-82 + i * 27.3 + 13.65} cy={-40} r={13.65} fill={i % 2 ? "#ffffff" : "#d1473a"} />
+      ))}
+      <rect x={-80} y={0} width={160} height={14} fill="#c98a52" />
+      <rect x={-76} y={14} width={152} height={36} fill="#a46a3a" />
+      <path d="M -54 0 L -46 -18 L -20 -18 L -12 0 Z" fill="#f4e6cc" stroke="#8a5a33" strokeWidth={3} />
+      <path d="M 14 0 L 22 -18 L 48 -18 L 56 0 Z" fill="#f4e6cc" stroke="#8a5a33" strokeWidth={3} />
+    </>
+  ),
+  // Shop with its roller shutter pulled down and a padlock: the business is closed.
+  shutter: () => (
+    <>
+      <rect x={-70} y={-66} width={140} height={126} fill="#e8d9bd" />
+      <rect x={-62} y={-58} width={124} height={118} fill="#7b8794" />
+      {Array.from({ length: 11 }, (_, i) => (
+        <rect key={`sh${i}`} x={-62} y={-58 + i * 10} width={124} height={3} fill="#66707b" />
+      ))}
+      <rect x={-72} y={-86} width={144} height={20} rx={4} fill="#8a4a3a" />
+      <rect x={-14} y={-18} width={28} height={22} rx={3} fill="#f2c14e" />
+      <path d="M -8 -18 L -8 -28 Q 0 -38 8 -28 L 8 -18" stroke="#c9a23a" strokeWidth={5} fill="none" />
+    </>
+  ),
+  // Open small shop (restaurant or family business): awning, window, door and an open sign.
+  shop: () => (
+    <>
+      <rect x={-72} y={-66} width={144} height={126} fill="#f2e4c4" />
+      <rect x={-82} y={-80} width={164} height={24} rx={4} fill="#4f9d69" />
+      {Array.from({ length: 7 }, (_, i) => (
+        <rect key={`ro${i}`} x={-82 + i * 23.4} y={-80} width={11.7} height={24} fill={i % 2 ? "#fbf4e4" : "#4f9d69"} />
+      ))}
+      <rect x={-50} y={-30} width={40} height={50} fill="#9fd3ff" />
+      <line x1={-30} y1={-30} x2={-30} y2={20} stroke="#ffffff" strokeWidth={3} />
+      <rect x={10} y={-10} width={36} height={70} fill="#8a5a33" />
+      <circle cx={38} cy={28} r={2.5} fill="#f2c14e" />
+      <rect x={56} y={-44} width={22} height={16} rx={3} fill="#f2c14e" />
+    </>
+  ),
+  // Container ship with stacked containers on its deck.
+  ship: () => (
+    <>
+      <path d="M -120 6 L 120 6 L 96 38 L -96 38 Z" fill="#27509e" />
+      <rect x={-120} y={6} width={240} height={5} fill="#d1473a" />
+      <rect x={-120} y={-10} width={240} height={16} fill="#8a8f98" />
+      {[["#d1473a", -112], ["#3b6fd6", -84], ["#f2c14e", -56], ["#4f9d69", -28], ["#3b6fd6", 0]].map(([c, x], i) => (
+        <rect key={`c1${i}`} x={x as number} y={-26} width={26} height={16} fill={c as string} />
+      ))}
+      {[["#e9a52e", -98], ["#d1473a", -70], ["#3b6fd6", -42], ["#f2c14e", -14]].map(([c, x], i) => (
+        <rect key={`c2${i}`} x={x as number} y={-42} width={26} height={16} fill={c as string} />
+      ))}
+      <rect x={40} y={-60} width={44} height={50} fill="#f4f1ea" />
+      <rect x={46} y={-52} width={10} height={8} fill="#9fd3ff" />
+      <rect x={62} y={-52} width={10} height={8} fill="#9fd3ff" />
+    </>
+  ),
+  laptop: () => (
+    <>
+      <rect x={-64} y={-54} width={128} height={86} rx={6} fill="#222" />
+      <rect x={-56} y={-46} width={112} height={70} rx={3} fill="#9fd3ff" />
+      <rect x={-40} y={-36} width={30} height={20} rx={3} fill="#4f9d69" />
+      <rect x={-4} y={-36} width={30} height={20} rx={3} fill="#f2c14e" />
+      <rect x={32} y={-36} width={16} height={20} rx={3} fill="#d1473a" />
+      <rect x={-40} y={-10} width={88} height={22} rx={3} fill="#ffffff" opacity={0.7} />
+      <polygon points="-92,32 92,32 104,44 -104,44" fill="#c9ced6" />
+    </>
+  ),
+  // Video call window: two tiles and a red hang-up button.
+  videocall: () => (
+    <>
+      <rect x={-96} y={-64} width={192} height={128} rx={12} fill="#2b2f3a" />
+      <rect x={-86} y={-54} width={84} height={100} rx={8} fill="#6b8fd6" />
+      <rect x={2} y={-54} width={84} height={100} rx={8} fill="#d8a06b" />
+      <circle cx={-44} cy={-14} r={18} fill="#f2dca6" />
+      <path d="M -68 46 Q -44 6 -20 46 Z" fill="#3b4a6b" />
+      <circle cx={44} cy={-14} r={18} fill="#f2dca6" />
+      <path d="M 20 46 Q 44 6 68 46 Z" fill="#8a4a3a" />
+      <circle cx={0} cy={54} r={8} fill="#d1473a" />
+    </>
+  ),
+  // Shopping cart with a parcel in it: online shopping.
+  cart: () => (
+    <>
+      <path d="M -64 -44 L 66 -44 L 48 6 L -46 6 Z" fill="#3b6fd6" />
+      <path d="M -64 -44 L -84 -64" stroke="#444" strokeWidth={8} strokeLinecap="round" fill="none" />
+      <rect x={-30} y={-72} width={46} height={30} rx={4} fill="#e0b07a" />
+      <line x1={-30} y1={-62} x2={16} y2={-62} stroke="#c49460" strokeWidth={3} />
+      <rect x={-50} y={6} width={92} height={8} rx={3} fill="#444" />
+      <circle cx={-26} cy={34} r={12} fill="#222" />
+      <circle cx={34} cy={34} r={12} fill="#222" />
+    </>
+  ),
+  parcel: () => (
+    <>
+      <rect x={-54} y={-40} width={108} height={80} rx={4} fill="#e0b07a" />
+      <rect x={-54} y={-40} width={108} height={14} fill="#c99660" />
+      <rect x={-10} y={-40} width={20} height={80} fill="#f2d59b" />
+      <rect x={-40} y={-4} width={30} height={22} rx={2} fill="#ffffff" />
+      <line x1={-34} y1={4} x2={-16} y2={4} stroke="#999" strokeWidth={3} />
+    </>
+  ),
+  // Price tag with an up arrow: prices are rising.
+  tag: () => (
+    <>
+      <path d="M -70 -34 L 24 -34 L 70 0 L 24 34 L -70 34 Z" fill="#f2c14e" />
+      <circle cx={-48} cy={0} r={9} fill="#ffffff" />
+      <polygon points="0,-24 18,-4 8,-4 8,18 -8,18 -8,-4 -18,-4" fill="#d1473a" />
+    </>
+  ),
+  chartdown: () => (
+    <>
+      <polyline points="-72,-64 -72,62 72,62" fill="none" stroke="#222" strokeWidth={6} strokeLinejoin="round" />
+      <polyline points="-58,-30 -22,-8 4,-22 34,14 60,34" fill="none" stroke="#d1473a" strokeWidth={9} strokeLinecap="round" strokeLinejoin="round" />
+      <polygon points="66,40 45.7,36.9 57.9,21.1" fill="#d1473a" />
+    </>
+  ),
+  chartup: () => (
+    <>
+      <polyline points="-72,-64 -72,62 72,62" fill="none" stroke="#222" strokeWidth={6} strokeLinejoin="round" />
+      <polyline points="-58,30 -22,8 4,22 34,-14 60,-34" fill="none" stroke="#4f9d69" strokeWidth={9} strokeLinecap="round" strokeLinejoin="round" />
+      <polygon points="66,-40 57.9,-21.1 45.7,-36.9" fill="#4f9d69" />
+    </>
+  ),
+  // Graduation cap: study and learning.
+  gradcap: () => (
+    <>
+      <path d="M -44 -6 L -44 22 Q 0 46 44 22 L 44 -6 L 0 12 Z" fill="#333a44" />
+      <polygon points="-84,-14 0,-46 84,-14 0,18" fill="#1f242b" />
+      <line x1={60} y1={-10} x2={60} y2={30} stroke="#f2c14e" strokeWidth={4} />
+      <circle cx={60} cy={34} r={7} fill="#f2c14e" />
+    </>
+  ),
+  // Memorial candles with flames: lives lost.
+  candles: () =>
+    [[-48, 44], [0, 62], [48, 36]].flatMap(([cx, h], i) => {
+      const top = 60 - h;
+      return [
+        <rect key={`cb${i}`} x={cx - 8} y={top} width={16} height={h} fill="#fbf4e4" />,
+        <line key={`cw${i}`} x1={cx} y1={top} x2={cx} y2={top - 6} stroke="#333" strokeWidth={2} />,
+        <path key={`cf${i}`} d={`M ${cx} ${top - 34} C ${cx + 10} ${top - 24} ${cx + 10} ${top - 12} ${cx} ${top - 10} C ${cx - 10} ${top - 12} ${cx - 10} ${top - 24} ${cx} ${top - 34} Z`} fill="#f2723d" />,
+        <path key={`ci${i}`} d={`M ${cx} ${top - 24} C ${cx + 5} ${top - 18} ${cx + 5} ${top - 12} ${cx} ${top - 11} C ${cx - 5} ${top - 12} ${cx - 5} ${top - 18} ${cx} ${top - 24} Z`} fill="#ffd66b" />,
+      ];
+    }),
+  // Soap bar with bubbles: handwashing and hygiene.
+  soap: () => (
+    <>
+      <rect x={-56} y={-14} width={112} height={50} rx={14} fill="#5fb0dc" stroke="#2f7fb0" strokeWidth={3} />
+      <rect x={-48} y={-12} width={96} height={10} rx={5} fill="#ffffff" opacity={0.55} />
+      <circle cx={-40} cy={-44} r={16} fill="#ffffff" opacity={0.75} stroke="#cfe9f5" strokeWidth={3} />
+      <circle cx={-2} cy={-62} r={22} fill="#ffffff" opacity={0.75} stroke="#cfe9f5" strokeWidth={3} />
+      <circle cx={34} cy={-38} r={14} fill="#ffffff" opacity={0.75} stroke="#cfe9f5" strokeWidth={3} />
+      <circle cx={14} cy={-84} r={10} fill="#ffffff" opacity={0.75} stroke="#cfe9f5" strokeWidth={3} />
+    </>
+  ),
+  suitcase: () => (
+    <>
+      <path d="M -22 -40 Q -22 -58 0 -58 Q 22 -58 22 -40" stroke="#444" strokeWidth={6} fill="none" />
+      <rect x={-60} y={-40} width={120} height={80} rx={10} fill="#3b6fd6" />
+      <rect x={-60} y={-22} width={120} height={8} fill="#2a4f9e" />
+      <rect x={-60} y={22} width={120} height={8} fill="#2a4f9e" />
+      <rect x={-14} y={-8} width={28} height={20} rx={3} fill="#f2c14e" />
+    </>
+  ),
+  briefcase: () => (
+    <>
+      <path d="M -20 -26 L -20 -42 L 20 -42 L 20 -26" stroke="#5a3d22" strokeWidth={7} fill="none" strokeLinejoin="round" />
+      <rect x={-54} y={-26} width={108} height={66} rx={8} fill="#8a5a33" />
+      <rect x={-54} y={-4} width={108} height={6} fill="#6b4a2e" />
+      <rect x={-10} y={-8} width={20} height={16} rx={3} fill="#f2c14e" />
+    </>
+  ),
+  // Office desk with a monitor on it.
+  desk: () => (
+    <>
+      <rect x={-40} y={-110} width={80} height={56} rx={4} fill="#222" />
+      <rect x={-34} y={-104} width={68} height={42} fill="#9fd3ff" />
+      <rect x={-6} y={-54} width={12} height={16} fill="#444" />
+      <rect x={-90} y={-38} width={180} height={14} rx={4} fill="#f4e6cc" />
+      <rect x={-78} y={-24} width={12} height={84} fill="#8a5a33" />
+      <rect x={66} y={-24} width={12} height={84} fill="#8a5a33" />
+    </>
+  ),
+  // Thought cloud with a star: a dream.
+  dream: () => (
+    <>
+      <circle cx={-34} cy={6} r={30} fill="#ffffff" />
+      <circle cx={-6} cy={-20} r={38} fill="#ffffff" />
+      <circle cx={34} cy={-14} r={34} fill="#ffffff" />
+      <circle cx={50} cy={14} r={24} fill="#ffffff" />
+      <circle cx={18} cy={28} r={28} fill="#ffffff" />
+      <circle cx={-22} cy={26} r={22} fill="#ffffff" />
+      <polygon points="0,-18 4.7,-6.5 17.1,-5.6 7.6,2.5 10.6,14.6 0,8 -10.6,14.6 -7.6,2.5 -17.1,-5.6 -4.7,-6.5" fill="#f2c14e" />
+    </>
+  ),
+  // Light bulb with rays: an idea or a reflection.
+  bulb: () => (
+    <>
+      {Array.from({ length: 5 }, (_, i) => {
+        const a = Math.PI + (i * Math.PI) / 4;
+        return <line key={`ry${i}`} x1={Math.cos(a) * 52} y1={-14 + Math.sin(a) * 52} x2={Math.cos(a) * 68} y2={-14 + Math.sin(a) * 68} stroke="#f2c14e" strokeWidth={6} strokeLinecap="round" />;
+      })}
+      <circle cy={-14} r={36} fill="#ffe27a" />
+      <rect x={-16} y={20} width={32} height={12} fill="#9a9a9a" />
+      <rect x={-12} y={32} width={24} height={12} rx={3} fill="#7a7a7a" />
+      <path d="M -10 -2 L -10 -16 L 0 -6 L 10 -16 L 10 -2" stroke="#f2a03d" strokeWidth={3} fill="none" />
+    </>
+  ),
+  hourglass: () => (
+    <>
+      <rect x={-44} y={-60} width={88} height={10} rx={3} fill="#8a5a33" />
+      <rect x={-44} y={50} width={88} height={10} rx={3} fill="#8a5a33" />
+      <path d="M -34 -50 L 34 -50 L 6 0 L 34 50 L -34 50 L -6 0 Z" fill="#d9f0ff" opacity={0.8} stroke="#8fb9d0" strokeWidth={3} />
+      <polygon points="-18,-50 18,-50 0,-30" fill="#f2c14e" />
+      <polygon points="-24,50 24,50 0,22" fill="#f2c14e" />
+    </>
+  ),
+  // Justice scales: values and what matters.
+  scales: () => (
+    <>
+      <rect x={-40} y={44} width={80} height={12} rx={4} fill="#5a3d22" />
+      <rect x={-4} y={-50} width={8} height={96} fill="#5a3d22" />
+      <rect x={-60} y={-54} width={120} height={7} rx={3} fill="#5a3d22" />
+      <line x1={-56} y1={-47} x2={-76} y2={-14} stroke="#8a5a33" strokeWidth={3} />
+      <line x1={-56} y1={-47} x2={-36} y2={-14} stroke="#8a5a33" strokeWidth={3} />
+      <line x1={56} y1={-47} x2={76} y2={-14} stroke="#8a5a33" strokeWidth={3} />
+      <line x1={56} y1={-47} x2={36} y2={-14} stroke="#8a5a33" strokeWidth={3} />
+      <path d="M -76 -14 L -36 -14 Q -56 12 -76 -14 Z" fill="#f2c14e" />
+      <path d="M 36 -14 L 76 -14 Q 56 12 36 -14 Z" fill="#f2c14e" />
+    </>
+  ),
+  // A family: two adults and a child standing together.
+  family: () => (
+    <>
+      <circle cx={-48} cy={-46} r={15} fill="#f2dca6" />
+      <rect x={-62} y={-28} width={28} height={88} rx={12} fill="#d1473a" />
+      <circle cx={30} cy={-46} r={15} fill="#f2dca6" />
+      <rect x={16} y={-28} width={28} height={88} rx={12} fill="#3b6fd6" />
+      <circle cx={-14} cy={-14} r={11} fill="#f2dca6" />
+      <rect x={-24} y={0} width={20} height={60} rx={9} fill="#4f9d69" />
+    </>
+  ),
 };
 
 export const PROP_KINDS = [...Object.keys(SHAPES), "waves"];
@@ -234,7 +505,11 @@ export const WaveArcs: React.FC<{ x: number; y: number; scale: number; delay: nu
 
 // Props that stand on the floor. BASE is the distance from the shape's origin down to
 // the floor, so the prop's bottom sits on the ground line instead of hovering.
-export const GROUNDED: Record<string, number> = { house: 80, truck: 50, car: 40, table: 88, lamp: 80, plant: 50, tree: 90, pagoda: 90, chair: 40, hospital: 80, closed: 60, bag: 46 };
+export const GROUNDED: Record<string, number> = {
+  house: 80, truck: 50, car: 40, table: 88, lamp: 80, plant: 50, tree: 90, pagoda: 90, chair: 40, hospital: 80, closed: 60, bag: 46,
+  stall: 50, shutter: 60, shop: 60, ship: 38, cart: 46, parcel: 40, candles: 60, suitcase: 40, briefcase: 40, desk: 60, family: 60, hourglass: 60, scales: 56,
+  book: 38,
+};
 
 // Gravity drop with one damped bounce and a squash on impact. Returns a vertical offset
 // (negative = above the floor) and the squash factor for that instant.
@@ -260,7 +535,8 @@ export const Prop: React.FC<{
   accent: string;
   delay: number;
   groundY: number;
-}> = ({ kind, x, y, scale, accent, delay, groundY }) => {
+  cued?: boolean; // placed by a narration cue: pops in at `delay` instead of being there from the start
+}> = ({ kind, x, y, scale, accent, delay, groundY, cued = false }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
   const shape = SHAPES[kind];
@@ -271,6 +547,9 @@ export const Prop: React.FC<{
   const drop = grounded ? 150 * scale : 0;
   const tSec = (frame - delay) / fps;
   const ph = grounded ? physics(tSec, drop) : { off: 0, squash: 0 };
+  // a cued floating prop pops in with a springy overshoot; the COVID character wobbles while it is on screen
+  const pop = cued && !grounded ? (tSec < 0 ? 0 : spring({ frame: frame - delay, fps, config: { damping: 9, stiffness: 200, mass: 0.6 } })) : 1;
+  const wobble = kind === "virus" ? Math.sin(tSec * 3) * 6 : 0;
   const appear = interpolate(tSec, [0, 0.12], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
   const sx = scale * (1 + ph.squash * 0.6);
   const sy = scale * (1 - ph.squash);
@@ -287,7 +566,7 @@ export const Prop: React.FC<{
       {grounded && (
         <ellipse cx={castX} cy={groundY + 2} rx={shadowW} ry={Math.max(3, 9 * scale * (1 - airborne * 0.5))} fill="#000" opacity={shadowOp} />
       )}
-      <g transform={`translate(${x} ${restY + ph.off * (grounded ? 1 : 0)}) scale(${sx} ${sy})`} opacity={appear}>
+      <g transform={`translate(${x} ${restY + ph.off * (grounded ? 1 : 0)}) rotate(${wobble}) scale(${sx * pop} ${sy * pop})`} opacity={appear}>
         {kind === "sun" && <circle r={190} fill={`url(#glow-${uid})`} />}
         <defs>
           {kind === "sun" && (

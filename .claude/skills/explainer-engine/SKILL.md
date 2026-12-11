@@ -20,10 +20,13 @@ repetition.
 1. `gemini` TTS per paragraph -> narration WAV/MP3 with paragraph gaps (0.45 s digital silence).
 2. Paragraph times come from the silence gaps; sentence times are split by character count.
 3. Sentences under 3 s merge into the previous scene (`MIN_SCENE`).
-4. Each scene takes its background, prop, pose, prop position and camera from
+4. Each scene takes its background, props, pose and camera from
    `examples/burmese-covid/shots.json`, one entry per scene in order. Each entry has a
    `meaning` field (what the sentence says, in English) so the picture can be checked against
-   the narration. Keyword tables are only a fallback when there are more scenes than shots.
+   the narration. A shot lists 2-3 `props`; each prop may carry a `cue`, a word or phrase copied
+   exactly from that scene's Burmese narration. The builder turns the cue's position in the
+   sentence into the prop's `at` time, so the prop pops in when the word is spoken. A missing cue
+   stops the build. Keyword tables are only a fallback when there are more scenes than shots.
 5. The storyboard JSON goes to `public/projects/burmese-covid/storyboard.json` and
    `src/remotion/active-storyboard.json`.
 6. Lint (`examples/burmese-covid/lint_storyboard.py`) must pass before any render.
@@ -45,6 +48,18 @@ repetition.
   shot count does not match the scene count.
 - Captions cover the bottom of the frame. Keep the character's feet and the bases of floor
   props above the caption card; otherwise move the floor line or the card.
+
+### Assets for each sentence (what the narration names must be on screen)
+- Every sentence that names a thing gets that thing: COVID-19 becomes the virus character,
+  shops closing becomes a shutter, prices rising becomes a tag, lives lost becomes candles.
+  Read the sentence and list the nouns and verbs, then pick the matching kinds from the library.
+- A cued prop pops in with a spring at its word. Props with no cue are there from the start of
+  the scene, so use cues for anything that carries a sentence's meaning.
+- Floating kinds (sun, moon, heart, coin, virus, tag, bulb, dream, chart, phone, laptop, ...) are
+  placed by their y value; grounded kinds (house, shop, stall, shutter, desk, family, candles,
+  hourglass, ...) stand on the floor line and only their x matters. `Props.tsx` lists which is which
+  in `GROUNDED`.
+- Keep props off the character: with the figure at x 0.42, props sit at x <= 0.2 or >= 0.7.
 
 ### Props and poses from narration (fallback only)
 - Airborne kinds (sun, moon, heart, coin) are placed high (y about 0.24). Ground kinds
@@ -70,12 +85,16 @@ repetition.
 `python3 examples/burmese-covid/lint_storyboard.py` checks:
 - scene count and caption count match;
 - scene durations are between 3 s and 9 s;
-- airborne props are above y 0.5, ground props are at or below y 0.5;
+- every prop kind exists in `Props.tsx` (an unknown kind would draw nothing);
+- floating props are above y 0.6 (grounded props are placed by the floor line);
+- every cue appears in its scene's narration and pops in inside the scene;
 - no background repeats more than 3 scenes in a row;
 - no camera move repeats more than 2 scenes in a row;
 - the total duration matches the audio duration within 0.5 s.
 
 ## Known gaps
+- Cue timing is by character position in the sentence, not measured from the audio. A word
+  can land a few tenths of a second early or late; check the first render before trusting a cue.
 - Keyword coverage is about 25 terms, so many captions use the paragraph's default prop.
 - The character is one figure; there is no second character or hand-held prop variety.
 - Camera moves are simple (push, pull, pan). No cut-on-action or match-cut.

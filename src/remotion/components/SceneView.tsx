@@ -72,10 +72,10 @@ export const SceneView: React.FC<{ scene: Scene; width: number; height: number; 
             {/* glossy-floor reflection: the same props and figures mirrored below the ground line, fading out */}
             <g mask={`url(#refl-${scene.id})`}>
               <g transform={`translate(0 ${2 * groundY}) scale(1 -1)`} opacity={0.32}>
-                {renderContent(scene, width, height, groundY)}
+                {renderContent(scene, width, height, groundY, fps)}
               </g>
             </g>
-            {renderContent(scene, width, height, groundY)}
+            {renderContent(scene, width, height, groundY, fps)}
           </g>
         </svg>
       </AbsoluteFill>
@@ -84,7 +84,7 @@ export const SceneView: React.FC<{ scene: Scene; width: number; height: number; 
 };
 
 // Props and figures for a scene, shared by the scene and its floor reflection.
-function renderContent(scene: Scene, width: number, height: number, groundY: number) {
+function renderContent(scene: Scene, width: number, height: number, groundY: number, fps: number) {
   return (
     <>
       {scene.props.map((p, i) =>
@@ -93,7 +93,17 @@ function renderContent(scene: Scene, width: number, height: number, groundY: num
         ) : p.kind === "crowd" ? (
           <Crowd key={`crowd-${i}`} x={p.x * width - 150} groundY={groundY} count={4} spacing={120} scale={1.8} />
         ) : (
-          <Prop key={`${p.kind}-${i}`} kind={p.kind} x={p.x * width} y={p.y * height} scale={p.scale * 1.6} accent={scene.palette.accent} delay={i * 4} groundY={groundY} />
+          <Prop
+            key={`${p.kind}-${i}`}
+            kind={p.kind}
+            x={p.x * width}
+            y={p.y * height}
+            scale={p.scale * 1.6}
+            accent={scene.palette.accent}
+            delay={p.at !== undefined ? Math.round(p.at * fps) : i * 4}
+            cued={p.at !== undefined}
+            groundY={groundY}
+          />
         ),
       )}
       {scene.characters.map((c) => (

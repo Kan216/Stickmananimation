@@ -1,5 +1,6 @@
-// Renders one still per scene (at the scene's midpoint) from the Explainer composition, so the
-// storyboard shows what each shot actually looks like. Bundles once and reuses the browser.
+// Renders one still per scene from the Explainer composition, so the storyboard shows what each
+// shot actually looks like. The still is taken 85% of the way through the scene, so assets cued
+// to a late word have already popped in. Bundles once and reuses the browser.
 // Run from the repo root: node examples/burmese-covid/storyboard_stills.mjs
 import { bundle } from "@remotion/bundler";
 import { renderStill, selectComposition } from "@remotion/renderer";
@@ -19,7 +20,11 @@ const composition = await selectComposition({ serveUrl, id: "Explainer", inputPr
 
 for (let i = 0; i < storyboard.scenes.length; i++) {
   const sc = storyboard.scenes[i];
-  const frame = Math.floor(((sc.start + sc.end) / 2) * fps);
+  // 85% through the scene, but never before the last cued asset has landed (its drop takes ~1 s)
+  const dur = sc.end - sc.start;
+  const lastCue = Math.max(0, ...(sc.props || []).map((p) => p.at ?? 0));
+  const t = Math.min(dur - 0.1, Math.max(0.85 * dur, lastCue + 1.2));
+  const frame = Math.floor((sc.start + t) * fps);
   const output = path.join(outDir, `scene-${String(i + 1).padStart(3, "0")}.png`);
   await renderStill({ composition, serveUrl, output, frame, imageFormat: "png", browserExecutable });
   console.log(`scene ${i + 1}/${storyboard.scenes.length} frame ${frame} -> ${output}`);

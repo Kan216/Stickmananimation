@@ -34,6 +34,9 @@ export interface PropPlacement {
   x: number; // 0..1 of frame width
   y: number; // 0..1 of frame height
   scale: number;
+  // seconds from the scene start when the prop pops in, set from the narration word it is cued to.
+  // Missing = the prop is there from the start of the scene.
+  at?: number;
 }
 
 export interface CharacterPlacement {

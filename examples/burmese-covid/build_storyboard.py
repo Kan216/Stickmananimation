@@ -68,6 +68,23 @@ KEY_POSES = [("ဆုံးရှုံး", "sad"), ("ပျော်", "happy"
              ("သွား", "walk"), ("လမ်း", "walk"), ("ထိုင်", "sit"), ("ရပ်တန့်", "stand"),
              ("သင်ခန်း", "point"), ("ဆိုင်လေး", "point")]
 
+def place_props(shot, sent, dur):
+    # Each asset in a shot is placed at its cue word. The cue's position in the sentence, as a share
+    # of the scene's length, is the time the asset pops in (the narration is spoken at a steady pace).
+    # Without "props", the single "prop" entry is used, as before.
+    items = shot.get("props") or [{"kind": shot["prop"], "x": shot["x"], "y": shot.get("y", 0.66), "scale": shot.get("scale", 1)}]
+    out = []
+    for it in items:
+        p = {"kind": it["kind"], "x": it.get("x", 0.5), "y": it.get("y", 0.66), "scale": it.get("scale", 1)}
+        if "cue" in it:
+            pos = sent.find(it["cue"])
+            if pos < 0:
+                raise SystemExit(f"cue {it['cue']!r} is not in the narration of this scene: {sent}")
+            p["at"] = round(max(0.0, pos / max(1, len(sent)) * dur - 0.2), 2)
+            p["cue"] = it["cue"]
+        out.append(p)
+    return out
+
 def keyword(sentence, table):
     for kw, val in table:
         if kw in sentence:
@@ -126,8 +143,8 @@ for i, par in enumerate(paras):
         if len(scenes) < len(SHOTS):
             shot = SHOTS[len(scenes)]
             scene_bg, pose, cam = shot["bg"], shot["pose"], shot["camera"]
-            # "scale" makes a hero prop larger; "character": false leaves the figure out of the scene
-            prop = [{"kind": shot["prop"], "x": shot["x"], "y": shot["y"], "scale": shot.get("scale", 1)}]
+            prop = place_props(shot, sent, e - s)
+            # "character": false leaves the figure out of the scene
             show_character = shot.get("character", True)
         else:
             kpose = keyword(sent, KEY_POSES)

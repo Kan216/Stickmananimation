@@ -218,9 +218,17 @@
       "props": [
         {
           "kind": "moon",
-          "x": 0.5,
-          "y": 0.3,
-          "scale": 1.3
+          "x": 0.2,
+          "y": 0.25,
+          "scale": 1.2
+        },
+        {
+          "kind": "virus",
+          "x": 0.74,
+          "y": 0.36,
+          "scale": 1.0,
+          "at": 5.02,
+          "cue": "ဗိုင်းရပ်စ်"
         }
       ],
       "characters": [],
@@ -243,8 +251,16 @@
       },
       "props": [
         {
+          "kind": "globe",
+          "x": 0.8,
+          "y": 0.32,
+          "scale": 1.0,
+          "at": 2.11,
+          "cue": "ကမ္ဘာကြီး"
+        },
+        {
           "kind": "sun",
-          "x": 0.2,
+          "x": 0.18,
           "y": 0.24,
           "scale": 1
         }
@@ -279,9 +295,17 @@
       "props": [
         {
           "kind": "mask",
-          "x": 0.5,
+          "x": 0.36,
           "y": 0.3,
-          "scale": 1.3
+          "scale": 1.2,
+          "at": 0.0,
+          "cue": "နှာခေါင်းစည်း"
+        },
+        {
+          "kind": "crowd",
+          "x": 0.72,
+          "y": 0.66,
+          "scale": 1
         }
       ],
       "characters": [],
@@ -304,10 +328,20 @@
       },
       "props": [
         {
-          "kind": "closed",
+          "kind": "shutter",
           "x": 0.5,
           "y": 0.66,
-          "scale": 1.3
+          "scale": 1.3,
+          "at": 0.0,
+          "cue": "Lockdown"
+        },
+        {
+          "kind": "closed",
+          "x": 0.18,
+          "y": 0.66,
+          "scale": 1.1,
+          "at": 0.0,
+          "cue": "Lockdown"
         }
       ],
       "characters": [],
@@ -330,10 +364,18 @@
       },
       "props": [
         {
-          "kind": "moon",
+          "kind": "dream",
           "x": 0.5,
           "y": 0.3,
-          "scale": 1.3
+          "scale": 1.3,
+          "at": 1.53,
+          "cue": "စိတ်ကူး"
+        },
+        {
+          "kind": "moon",
+          "x": 0.84,
+          "y": 0.22,
+          "scale": 1
         }
       ],
       "characters": [],
@@ -356,10 +398,12 @@
       },
       "props": [
         {
-          "kind": "tree",
+          "kind": "virus",
           "x": 0.8,
-          "y": 0.66,
-          "scale": 1
+          "y": 0.3,
+          "scale": 1.1,
+          "at": 0.0,
+          "cue": "ကိုဗစ်"
         }
       ],
       "characters": [
@@ -391,10 +435,20 @@
       },
       "props": [
         {
-          "kind": "globe",
+          "kind": "bulb",
           "x": 0.5,
           "y": 0.3,
-          "scale": 1.3
+          "scale": 1.2,
+          "at": 0.95,
+          "cue": "မထင်မှတ်"
+        },
+        {
+          "kind": "globe",
+          "x": 0.18,
+          "y": 0.34,
+          "scale": 0.9,
+          "at": 3.04,
+          "cue": "ပြောင်းလဲ"
         }
       ],
       "characters": [],
@@ -417,10 +471,20 @@
       },
       "props": [
         {
-          "kind": "table",
+          "kind": "desk",
           "x": 0.5,
           "y": 0.66,
-          "scale": 1.3
+          "scale": 1.2,
+          "at": 3.76,
+          "cue": "အလုပ်လုပ်ပုံ"
+        },
+        {
+          "kind": "laptop",
+          "x": 0.5,
+          "y": 0.48,
+          "scale": 1.2,
+          "at": 4.98,
+          "cue": "နည်းပညာ"
         }
       ],
       "characters": [],
@@ -443,10 +507,28 @@
       },
       "props": [
         {
-          "kind": "table",
-          "x": 0.2,
+          "kind": "desk",
+          "x": 0.8,
           "y": 0.66,
-          "scale": 1
+          "scale": 1.2,
+          "at": 1.16,
+          "cue": "Work"
+        },
+        {
+          "kind": "laptop",
+          "x": 0.8,
+          "y": 0.48,
+          "scale": 1.2,
+          "at": 1.16,
+          "cue": "Work"
+        },
+        {
+          "kind": "virus",
+          "x": 0.18,
+          "y": 0.3,
+          "scale": 1.0,
+          "at": 0.0,
+          "cue": "ကိုဗစ်သာ"
         }
       ],
       "characters": [
@@ -478,10 +560,18 @@
       },
       "props": [
         {
+          "kind": "videocall",
+          "x": 0.8,
+          "y": 0.3,
+          "scale": 0.95,
+          "at": 0.83,
+          "cue": "မြန်မြန်ဆန်ဆန်"
+        },
+        {
           "kind": "chair",
-          "x": 0.78,
+          "x": 0.2,
           "y": 0.66,
-          "scale": 1
+          "scale": 1.0
         }
       ],
       "characters": [
@@ -514,9 +604,19 @@
       "props": [
         {
           "kind": "clock",
-          "x": 0.5,
+          "x": 0.28,
           "y": 0.3,
-          "scale": 1.3
+          "scale": 1.2,
+          "at": 1.47,
+          "cue": "၉ နာရီ"
+        },
+        {
+          "kind": "briefcase",
+          "x": 0.72,
+          "y": 0.66,
+          "scale": 1.2,
+          "at": 0.0,
+          "cue": "ရုံးခန်း"
         }
       ],
       "characters": [],
@@ -539,10 +639,20 @@
       },
       "props": [
         {
-          "kind": "phone",
-          "x": 0.78,
-          "y": 0.66,
-          "scale": 1
+          "kind": "videocall",
+          "x": 0.8,
+          "y": 0.3,
+          "scale": 1.0,
+          "at": 0.79,
+          "cue": "အစည်းအဝေး"
+        },
+        {
+          "kind": "gradcap",
+          "x": 0.18,
+          "y": 0.3,
+          "scale": 1.0,
+          "at": 2.9,
+          "cue": "ပညာရေး"
         }
       ],
       "characters": [
@@ -574,10 +684,20 @@
       },
       "props": [
         {
-          "kind": "bag",
+          "kind": "cart",
           "x": 0.5,
           "y": 0.66,
-          "scale": 1.3
+          "scale": 1.2,
+          "at": 0.0,
+          "cue": "shopping"
+        },
+        {
+          "kind": "parcel",
+          "x": 0.8,
+          "y": 0.66,
+          "scale": 1.1,
+          "at": 0.0,
+          "cue": "shopping"
         }
       ],
       "characters": [],
@@ -600,10 +720,12 @@
       },
       "props": [
         {
-          "kind": "sun",
-          "x": 0.78,
-          "y": 0.24,
-          "scale": 1
+          "kind": "chartup",
+          "x": 0.8,
+          "y": 0.3,
+          "scale": 1.0,
+          "at": 1.64,
+          "cue": "ခုန်ပျံ"
         }
       ],
       "characters": [
@@ -635,10 +757,20 @@
       },
       "props": [
         {
-          "kind": "heart",
+          "kind": "virus",
           "x": 0.5,
           "y": 0.3,
-          "scale": 1.3
+          "scale": 1.3,
+          "at": 0.5,
+          "cue": "ကပ်ရောဂါ"
+        },
+        {
+          "kind": "hospital",
+          "x": 0.18,
+          "y": 0.66,
+          "scale": 1.0,
+          "at": 1.35,
+          "cue": "နာကျင်"
         }
       ],
       "characters": [],
@@ -662,9 +794,19 @@
       "props": [
         {
           "kind": "phone",
-          "x": 0.5,
-          "y": 0.55,
-          "scale": 1.3
+          "x": 0.28,
+          "y": 0.44,
+          "scale": 1.0,
+          "at": 0.73,
+          "cue": "ဒစ်ဂျစ်တယ်"
+        },
+        {
+          "kind": "laptop",
+          "x": 0.72,
+          "y": 0.46,
+          "scale": 1.1,
+          "at": 5.14,
+          "cue": "အရှိန်မြှင့်"
         }
       ],
       "characters": [],
@@ -687,10 +829,20 @@
       },
       "props": [
         {
-          "kind": "truck",
-          "x": 0.78,
+          "kind": "globe",
+          "x": 0.8,
+          "y": 0.3,
+          "scale": 1.0,
+          "at": 0.92,
+          "cue": "ကမ္ဘာ့"
+        },
+        {
+          "kind": "suitcase",
+          "x": 0.18,
           "y": 0.66,
-          "scale": 1
+          "scale": 1.1,
+          "at": 2.16,
+          "cue": "ခရီးသွား"
         }
       ],
       "characters": [
@@ -722,10 +874,28 @@
       },
       "props": [
         {
+          "kind": "virus",
+          "x": 0.18,
+          "y": 0.3,
+          "scale": 1.0,
+          "at": 0.0,
+          "cue": "ကိုဗစ်"
+        },
+        {
           "kind": "airplane",
           "x": 0.5,
-          "y": 0.3,
-          "scale": 1.3
+          "y": 0.26,
+          "scale": 1.2,
+          "at": 0.47,
+          "cue": "လေကြောင်း"
+        },
+        {
+          "kind": "ship",
+          "x": 0.8,
+          "y": 0.66,
+          "scale": 1.1,
+          "at": 2.08,
+          "cue": "ကုန်စည်"
         }
       ],
       "characters": [],
@@ -748,10 +918,20 @@
       },
       "props": [
         {
-          "kind": "closed",
-          "x": 0.5,
+          "kind": "shutter",
+          "x": 0.25,
           "y": 0.66,
-          "scale": 1.3
+          "scale": 1.2,
+          "at": 0.0,
+          "cue": "အများကြီး"
+        },
+        {
+          "kind": "shutter",
+          "x": 0.72,
+          "y": 0.66,
+          "scale": 1.0,
+          "at": 0.7,
+          "cue": "ပိတ်သိမ်း"
         }
       ],
       "characters": [],
@@ -774,10 +954,20 @@
       },
       "props": [
         {
-          "kind": "truck",
-          "x": 0.2,
+          "kind": "suitcase",
+          "x": 0.18,
           "y": 0.66,
-          "scale": 1
+          "scale": 1.1,
+          "at": 0.0,
+          "cue": "နိုင်ငံတကာ"
+        },
+        {
+          "kind": "airplane",
+          "x": 0.8,
+          "y": 0.3,
+          "scale": 1.0,
+          "at": 0.48,
+          "cue": "ခရီးသွားလုပ်ငန်း"
         }
       ],
       "characters": [
@@ -809,10 +999,20 @@
       },
       "props": [
         {
-          "kind": "coin",
-          "x": 0.5,
-          "y": 0.3,
-          "scale": 1.3
+          "kind": "tag",
+          "x": 0.3,
+          "y": 0.36,
+          "scale": 1.2,
+          "at": 2.52,
+          "cue": "ကုန်ဈေးနှုန်း"
+        },
+        {
+          "kind": "stall",
+          "x": 0.72,
+          "y": 0.66,
+          "scale": 1.1,
+          "at": 4.19,
+          "cue": "စီးပွားရေး"
         }
       ],
       "characters": [],
@@ -835,10 +1035,20 @@
       },
       "props": [
         {
+          "kind": "chartdown",
+          "x": 0.8,
+          "y": 0.3,
+          "scale": 1.1,
+          "at": 0.0,
+          "cue": "ဖိအား"
+        },
+        {
           "kind": "coin",
-          "x": 0.2,
-          "y": 0.24,
-          "scale": 1
+          "x": 0.18,
+          "y": 0.36,
+          "scale": 1.0,
+          "at": 0.82,
+          "cue": "လမ်းကြောင်း"
         }
       ],
       "characters": [
@@ -870,10 +1080,18 @@
       },
       "props": [
         {
-          "kind": "house",
+          "kind": "shop",
           "x": 0.5,
           "y": 0.66,
-          "scale": 1.3
+          "scale": 1.3,
+          "at": 2.33,
+          "cue": "ဆိုင်လေး"
+        },
+        {
+          "kind": "tree",
+          "x": 0.86,
+          "y": 0.66,
+          "scale": 1.0
         }
       ],
       "characters": [],
@@ -896,10 +1114,20 @@
       },
       "props": [
         {
-          "kind": "house",
-          "x": 0.2,
+          "kind": "shop",
+          "x": 0.18,
           "y": 0.66,
-          "scale": 1
+          "scale": 1.1,
+          "at": 0.0,
+          "cue": "စားသောက်ဆိုင်"
+        },
+        {
+          "kind": "stall",
+          "x": 0.8,
+          "y": 0.66,
+          "scale": 1.1,
+          "at": 1.37,
+          "cue": "လုပ်ငန်းငယ်"
         }
       ],
       "characters": [
@@ -931,10 +1159,28 @@
       },
       "props": [
         {
-          "kind": "book",
+          "kind": "gradcap",
+          "x": 0.22,
+          "y": 0.34,
+          "scale": 1.0,
+          "at": 1.42,
+          "cue": "ပညာသင်ကြားရေး"
+        },
+        {
+          "kind": "dream",
+          "x": 0.74,
+          "y": 0.3,
+          "scale": 1.1,
+          "at": 0.61,
+          "cue": "အိပ်မက်"
+        },
+        {
+          "kind": "hourglass",
           "x": 0.5,
           "y": 0.66,
-          "scale": 1.3
+          "scale": 1.1,
+          "at": 4.54,
+          "cue": "နောက်ကျ"
         }
       ],
       "characters": [],
@@ -957,10 +1203,20 @@
       },
       "props": [
         {
-          "kind": "heart",
-          "x": 0.5,
+          "kind": "coin",
+          "x": 0.2,
+          "y": 0.34,
+          "scale": 1.0,
+          "at": 0.57,
+          "cue": "ရုပ်ဝတ္ထု"
+        },
+        {
+          "kind": "bulb",
+          "x": 0.8,
           "y": 0.3,
-          "scale": 1.3
+          "scale": 1.2,
+          "at": 3.18,
+          "cue": "နက်ရှိုင်း"
         }
       ],
       "characters": [],
@@ -984,9 +1240,19 @@
       "props": [
         {
           "kind": "heart",
-          "x": 0.78,
-          "y": 0.24,
-          "scale": 1
+          "x": 0.8,
+          "y": 0.3,
+          "scale": 1.1,
+          "at": 1.37,
+          "cue": "စိတ်နေသဘော"
+        },
+        {
+          "kind": "scales",
+          "x": 0.18,
+          "y": 0.66,
+          "scale": 1.1,
+          "at": 2.58,
+          "cue": "တန်ဖိုး"
         }
       ],
       "characters": [
@@ -1018,10 +1284,20 @@
       },
       "props": [
         {
-          "kind": "moon",
-          "x": 0.2,
-          "y": 0.24,
-          "scale": 1
+          "kind": "virus",
+          "x": 0.18,
+          "y": 0.3,
+          "scale": 1.0,
+          "at": 0.0,
+          "cue": "ကိုဗစ်"
+        },
+        {
+          "kind": "hourglass",
+          "x": 0.8,
+          "y": 0.66,
+          "scale": 1.1,
+          "at": 3.53,
+          "cue": "ခေတ္တရပ်တန့်"
         }
       ],
       "characters": [
@@ -1054,9 +1330,17 @@
       "props": [
         {
           "kind": "lamp",
-          "x": 0.5,
+          "x": 0.2,
           "y": 0.66,
-          "scale": 1.3
+          "scale": 1.0
+        },
+        {
+          "kind": "bulb",
+          "x": 0.7,
+          "y": 0.3,
+          "scale": 1.2,
+          "at": 1.48,
+          "cue": "သုံးသပ်"
         }
       ],
       "characters": [],
@@ -1079,10 +1363,20 @@
       },
       "props": [
         {
-          "kind": "heart",
+          "kind": "candles",
           "x": 0.5,
+          "y": 0.66,
+          "scale": 1.3,
+          "at": 2.63,
+          "cue": "ဆုံးရှုံး"
+        },
+        {
+          "kind": "heart",
+          "x": 0.82,
           "y": 0.3,
-          "scale": 1.3
+          "scale": 1.0,
+          "at": 3.89,
+          "cue": "သန်းပေါင်း"
         }
       ],
       "characters": [],
@@ -1105,10 +1399,20 @@
       },
       "props": [
         {
-          "kind": "tree",
-          "x": 0.78,
+          "kind": "family",
+          "x": 0.82,
           "y": 0.66,
-          "scale": 1
+          "scale": 1.1,
+          "at": 0.1,
+          "cue": "လူတွေ"
+        },
+        {
+          "kind": "candles",
+          "x": 0.16,
+          "y": 0.66,
+          "scale": 0.9,
+          "at": 1.38,
+          "cue": "အသက်ရှင်"
         }
       ],
       "characters": [
@@ -1140,10 +1444,20 @@
       },
       "props": [
         {
+          "kind": "bulb",
+          "x": 0.3,
+          "y": 0.32,
+          "scale": 1.1,
+          "at": 1.68,
+          "cue": "တီထွင်"
+        },
+        {
           "kind": "book",
-          "x": 0.2,
-          "y": 0.66,
-          "scale": 1.3
+          "x": 0.74,
+          "y": 0.5,
+          "scale": 1.2,
+          "at": 3.19,
+          "cue": "အနုပညာ"
         }
       ],
       "characters": [],
@@ -1166,10 +1480,20 @@
       },
       "props": [
         {
-          "kind": "crowd",
+          "kind": "family",
           "x": 0.5,
           "y": 0.66,
-          "scale": 1
+          "scale": 1.2,
+          "at": 0.0,
+          "cue": "မိသားစု"
+        },
+        {
+          "kind": "heart",
+          "x": 0.82,
+          "y": 0.3,
+          "scale": 1.0,
+          "at": 0.73,
+          "cue": "ပျော်ရွှင်"
         }
       ],
       "characters": [],
@@ -1193,9 +1517,17 @@
       "props": [
         {
           "kind": "heart",
-          "x": 0.2,
-          "y": 0.24,
-          "scale": 1
+          "x": 0.8,
+          "y": 0.3,
+          "scale": 1.3,
+          "at": 1.49,
+          "cue": "ရင်ထဲ"
+        },
+        {
+          "kind": "sun",
+          "x": 0.18,
+          "y": 0.22,
+          "scale": 0.9
         }
       ],
       "characters": [
@@ -1227,10 +1559,20 @@
       },
       "props": [
         {
-          "kind": "plant",
+          "kind": "virus",
           "x": 0.5,
+          "y": 0.3,
+          "scale": 1.2,
+          "at": 0.91,
+          "cue": "ကိုဗစ်"
+        },
+        {
+          "kind": "hospital",
+          "x": 0.82,
           "y": 0.66,
-          "scale": 1.3
+          "scale": 1.1,
+          "at": 3.29,
+          "cue": "ကျန်းမာရေး"
         }
       ],
       "characters": [],
@@ -1253,10 +1595,20 @@
       },
       "props": [
         {
-          "kind": "hospital",
-          "x": 0.5,
+          "kind": "soap",
+          "x": 0.22,
+          "y": 0.36,
+          "scale": 1.1,
+          "at": 0.67,
+          "cue": "သန့်ရှင်းရေး"
+        },
+        {
+          "kind": "family",
+          "x": 0.78,
           "y": 0.66,
-          "scale": 1.3
+          "scale": 1.1,
+          "at": 1.94,
+          "cue": "မိသားစု"
         }
       ],
       "characters": [],
@@ -1280,9 +1632,19 @@
       "props": [
         {
           "kind": "sun",
-          "x": 0.78,
+          "x": 0.82,
           "y": 0.24,
-          "scale": 1
+          "scale": 1.0,
+          "at": 3.95,
+          "cue": "အေးချမ်း"
+        },
+        {
+          "kind": "scales",
+          "x": 0.18,
+          "y": 0.66,
+          "scale": 1.0,
+          "at": 4.58,
+          "cue": "တည်ငြိမ်"
         }
       ],
       "characters": [
@@ -1317,7 +1679,9 @@
           "kind": "clock",
           "x": 0.5,
           "y": 0.3,
-          "scale": 1.3
+          "scale": 1.3,
+          "at": 1.78,
+          "cue": "နောက်ကျ"
         }
       ],
       "characters": [],
@@ -1340,10 +1704,18 @@
       },
       "props": [
         {
+          "kind": "phone",
+          "x": 0.82,
+          "y": 0.38,
+          "scale": 1.1,
+          "at": 5.55,
+          "cue": "မှတ်ချက်"
+        },
+        {
           "kind": "sun",
-          "x": 0.2,
+          "x": 0.18,
           "y": 0.24,
-          "scale": 1
+          "scale": 1.0
         }
       ],
       "characters": [
