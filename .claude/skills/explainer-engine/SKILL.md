@@ -20,8 +20,10 @@ repetition.
 1. `gemini` TTS per paragraph -> narration WAV/MP3 with paragraph gaps (0.45 s digital silence).
 2. Paragraph times come from the silence gaps; sentence times are split by character count.
 3. Sentences under 3 s merge into the previous scene (`MIN_SCENE`).
-4. Each scene takes a background from its paragraph setting, a prop and pose from the
-   first keyword in its sentence, and a camera from the paragraph's camera set.
+4. Each scene takes its background, prop, pose, prop position and camera from
+   `examples/burmese-covid/shots.json`, one entry per scene in order. Each entry has a
+   `meaning` field (what the sentence says, in English) so the picture can be checked against
+   the narration. Keyword tables are only a fallback when there are more scenes than shots.
 5. The storyboard JSON goes to `public/projects/burmese-covid/storyboard.json` and
    `src/remotion/active-storyboard.json`.
 6. Lint (`examples/burmese-covid/lint_storyboard.py`) must pass before any render.
@@ -35,7 +37,16 @@ repetition.
 - No scene longer than 9 s. Split longer sentences at a Burmese comma (`၊`).
 - No scene shorter than 3 s, so the eye can read the caption and the motion.
 
-### Props and poses from narration
+### Shots must match the meaning (why keywords were not enough)
+- Keyword matching gave random-looking pictures: about 25 keywords, and every other sentence got
+  a prop and pose from a fixed cycle. Each sentence now gets a hand-written shot in
+  `shots.json`: the setting, prop, pose and camera chosen for what the sentence means.
+- When the script changes, rewrite the shots for the changed sentences. The lint fails if the
+  shot count does not match the scene count.
+- Captions cover the bottom of the frame. Keep the character's feet and the bases of floor
+  props above the caption card; otherwise move the floor line or the card.
+
+### Props and poses from narration (fallback only)
 - Airborne kinds (sun, moon, heart, coin) are placed high (y about 0.24). Ground kinds
   (house, car, truck, table, chair, lamp, plant, tree, pagoda, book, phone, flame) are on the
   floor line. The builder enforces this with its `AIRBORNE` set.

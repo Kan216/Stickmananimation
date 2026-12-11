@@ -52,6 +52,14 @@ def main():
 
     if len(scenes) != len(sb.get("segments", [])):
         errors.append(f"scene count {len(scenes)} != caption count {len(sb.get('segments', []))}")
+    shots_file = ROOT / "examples/burmese-covid/shots.json"
+    if shots_file.exists():
+        shots = json.loads(shots_file.read_text(encoding="utf-8"))
+        if len(shots) != len(scenes):
+            errors.append(f"shots.json has {len(shots)} shots for {len(scenes)} scenes")
+        for i, (sc, sh) in enumerate(zip(scenes, shots)):
+            if sc["background"] != sh["bg"] or sc["props"][0]["kind"] != sh["prop"]:
+                errors.append(f"{sc['id']}: scene does not match shot {i} (rebuild the storyboard)")
 
     for sc in scenes:
         sid = sc["id"]

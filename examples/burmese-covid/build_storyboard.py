@@ -11,6 +11,7 @@ MAX_SCENE = 9.0       # longest scene in seconds before it is split
 MAX_BG_RUN = 3        # most scenes on one background in a row
 ALT_BG = {"street": "sky", "sky": "street", "room": "sunset", "sunset": "room", "night": "street"}
 last_bg, bg_run = None, 0
+SHOTS = json.load(open('examples/burmese-covid/shots.json', encoding='utf-8'))
 
 def split_words(text, n):
     # split text into n chunks of roughly equal length at word boundaries
@@ -120,24 +121,24 @@ for i, par in enumerate(paras):
     s = t0
     for j, (sent, secs) in enumerate(pieces):
         e = t1 if j == len(pieces) - 1 else s + secs
-        kpose = keyword(sent, KEY_POSES)
-        kprop = keyword(sent, KEY_PROPS)
-        pose = kpose or pose_override or POSE_CYCLE[pose_i % len(POSE_CYCLE)]
-        pose_i += 1
-        # no more than MAX_BG_RUN scenes on one background in a row; switch to its partner
-        scene_bg = bg
-        if last_bg == scene_bg and bg_run >= MAX_BG_RUN:
-            scene_bg = ALT_BG[scene_bg]
-        bg_run = bg_run + 1 if scene_bg == last_bg else 1
-        last_bg = scene_bg
-        if kprop:
-            # Airborne props (sun, moon, hearts, coins) stay high in the sky; ground props sit on the floor line.
-            airborne = kprop in AIRBORNE
-            prop = [{"kind": kprop, "x": 0.2 if j % 2 == 0 else 0.78,
-                     "y": 0.24 if airborne else 0.66}]
+        # Each scene's visuals come from shots.json (one hand-written entry per scene, matched to
+        # the narration's meaning). The keyword tables are only a fallback when shots run out.
+        if len(scenes) < len(SHOTS):
+            shot = SHOTS[len(scenes)]
+            scene_bg, pose, cam = shot["bg"], shot["pose"], shot["camera"]
+            prop = [{"kind": shot["prop"], "x": shot["x"], "y": shot["y"]}]
         else:
-            prop = [props[j % len(props)]] if props else []
-        cam = cams[j % len(cams)]
+            kpose = keyword(sent, KEY_POSES)
+            kprop = keyword(sent, KEY_PROPS)
+            pose = kpose or pose_override or POSE_CYCLE[pose_i % len(POSE_CYCLE)]
+            scene_bg = bg
+            if kprop:
+                airborne = kprop in AIRBORNE
+                prop = [{"kind": kprop, "x": 0.2 if j % 2 == 0 else 0.78, "y": 0.24 if airborne else 0.66}]
+            else:
+                prop = [props[j % len(props)]] if props else []
+            cam = cams[j % len(cams)]
+        pose_i += 1
         sid = f"scene-{len(scenes)+1:03d}"
         scenes.append({
             "id": sid, "start": round(s, 2), "end": round(e, 2), "narration": sent,

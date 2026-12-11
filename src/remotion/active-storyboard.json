@@ -217,8 +217,8 @@
       },
       "props": [
         {
-          "kind": "sun",
-          "x": 0.2,
+          "kind": "moon",
+          "x": 0.78,
           "y": 0.24,
           "scale": 1
         }
@@ -228,7 +228,7 @@
           "id": "protagonist",
           "x": 0.42,
           "facing": 1,
-          "pose": "walk",
+          "pose": "think",
           "color": "#f2dca6",
           "backpack": true
         }
@@ -245,15 +245,15 @@
       "start": 8.49,
       "end": 13.11,
       "narration": "ဒီနေ့ ကျွန်တော်တို့ နေထိုင်နေတဲ့ ကမ္ဘာကြီးက ဘယ်လိုပုံစံ ဖြစ်နေမလဲ။",
-      "background": "night",
+      "background": "sky",
       "palette": {
-        "base": "#1f2a44",
-        "accent": "#f2c14e"
+        "base": "#8ecbe8",
+        "accent": "#8fc08e"
       },
       "props": [
         {
           "kind": "sun",
-          "x": 0.78,
+          "x": 0.2,
           "y": 0.24,
           "scale": 1
         }
@@ -263,7 +263,7 @@
           "id": "protagonist",
           "x": 0.42,
           "facing": 1,
-          "pose": "sit",
+          "pose": "stand",
           "color": "#f2dca6",
           "backpack": true
         }
@@ -333,7 +333,7 @@
           "id": "protagonist",
           "x": 0.42,
           "facing": 1,
-          "pose": "walk",
+          "pose": "happy",
           "color": "#f2dca6",
           "backpack": true
         }
@@ -350,16 +350,16 @@
       "start": 20.83,
       "end": 24.0,
       "narration": "ခဏလောက် မျက်စိမှိတ်ပြီး စိတ်ကူးကြည့်လိုက်ပါ။",
-      "background": "street",
+      "background": "night",
       "palette": {
-        "base": "#7d8ea0",
-        "accent": "#e0b04a"
+        "base": "#1f2a44",
+        "accent": "#f2c14e"
       },
       "props": [
         {
-          "kind": "house",
+          "kind": "moon",
           "x": 0.2,
-          "y": 0.66,
+          "y": 0.24,
           "scale": 1
         }
       ],
@@ -368,13 +368,13 @@
           "id": "protagonist",
           "x": 0.42,
           "facing": 1,
-          "pose": "point",
+          "pose": "think",
           "color": "#f2dca6",
           "backpack": true
         }
       ],
       "camera": {
-        "move": "pan-right",
+        "move": "static",
         "amount": 0.06
       },
       "transitionIn": "fade",
@@ -393,7 +393,7 @@
       "props": [
         {
           "kind": "tree",
-          "x": 0.82,
+          "x": 0.8,
           "y": 0.66,
           "scale": 1
         }
@@ -403,7 +403,7 @@
           "id": "protagonist",
           "x": 0.42,
           "facing": 1,
-          "pose": "walk",
+          "pose": "think",
           "color": "#f2dca6",
           "backpack": true
         }
@@ -420,14 +420,14 @@
       "start": 29.97,
       "end": 34.51,
       "narration": "ဒါမှမဟုတ် လုံးဝ မထင်မှတ်ထားတဲ့ ပုံစံတစ်ခုနဲ့ ပြောင်းလဲနေမှာလား။",
-      "background": "street",
+      "background": "sky",
       "palette": {
-        "base": "#7d8ea0",
-        "accent": "#e0b04a"
+        "base": "#8ecbe8",
+        "accent": "#8fc08e"
       },
       "props": [
         {
-          "kind": "house",
+          "kind": "plant",
           "x": 0.2,
           "y": 0.66,
           "scale": 1
@@ -463,7 +463,7 @@
       "props": [
         {
           "kind": "table",
-          "x": 0.2,
+          "x": 0.78,
           "y": 0.66,
           "scale": 1
         }
@@ -473,7 +473,7 @@
           "id": "protagonist",
           "x": 0.42,
           "facing": 1,
-          "pose": "walk",
+          "pose": "sit",
           "color": "#f2dca6",
           "backpack": true
         }
@@ -498,7 +498,7 @@
       "props": [
         {
           "kind": "table",
-          "x": 0.78,
+          "x": 0.2,
           "y": 0.66,
           "scale": 1
         }
@@ -532,9 +532,9 @@
       },
       "props": [
         {
-          "kind": "table",
-          "x": 0.5,
-          "y": 0.7,
+          "kind": "chair",
+          "x": 0.78,
+          "y": 0.66,
           "scale": 1
         }
       ],
@@ -543,7 +543,7 @@
           "id": "protagonist",
           "x": 0.42,
           "facing": 1,
-          "pose": "sit",
+          "pose": "think",
           "color": "#f2dca6",
           "backpack": true
         }
@@ -560,15 +560,15 @@
       "start": 51.02,
       "end": 59.01,
       "narration": "ရုံးခန်းတွေထဲမှာ မနက် ၉ နာရီကနေ ညနေ ၅ နာရီအထိ ထိုင်ပြီး အလုပ်လုပ်ရတဲ့ စနစ်ကပဲ ဆက်လက် လွှမ်းမိုးနေဦးမှာပါ။",
-      "background": "sunset",
+      "background": "street",
       "palette": {
-        "base": "#e9825e",
-        "accent": "#ffd27a"
+        "base": "#7d8ea0",
+        "accent": "#e0b04a"
       },
       "props": [
         {
-          "kind": "table",
-          "x": 0.78,
+          "kind": "car",
+          "x": 0.2,
           "y": 0.66,
           "scale": 1
         }
@@ -578,13 +578,13 @@
           "id": "protagonist",
           "x": 0.42,
           "facing": 1,
-          "pose": "sit",
+          "pose": "walk",
           "color": "#f2dca6",
           "backpack": true
         }
       ],
       "camera": {
-        "move": "static",
+        "move": "pan-right",
         "amount": 0.06
       },
       "transitionIn": "fade",
@@ -602,8 +602,8 @@
       },
       "props": [
         {
-          "kind": "book",
-          "x": 0.2,
+          "kind": "phone",
+          "x": 0.78,
           "y": 0.66,
           "scale": 1
         }
@@ -637,8 +637,8 @@
       },
       "props": [
         {
-          "kind": "book",
-          "x": 0.3,
+          "kind": "phone",
+          "x": 0.2,
           "y": 0.66,
           "scale": 1
         }
@@ -648,7 +648,7 @@
           "id": "protagonist",
           "x": 0.42,
           "facing": 1,
-          "pose": "sit",
+          "pose": "happy",
           "color": "#f2dca6",
           "backpack": true
         }
@@ -665,16 +665,16 @@
       "start": 68.32,
       "end": 72.76,
       "narration": "ဆယ်စုနှစ်တစ်ခုစာလောက် ခုန်ပျံတိုးတက်လာမှာ မဟုတ်ပါဘူး။",
-      "background": "room",
+      "background": "sky",
       "palette": {
-        "base": "#c98a52",
-        "accent": "#6b8f4e"
+        "base": "#8ecbe8",
+        "accent": "#8fc08e"
       },
       "props": [
         {
-          "kind": "phone",
-          "x": 0.7,
-          "y": 0.62,
+          "kind": "sun",
+          "x": 0.78,
+          "y": 0.24,
           "scale": 1
         }
       ],
@@ -683,14 +683,14 @@
           "id": "protagonist",
           "x": 0.42,
           "facing": 1,
-          "pose": "sit",
+          "pose": "point",
           "color": "#f2dca6",
           "backpack": true
         }
       ],
       "camera": {
-        "move": "push-in",
-        "amount": 0.12
+        "move": "pan-right",
+        "amount": 0.06
       },
       "transitionIn": "fade",
       "transitionDuration": 0.5
@@ -707,9 +707,9 @@
       },
       "props": [
         {
-          "kind": "book",
-          "x": 0.3,
-          "y": 0.66,
+          "kind": "heart",
+          "x": 0.2,
+          "y": 0.24,
           "scale": 1
         }
       ],
@@ -718,7 +718,7 @@
           "id": "protagonist",
           "x": 0.42,
           "facing": 1,
-          "pose": "sit",
+          "pose": "sad",
           "color": "#f2dca6",
           "backpack": true
         }
@@ -735,16 +735,16 @@
       "start": 76.93,
       "end": 84.9,
       "narration": "လူသားတွေရဲ့ ဒစ်ဂျစ်တယ် အသွင်ကူးပြောင်းမှုကိုတော့ မယုံနိုင်လောက်အောင် အရှိန်မြှင့်တင်ပေးခဲ့တာ ဖြစ်ပါတယ်။",
-      "background": "room",
+      "background": "street",
       "palette": {
-        "base": "#c98a52",
-        "accent": "#6b8f4e"
+        "base": "#7d8ea0",
+        "accent": "#e0b04a"
       },
       "props": [
         {
           "kind": "phone",
-          "x": 0.7,
-          "y": 0.62,
+          "x": 0.78,
+          "y": 0.66,
           "scale": 1
         }
       ],
@@ -753,7 +753,7 @@
           "id": "protagonist",
           "x": 0.42,
           "facing": 1,
-          "pose": "sit",
+          "pose": "point",
           "color": "#f2dca6",
           "backpack": true
         }
@@ -770,16 +770,16 @@
       "start": 85.35,
       "end": 88.7,
       "narration": "နောက်တစ်ချက်ကတော့ ကမ္ဘာ့စီးပွားရေးနဲ့ ခရီးသွားလာရေးပါ။",
-      "background": "street",
+      "background": "sky",
       "palette": {
-        "base": "#7d8ea0",
-        "accent": "#e0b04a"
+        "base": "#8ecbe8",
+        "accent": "#8fc08e"
       },
       "props": [
         {
-          "kind": "sun",
-          "x": 0.2,
-          "y": 0.24,
+          "kind": "truck",
+          "x": 0.78,
+          "y": 0.66,
           "scale": 1
         }
       ],
@@ -812,9 +812,9 @@
       },
       "props": [
         {
-          "kind": "sun",
-          "x": 0.78,
-          "y": 0.24,
+          "kind": "house",
+          "x": 0.2,
+          "y": 0.66,
           "scale": 1
         }
       ],
@@ -823,14 +823,14 @@
           "id": "protagonist",
           "x": 0.42,
           "facing": 1,
-          "pose": "stand",
+          "pose": "sad",
           "color": "#f2dca6",
           "backpack": true
         }
       ],
       "camera": {
-        "move": "pan-right",
-        "amount": 0.06
+        "move": "push-in",
+        "amount": 0.12
       },
       "transitionIn": "fade",
       "transitionDuration": 0.5
@@ -847,9 +847,9 @@
       },
       "props": [
         {
-          "kind": "truck",
+          "kind": "car",
           "x": 0.78,
-          "y": 0.7,
+          "y": 0.66,
           "scale": 1
         }
       ],
@@ -858,7 +858,7 @@
           "id": "protagonist",
           "x": 0.42,
           "facing": 1,
-          "pose": "walk",
+          "pose": "stand",
           "color": "#f2dca6",
           "backpack": true
         }
@@ -883,7 +883,7 @@
       "props": [
         {
           "kind": "truck",
-          "x": 0.78,
+          "x": 0.2,
           "y": 0.66,
           "scale": 1
         }
@@ -917,8 +917,8 @@
       },
       "props": [
         {
-          "kind": "sun",
-          "x": 0.2,
+          "kind": "coin",
+          "x": 0.78,
           "y": 0.24,
           "scale": 1
         }
@@ -928,14 +928,14 @@
           "id": "protagonist",
           "x": 0.42,
           "facing": 1,
-          "pose": "walk",
+          "pose": "sad",
           "color": "#f2dca6",
           "backpack": true
         }
       ],
       "camera": {
-        "move": "pan-left",
-        "amount": 0.06
+        "move": "push-in",
+        "amount": 0.12
       },
       "transitionIn": "fade",
       "transitionDuration": 0.5
@@ -952,9 +952,9 @@
       },
       "props": [
         {
-          "kind": "car",
+          "kind": "coin",
           "x": 0.2,
-          "y": 0.72,
+          "y": 0.24,
           "scale": 1
         }
       ],
@@ -963,7 +963,7 @@
           "id": "protagonist",
           "x": 0.42,
           "facing": 1,
-          "pose": "walk",
+          "pose": "think",
           "color": "#f2dca6",
           "backpack": true
         }
@@ -988,7 +988,7 @@
       "props": [
         {
           "kind": "house",
-          "x": 0.2,
+          "x": 0.78,
           "y": 0.66,
           "scale": 1
         }
@@ -998,7 +998,7 @@
           "id": "protagonist",
           "x": 0.42,
           "facing": 1,
-          "pose": "point",
+          "pose": "happy",
           "color": "#f2dca6",
           "backpack": true
         }
@@ -1022,9 +1022,9 @@
       },
       "props": [
         {
-          "kind": "heart",
-          "x": 0.78,
-          "y": 0.24,
+          "kind": "house",
+          "x": 0.2,
+          "y": 0.66,
           "scale": 1
         }
       ],
@@ -1033,7 +1033,7 @@
           "id": "protagonist",
           "x": 0.42,
           "facing": 1,
-          "pose": "point",
+          "pose": "happy",
           "color": "#f2dca6",
           "backpack": true
         }
@@ -1050,15 +1050,15 @@
       "start": 125.31,
       "end": 132.22,
       "narration": "လူငယ်တွေရဲ့ အိပ်မက်တွေ၊ ပညာသင်ကြားရေး ခရီးစဉ်တွေဟာလည်း နှစ်နဲ့ချီပြီး နောက်ကျကျန်ခဲ့စရာ မလိုတော့ပါဘူး။",
-      "background": "street",
+      "background": "room",
       "palette": {
-        "base": "#7d8ea0",
-        "accent": "#e0b04a"
+        "base": "#c98a52",
+        "accent": "#6b8f4e"
       },
       "props": [
         {
           "kind": "book",
-          "x": 0.2,
+          "x": 0.78,
           "y": 0.66,
           "scale": 1
         }
@@ -1092,9 +1092,9 @@
       },
       "props": [
         {
-          "kind": "house",
+          "kind": "heart",
           "x": 0.2,
-          "y": 0.66,
+          "y": 0.24,
           "scale": 1
         }
       ],
@@ -1103,7 +1103,7 @@
           "id": "protagonist",
           "x": 0.42,
           "facing": 1,
-          "pose": "happy",
+          "pose": "think",
           "color": "#f2dca6",
           "backpack": true
         }
@@ -1128,8 +1128,8 @@
       "props": [
         {
           "kind": "heart",
-          "x": 0.72,
-          "y": 0.3,
+          "x": 0.78,
+          "y": 0.24,
           "scale": 1
         }
       ],
@@ -1155,14 +1155,14 @@
       "start": 142.43,
       "end": 147.1,
       "narration": "ကိုဗစ်သာ မဖြစ်ခဲ့ရင် ကျွန်တော်တို့ဟာ တစ်ကမ္ဘာလုံး အတိုင်းအတာနဲ့ ခေတ္တရပ်တန့်ပြီး",
-      "background": "sky",
+      "background": "night",
       "palette": {
-        "base": "#8ecbe8",
-        "accent": "#8fc08e"
+        "base": "#1f2a44",
+        "accent": "#f2c14e"
       },
       "props": [
         {
-          "kind": "sun",
+          "kind": "moon",
           "x": 0.2,
           "y": 0.24,
           "scale": 1
@@ -1173,7 +1173,7 @@
           "id": "protagonist",
           "x": 0.42,
           "facing": 1,
-          "pose": "stand",
+          "pose": "think",
           "color": "#f2dca6",
           "backpack": true
         }
@@ -1190,16 +1190,16 @@
       "start": 147.1,
       "end": 151.76,
       "narration": "ကိုယ့်ဘဝကိုယ် ပြန်သုံးသပ်ခွင့် ရခဲ့မှာ မဟုတ်ပါဘူး။",
-      "background": "street",
+      "background": "room",
       "palette": {
-        "base": "#7d8ea0",
-        "accent": "#e0b04a"
+        "base": "#c98a52",
+        "accent": "#6b8f4e"
       },
       "props": [
         {
-          "kind": "heart",
-          "x": 0.72,
-          "y": 0.3,
+          "kind": "lamp",
+          "x": 0.78,
+          "y": 0.66,
           "scale": 1
         }
       ],
@@ -1208,14 +1208,14 @@
           "id": "protagonist",
           "x": 0.42,
           "facing": 1,
-          "pose": "happy",
+          "pose": "stand",
           "color": "#f2dca6",
           "backpack": true
         }
       ],
       "camera": {
-        "move": "pull-out",
-        "amount": 0.12
+        "move": "static",
+        "amount": 0.06
       },
       "transitionIn": "fade",
       "transitionDuration": 0.5
@@ -1232,7 +1232,7 @@
       },
       "props": [
         {
-          "kind": "sun",
+          "kind": "heart",
           "x": 0.2,
           "y": 0.24,
           "scale": 1
@@ -1267,9 +1267,9 @@
       },
       "props": [
         {
-          "kind": "heart",
+          "kind": "tree",
           "x": 0.78,
-          "y": 0.24,
+          "y": 0.66,
           "scale": 1
         }
       ],
@@ -1278,13 +1278,13 @@
           "id": "protagonist",
           "x": 0.42,
           "facing": 1,
-          "pose": "sad",
+          "pose": "stand",
           "color": "#f2dca6",
           "backpack": true
         }
       ],
       "camera": {
-        "move": "static",
+        "move": "pan-right",
         "amount": 0.06
       },
       "transitionIn": "fade",
@@ -1295,10 +1295,10 @@
       "start": 162.14,
       "end": 166.28,
       "narration": "သူတို့ဆီက ထွက်ပေါ်လာမယ့် တီထွင်ဖန်တီးမှုတွေ၊ အနုပညာတွေ၊",
-      "background": "sunset",
+      "background": "room",
       "palette": {
-        "base": "#e9825e",
-        "accent": "#ffd27a"
+        "base": "#c98a52",
+        "accent": "#6b8f4e"
       },
       "props": [
         {
@@ -1313,13 +1313,13 @@
           "id": "protagonist",
           "x": 0.42,
           "facing": 1,
-          "pose": "sad",
+          "pose": "happy",
           "color": "#f2dca6",
           "backpack": true
         }
       ],
       "camera": {
-        "move": "pull-out",
+        "move": "push-in",
         "amount": 0.12
       },
       "transitionIn": "fade",
@@ -1373,8 +1373,8 @@
       "props": [
         {
           "kind": "heart",
-          "x": 0.7,
-          "y": 0.3,
+          "x": 0.2,
+          "y": 0.24,
           "scale": 1
         }
       ],
@@ -1408,7 +1408,7 @@
       "props": [
         {
           "kind": "plant",
-          "x": 0.2,
+          "x": 0.8,
           "y": 0.66,
           "scale": 1
         }
@@ -1443,7 +1443,7 @@
       "props": [
         {
           "kind": "heart",
-          "x": 0.78,
+          "x": 0.2,
           "y": 0.24,
           "scale": 1
         }
@@ -1478,7 +1478,7 @@
       "props": [
         {
           "kind": "sun",
-          "x": 0.2,
+          "x": 0.78,
           "y": 0.24,
           "scale": 1
         }
@@ -1512,9 +1512,9 @@
       },
       "props": [
         {
-          "kind": "plant",
+          "kind": "house",
           "x": 0.2,
-          "y": 0.72,
+          "y": 0.66,
           "scale": 1
         }
       ],
@@ -1523,7 +1523,7 @@
           "id": "protagonist",
           "x": 0.42,
           "facing": 1,
-          "pose": "stand",
+          "pose": "think",
           "color": "#f2dca6",
           "backpack": true
         }
@@ -1548,8 +1548,8 @@
       "props": [
         {
           "kind": "sun",
-          "x": 0.75,
-          "y": 0.3,
+          "x": 0.2,
+          "y": 0.24,
           "scale": 1
         }
       ],
@@ -1558,7 +1558,7 @@
           "id": "protagonist",
           "x": 0.42,
           "facing": 1,
-          "pose": "walk",
+          "pose": "wave",
           "color": "#f2dca6",
           "backpack": true
         }
