@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="my">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>VoxCPM2 Burmese TTS</title>
+<style>
+  body { font-family: system-ui, "Noto Sans Myanmar", sans-serif; background: #f5f3ee; margin: 0; color: #222; }
+  main { max-width: 720px; margin: 32px auto; background: #fff; padding: 28px; border-radius: 12px; box-shadow: 0 2px 10px rgba(0,0,0,.08); }
+  h1 { font-size: 22px; margin: 0 0 16px; }
+  label { display: block; font-weight: 600; margin: 14px 0 6px; font-size: 14px; }
+  textarea, input[type=text], input[type=number] { width: 100%; box-sizing: border-box; padding: 10px; border: 1px solid #ccc; border-radius: 8px; font: inherit; }
+  textarea { min-height: 120px; }
+  .row { display: flex; gap: 16px; }
+  .row > div { flex: 1; }
+  .check { display: flex; align-items: center; gap: 8px; font-weight: 400; margin-top: 14px; }
+  button { margin-top: 20px; background: #2f6fdb; color: #fff; border: 0; padding: 12px 22px; border-radius: 8px; font-size: 16px; cursor: pointer; }
+  button:disabled { background: #9bb8e8; cursor: default; }
+  #status { margin-top: 14px; font-size: 14px; color: #555; min-height: 20px; white-space: pre-wrap; }
+  #status.error { color: #b00020; }
+  audio { width: 100%; margin-top: 14px; }
+  .hint { font-size: 12px; color: #777; margin-top: 4px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>🎙️ VoxCPM2 Burmese TTS</h1>
+
+  <label for="server">Gradio server URL</label>
+  <input type="text" id="server" value="https://ff21803558000d3c3b.gradio.live/" />
+  <div class="hint">The public link printed by the Kaggle notebook. Change it when the notebook restarts.</div>
+
+  <label for="text">Text</label>
+  <textarea id="text">မင်္ဂလာပါ။ ဒါက စမ်းသပ်အသံ ဖြစ်ပါတယ်။</textarea>
+
+  <label for="control">Control (optional)</label>
+  <input type="text" id="control" placeholder="e.g. Speak slowly and naturally" />
+
+  <label for="ref">Reference audio (optional, voice cloning)</label>
+  <input type="file" id="ref" accept="audio/*" />
+
+  <label for="promptText">Prompt text (transcript of the reference audio, optional)</label>
+  <input type="text" id="promptText" />
+  <label class="check"><input type="checkbox" id="usePrompt" /> Use prompt text with reference audio</label>
+
+  <div class="row">
+    <div>
+      <label for="cfg">CFG value: <span id="cfgVal">2.0</span></label>
+      <input type="range" id="cfg" min="1" max="4" step="0.1" value="2.0" />
+    </div>
+    <div>
+      <label for="steps">Inference timesteps: <span id="stepsVal">10</span></label>
+      <input type="range" id="steps" min="4" max="50" step="1" value="10" />
+    </div>
+  </div>
+
+  <div class="row">
+    <div>
+      <label for="seed">Consistency seed</label>
+      <input type="number" id="seed" value="0" step="1" />
+    </div>
+    <div>
+      <label class="check"><input type="checkbox" id="normalize" checked /> Normalize</label>
+      <label class="check"><input type="checkbox" id="retry" checked /> Retry bad cases</label>
+    </div>
+  </div>
+
+  <button id="go">Generate audio</button>
+  <div id="status"></div>
+  <audio id="player" controls></audio>
+</main>
+
+<script type="module">
+  import { Client, handle_file } from "https://esm.sh/@gradio/client";
+
+  const $ = (id) => document.getElementById(id);
+  const status = (msg, isError = false) => {
+    $("status").textContent = msg;
+    $("status").className = isError ? "error" : "";
+  };
+
+  $("cfg").oninput = () => ($("cfgVal").textContent = $("cfg").value);
+  $("steps").oninput = () => ($("stepsVal").textContent = $("steps").value);
+
+  $("go").onclick = async () => {
+    const text = $("text").value.trim();
+    if (!text) return status("Please enter some text.", true);
+
+    const btn = $("go");
+    btn.disabled = true;
+    status("Connecting to the notebook…");
+
+    try {
+      const app = await Client.connect($("server").value.trim());
+      const file = $("ref").files[0];
+
+      status("Generating… (first run can take a while)");
+      const result = await app.predict("/generate", {
+        text,
+        control: $("control").value.trim(),
+        audio: file ? handle_file(file) : null,
+        use_prompt_text: $("usePrompt").checked,
+        prompt_text: $("promptText").value.trim(),
+        cfg_value: parseFloat($("cfg").value),
+        normalize: $("normalize").checked,
+        denoise: false,
+        inference_timesteps: parseInt($("steps").value, 10),
+        retry_badcase: $("retry").checked,
+        consistency_seed: parseInt($("seed").value, 10) || 0,
+      });
+
+      const audio = result.data[0];
+      const src = audio?.url || audio?.path;
+      if (!src) throw new Error("No audio returned: " + JSON.stringify(result.data));
+      $("player").src = src;
+      $("player").play().catch(() => {});
+      status("Done.");
+    } catch (err) {
+      status("Error: " + (err?.message || err), true);
+    } finally {
+      btn.disabled = false;
+    }
+  };
+</script>
+</body>
+</html>
