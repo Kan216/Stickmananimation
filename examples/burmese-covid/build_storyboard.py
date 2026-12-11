@@ -5,7 +5,27 @@
 # - Each paragraph has a setting (background, props, camera); the pose cycles so characters move.
 # - Writes public/projects/burmese-covid/storyboard.json and src/remotion/active-storyboard.json.
 # Run from the repo root: python3 examples/burmese-covid/build_storyboard.py
-import json, re
+import json, math, re
+
+MAX_SCENE = 9.0       # longest scene in seconds before it is split
+MAX_BG_RUN = 3        # most scenes on one background in a row
+ALT_BG = {"street": "sky", "sky": "street", "room": "sunset", "sunset": "room", "night": "street"}
+last_bg, bg_run = None, 0
+
+def split_words(text, n):
+    # split text into n chunks of roughly equal length at word boundaries
+    words = text.split(' ')
+    if n <= 1 or len(words) < n:
+        return [text]
+    total = sum(len(w) for w in words) or 1
+    chunks, cur, acc = [], [], 0
+    for w in words:
+        cur.append(w); acc += len(w)
+        if len(chunks) < n - 1 and acc >= total * (len(chunks) + 1) / n:
+            chunks.append(' '.join(cur)); cur = []
+    if cur:
+        chunks.append(' '.join(cur))
+    return chunks
 
 text = open('examples/burmese-covid/script-my.txt', encoding='utf-8').read()
 paras = [p.strip() for p in text.split('\n\n') if p.strip()]
@@ -88,13 +108,28 @@ for i, par in enumerate(paras):
             groups.append([sent, secs])
     if len(groups) > 1 and groups[-1][1] < MIN_SCENE:
         groups[-2][0] += ' ' + groups[-1][0]; groups[-2][1] += groups[-1][1]; groups.pop()
+    # scenes longer than MAX_SCENE are split at word boundaries into pieces of about 6.5 s,
+    # each with its own caption, so no single shot holds still for long
+    pieces = []
+    for text, secs in groups:
+        if secs <= MAX_SCENE:
+            pieces.append([text, secs]); continue
+        n = math.ceil(secs / 6.5)
+        for chunk in split_words(text, n):
+            pieces.append([chunk, secs / n])
     s = t0
-    for j, (sent, secs) in enumerate(groups):
-        e = t1 if j == len(groups) - 1 else s + secs
+    for j, (sent, secs) in enumerate(pieces):
+        e = t1 if j == len(pieces) - 1 else s + secs
         kpose = keyword(sent, KEY_POSES)
         kprop = keyword(sent, KEY_PROPS)
         pose = kpose or pose_override or POSE_CYCLE[pose_i % len(POSE_CYCLE)]
         pose_i += 1
+        # no more than MAX_BG_RUN scenes on one background in a row; switch to its partner
+        scene_bg = bg
+        if last_bg == scene_bg and bg_run >= MAX_BG_RUN:
+            scene_bg = ALT_BG[scene_bg]
+        bg_run = bg_run + 1 if scene_bg == last_bg else 1
+        last_bg = scene_bg
         if kprop:
             # Airborne props (sun, moon, hearts, coins) stay high in the sky; ground props sit on the floor line.
             airborne = kprop in AIRBORNE
@@ -106,7 +141,7 @@ for i, par in enumerate(paras):
         sid = f"scene-{len(scenes)+1:03d}"
         scenes.append({
             "id": sid, "start": round(s, 2), "end": round(e, 2), "narration": sent,
-            "background": bg, "palette": PALETTE[bg], "props": [dict(p, scale=p.get("scale", 1)) for p in prop],
+            "background": scene_bg, "palette": PALETTE[scene_bg], "props": [dict(p, scale=p.get("scale", 1)) for p in prop],
             "characters": [{"id": "protagonist", "x": 0.42, "facing": 1, "pose": pose,
                             "color": "#f2dca6", "backpack": True}],
             "camera": {"move": cam, "amount": 0.12 if cam.startswith(("push", "pull")) else 0.06},

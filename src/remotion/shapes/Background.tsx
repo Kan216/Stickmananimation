@@ -90,6 +90,8 @@ const Room: React.FC<{ W: number; H: number; layer: LayerFn }> = ({ W, H, layer 
       {layer(1, (
         <>
           <rect x={-W} y={floorY} width={W * 3} height={H - floorY} fill="#d9a77a" />
+          {/* sunlight from the window falls across the floor, away from the window's left side */}
+          <polygon points={`${W * 0.62},${floorY} ${W * 0.82},${floorY} ${W * 0.98},${H} ${W * 0.36},${H}`} fill="#fff3cf" opacity={0.3} />
           {Array.from({ length: 14 }, (_, i) => (
             <line key={i} x1={-W + i * W * 0.3} y1={H} x2={W * 0.5 + (i - 7) * W * 0.05} y2={floorY} stroke="#c4935f" strokeWidth={3} opacity={0.5} />
           ))}
@@ -118,11 +120,19 @@ const City: React.FC<{ W: number; H: number; night: boolean; layer: LayerFn }> =
           {buildings.map((b, i) => (
             <g key={i}>
               <rect x={b.x} y={ground - b.h} width={b.w} height={b.h} fill={b.c} />
+              {/* shade on the side away from the upper-left light, and a lit cornice */}
+              <rect x={b.x + b.w * 0.8} y={ground - b.h} width={b.w * 0.2} height={b.h} fill="#1a1030" opacity={night ? 0.25 : 0.12} />
+              <rect x={b.x - 4} y={ground - b.h} width={b.w + 8} height={H * 0.012} fill="#ffffff" opacity={night ? 0.15 : 0.4} />
               {Array.from({ length: 8 }, (_, k) => (
-                <rect key={k} x={b.x + b.w * 0.18 + (k % 2) * b.w * 0.42} y={ground - b.h + H * 0.04 + Math.floor(k / 2) * H * 0.07} width={b.w * 0.2} height={H * 0.028} rx={2} fill={windowColor} opacity={night ? 0.85 : 0.6} />
+                <g key={k}>
+                  <rect x={b.x + b.w * 0.18 + (k % 2) * b.w * 0.42} y={ground - b.h + H * 0.04 + Math.floor(k / 2) * H * 0.07} width={b.w * 0.2} height={H * 0.028} rx={2} fill={windowColor} opacity={night ? 0.85 : 0.6} />
+                  <rect x={b.x + b.w * 0.18 + (k % 2) * b.w * 0.42} y={ground - b.h + H * 0.04 + Math.floor(k / 2) * H * 0.07 + H * 0.028} width={b.w * 0.2} height={H * 0.004} fill="#000" opacity={0.15} />
+                </g>
               ))}
             </g>
           ))}
+          {/* atmospheric perspective: far buildings sit under a thin veil of sky colour */}
+          {!night && <rect x={-W} y={0} width={W * 3} height={ground} fill="#cfe9f5" opacity={0.22} />}
         </>
       ))}
       {layer(0.6, (

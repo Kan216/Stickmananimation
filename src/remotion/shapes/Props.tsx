@@ -1,4 +1,10 @@
+import { useId } from "react";
 import { interpolate, spring, useCurrentFrame, useVideoConfig } from "remotion";
+
+// One light for the whole scene, from the upper left (see .claude/skills/flat-explainer-art).
+// Every prop gets the same treatment: a soft highlight on the lit left side and a shade on
+// the right, clipped to the prop's own silhouette, so props read as solid objects.
+const LIGHT_SHADE = { lit: 0.16, shadeStop: 0.3 };
 
 // Prop library: simple flat vector shapes, each drawn around (0,0) at about
 // 120px. Each one pops in with a spring so props feel animated rather than
@@ -6,9 +12,19 @@ import { interpolate, spring, useCurrentFrame, useVideoConfig } from "remotion";
 const SHAPES: Record<string, (accent: string) => React.ReactNode> = {
   house: () => (
     <>
-      <rect x={-55} y={-10} width={110} height={80} fill="#fff" />
-      <polygon points="-70,-8 0,-62 70,-8" fill="#d1473a" />
+      <rect x={30} y={-54} width={14} height={30} fill="#8a4a3a" />
+      <rect x={-55} y={-10} width={110} height={80} fill="#fbf4e4" />
+      <rect x={-55} y={62} width={110} height={8} fill="#e0cfae" />
+      <polygon points="-72,-8 0,-62 72,-8" fill="#d1473a" />
+      <polygon points="-72,-8 72,-8 72,-2 -72,-2" fill="#9e3024" />
+      <rect x={-42} y={6} width={28} height={26} fill="#9fd3ff" />
+      <line x1={-28} y1={6} x2={-28} y2={32} stroke="#ffffff" strokeWidth={3} />
+      <line x1={-42} y1={19} x2={-14} y2={19} stroke="#ffffff" strokeWidth={3} />
+      <rect x={14} y={6} width={28} height={26} fill="#9fd3ff" />
+      <line x1={28} y1={6} x2={28} y2={32} stroke="#ffffff" strokeWidth={3} />
+      <line x1={14} y1={19} x2={42} y2={19} stroke="#ffffff" strokeWidth={3} />
       <rect x={-14} y={30} width={28} height={40} fill="#8a6a4a" />
+      <circle cx={8} cy={52} r={2.5} fill="#f2c14e" />
     </>
   ),
   coin: (accent) => (
@@ -30,9 +46,15 @@ const SHAPES: Record<string, (accent: string) => React.ReactNode> = {
       <rect x={-70} y={-5} width={140} height={44} rx={10} fill="#3b6fd6" />
       <path d="M -40 -5 L -24 -36 L 28 -36 L 44 -5 Z" fill="#9fd3ff" />
       <path d="M -26 -8 L -14 -32 L -4 -32 L -16 -8 Z" fill="#ffffff" opacity={0.5} />
+      <line x1={4} y1={-34} x2={4} y2={-7} stroke="#2a4f9e" strokeWidth={4} />
       <rect x={-70} y={-5} width={140} height={5} fill="#ffffff" opacity={0.35} />
+      <rect x={-70} y={28} width={140} height={6} fill="#27509e" />
+      <rect x={60} y={6} width={10} height={7} rx={2} fill="#fff6c2" />
+      <rect x={-70} y={10} width={9} height={7} rx={2} fill="#ff6b5b" />
       <circle cx={-38} cy={44} r={14} fill="#222" />
       <circle cx={40} cy={44} r={14} fill="#222" />
+      <circle cx={-38} cy={44} r={6} fill="#c9d3dc" />
+      <circle cx={40} cy={44} r={6} fill="#c9d3dc" />
     </>
   ),
   sun: () => (
@@ -103,9 +125,12 @@ const SHAPES: Record<string, (accent: string) => React.ReactNode> = {
   tree: () => (
     <>
       <rect x={-8} y={20} width={16} height={50} fill="#7a5530" />
+      <path d="M -3 26 L -3 66" stroke="#5a3d22" strokeWidth={3} opacity={0.6} />
       <circle cx={-18} cy={-6} r={34} fill="#3f8a5c" />
       <circle cx={18} cy={-8} r={36} fill="#4f9d69" />
       <circle cx={0} cy={-30} r={38} fill="#6fb37a" />
+      <circle cx={-10} cy={-44} r={12} fill="#9ad1a0" opacity={0.7} />
+      <circle cx={-26} cy={-14} r={8} fill="#6fb37a" opacity={0.6} />
     </>
   ),
   book: () => (
@@ -192,13 +217,36 @@ export const Prop: React.FC<{
   const airborne = Math.min(1, Math.abs(ph.off) / Math.max(1, drop));
   const shadowOp = grounded ? 0.28 * appear * (1 - airborne * 0.6) : 0;
   const shadowW = 70 * scale * (1 - airborne * 0.35);
+  // light from the upper left: the cast shadow falls to the right
+  const castX = grounded ? x + 18 * scale * (1 - airborne * 0.5) : x;
+  const uid = useId().replace(/[^a-zA-Z0-9]/g, "");
+  const clipId = `prop-clip-${uid}`;
+  const shadeId = `prop-shade-${uid}`;
   return (
     <>
       {grounded && (
-        <ellipse cx={x} cy={groundY + 2} rx={shadowW} ry={Math.max(3, 9 * scale * (1 - airborne * 0.5))} fill="#000" opacity={shadowOp} />
+        <ellipse cx={castX} cy={groundY + 2} rx={shadowW} ry={Math.max(3, 9 * scale * (1 - airborne * 0.5))} fill="#000" opacity={shadowOp} />
       )}
       <g transform={`translate(${x} ${restY + ph.off * (grounded ? 1 : 0)}) scale(${sx} ${sy})`} opacity={appear}>
+        {kind === "sun" && <circle r={190} fill={`url(#glow-${uid})`} />}
+        <defs>
+          {kind === "sun" && (
+            <radialGradient id={`glow-${uid}`}>
+              <stop offset={0.25} stopColor="#fff1b8" stopOpacity={0.55} />
+              <stop offset={1} stopColor="#fff1b8" stopOpacity={0} />
+            </radialGradient>
+          )}
+          <clipPath id={clipId}>{shape(accent)}</clipPath>
+          <linearGradient id={shadeId} gradientUnits="userSpaceOnUse" x1={-150} y1={0} x2={150} y2={0}>
+            <stop offset={0} stopColor="#ffffff" stopOpacity={LIGHT_SHADE.lit} />
+            <stop offset={LIGHT_SHADE.shadeStop} stopColor="#ffffff" stopOpacity={0} />
+            <stop offset={1} stopColor="#1a1030" stopOpacity={0.3} />
+          </linearGradient>
+        </defs>
         {shape(accent)}
+        <g clipPath={`url(#${clipId})`}>
+          <rect x={-170} y={-230} width={340} height={310} fill={`url(#${shadeId})`} />
+        </g>
       </g>
     </>
   );
