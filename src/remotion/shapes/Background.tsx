@@ -16,11 +16,13 @@ export const Background: React.FC<{
   // Crisp layers: no blur or vignette, which made the earlier frames look muddy.
   // atmospheric perspective: far layers (factor < 0.5) are veiled with the sky colour so they recede;
   // interiors are left alone, a haze there would wash out the room
-  const haze = kind === "night" ? "#34405f" : kind === "sunset" ? "#f6c99a" : "#e8f3f9";
+  const haze = kind === "night" ? "#34405f" : kind === "sunset" ? "#f6c99a" : kind === "snow" ? "#e4eef7" : "#e8f3f9";
+  // interiors keep their own colours: a haze there would wash out the room
+  const INTERIOR = new Set(["room", "hall", "studio", "bedroom", "kitchen", "plain"]);
   const layer = (factor: number, children: React.ReactNode) => (
     <g transform={`translate(${-pan * factor} 0)`}>
       {children}
-      {factor < 0.5 && kind !== "room" && (
+      {factor < 0.5 && !INTERIOR.has(kind) && (
         <rect x={-W} y={-H} width={3 * W} height={3 * H} fill={haze} opacity={0.12 + (0.5 - factor) * 0.2} />
       )}
     </g>
@@ -62,6 +64,11 @@ export const Background: React.FC<{
         {(kind === "street" || kind === "night") && <City W={W} H={H} night={kind === "night"} layer={layer} />}
         {kind === "sunset" && <Sunset W={W} H={H} layer={layer} />}
         {kind === "sky" && <Park W={W} H={H} layer={layer} />}
+        {kind === "snow" && <Snow W={W} H={H} layer={layer} />}
+        {kind === "hall" && <Hall W={W} H={H} layer={layer} />}
+        {kind === "studio" && <Studio W={W} H={H} />}
+        {kind === "bedroom" && <Bedroom W={W} H={H} layer={layer} />}
+        {kind === "kitchen" && <Kitchen W={W} H={H} layer={layer} />}
 
       </svg>
     </AbsoluteFill>
@@ -251,6 +258,160 @@ const Park: React.FC<{ W: number; H: number; layer: LayerFn }> = ({ W, H, layer 
       ))}
       {layer(1, (
         <rect x={-W} y={ground} width={W * 3} height={H - ground} fill="#8fc08e" />
+      ))}
+    </>
+  );
+};
+
+// Snowy village: a row of houses with warm windows, pines, snow on the ground (night-free winter street).
+const Snow: React.FC<{ W: number; H: number; layer: LayerFn }> = ({ W, H, layer }) => {
+  const groundY = H * 0.8;
+  const houses = Array.from({ length: 9 }, (_, i) => i);
+  return (
+    <>
+      <rect x={-W} y={0} width={3 * W} height={H * 0.6} fill="#cfe0ee" />
+      {layer(0.2, (
+        <>
+          {houses.map((i) => {
+            const x = i * 340 - 200;
+            return (
+              <g key={i}>
+                <rect x={x} y={groundY - 170} width={210} height={170} fill={["#f4efe6", "#dfe8ef", "#e9d9c6"][i % 3]} />
+                <polygon points={`${x - 12},${groundY - 170} ${x + 105},${groundY - 252} ${x + 222},${groundY - 170}`} fill="#8c4a3a" />
+                <rect x={x + 26} y={groundY - 120} width={40} height={44} fill="#f2c14e" opacity={0.85} />
+                <rect x={x + 130} y={groundY - 120} width={40} height={44} fill="#f2c14e" opacity={0.85} />
+              </g>
+            );
+          })}
+        </>
+      ))}
+      {layer(0.55, (
+        <>
+          {Array.from({ length: 12 }, (_, i) => {
+            const x = i * 180 - 60;
+            return (
+              <g key={i}>
+                <polygon points={`${x},${groundY - 40} ${x + 34},${groundY - 150} ${x + 68},${groundY - 40}`} fill="#3b6b57" />
+                <polygon points={`${x + 10},${groundY - 90} ${x + 34},${groundY - 150} ${x + 58},${groundY - 90}`} fill="#ffffff" opacity={0.9} />
+              </g>
+            );
+          })}
+        </>
+      ))}
+      {layer(1, (
+        <>
+          <rect x={-W} y={groundY} width={3 * W} height={H - groundY} fill="#f5f9fc" />
+          <rect x={-W} y={groundY} width={3 * W} height={10} fill="#cfdde9" />
+          {[0, 1, 2, 3].map((i) => (
+            <line key={i} x1={i * 520} y1={groundY + 40} x2={i * 520 + 300} y2={groundY + 40} stroke="#dbe6ef" strokeWidth={6} />
+          ))}
+        </>
+      ))}
+    </>
+  );
+};
+
+// Indoor hall: back wall with a red stage band, bleachers in rows, pennants on a line, a scoreboard, a wood floor.
+const Hall: React.FC<{ W: number; H: number; layer: LayerFn }> = ({ W, H, layer }) => {
+  const floorY = H * 0.74;
+  return (
+    <>
+      <rect x={-W} y={0} width={3 * W} height={floorY} fill="#efe6d6" />
+      {layer(0.4, (
+        <>
+          <rect x={W * 0.2} y={H * 0.36} width={W * 0.6} height={H * 0.28} fill="#d1473a" />
+          <rect x={W * 0.36} y={H * 0.4} width={W * 0.28} height={H * 0.1} fill="#222" />
+          <text x={W * 0.5} y={H * 0.47} textAnchor="middle" fontSize={H * 0.07} fontWeight={700} fill="#f2c14e" fontFamily="sans-serif">12:00</text>
+          {Array.from({ length: 26 }, (_, i) => (
+            <polygon key={i} points={`${i * 90 - 40},${H * 0.12} ${i * 90 + 8},${H * 0.12} ${i * 90 - 16},${H * 0.2}`} fill={["#2b4c8c", "#d1473a", "#f4f4f4"][i % 3]} />
+          ))}
+        </>
+      ))}
+      {layer(0.8, (
+        <>
+          {[0, 1, 2, 3].map((r) => (
+            <rect key={r} x={-W * 0.2} y={floorY - 170 - r * 34} width={W * 1.4} height={30} fill={["#8a8f9c", "#6c7384", "#5a6070", "#4c5263"][r]} />
+          ))}
+          {Array.from({ length: 80 }, (_, i) => (
+            <circle key={i} cx={-W * 0.2 + (i * 53) % (W * 1.4)} cy={floorY - 160 - Math.floor(i / 20) * 34} r={6} fill={["#2b4c8c", "#3f9a6b", "#d1473a", "#222"][i % 4]} />
+          ))}
+        </>
+      ))}
+      {layer(1, (
+        <>
+          <rect x={-W} y={floorY} width={3 * W} height={H - floorY} fill="#c98a52" />
+          {[0, 1, 2, 3, 4, 5, 6].map((i) => (
+            <line key={i} x1={i * 300 - 500} y1={floorY} x2={i * 300 - 200} y2={H} stroke="#b07540" strokeWidth={4} />
+          ))}
+        </>
+      ))}
+    </>
+  );
+};
+
+// TV studio: a blue backdrop, a screen frame, a presenter's desk, a LIVE bug and a countdown badge.
+const Studio: React.FC<{ W: number; H: number }> = ({ W, H }) => {
+  const deskY = H * 0.7;
+  return (
+    <>
+      <rect x={0} y={0} width={W} height={H} fill="#1d3360" />
+      <rect x={W * 0.12} y={H * 0.14} width={W * 0.76} height={H * 0.44} rx={10} fill="#2b4c8c" stroke="#101c36" strokeWidth={10} />
+      <rect x={W * 0.14} y={H * 0.16} width={W * 0.72} height={H * 0.4} rx={6} fill="#163a7a" />
+      <rect x={0} y={deskY} width={W} height={H - deskY} fill="#1a2a4c" />
+      <rect x={W * 0.2} y={deskY - 12} width={W * 0.6} height={26} rx={6} fill="#f4f4f4" />
+      <rect x={W * 0.2} y={deskY + 14} width={W * 0.6} height={H - deskY} fill="#2b4c8c" />
+      <rect x={W * 0.04} y={H * 0.05} width={W * 0.1} height={H * 0.06} rx={6} fill="#d1473a" />
+      <circle cx={W * 0.05} cy={H * 0.08} r={6} fill="#ffffff" />
+      <text x={W * 0.075} y={H * 0.095} fontSize={H * 0.032} fontWeight={700} fill="#ffffff" fontFamily="sans-serif">LIVE</text>
+      <circle cx={W * 0.93} cy={H * 0.08} r={H * 0.04} fill="#ffffff" opacity={0.9} />
+      <text x={W * 0.93} y={H * 0.095} textAnchor="middle" fontSize={H * 0.045} fontWeight={700} fill="#1d3360" fontFamily="sans-serif">5</text>
+    </>
+  );
+};
+
+// Bedroom: blue wall, a window onto snow, posters, a door, a wood floor. The bed and chair are props.
+const Bedroom: React.FC<{ W: number; H: number; layer: LayerFn }> = ({ W, H, layer }) => {
+  const floorY = H * 0.74;
+  return (
+    <>
+      <rect x={-W} y={0} width={3 * W} height={floorY} fill="#a9c2e0" />
+      {layer(0.35, (
+        <>
+          <rect x={W * 0.1} y={H * 0.16} width={W * 0.2} height={H * 0.3} fill="#f4f8fb" />
+          <rect x={W * 0.12} y={H * 0.18} width={W * 0.16} height={H * 0.26} fill="#7fa8cf" />
+          <rect x={W * 0.22} y={H * 0.16} width={W * 0.02} height={H * 0.3} fill="#e8a33d" />
+          <rect x={W * 0.55} y={H * 0.14} width={W * 0.12} height={H * 0.2} fill="#e0523a" />
+          <circle cx={W * 0.61} cy={H * 0.22} r={H * 0.05} fill="#e8a33d" />
+          <rect x={W * 0.78} y={H * 0.2} width={W * 0.1} height={H * 0.4} fill="#eef3f7" />
+        </>
+      ))}
+      {layer(1, (
+        <rect x={-W} y={floorY} width={3 * W} height={H - floorY} fill="#b8793f" />
+      ))}
+    </>
+  );
+};
+
+// Kitchen: cream wall, cabinets on top, a window, a green and white checker floor (the table and fridge are props).
+const Kitchen: React.FC<{ W: number; H: number; layer: LayerFn }> = ({ W, H, layer }) => {
+  const floorY = H * 0.74;
+  return (
+    <>
+      <rect x={-W} y={0} width={3 * W} height={floorY} fill="#efe9dc" />
+      {layer(0.35, (
+        <>
+          <rect x={W * 0.05} y={H * 0.12} width={W * 0.26} height={H * 0.12} fill="#f7f2e8" stroke="#d8cfbd" strokeWidth={4} />
+          <rect x={W * 0.7} y={H * 0.12} width={W * 0.26} height={H * 0.12} fill="#f7f2e8" stroke="#d8cfbd" strokeWidth={4} />
+          <rect x={W * 0.4} y={H * 0.18} width={W * 0.18} height={H * 0.2} fill="#cfe0ee" stroke="#b9c9d6" strokeWidth={6} />
+        </>
+      ))}
+      {layer(1, (
+        <>
+          <rect x={-W} y={floorY} width={3 * W} height={H - floorY} fill="#3f8f5a" />
+          {Array.from({ length: 40 }, (_, i) => (
+            <rect key={i} x={-W + (i % 20) * 160 + (Math.floor(i / 20) % 2) * 80} y={floorY + Math.floor(i / 20) * 60} width={80} height={60} fill="#f4f4f4" />
+          ))}
+        </>
       ))}
     </>
   );

@@ -4,9 +4,9 @@
 # - Short sentences (under MIN_SCENE seconds) join the one before them in the same paragraph, so no
 #   scene flashes by. Groups longer than MAX_SCENE are split at word boundaries into pieces of about
 #   PIECE seconds, each its own scene.
-# - Visuals come from shots.json: one entry per group, in order. Each piece of a group reuses the
-#   group's setting; the group's props are placed on the piece that holds their cue word (or the
-#   first piece, if they have no cue). Camera moves and poses change from piece to piece.
+# - Visuals come from shots.json (written by shots_spec.py): one entry per group, in order. Each piece
+#   of a group reuses the group's setting and cast; the group's props are placed on the piece that holds
+#   their cue word (or the first piece, if they have no cue). Camera moves change from piece to piece.
 # - Writes public/projects/burmese-internet/storyboard.json and src/remotion/active-storyboard.json.
 #
 # Run from the repo root:  python3 examples/burmese-internet/build_storyboard.py [--plan]
@@ -26,7 +26,35 @@ PALETTE = {
   "night": {"base": "#1f2a44", "accent": "#f2c14e"}, "street": {"base": "#7d8ea0", "accent": "#e0b04a"},
   "room": {"base": "#c98a52", "accent": "#6b8f4e"}, "sky": {"base": "#8ecbe8", "accent": "#8fc08e"},
   "sunset": {"base": "#e9825e", "accent": "#ffd27a"}, "plain": {"base": "#d9d4c7", "accent": "#8a8a8a"},
+  "snow": {"base": "#dfe9f2", "accent": "#f2c14e"}, "hall": {"base": "#e9e0cf", "accent": "#d1473a"},
+  "studio": {"base": "#1d3360", "accent": "#e0523a"}, "bedroom": {"base": "#a9c2e0", "accent": "#e8a33d"},
+  "kitchen": {"base": "#e9e3d6", "accent": "#3f8f5a"},
 }
+
+# The cast: the same people in every scene. Keys match `who` in shots_spec.py.
+CAST = {
+  "P": {"color": "#f2c14e", "backpack": True},
+  "F": {"color": "#3f9a6b", "hat": "cap", "hatColor": "#d1473a"},
+  "M": {"color": "#2a9d8f"},
+  "D": {"color": "#7a7f8c", "hat": "helmet", "hatColor": "#ffffff"},
+  "C": {"color": "#f4a261", "hat": "cap", "hatColor": "#3a6ea5", "size": 0.72},
+  "A": {"color": "#2b4c8c"},
+  "E": {"color": "#8b3a3a"},
+}
+
+
+def characters_for(shot, pose):
+    out = []
+    for i, c in enumerate(shot.get("characters", [])):
+        look = dict(CAST[c["who"]])
+        ch = {"id": f"{c['who'].lower()}{i}", "x": c["x"], "facing": c.get("facing", 1),
+              "pose": c.get("pose", pose), "color": look.pop("color")}
+        ch.update(look)
+        if "y" in c:
+            ch["y"] = c["y"]
+        out.append(ch)
+    return out
+
 
 sents = json.load(open(TIMINGS, encoding='utf-8'))
 SHOTS = [] if PLAN_ONLY else json.load(open(SHOTS_FILE, encoding='utf-8'))
@@ -122,6 +150,8 @@ for gi, g in enumerate(groups):
             cam = next(c for c in ['push-in', 'pan-left', 'pan-right', 'pull-out', 'static'] if c != cam)
         pose = poses[k % len(poses)]
         bg = shot['bg']
+        if bg not in PALETTE:
+            raise SystemExit(f"group {gi}: unknown background {bg!r}")
         # transitions: hard cut by default; a chapter break fades through black; a reveal flashes
         trans, tdur = "cut", 0.5
         if k == 0 and gi > 0 and g['para'] != groups[gi - 1]['para'] and g['para'] % CHAPTER_EVERY == 0:
@@ -130,26 +160,24 @@ for gi, g in enumerate(groups):
             trans, tdur = "flash", 0.4
         sid = f"scene-{len(scenes)+1:03d}"
         scenes.append({
-            "id": sid, "start": round(s, 2), "end": round(e, 2), "narration": text,
+            "id": sid, "group": gi, "start": round(s, 2), "end": round(e, 2), "narration": text,
             "background": bg, "palette": PALETTE[bg], "props": props,
-            "characters": ([{"id": "protagonist", "x": shot.get("x", 0.42), "facing": 1, "pose": pose,
-                             "color": "#f2dca6", "backpack": True}] if shot.get("character", True) else []),
+            "characters": characters_for(shot, pose),
             "camera": {"move": cam, "amount": 0.12 if cam.startswith(("push", "pull")) else 0.06},
             "transitionIn": trans, "transitionDuration": tdur,
         })
         segments.append({"start": round(s, 2), "end": round(e, 2), "text": text})
         t = e
 
-# no more than three scenes on one background in a row: the fourth switches to a related setting
-ALT_BG = {"street": "sky", "sky": "street", "room": "sunset", "sunset": "room", "night": "street", "plain": "sky"}
-run = 1
-for i in range(1, len(scenes)):
-    run = run + 1 if scenes[i]['background'] == scenes[i - 1]['background'] else 1
+# no more than three scenes on one background in a row: a longer run means the shots need another setting
+# counted per group: the pieces of one group share its setting, so a long group is still one setting
+run, bad = 1, []
+for gi, shot in enumerate(SHOTS):
+    run = run + 1 if gi and shot['bg'] == SHOTS[gi - 1]['bg'] else 1
     if run > 3:
-        alt = ALT_BG[scenes[i]['background']]
-        scenes[i]['background'] = alt
-        scenes[i]['palette'] = PALETTE[alt]
-        run = 1
+        bad.append(f"group {gi} ({shot['bg']}): {shot['meaning']}")
+if bad:
+    raise SystemExit('four or more groups in a row on one background; change bg in shots_spec.py:\n  ' + '\n  '.join(bad))
 
 total = sents[-1]['end']
 sb = {"title": TITLE, "fps": 30, "width": 1920, "height": 1080,

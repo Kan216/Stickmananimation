@@ -107,3 +107,32 @@ export const Bokeh: React.FC<{ width: number; height: number; pan: number; seed:
     </g>
   );
 };
+
+// Speech bubble: a white rounded box with a tail that points at the speaker (tx, ty in pixels).
+export const Bubble: React.FC<{
+  x: number; y: number; text: string; scale: number; delay: number; cued: boolean; tx: number; ty: number;
+}> = ({ x, y, text, scale, delay, cued, tx, ty }) => {
+  const frame = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const k = popAmount(frame, fps, delay, cued);
+  if (k <= 0) return null;
+  const fontSize = 30 * scale;
+  const w = Math.max(120 * scale, text.length * fontSize * 0.6 + 44 * scale);
+  const h = fontSize + 26 * scale;
+  // tail: from the bottom edge of the box toward the speaker
+  const dx = tx - x, dy = ty - y;
+  const len = Math.hypot(dx, dy) || 1;
+  const reach = Math.min(1, 300 / len); // the tail reaches toward the speaker, at most 300 px
+  const bx = dx * reach, by = dy * reach;
+  return (
+    <g opacity={Math.min(1, k)}>
+      <g transform={`translate(${x} ${y}) scale(${k})`}>
+        <path d={`M ${-10} ${h / 2 - 2} L ${bx} ${by} L ${10} ${h / 2 - 2} Z`} fill="#ffffff" stroke="#222" strokeWidth={3} strokeLinejoin="round" />
+        <rect x={-w / 2} y={-h / 2} width={w} height={h} rx={h / 2} fill="#ffffff" stroke="#222" strokeWidth={3} />
+        <text x={0} y={fontSize * 0.36} textAnchor="middle" fontSize={fontSize} fontWeight={700} fill={INK} fontFamily={FONT}>
+          {text}
+        </text>
+      </g>
+    </g>
+  );
+};

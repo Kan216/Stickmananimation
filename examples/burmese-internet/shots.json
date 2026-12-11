@@ -1,1715 +1,2799 @@
 [
   {
-    "bg": "sky",
-    "camera": "push-in",
-    "pose": "stand",
+    "meaning": "You wake up one morning in bed.",
+    "bg": "bedroom",
+    "characters": [
+      {
+        "who": "P",
+        "x": 0.42,
+        "pose": "lie",
+        "facing": 1,
+        "y": 0.72
+      }
+    ],
     "props": [
       {
-        "kind": "sun",
-        "x": 0.3,
-        "y": 0.25,
-        "cue": "မနက်ခင်း"
+        "kind": "bed",
+        "x": 0.42,
+        "y": 0.66,
+        "scale": 1.4
+      },
+      {
+        "kind": "bubble",
+        "x": 0.66,
+        "y": 0.3,
+        "scale": 1,
+        "cue": "နိုးလာတယ်",
+        "text": "နိုးလာတယ်"
       }
-    ]
+    ],
+    "flash": false,
+    "camera": "push-in"
   },
   {
-    "bg": "room",
-    "camera": "push-in",
-    "pose": "point",
+    "meaning": "You pick up your phone and the signal bars have gone.",
+    "bg": "bedroom",
+    "characters": [
+      {
+        "who": "P",
+        "x": 0.36,
+        "pose": "hold",
+        "facing": 1
+      }
+    ],
     "props": [
       {
         "kind": "nosignal",
-        "x": 0.72,
-        "y": 0.5,
+        "x": 0.6,
+        "y": 0.42,
         "scale": 1.1,
-        "cue": "လိုင်းတိုင်လေးတွေ"
+        "cue": "ဖုန်းကို"
       }
-    ]
+    ],
+    "flash": false,
+    "camera": "static"
   },
   {
+    "meaning": "The Wi-Fi symbol is also gone.",
     "bg": "room",
-    "camera": "static",
-    "pose": "sad",
+    "characters": [
+      {
+        "who": "P",
+        "x": 0.42,
+        "pose": "think",
+        "facing": 1
+      }
+    ],
     "props": [
       {
-        "kind": "nosignal",
-        "x": 0.72,
-        "y": 0.5,
+        "kind": "router",
+        "x": 0.66,
+        "y": 0.66,
         "scale": 1.1,
         "cue": "Wi-Fi"
       },
       {
         "kind": "label",
-        "text": "Wi-Fi",
-        "cue": "Wi-Fi",
-        "x": 0.58,
-        "y": 0.26,
+        "x": 0.66,
+        "y": 0.36,
         "scale": 1,
-        "tx": 0.72,
-        "ty": 0.42
+        "cue": "Wi-Fi",
+        "text": "Wi-Fi",
+        "tx": 0.66,
+        "ty": 0.5
       }
-    ]
+    ],
+    "flash": false,
+    "camera": "pan-right"
   },
   {
+    "meaning": "No messages load, only a spinning circle; one hour passes.",
     "bg": "room",
-    "camera": "pull-out",
-    "pose": "sit",
+    "characters": [
+      {
+        "who": "P",
+        "x": 0.36,
+        "pose": "hold",
+        "facing": 1
+      }
+    ],
     "props": [
+      {
+        "kind": "gauge",
+        "x": 0.66,
+        "y": 0.36,
+        "scale": 1.1,
+        "cue": "စက်ဝိုင်းလေး"
+      },
       {
         "kind": "clock",
-        "x": 0.72,
+        "x": 0.2,
         "y": 0.3,
+        "scale": 1.0,
         "cue": "တစ်နာရီ"
+      },
+      {
+        "kind": "bubble",
+        "x": 0.66,
+        "y": 0.2,
+        "scale": 1,
+        "cue": "တစ်နာရီ",
+        "text": "တစ်နာရီ"
       }
-    ]
+    ],
+    "flash": false,
+    "camera": "pull-out"
   },
   {
-    "bg": "plain",
-    "camera": "static",
-    "pose": "sit",
+    "meaning": "It does not come back. One day passes.",
+    "bg": "sunset",
+    "characters": [
+      {
+        "who": "P",
+        "x": 0.42,
+        "pose": "sad",
+        "facing": 1
+      }
+    ],
     "props": [
       {
-        "kind": "hourglass",
+        "kind": "calendar",
         "x": 0.7,
-        "y": 0.66,
+        "y": 0.32,
+        "scale": 1.1,
         "cue": "တစ်ရက်"
       },
       {
         "kind": "card",
-        "text": "တစ်ရက်",
-        "cue": "တစ်ရက်",
         "x": 0.5,
         "y": 0.2,
-        "scale": 1
-      }
-    ]
-  },
-  {
-    "bg": "night",
-    "camera": "push-in",
-    "pose": "think",
-    "props": [
-      {
-        "kind": "globe",
-        "x": 0.72,
-        "y": 0.3,
-        "cue": "မြန်မာနိုင်ငံ"
-      },
-      {
-        "kind": "nosignal",
-        "x": 0.25,
-        "y": 0.5,
-        "scale": 1.1,
-        "cue": "ပြတ်တောက်သွားတယ်"
-      },
-      {
-        "kind": "label",
-        "text": "ပြတ်တောက်",
-        "cue": "ပြတ်တောက်သွားတယ်",
-        "x": 0.39,
-        "y": 0.26,
         "scale": 1,
-        "tx": 0.25,
-        "ty": 0.42
-      }
-    ]
-  },
-  {
-    "bg": "street",
-    "camera": "pan-right",
-    "pose": "stand",
-    "props": [
-      {
-        "kind": "closed",
-        "x": 0.25,
-        "y": 0.66,
-        "cue": "ရပ်တန့်သွား"
-      }
-    ]
-  },
-  {
-    "bg": "street",
-    "camera": "push-in",
-    "pose": "point",
-    "props": [
-      {
-        "kind": "nosignal",
-        "x": 0.25,
-        "y": 0.5,
-        "scale": 1.1,
-        "cue": "ဖုန်းလိုင်းတွေ"
+        "cue": "တစ်ရက်",
+        "text": "တစ်ရက်"
       },
       {
-        "kind": "coin",
-        "x": 0.75,
-        "y": 0.4,
-        "cue": "ငွေလွှဲ"
-      },
-      {
-        "kind": "label",
-        "text": "ဖုန်းလိုင်း",
-        "cue": "ဖုန်းလိုင်းတွေ",
-        "x": 0.39,
-        "y": 0.26,
+        "kind": "bubble",
+        "x": 0.26,
+        "y": 0.2,
         "scale": 1,
-        "tx": 0.25,
-        "ty": 0.42
-      }
-    ]
-  },
-  {
-    "bg": "sky",
-    "camera": "pan-left",
-    "pose": "think",
-    "props": [
-      {
-        "kind": "ship",
-        "x": 0.25,
-        "y": 0.7,
-        "cue": "ပင်လယ်ရေအောက်"
-      },
-      {
-        "kind": "tower",
-        "x": 0.75,
-        "y": 0.68,
-        "scale": 0.7,
-        "cue": "တာဝါတိုင်တွေ"
-      }
-    ]
-  },
-  {
-    "bg": "plain",
-    "camera": "static",
-    "pose": "stand",
-    "props": [
-      {
-        "kind": "dream",
-        "x": 0.5,
-        "y": 0.3,
-        "cue": "စိတ်ကူးယဉ်"
-      }
-    ]
-  },
-  {
-    "bg": "plain",
-    "camera": "push-in",
-    "pose": "think",
-    "props": [
-      {
-        "kind": "bulb",
-        "x": 0.7,
-        "y": 0.3,
-        "cue": "မေးခွန်း"
+        "cue": "ပြန်မလာဘူး",
+        "text": "ပြန်မလာဘူး"
       }
     ],
-    "flash": true
+    "flash": false,
+    "camera": "pan-left"
   },
   {
-    "bg": "street",
-    "camera": "pan-right",
-    "pose": "stand",
-    "props": [
-      {
-        "kind": "family",
-        "x": 0.72,
-        "y": 0.66,
-        "cue": "လူ့အဖွဲ့အစည်း"
-      }
-    ]
-  },
-  {
-    "bg": "plain",
-    "camera": "push-in",
-    "pose": "think",
-    "props": [
-      {
-        "kind": "mask",
-        "x": 0.75,
-        "y": 0.4,
-        "cue": "ပုန်းကွယ်"
-      }
-    ]
-  },
-  {
+    "meaning": "One week passes; then the whole country loses the internet for a year.",
     "bg": "room",
-    "camera": "push-in",
-    "pose": "point",
+    "characters": [
+      {
+        "who": "P",
+        "x": 0.6,
+        "pose": "think",
+        "facing": -1
+      }
+    ],
     "props": [
       {
-        "kind": "laptop",
-        "x": 0.72,
+        "kind": "calendar",
+        "x": 0.22,
+        "y": 0.34,
+        "scale": 1.0,
+        "cue": "တစ်ပတ်"
+      },
+      {
+        "kind": "map",
+        "x": 0.38,
         "y": 0.5,
-        "cue": "အင်တာနက်ဆိုတာ"
+        "scale": 0.9,
+        "cue": "မြန်မာနိုင်ငံတစ်ဝန်းလုံး"
       },
       {
-        "kind": "label",
-        "text": "အင်တာနက်",
-        "cue": "အင်တာနက်ဆိုတာ",
-        "x": 0.58,
-        "y": 0.26,
+        "kind": "card",
+        "x": 0.66,
+        "y": 0.2,
         "scale": 1,
-        "tx": 0.72,
-        "ty": 0.42
+        "cue": "တစ်နှစ်လုံး",
+        "text": "တစ်နှစ်လုံး"
       }
-    ]
+    ],
+    "flash": false,
+    "camera": "push-in"
   },
   {
-    "bg": "sunset",
-    "camera": "pull-out",
-    "pose": "think",
+    "meaning": "At that moment everything we rely on daily stops at once.",
+    "bg": "street",
+    "characters": [
+      {
+        "who": "P",
+        "x": 0.42,
+        "pose": "stand",
+        "facing": 1
+      }
+    ],
     "props": [
       {
-        "kind": "phone",
-        "x": 0.75,
-        "y": 0.6,
-        "cue": "မှီခိုမှု"
+        "kind": "shutter",
+        "x": 0.2,
+        "y": 0.66,
+        "scale": 1.2,
+        "cue": "တစ်ပြိုင်နက်တည်း"
       },
       {
-        "kind": "scales",
-        "x": 0.3,
+        "kind": "shop",
+        "x": 0.72,
         "y": 0.66,
-        "cue": "နှစ်ခုစလုံး"
+        "scale": 1.2,
+        "cue": "ရပ်တန့်သွား"
       }
-    ]
+    ],
+    "flash": false,
+    "camera": "static"
   },
   {
+    "meaning": "Phone signal is gone, online money transfer fails, Facebook and YouTube disappear.",
     "bg": "room",
-    "camera": "push-in",
-    "pose": "point",
+    "characters": [
+      {
+        "who": "P",
+        "x": 0.4,
+        "pose": "hold",
+        "facing": 1
+      }
+    ],
     "props": [
       {
         "kind": "nosignal",
         "x": 0.22,
+        "y": 0.4,
+        "scale": 1.0,
+        "cue": "ဖုန်းလိုင်းတွေ"
+      },
+      {
+        "kind": "label",
+        "x": 0.22,
+        "y": 0.2,
+        "scale": 1,
+        "cue": "ဖုန်းလိုင်းတွေ",
+        "text": "ဖုန်းလိုင်း",
+        "tx": 0.22,
+        "ty": 0.34
+      },
+      {
+        "kind": "coin",
+        "x": 0.62,
+        "y": 0.42,
+        "scale": 1.0,
+        "cue": "ငွေလွှဲ"
+      },
+      {
+        "kind": "tv",
+        "x": 0.8,
+        "y": 0.62,
+        "scale": 1.1,
+        "cue": "YouTube"
+      }
+    ],
+    "flash": false,
+    "camera": "pan-right"
+  },
+  {
+    "meaning": "Some ask whether this could happen; undersea cables, telecom towers and power grids carry the country.",
+    "bg": "sky",
+    "characters": [
+      {
+        "who": "P",
+        "x": 0.42,
+        "pose": "think",
+        "facing": 1
+      }
+    ],
+    "props": [
+      {
+        "kind": "cable",
+        "x": 0.5,
+        "y": 0.26,
+        "scale": 1.0,
+        "cue": "ကေဘယ်ကြိုးတွေ"
+      },
+      {
+        "kind": "pole",
+        "x": 0.18,
+        "y": 0.66,
+        "scale": 1.2,
+        "cue": "လျှပ်စစ်ဓာတ်အား"
+      },
+      {
+        "kind": "tower",
+        "x": 0.82,
+        "y": 0.66,
+        "scale": 1.2,
+        "cue": "ဆက်သွယ်ရေး တာဝါတိုင်တွေ"
+      },
+      {
+        "kind": "bubble",
+        "x": 0.3,
+        "y": 0.2,
+        "scale": 1,
+        "cue": "ဖြစ်နိုင်ပါ့မလား",
+        "text": "ဖြစ်နိုင်ပါ့မလား"
+      }
+    ],
+    "flash": false,
+    "camera": "pull-out"
+  },
+  {
+    "meaning": "This is not an impossible fantasy story.",
+    "bg": "sky",
+    "characters": [
+      {
+        "who": "P",
+        "x": 0.4,
+        "pose": "point",
+        "facing": 1
+      }
+    ],
+    "props": [
+      {
+        "kind": "dream",
+        "x": 0.7,
+        "y": 0.3,
+        "scale": 1.0,
+        "cue": "စိတ်ကူးယဉ်"
+      }
+    ],
+    "flash": false,
+    "camera": "pan-left"
+  },
+  {
+    "meaning": "A better question is not whether it could happen but what would change.",
+    "bg": "plain",
+    "characters": [
+      {
+        "who": "P",
+        "x": 0.42,
+        "pose": "think",
+        "facing": 1
+      }
+    ],
+    "props": [
+      {
+        "kind": "bulb",
+        "x": 0.5,
+        "y": 0.28,
+        "scale": 1.1,
+        "cue": "မေးခွန်း"
+      }
+    ],
+    "flash": true,
+    "camera": "push-in"
+  },
+  {
+    "meaning": "What would happen to our society if it did happen?",
+    "bg": "street",
+    "characters": [
+      {
+        "who": "P",
+        "x": 0.36,
+        "pose": "point",
+        "facing": 1
+      }
+    ],
+    "props": [
+      {
+        "kind": "family",
+        "x": 0.66,
+        "y": 0.66,
+        "scale": 1.1,
+        "cue": "လူ့အဖွဲ့အစည်း"
+      }
+    ],
+    "flash": false,
+    "camera": "static"
+  },
+  {
+    "meaning": "Beneath the surface, a deeper question is hidden.",
+    "bg": "night",
+    "characters": [
+      {
+        "who": "P",
+        "x": 0.42,
+        "pose": "think",
+        "facing": 1
+      }
+    ],
+    "props": [
+      {
+        "kind": "mask",
+        "x": 0.7,
+        "y": 0.36,
+        "scale": 1.1,
+        "cue": "ပုန်းကွယ်နေပါတယ်"
+      }
+    ],
+    "flash": false,
+    "camera": "pan-right"
+  },
+  {
+    "meaning": "Is the internet a basic right that opens opportunity for people?",
+    "bg": "room",
+    "characters": [
+      {
+        "who": "P",
+        "x": 0.4,
+        "pose": "type",
+        "facing": 1
+      }
+    ],
+    "props": [
+      {
+        "kind": "laptop",
+        "x": 0.66,
         "y": 0.5,
         "scale": 1.1,
-        "cue": "ဖုန်းစကရင်"
+        "cue": "အင်တာနက်ဆိုတာ"
+      },
+      {
+        "kind": "label",
+        "x": 0.66,
+        "y": 0.28,
+        "scale": 1,
+        "cue": "အင်တာနက်ဆိုတာ",
+        "text": "အင်တာနက်",
+        "tx": 0.66,
+        "ty": 0.42
+      }
+    ],
+    "flash": false,
+    "camera": "pull-out"
+  },
+  {
+    "meaning": "Or is it a dependence we made ourselves? Or both at once?",
+    "bg": "plain",
+    "characters": [
+      {
+        "who": "P",
+        "x": 0.4,
+        "pose": "think",
+        "facing": 1
+      }
+    ],
+    "props": [
+      {
+        "kind": "scales",
+        "x": 0.7,
+        "y": 0.4,
+        "scale": 1.1,
+        "cue": "နှစ်ခုစလုံး"
+      },
+      {
+        "kind": "phone",
+        "x": 0.22,
+        "y": 0.46,
+        "scale": 1.0,
+        "cue": "မှီခိုမှု"
+      }
+    ],
+    "flash": false,
+    "camera": "pan-left"
+  },
+  {
+    "meaning": "When the internet is gone, the phone screens go dark; you dust off an old radio and turn the knob.",
+    "bg": "room",
+    "characters": [
+      {
+        "who": "P",
+        "x": 0.36,
+        "pose": "point",
+        "facing": 1
+      }
+    ],
+    "props": [
+      {
+        "kind": "nosignal",
+        "x": 0.22,
+        "y": 0.36,
+        "scale": 1.0,
+        "cue": "ဖုန်းစကရင်တွေ"
       },
       {
         "kind": "radio",
-        "x": 0.64,
+        "x": 0.68,
         "y": 0.66,
+        "scale": 1.2,
         "cue": "ရေဒီယို"
       }
-    ]
+    ],
+    "flash": false,
+    "camera": "push-in"
   },
   {
+    "meaning": "Hissing static, and a human voice far away.",
     "bg": "night",
-    "camera": "static",
-    "pose": "think",
+    "characters": [
+      {
+        "who": "P",
+        "x": 0.6,
+        "pose": "think",
+        "facing": -1
+      }
+    ],
     "props": [
       {
         "kind": "radio",
-        "x": 0.5,
+        "x": 0.3,
         "y": 0.66,
+        "scale": 1.2,
         "cue": "လှိုင်းဖမ်းသံ"
+      },
+      {
+        "kind": "waves",
+        "x": 0.3,
+        "y": 0.36,
+        "scale": 1.0
       }
-    ]
+    ],
+    "flash": false,
+    "camera": "static"
   },
   {
-    "bg": "plain",
-    "camera": [
-      "pan-left",
-      "pan-right"
-    ],
-    "pose": [
-      "point",
-      "think"
+    "meaning": "To understand the cost of a year without internet, look back at how the internet entered our country.",
+    "bg": "room",
+    "characters": [
+      {
+        "who": "P",
+        "x": 0.42,
+        "pose": "read",
+        "facing": 1
+      }
     ],
     "props": [
       {
-        "kind": "globe",
-        "x": 0.75,
-        "y": 0.3,
-        "cue": "နိုင်ငံထဲကို"
+        "kind": "calendar",
+        "x": 0.28,
+        "y": 0.32,
+        "scale": 1.0,
+        "cue": "နောက်ခံသမိုင်း"
       },
       {
         "kind": "hourglass",
-        "x": 0.25,
-        "y": 0.66,
-        "cue": "နောက်ခံသမိုင်း"
+        "x": 0.72,
+        "y": 0.62,
+        "scale": 1.0,
+        "cue": "တစ်နှစ်လုံး"
       }
-    ]
+    ],
+    "flash": false,
+    "camera": "pan-right"
   },
   {
+    "meaning": "Over the last decade, Myanmar was almost completely cut off from the internet.",
     "bg": "sunset",
-    "camera": "push-in",
-    "pose": "sad",
+    "characters": [
+      {
+        "who": "P",
+        "x": 0.42,
+        "pose": "sad",
+        "facing": 1
+      }
+    ],
     "props": [
       {
         "kind": "clock",
         "x": 0.7,
         "y": 0.3,
+        "scale": 1.0,
         "cue": "ဆယ်စုနှစ်"
       }
-    ]
+    ],
+    "flash": false,
+    "camera": "pull-out"
   },
   {
-    "bg": "room",
-    "camera": "pan-left",
-    "pose": "point",
+    "meaning": "Before 2013 a SIM card was a dream for ordinary people, hundreds of dollars.",
+    "bg": "street",
+    "characters": [
+      {
+        "who": "P",
+        "x": 0.42,
+        "pose": "sad",
+        "facing": 1
+      }
+    ],
     "props": [
       {
         "kind": "phone",
-        "x": 0.3,
-        "y": 0.6,
+        "x": 0.7,
+        "y": 0.46,
+        "scale": 1.0,
         "cue": "ဆင်းမ်ကတ်"
       },
       {
         "kind": "coin",
-        "x": 0.72,
-        "y": 0.4,
+        "x": 0.26,
+        "y": 0.42,
+        "scale": 1.0,
         "cue": "ဒေါ်လာ"
+      },
+      {
+        "kind": "label",
+        "x": 0.26,
+        "y": 0.26,
+        "scale": 1,
+        "cue": "ဒေါ်လာ",
+        "text": "ဒေါ်လာ",
+        "tx": 0.26,
+        "ty": 0.38
       }
-    ]
+    ],
+    "flash": false,
+    "camera": "pan-left"
   },
   {
+    "meaning": "Across the country, only about one percent of people used the internet, and only in city cafes.",
     "bg": "street",
-    "camera": "pan-right",
-    "pose": "stand",
+    "characters": [
+      {
+        "who": "P",
+        "x": 0.42,
+        "pose": "stand",
+        "facing": 1
+      }
+    ],
     "props": [
       {
-        "kind": "shop",
-        "x": 0.72,
+        "kind": "gauge",
+        "x": 0.24,
+        "y": 0.32,
+        "scale": 1.0,
+        "cue": "တစ်ရာခိုင်နှုန်း"
+      },
+      {
+        "kind": "cup",
+        "x": 0.66,
         "y": 0.66,
+        "scale": 1.2,
         "cue": "ကဖေးဆိုင်လေးတွေ"
       }
-    ]
+    ],
+    "flash": false,
+    "camera": "push-in"
   },
   {
-    "bg": "sky",
-    "camera": "push-in",
-    "pose": "happy",
+    "meaning": "In 2014 the telecom reform sparked a digital revolution overnight.",
+    "bg": "plain",
+    "characters": [
+      {
+        "who": "P",
+        "x": 0.42,
+        "pose": "wave",
+        "facing": 1
+      }
+    ],
     "props": [
+      {
+        "kind": "card",
+        "x": 0.5,
+        "y": 0.2,
+        "scale": 1,
+        "cue": "၂၀၁၄",
+        "text": "၂၀၁၄"
+      },
       {
         "kind": "chartup",
-        "x": 0.72,
-        "y": 0.45,
-        "cue": "တော်လှန်ရေး"
+        "x": 0.74,
+        "y": 0.44,
+        "scale": 1.0,
+        "cue": "ဒစ်ဂျစ်တယ်"
       }
-    ]
+    ],
+    "flash": false,
+    "camera": "static"
   },
   {
+    "meaning": "SIM card prices fell to 1,500 kyat, and Myanmar leapt straight to smartphones.",
     "bg": "street",
-    "camera": "pan-left",
-    "pose": "wave",
+    "characters": [
+      {
+        "who": "P",
+        "x": 0.42,
+        "pose": "hold",
+        "facing": 1
+      }
+    ],
     "props": [
       {
-        "kind": "phone",
-        "x": 0.72,
-        "y": 0.6,
-        "cue": "စမတ်ဖုန်း"
+        "kind": "chartdown",
+        "x": 0.22,
+        "y": 0.34,
+        "scale": 1.0,
+        "cue": "၁,၅၀၀ ကျပ်"
       },
       {
-        "kind": "tag",
-        "x": 0.25,
-        "y": 0.5,
-        "cue": "ကျပ်"
+        "kind": "label",
+        "x": 0.22,
+        "y": 0.2,
+        "scale": 1,
+        "cue": "၁,၅၀၀ ကျပ်",
+        "text": "၁,၅၀၀ ကျပ်",
+        "tx": 0.22,
+        "ty": 0.32
+      },
+      {
+        "kind": "phone",
+        "x": 0.66,
+        "y": 0.48,
+        "scale": 1.1,
+        "cue": "စမတ်ဖုန်း"
       }
-    ]
+    ],
+    "flash": false,
+    "camera": "pan-right"
   },
   {
-    "bg": "sky",
-    "camera": "push-in",
-    "pose": "happy",
+    "meaning": "Within a few years millions held the whole world in their palm.",
+    "bg": "plain",
+    "characters": [
+      {
+        "who": "P",
+        "x": 0.42,
+        "pose": "hold",
+        "facing": 1
+      }
+    ],
     "props": [
+      {
+        "kind": "crowd",
+        "x": 0.5,
+        "y": 0.66,
+        "scale": 1.0,
+        "cue": "လူသန်းပေါင်းများစွာ"
+      },
       {
         "kind": "globe",
-        "x": 0.72,
+        "x": 0.64,
         "y": 0.3,
+        "scale": 1.2,
         "cue": "ကမ္ဘာကြီး"
-      },
-      {
-        "kind": "phone",
-        "x": 0.3,
-        "y": 0.55,
-        "cue": "လက်ဖဝါး"
       }
-    ]
+    ],
+    "flash": false,
+    "camera": "pull-out"
   },
   {
+    "meaning": "Digital technology replaced old systems instead of just helping them.",
     "bg": "room",
-    "camera": [
-      "push-in",
-      "pan-left"
+    "characters": [
+      {
+        "who": "P",
+        "x": 0.42,
+        "pose": "type",
+        "facing": 1
+      }
     ],
-    "pose": "point",
     "props": [
       {
         "kind": "laptop",
-        "x": 0.3,
+        "x": 0.68,
         "y": 0.5,
+        "scale": 1.0,
         "cue": "ဒစ်ဂျစ်တယ်"
       },
       {
         "kind": "chartdown",
-        "x": 0.75,
-        "y": 0.3,
+        "x": 0.24,
+        "y": 0.34,
+        "scale": 1.0,
         "cue": "ရှေးဟောင်း"
       }
-    ]
+    ],
+    "flash": false,
+    "camera": "pan-left"
   },
   {
+    "meaning": "People send money by mobile wallet; Facebook pages became the market instead of local shops.",
     "bg": "street",
-    "camera": [
-      "pan-right",
-      "push-in"
+    "characters": [
+      {
+        "who": "P",
+        "x": 0.34,
+        "pose": "hold",
+        "facing": 1
+      },
+      {
+        "who": "F",
+        "x": 0.66,
+        "pose": "hold",
+        "facing": -1
+      }
     ],
-    "pose": "walk",
     "props": [
       {
         "kind": "bag",
-        "x": 0.25,
+        "x": 0.22,
         "y": 0.66,
+        "scale": 1.1,
         "cue": "မိုဘိုင်းပိုက်ဆံအိတ်"
       },
       {
+        "kind": "shop",
+        "x": 0.5,
+        "y": 0.66,
+        "scale": 1.0,
+        "cue": "ရပ်ကွက်ထဲက"
+      },
+      {
         "kind": "phone",
-        "x": 0.72,
-        "y": 0.55,
+        "x": 0.78,
+        "y": 0.44,
+        "scale": 0.9,
         "cue": "Facebook"
       }
-    ]
+    ],
+    "flash": false,
+    "camera": "push-in"
   },
   {
+    "meaning": "Cut the internet cable for a whole year and we lose more than entertainment.",
     "bg": "plain",
-    "camera": "push-in",
-    "pose": "sad",
+    "characters": [
+      {
+        "who": "P",
+        "x": 0.42,
+        "pose": "sad",
+        "facing": 1
+      }
+    ],
     "props": [
       {
         "kind": "nosignal",
-        "x": 0.5,
-        "y": 0.5,
+        "x": 0.6,
+        "y": 0.42,
         "scale": 1.1,
-        "cue": "ဖြတ်တောက်"
+        "cue": "ဖြတ်တောက်လိုက်မယ်"
       },
       {
         "kind": "label",
-        "text": "ဖြတ်တောက်",
-        "cue": "ဖြတ်တောက်",
-        "x": 0.36,
+        "x": 0.6,
         "y": 0.26,
         "scale": 1,
-        "tx": 0.5,
-        "ty": 0.42
+        "cue": "ဖြတ်တောက်လိုက်မယ်",
+        "text": "ဖြတ်တောက်",
+        "tx": 0.6,
+        "ty": 0.36
       }
-    ]
+    ],
+    "flash": false,
+    "camera": "static"
   },
   {
-    "bg": "street",
-    "camera": [
-      "pan-left",
-      "pan-right"
+    "meaning": "Past shutdowns in some regions cost billions of dollars and made life hard for local people.",
+    "bg": "night",
+    "characters": [
+      {
+        "who": "P",
+        "x": 0.42,
+        "pose": "sad",
+        "facing": 1
+      }
     ],
-    "pose": "think",
     "props": [
       {
         "kind": "chartdown",
-        "x": 0.72,
-        "y": 0.35,
-        "cue": "ဘီလီယံ"
+        "x": 0.24,
+        "y": 0.34,
+        "scale": 1.0,
+        "cue": "ဒေါ်လာ ဘီလီယံနဲ့ချီ"
       },
       {
         "kind": "house",
-        "x": 0.2,
+        "x": 0.7,
         "y": 0.66,
+        "scale": 1.1,
         "cue": "ဒေသတချို့"
       }
-    ]
+    ],
+    "flash": false,
+    "camera": "pan-right"
   },
   {
+    "meaning": "Imagine this silence covering the whole country for exactly one year.",
     "bg": "night",
-    "camera": "pull-out",
-    "pose": "sad",
+    "characters": [
+      {
+        "who": "P",
+        "x": 0.42,
+        "pose": "sad",
+        "facing": 1
+      }
+    ],
     "props": [
       {
         "kind": "hourglass",
-        "x": 0.7,
+        "x": 0.66,
         "y": 0.66,
+        "scale": 1.1,
         "cue": "တစ်နှစ်တိတိ"
       },
       {
         "kind": "card",
-        "text": "တစ်နှစ်တိတိ",
-        "cue": "တစ်နှစ်တိတိ",
         "x": 0.5,
         "y": 0.2,
-        "scale": 1
+        "scale": 1,
+        "cue": "တစ်နှစ်တိတိ",
+        "text": "တစ်နှစ်တိတိ"
       }
-    ]
+    ],
+    "flash": false,
+    "camera": "pull-out"
   },
   {
+    "meaning": "The first and strongest impact is on the economy.",
     "bg": "street",
-    "camera": "pan-right",
-    "pose": "think",
+    "characters": [
+      {
+        "who": "P",
+        "x": 0.42,
+        "pose": "think",
+        "facing": 1
+      }
+    ],
     "props": [
       {
         "kind": "coin",
-        "x": 0.7,
-        "y": 0.4,
+        "x": 0.62,
+        "y": 0.36,
+        "scale": 1.3,
         "cue": "စီးပွားရေး"
       }
-    ]
+    ],
+    "flash": false,
+    "camera": "pan-left"
   },
   {
+    "meaning": "During the outage, people who earn from online work are hit first.",
     "bg": "room",
-    "camera": "push-in",
-    "pose": "sad",
-    "props": [
+    "characters": [
       {
-        "kind": "briefcase",
-        "x": 0.28,
-        "y": 0.66,
-        "cue": "အသက်မွေးဝမ်းကျောင်း"
-      },
+        "who": "P",
+        "x": 0.42,
+        "pose": "sad",
+        "facing": 1
+      }
+    ],
+    "props": [
       {
         "kind": "laptop",
-        "x": 0.72,
+        "x": 0.66,
         "y": 0.5,
+        "scale": 1.0,
         "cue": "အွန်လိုင်းပေါ်ကနေ"
       }
-    ]
+    ],
+    "flash": false,
+    "camera": "push-in"
   },
   {
+    "meaning": "Digital marketers, online shops, money transfer and delivery apps all hit a wall.",
     "bg": "street",
-    "camera": [
-      "push-in",
-      "pan-right"
+    "characters": [
+      {
+        "who": "P",
+        "x": 0.42,
+        "pose": "carry",
+        "facing": 1
+      }
     ],
-    "pose": "walk",
     "props": [
       {
-        "kind": "shop",
-        "x": 0.2,
+        "kind": "parcel",
+        "x": 0.6,
         "y": 0.66,
-        "cue": "ဈေးဆိုင်တွေ"
+        "scale": 1.1,
+        "cue": "ပို့ဆောင်ရေး"
+      },
+      {
+        "kind": "shutter",
+        "x": 0.22,
+        "y": 0.66,
+        "scale": 1.1,
+        "cue": "တံတိုင်းကြီး"
       },
       {
         "kind": "cart",
-        "x": 0.72,
+        "x": 0.8,
         "y": 0.66,
-        "cue": "ပို့ဆောင်ရေး"
+        "scale": 1.0,
+        "cue": "အွန်လိုင်း ဈေးဆိုင်တွေ"
       }
-    ]
-  },
-  {
-    "bg": "room",
-    "camera": [
-      "push-in",
-      "pull-out"
     ],
-    "pose": "sad",
-    "props": [
-      {
-        "kind": "nosignal",
-        "x": 0.72,
-        "y": 0.55,
-        "scale": 1.1,
-        "cue": "ဆက်သွယ်လို့"
-      },
-      {
-        "kind": "coin",
-        "x": 0.25,
-        "y": 0.4,
-        "cue": "ဝင်ငွေ"
-      }
-    ]
+    "flash": false,
+    "camera": "static"
   },
   {
+    "meaning": "Customers cannot be reached, and in a day the city's digital income falls to zero.",
     "bg": "street",
-    "camera": "static",
-    "pose": "stand",
-    "props": [
+    "characters": [
       {
-        "kind": "house",
-        "x": 0.7,
-        "y": 0.66,
-        "cue": "မြို့ကြီးပြကြီး"
+        "who": "P",
+        "x": 0.42,
+        "pose": "hold",
+        "facing": 1
       }
-    ]
-  },
-  {
-    "bg": "sunset",
-    "camera": "pan-left",
-    "pose": "stand",
-    "props": [
-      {
-        "kind": "plant",
-        "x": 0.2,
-        "y": 0.66,
-        "cue": "စိုက်ပျိုးရေး"
-      }
-    ]
-  },
-  {
-    "bg": "sunset",
-    "camera": [
-      "push-in",
-      "pan-right"
     ],
-    "pose": "point",
     "props": [
       {
         "kind": "phone",
-        "x": 0.72,
-        "y": 0.55,
+        "x": 0.7,
+        "y": 0.44,
+        "scale": 1.0,
+        "cue": "ဖောက်သည်နဲ့ ဆက်သွယ်လို့"
+      },
+      {
+        "kind": "chartdown",
+        "x": 0.24,
+        "y": 0.34,
+        "scale": 1.0,
+        "cue": "ဝင်ငွေ သုည"
+      }
+    ],
+    "flash": false,
+    "camera": "pan-right"
+  },
+  {
+    "meaning": "The damage will not stay in big cities.",
+    "bg": "plain",
+    "characters": [
+      {
+        "who": "P",
+        "x": 0.42,
+        "pose": "point",
+        "facing": 1
+      }
+    ],
+    "props": [
+      {
+        "kind": "map",
+        "x": 0.66,
+        "y": 0.4,
+        "scale": 1.0,
+        "cue": "မြို့ကြီးပြကြီးတွေ"
+      }
+    ],
+    "flash": false,
+    "camera": "pull-out"
+  },
+  {
+    "meaning": "It spreads to rural farming too.",
+    "bg": "sky",
+    "characters": [
+      {
+        "who": "P",
+        "x": 0.42,
+        "pose": "stand",
+        "facing": 1
+      }
+    ],
+    "props": [
+      {
+        "kind": "plant",
+        "x": 0.64,
+        "y": 0.66,
+        "scale": 1.2,
+        "cue": "ကျေးလက်ဒေသက စိုက်ပျိုးရေး"
+      }
+    ],
+    "flash": false,
+    "camera": "pan-left"
+  },
+  {
+    "meaning": "Farmers in the delta and upper regions check city prices on their phones before dealing with brokers.",
+    "bg": "sky",
+    "characters": [
+      {
+        "who": "E",
+        "x": 0.42,
+        "pose": "hold",
+        "facing": 1
+      }
+    ],
+    "props": [
+      {
+        "kind": "phone",
+        "x": 0.66,
+        "y": 0.44,
+        "scale": 1.0,
         "cue": "ဖုန်းထဲကနေ"
       },
       {
         "kind": "plant",
         "x": 0.2,
         "y": 0.66,
+        "scale": 1.1,
         "cue": "တောင်သူလယ်သမား"
+      },
+      {
+        "kind": "coin",
+        "x": 0.8,
+        "y": 0.5,
+        "scale": 0.9,
+        "cue": "ပွဲစား"
       }
-    ]
+    ],
+    "flash": false,
+    "camera": "push-in"
   },
   {
-    "bg": "room",
-    "camera": [
-      "push-in",
-      "pan-left"
+    "meaning": "Without internet, market transparency disappears and farmers accept whatever the broker pays.",
+    "bg": "street",
+    "characters": [
+      {
+        "who": "E",
+        "x": 0.42,
+        "pose": "sad",
+        "facing": 1
+      }
     ],
-    "pose": "sad",
     "props": [
       {
         "kind": "nosignal",
-        "x": 0.72,
-        "y": 0.5,
-        "scale": 1.1,
-        "cue": "ဈေးကွက်"
+        "x": 0.66,
+        "y": 0.42,
+        "scale": 1.0,
+        "cue": "အင်တာနက်သာ မရှိတော့ရင်"
       },
       {
         "kind": "coin",
-        "x": 0.25,
-        "y": 0.4,
-        "cue": "ပွဲစား"
+        "x": 0.2,
+        "y": 0.48,
+        "scale": 0.9,
+        "cue": "ကြားခံပွဲစား"
       }
-    ]
+    ],
+    "flash": false,
+    "camera": "static"
   },
   {
+    "meaning": "Still, human economies can adapt surprisingly well.",
     "bg": "sky",
-    "camera": "push-in",
-    "pose": "stand",
+    "characters": [
+      {
+        "who": "P",
+        "x": 0.42,
+        "pose": "happy",
+        "facing": 1
+      }
+    ],
     "props": [
+      {
+        "kind": "plant",
+        "x": 0.64,
+        "y": 0.66,
+        "scale": 1.1,
+        "cue": "လိုက်လျောညီထွေ"
+      },
       {
         "kind": "tree",
-        "x": 0.8,
+        "x": 0.82,
         "y": 0.66,
-        "cue": "လိုက်လျောညီထွေ"
+        "scale": 1.1
       }
-    ]
+    ],
+    "flash": false,
+    "camera": "pan-right"
   },
   {
-    "bg": "room",
-    "camera": "static",
-    "pose": "point",
-    "props": [
-      {
-        "kind": "coin",
-        "x": 0.7,
-        "y": 0.45,
-        "cue": "ငွေသား"
-      }
-    ]
-  },
-  {
-    "bg": "plain",
-    "camera": "pull-out",
-    "pose": "think",
-    "props": [
-      {
-        "kind": "book",
-        "x": 0.3,
-        "y": 0.66,
-        "cue": "စာအုပ်"
-      }
-    ]
-  },
-  {
+    "meaning": "As digital trade collapses, people go back to carrying cash.",
     "bg": "street",
-    "camera": [
-      "pan-right",
-      "push-in"
-    ],
-    "pose": [
-      "happy",
-      "walk"
+    "characters": [
+      {
+        "who": "P",
+        "x": 0.42,
+        "pose": "carry",
+        "facing": 1
+      }
     ],
     "props": [
       {
-        "kind": "shop",
-        "x": 0.2,
+        "kind": "bag",
+        "x": 0.62,
         "y": 0.66,
-        "cue": "လက်ဖက်ရည်ဆိုင်"
+        "scale": 1.1,
+        "cue": "ငွေသား ကိုင်ဆောင်"
+      }
+    ],
+    "flash": false,
+    "camera": "pull-out"
+  },
+  {
+    "meaning": "Bank ledgers and sales receipts come back.",
+    "bg": "room",
+    "characters": [
+      {
+        "who": "P",
+        "x": 0.42,
+        "pose": "read",
+        "facing": 1
+      }
+    ],
+    "props": [
+      {
+        "kind": "bookshelf",
+        "x": 0.7,
+        "y": 0.66,
+        "scale": 1.2,
+        "cue": "ဘဏ်စာရင်း"
+      }
+    ],
+    "flash": false,
+    "camera": "pan-left"
+  },
+  {
+    "meaning": "Tea shops and market stalls become trade centres again, built on face-to-face trust.",
+    "bg": "street",
+    "characters": [
+      {
+        "who": "P",
+        "x": 0.36,
+        "pose": "stand",
+        "facing": 1
+      },
+      {
+        "who": "F",
+        "x": 0.66,
+        "pose": "stand",
+        "facing": -1
+      }
+    ],
+    "props": [
+      {
+        "kind": "cup",
+        "x": 0.22,
+        "y": 0.66,
+        "scale": 1.2,
+        "cue": "လက်ဖက်ရည်ဆိုင်တွေ"
       },
       {
         "kind": "stall",
-        "x": 0.72,
+        "x": 0.84,
         "y": 0.66,
-        "cue": "ဈေးတန်း"
+        "scale": 1.1,
+        "cue": "ဈေးတန်းတွေ"
       }
-    ]
+    ],
+    "flash": false,
+    "camera": "push-in"
   },
   {
+    "meaning": "A complex economic contradiction appears here.",
     "bg": "plain",
-    "camera": "static",
-    "pose": "think",
+    "characters": [
+      {
+        "who": "P",
+        "x": 0.42,
+        "pose": "think",
+        "facing": 1
+      }
+    ],
     "props": [
       {
         "kind": "scales",
         "x": 0.5,
-        "y": 0.66,
+        "y": 0.36,
+        "scale": 1.1,
         "cue": "ဝိရောဓိ"
       }
-    ]
+    ],
+    "flash": false,
+    "camera": "static"
   },
   {
-    "bg": "room",
-    "camera": "push-in",
-    "pose": "think",
-    "props": [
+    "meaning": "Are people poorer without internet, or do they trust each other more?",
+    "bg": "plain",
+    "characters": [
       {
-        "kind": "family",
-        "x": 0.72,
-        "y": 0.66,
-        "cue": "လူအချင်းချင်း"
-      },
+        "who": "P",
+        "x": 0.4,
+        "pose": "think",
+        "facing": 1
+      }
+    ],
+    "props": [
       {
         "kind": "coin",
-        "x": 0.25,
-        "y": 0.4,
-        "cue": "ပိုဆင်းရဲ"
+        "x": 0.22,
+        "y": 0.46,
+        "scale": 1.0,
+        "cue": "ဆင်းရဲ"
+      },
+      {
+        "kind": "family",
+        "x": 0.7,
+        "y": 0.66,
+        "scale": 1.1,
+        "cue": "ရင်းနှီး"
       }
-    ]
+    ],
+    "flash": false,
+    "camera": "pan-right"
   },
   {
-    "bg": "sky",
-    "camera": [
-      "push-in",
-      "pan-left",
-      "static"
-    ],
-    "pose": [
-      "happy",
-      "stand"
+    "meaning": "Both can happen together: the national economy shrinks, and local communities quietly rebuild trust.",
+    "bg": "street",
+    "characters": [
+      {
+        "who": "P",
+        "x": 0.4,
+        "pose": "think",
+        "facing": 1
+      },
+      {
+        "who": "F",
+        "x": 0.66,
+        "pose": "hold",
+        "facing": -1
+      }
     ],
     "props": [
       {
         "kind": "family",
-        "x": 0.2,
+        "x": 0.22,
         "y": 0.66,
+        "scale": 1.1,
         "cue": "လူသားချင်း"
       },
       {
-        "kind": "heart",
-        "x": 0.72,
-        "y": 0.3,
-        "cue": "ယုံကြည်မှု"
+        "kind": "chartdown",
+        "x": 0.8,
+        "y": 0.34,
+        "scale": 1.0,
+        "cue": "ကျုံ့ဝင်"
       }
-    ]
+    ],
+    "flash": false,
+    "camera": "pull-out"
   },
   {
-    "bg": "plain",
-    "camera": "static",
-    "pose": "think",
+    "meaning": "The second strong impact is on information and truth.",
+    "bg": "studio",
+    "characters": [
+      {
+        "who": "A",
+        "x": 0.5,
+        "pose": "point",
+        "facing": 1
+      }
+    ],
     "props": [
       {
         "kind": "mask",
-        "x": 0.5,
+        "x": 0.22,
         "y": 0.4,
+        "scale": 1.1,
         "cue": "သတင်းအချက်အလက်"
       }
-    ]
+    ],
+    "flash": false,
+    "camera": "pan-left"
   },
   {
+    "meaning": "The moment the internet is completely cut, the steady news flow stops and a frightening silence falls.",
     "bg": "night",
-    "camera": [
-      "push-in",
-      "pull-out"
+    "characters": [
+      {
+        "who": "P",
+        "x": 0.42,
+        "pose": "sad",
+        "facing": 1
+      }
     ],
-    "pose": "sad",
     "props": [
       {
         "kind": "nosignal",
-        "x": 0.6,
-        "y": 0.5,
+        "x": 0.62,
+        "y": 0.42,
         "scale": 1.1,
-        "cue": "ပြတ်တောက်သွား"
+        "cue": "ပြတ်တောက်သွားတဲ့"
+      },
+      {
+        "kind": "label",
+        "x": 0.62,
+        "y": 0.26,
+        "scale": 1,
+        "cue": "ပြတ်တောက်သွားတဲ့",
+        "text": "ပြတ်တောက်",
+        "tx": 0.62,
+        "ty": 0.36
+      },
+      {
+        "kind": "tv",
+        "x": 0.22,
+        "y": 0.46,
+        "scale": 1.1,
+        "cue": "သတင်းစီးဆင်းမှု"
       }
-    ]
+    ],
+    "flash": false,
+    "camera": "push-in"
   },
   {
+    "meaning": "In that gap, people are trapped between who is telling the truth and what is happening next door.",
     "bg": "night",
-    "camera": [
-      "static",
-      "push-in"
+    "characters": [
+      {
+        "who": "P",
+        "x": 0.36,
+        "pose": "sad",
+        "facing": 1
+      },
+      {
+        "who": "F",
+        "x": 0.66,
+        "pose": "think",
+        "facing": -1
+      }
     ],
-    "pose": "think",
     "props": [
       {
         "kind": "mask",
-        "x": 0.3,
-        "y": 0.4,
+        "x": 0.22,
+        "y": 0.36,
+        "scale": 1.0,
         "cue": "ဘယ်သူပြောတဲ့"
       },
       {
         "kind": "globe",
-        "x": 0.75,
+        "x": 0.82,
         "y": 0.3,
+        "scale": 1.1,
         "cue": "တစ်ဖက်မြို့နယ်"
       }
-    ]
+    ],
+    "flash": false,
+    "camera": "static"
   },
   {
-    "bg": "sunset",
-    "camera": "push-in",
-    "pose": "think",
-    "props": [
-      {
-        "kind": "hourglass",
-        "x": 0.7,
-        "y": 0.66,
-        "cue": "သမိုင်းကြောင်း"
-      }
-    ]
-  },
-  {
+    "meaning": "Looking at history, information has never fully died; it only changes its form.",
     "bg": "room",
-    "camera": "static",
-    "pose": "point",
-    "props": [
+    "characters": [
       {
-        "kind": "radio",
-        "x": 0.6,
-        "y": 0.66,
-        "cue": "ရေဒီယို"
+        "who": "P",
+        "x": 0.42,
+        "pose": "read",
+        "facing": 1
       }
-    ]
-  },
-  {
-    "bg": "street",
-    "camera": "pan-right",
-    "pose": "walk",
+    ],
     "props": [
       {
         "kind": "book",
-        "x": 0.25,
+        "x": 0.7,
         "y": 0.66,
-        "cue": "စာစောင်တွေ"
-      },
-      {
-        "kind": "truck",
-        "x": 0.75,
-        "y": 0.66,
-        "cue": "ယာဉ်မောင်း"
+        "scale": 1.0,
+        "cue": "သမိုင်းကြောင်း"
       }
-    ]
+    ],
+    "flash": false,
+    "camera": "pan-right"
   },
   {
-    "bg": "sky",
-    "camera": "push-in",
-    "pose": "happy",
+    "meaning": "Shortwave radio stations are listened to again.",
+    "bg": "room",
+    "characters": [
+      {
+        "who": "P",
+        "x": 0.42,
+        "pose": "point",
+        "facing": 1
+      }
+    ],
     "props": [
       {
-        "kind": "tower",
-        "x": 0.8,
-        "y": 0.68,
-        "scale": 0.7,
-        "cue": "ဖိုင်ဘာကေဘယ်ကြိုး"
+        "kind": "radio",
+        "x": 0.7,
+        "y": 0.66,
+        "scale": 1.2,
+        "cue": "ရေဒီယို"
       }
-    ]
+    ],
+    "flash": false,
+    "camera": "pull-out"
   },
   {
+    "meaning": "Notice boards, printed bulletins, tea shop tables and word of mouth become the veins of news again.",
+    "bg": "street",
+    "characters": [
+      {
+        "who": "P",
+        "x": 0.36,
+        "pose": "read",
+        "facing": 1
+      },
+      {
+        "who": "E",
+        "x": 0.66,
+        "pose": "stand",
+        "facing": -1
+      }
+    ],
+    "props": [
+      {
+        "kind": "board",
+        "x": 0.2,
+        "y": 0.36,
+        "scale": 1.1,
+        "cue": "ကြေညာသင်ပုန်း"
+      },
+      {
+        "kind": "book",
+        "x": 0.5,
+        "y": 0.66,
+        "scale": 1.0,
+        "cue": "ပုံနှိပ် စာစောင်"
+      },
+      {
+        "kind": "table",
+        "x": 0.8,
+        "y": 0.66,
+        "scale": 1.1,
+        "cue": "စားပွဲဝိုင်း"
+      }
+    ],
+    "flash": false,
+    "camera": "pan-left"
+  },
+  {
+    "meaning": "Even without fibre cables, human voices always find a way across borders.",
+    "bg": "sky",
+    "characters": [
+      {
+        "who": "P",
+        "x": 0.42,
+        "pose": "wave",
+        "facing": 1
+      }
+    ],
+    "props": [
+      {
+        "kind": "cable",
+        "x": 0.5,
+        "y": 0.3,
+        "scale": 1.0,
+        "cue": "ဖိုင်ဘာကေဘယ်ကြိုး"
+      },
+      {
+        "kind": "globe",
+        "x": 0.8,
+        "y": 0.3,
+        "scale": 0.9,
+        "cue": "နယ်နိမိတ်"
+      }
+    ],
+    "flash": false,
+    "camera": "push-in"
+  },
+  {
+    "meaning": "Offline news carries a dangerous shadow.",
     "bg": "night",
-    "camera": "push-in",
-    "pose": "sad",
+    "characters": [
+      {
+        "who": "P",
+        "x": 0.42,
+        "pose": "sad",
+        "facing": 1
+      }
+    ],
     "props": [
       {
         "kind": "mask",
-        "x": 0.6,
-        "y": 0.35,
+        "x": 0.66,
+        "y": 0.36,
+        "scale": 1.1,
         "cue": "အရိပ်မည်း"
       }
-    ]
+    ],
+    "flash": false,
+    "camera": "static"
   },
   {
+    "meaning": "Online there is algorithm deception and fake news, but you can cross-check sources and verify photos.",
     "bg": "room",
-    "camera": [
-      "pan-left",
-      "push-in"
+    "characters": [
+      {
+        "who": "P",
+        "x": 0.42,
+        "pose": "type",
+        "facing": 1
+      }
     ],
-    "pose": "think",
     "props": [
       {
         "kind": "laptop",
         "x": 0.7,
         "y": 0.5,
-        "cue": "အွန်လိုင်းပေါ်မှာ"
+        "scale": 1.0,
+        "cue": "အွန်လိုင်းပေါ်မှာဆိုရင်"
       },
       {
         "kind": "mask",
-        "x": 0.25,
-        "y": 0.4,
+        "x": 0.22,
+        "y": 0.36,
+        "scale": 1.0,
         "cue": "သတင်းတုတွေ"
       },
       {
         "kind": "label",
-        "text": "သတင်းတု",
-        "cue": "သတင်းတုတွေ",
-        "x": 0.39,
-        "y": 0.16,
+        "x": 0.22,
+        "y": 0.22,
         "scale": 1,
-        "tx": 0.25,
-        "ty": 0.32
+        "cue": "သတင်းတုတွေ",
+        "text": "သတင်းတု",
+        "tx": 0.22,
+        "ty": 0.33
       }
-    ]
+    ],
+    "flash": false,
+    "camera": "pan-right"
   },
   {
-    "bg": "street",
-    "camera": "pull-out",
-    "pose": "point",
-    "props": [
+    "meaning": "Without internet, gossip spreads from ear to ear and grows far bigger than the truth.",
+    "bg": "plain",
+    "characters": [
       {
-        "kind": "mask",
-        "x": 0.7,
-        "y": 0.35,
-        "cue": "ကောလာဟလ"
+        "who": "P",
+        "x": 0.42,
+        "pose": "point",
+        "facing": 1
       },
       {
-        "kind": "house",
-        "x": 0.25,
-        "y": 0.66,
-        "cue": "ကောလာဟလ"
+        "who": "E",
+        "x": 0.66,
+        "pose": "stand",
+        "facing": -1
       }
-    ]
+    ],
+    "props": [
+      {
+        "kind": "bubble",
+        "x": 0.26,
+        "y": 0.24,
+        "scale": 1,
+        "cue": "ကောလာဟလ",
+        "text": "ကောလာဟလ"
+      }
+    ],
+    "flash": false,
+    "camera": "pull-out"
   },
   {
+    "meaning": "Fake news becomes harder to check: calm and trustworthy, or more confusing?",
     "bg": "plain",
-    "camera": [
-      "static",
-      "push-in",
-      "pan-right"
+    "characters": [
+      {
+        "who": "P",
+        "x": 0.4,
+        "pose": "think",
+        "facing": 1
+      }
     ],
-    "pose": "think",
     "props": [
       {
         "kind": "scales",
-        "x": 0.5,
-        "y": 0.66,
-        "cue": "သတင်းလွတ်လပ်ခွင့်"
-      },
-      {
-        "kind": "bulb",
-        "x": 0.75,
-        "y": 0.3,
-        "cue": "မေးခွန်း"
+        "x": 0.7,
+        "y": 0.36,
+        "scale": 1.1,
+        "cue": "ပိုပြီး ရှုပ်ထွေး"
       }
-    ]
+    ],
+    "flash": false,
+    "camera": "pan-left"
   },
   {
+    "meaning": "The third strong impact is on education and class inequality.",
     "bg": "room",
-    "camera": "static",
-    "pose": "stand",
+    "characters": [
+      {
+        "who": "P",
+        "x": 0.42,
+        "pose": "stand",
+        "facing": 1
+      }
+    ],
     "props": [
       {
         "kind": "book",
-        "x": 0.3,
+        "x": 0.22,
         "y": 0.66,
+        "scale": 1.0,
         "cue": "ပညာရေး"
       },
       {
         "kind": "family",
-        "x": 0.72,
+        "x": 0.7,
         "y": 0.66,
+        "scale": 1.1,
         "cue": "လူတန်းစား"
       }
-    ]
+    ],
+    "flash": false,
+    "camera": "push-in"
   },
   {
+    "meaning": "A year without internet stops the paths of young language learners and university students.",
     "bg": "room",
-    "camera": [
-      "push-in",
-      "pan-left"
+    "characters": [
+      {
+        "who": "P",
+        "x": 0.4,
+        "pose": "type",
+        "facing": 1
+      },
+      {
+        "who": "C",
+        "x": 0.66,
+        "pose": "read",
+        "facing": -1
+      }
     ],
-    "pose": "point",
     "props": [
       {
         "kind": "laptop",
-        "x": 0.7,
+        "x": 0.22,
         "y": 0.5,
-        "cue": "အွန်လိုင်းကနေ"
+        "scale": 1.0,
+        "cue": "ဘာသာစကား သင်ယူနေတဲ့"
       },
       {
         "kind": "book",
-        "x": 0.25,
+        "x": 0.82,
         "y": 0.66,
-        "cue": "ကျောင်းသားတွေ"
+        "scale": 1.0,
+        "cue": "တက္ကသိုလ်"
       }
-    ]
+    ],
+    "flash": false,
+    "camera": "static"
   },
   {
-    "bg": "sunset",
-    "camera": "pull-out",
-    "pose": "sad",
+    "meaning": "A year of lost learning can pull a whole generation's dreams backwards.",
+    "bg": "sky",
+    "characters": [
+      {
+        "who": "C",
+        "x": 0.42,
+        "pose": "sad",
+        "facing": 1
+      }
+    ],
     "props": [
       {
-        "kind": "dream",
-        "x": 0.7,
-        "y": 0.3,
-        "cue": "အိပ်မက်တွေ"
-      },
-      {
         "kind": "hourglass",
-        "x": 0.25,
+        "x": 0.7,
         "y": 0.66,
+        "scale": 1.0,
         "cue": "တစ်နှစ်တာ"
       }
-    ]
+    ],
+    "flash": false,
+    "camera": "pan-right"
   },
   {
-    "bg": "street",
-    "camera": "push-in",
-    "pose": "think",
+    "meaning": "But honestly, online education was never equal for everyone.",
+    "bg": "room",
+    "characters": [
+      {
+        "who": "P",
+        "x": 0.4,
+        "pose": "think",
+        "facing": 1
+      },
+      {
+        "who": "C",
+        "x": 0.66,
+        "pose": "sad",
+        "facing": -1
+      }
+    ],
     "props": [
       {
         "kind": "laptop",
-        "x": 0.7,
+        "x": 0.22,
         "y": 0.5,
-        "cue": "ပညာရေး"
+        "scale": 1.0,
+        "cue": "ပညာရေးဆိုတာကလည်း"
       }
-    ]
+    ],
+    "flash": false,
+    "camera": "pull-out"
   },
   {
-    "bg": "sunset",
-    "camera": [
-      "pan-right",
-      "push-in"
+    "meaning": "Even when the internet worked, villages without power, families without smartphones and children who could not pay phone bills were left out.",
+    "bg": "plain",
+    "characters": [
+      {
+        "who": "C",
+        "x": 0.4,
+        "pose": "sad",
+        "facing": 1
+      },
+      {
+        "who": "E",
+        "x": 0.66,
+        "pose": "sad",
+        "facing": -1
+      }
     ],
-    "pose": "sad",
     "props": [
       {
         "kind": "lamp",
-        "x": 0.2,
+        "x": 0.22,
         "y": 0.66,
+        "scale": 1.1,
         "cue": "လျှပ်စစ်မီး"
       },
       {
         "kind": "phone",
-        "x": 0.72,
-        "y": 0.6,
+        "x": 0.8,
+        "y": 0.46,
+        "scale": 1.0,
         "cue": "စမတ်ဖုန်း"
-      },
-      {
-        "kind": "beam",
-        "cue": "လျှပ်စစ်မီး",
-        "x": 0.2,
-        "y": 0.64,
-        "scale": 1
       }
-    ]
+    ],
+    "flash": false,
+    "camera": "pan-left"
   },
   {
+    "meaning": "So the cut does not create new inequality.",
     "bg": "plain",
-    "camera": "static",
-    "pose": "think",
+    "characters": [
+      {
+        "who": "P",
+        "x": 0.42,
+        "pose": "think",
+        "facing": 1
+      }
+    ],
     "props": [
       {
         "kind": "scales",
         "x": 0.5,
-        "y": 0.66,
+        "y": 0.36,
+        "scale": 1.1,
         "cue": "မညီမျှမှု"
       }
-    ]
+    ],
+    "flash": false,
+    "camera": "push-in"
   },
   {
+    "meaning": "It only exposes a gap that already exists at the bottom of our society.",
     "bg": "street",
-    "camera": "pan-left",
-    "pose": "point",
+    "characters": [
+      {
+        "who": "P",
+        "x": 0.42,
+        "pose": "point",
+        "facing": 1
+      }
+    ],
     "props": [
       {
-        "kind": "chartdown",
-        "x": 0.6,
-        "y": 0.35,
+        "kind": "map",
+        "x": 0.66,
+        "y": 0.4,
+        "scale": 1.0,
         "cue": "ကွာဟချက်ကြီး"
+      },
+      {
+        "kind": "pin",
+        "x": 0.8,
+        "y": 0.3,
+        "scale": 1.0
       }
-    ]
+    ],
+    "flash": false,
+    "camera": "static"
   },
   {
+    "meaning": "Not everyone suffers equally, even when the whole country is cut off.",
     "bg": "plain",
-    "camera": "static",
-    "pose": "stand",
+    "characters": [
+      {
+        "who": "P",
+        "x": 0.42,
+        "pose": "sad",
+        "facing": 1
+      }
+    ],
     "props": [
+      {
+        "kind": "coin",
+        "x": 0.22,
+        "y": 0.44,
+        "scale": 1.0,
+        "cue": "တန်းတူ ဒုက္ခရောက်ကြမှာ"
+      },
       {
         "kind": "family",
-        "x": 0.5,
+        "x": 0.7,
         "y": 0.66,
+        "scale": 1.1,
         "cue": "လူတိုင်း"
       }
-    ]
+    ],
+    "flash": false,
+    "camera": "pan-right"
   },
   {
-    "bg": "sky",
-    "camera": [
-      "push-in",
-      "pan-right"
+    "meaning": "Ordinary people are cut off, while the wealthy keep learning through satellite internet and private networks.",
+    "bg": "night",
+    "characters": [
+      {
+        "who": "P",
+        "x": 0.34,
+        "pose": "sad",
+        "facing": 1
+      },
+      {
+        "who": "M",
+        "x": 0.66,
+        "pose": "happy",
+        "facing": -1
+      }
     ],
-    "pose": "think",
     "props": [
       {
         "kind": "satellite",
-        "x": 0.7,
-        "y": 0.25,
+        "x": 0.66,
+        "y": 0.22,
+        "scale": 1.0,
         "cue": "ဂြိုဟ်တု"
       },
       {
         "kind": "coin",
-        "x": 0.25,
-        "y": 0.45,
+        "x": 0.84,
+        "y": 0.48,
+        "scale": 1.0,
         "cue": "ငွေကြေး"
       }
-    ]
+    ],
+    "flash": false,
+    "camera": "pull-out"
   },
   {
+    "meaning": "Technology, whether present or gone, can magnify class gaps.",
     "bg": "street",
-    "camera": "pan-left",
-    "pose": "point",
+    "characters": [
+      {
+        "who": "P",
+        "x": 0.42,
+        "pose": "think",
+        "facing": 1
+      }
+    ],
     "props": [
       {
         "kind": "chartdown",
-        "x": 0.7,
-        "y": 0.35,
-        "cue": "ကွာဟမှု"
+        "x": 0.66,
+        "y": 0.34,
+        "scale": 1.0,
+        "cue": "လူတန်းစား ကွာဟမှု"
+      },
+      {
+        "kind": "bulb",
+        "x": 0.26,
+        "y": 0.28,
+        "scale": 1.0,
+        "cue": "နည်းပညာ"
       }
-    ]
+    ],
+    "flash": false,
+    "camera": "pan-left"
   },
   {
+    "meaning": "The fourth most important impact is on our mental health and daily social life.",
     "bg": "room",
-    "camera": "push-in",
-    "pose": "stand",
+    "characters": [
+      {
+        "who": "P",
+        "x": 0.42,
+        "pose": "sad",
+        "facing": 1
+      }
+    ],
     "props": [
       {
         "kind": "heart",
-        "x": 0.7,
+        "x": 0.66,
         "y": 0.3,
-        "cue": "ကျန်းမာရေး"
+        "scale": 1.1,
+        "cue": "စိတ်ပိုင်းဆိုင်ရာ"
       }
-    ]
+    ],
+    "flash": false,
+    "camera": "push-in"
   },
   {
+    "meaning": "In the first three days without internet, think about what happens inside your head.",
     "bg": "plain",
-    "camera": "push-in",
-    "pose": "think",
+    "characters": [
+      {
+        "who": "P",
+        "x": 0.42,
+        "pose": "think",
+        "facing": 1
+      }
+    ],
     "props": [
       {
         "kind": "bulb",
         "x": 0.5,
-        "y": 0.3,
+        "y": 0.28,
+        "scale": 1.1,
         "cue": "ဦးနှောက်"
       }
     ],
-    "flash": true
+    "flash": true,
+    "camera": "static"
   },
   {
-    "bg": "room",
-    "camera": [
-      "pan-right",
-      "push-in"
+    "meaning": "You feel your phone buzzing in your pocket when it is not, and you do not know what to do in the evening.",
+    "bg": "sunset",
+    "characters": [
+      {
+        "who": "P",
+        "x": 0.42,
+        "pose": "hold",
+        "facing": 1
+      }
     ],
-    "pose": "sad",
+    "props": [
+      {
+        "kind": "phone",
+        "x": 0.66,
+        "y": 0.44,
+        "scale": 1.1,
+        "cue": "ဖုန်းမတုန်ခါဘဲ"
+      }
+    ],
+    "flash": false,
+    "camera": "pan-right"
+  },
+  {
+    "meaning": "That empty feeling shows how much of our attention and happiness we handed to the internet.",
+    "bg": "room",
+    "characters": [
+      {
+        "who": "P",
+        "x": 0.42,
+        "pose": "sad",
+        "facing": 1
+      }
+    ],
     "props": [
       {
         "kind": "phone",
         "x": 0.7,
-        "y": 0.6,
-        "cue": "ဖုန်းမတုန်ခါဘဲ"
-      },
-      {
-        "kind": "hourglass",
-        "x": 0.25,
-        "y": 0.66,
-        "cue": "ဂနာမငြိမ်"
-      }
-    ]
-  },
-  {
-    "bg": "night",
-    "camera": [
-      "pull-out",
-      "static"
-    ],
-    "pose": "think",
-    "props": [
-      {
-        "kind": "heart",
-        "x": 0.5,
-        "y": 0.3,
-        "cue": "ခံစားချက်"
-      },
-      {
-        "kind": "phone",
-        "x": 0.75,
-        "y": 0.6,
+        "y": 0.46,
+        "scale": 1.0,
         "cue": "အင်တာနက်ဆီ"
       },
       {
-        "kind": "label",
-        "text": "အင်တာနက်",
-        "cue": "အင်တာနက်ဆီ",
-        "x": 0.61,
-        "y": 0.36,
-        "scale": 1,
-        "tx": 0.75,
-        "ty": 0.52
+        "kind": "heart",
+        "x": 0.22,
+        "y": 0.3,
+        "scale": 1.0,
+        "cue": "ပျော်ရွှင်မှု"
       }
-    ]
+    ],
+    "flash": false,
+    "camera": "pull-out"
   },
   {
-    "bg": "sunset",
-    "camera": "push-in",
-    "pose": "happy",
+    "meaning": "But after the first few weeks, an unexpected change begins.",
+    "bg": "sky",
+    "characters": [
+      {
+        "who": "P",
+        "x": 0.42,
+        "pose": "think",
+        "facing": 1
+      }
+    ],
     "props": [
       {
-        "kind": "sun",
-        "x": 0.7,
-        "y": 0.25,
-        "cue": "အပြောင်းအလဲ"
+        "kind": "calendar",
+        "x": 0.66,
+        "y": 0.3,
+        "scale": 1.0,
+        "cue": "ရက်သတ္တပတ်"
       }
-    ]
+    ],
+    "flash": false,
+    "camera": "pan-left"
   },
   {
-    "bg": "room",
-    "camera": "static",
-    "pose": "happy",
-    "props": [
+    "meaning": "At dinner tables, instead of staring at phones, family members start talking again.",
+    "bg": "kitchen",
+    "characters": [
       {
-        "kind": "family",
-        "x": 0.6,
-        "y": 0.66,
-        "cue": "မိသားစုဝင်"
+        "who": "M",
+        "x": 0.26,
+        "pose": "happy",
+        "facing": 1
       },
       {
-        "kind": "table",
-        "x": 0.25,
-        "y": 0.7,
-        "cue": "ထမင်းဝိုင်း"
+        "who": "C",
+        "x": 0.42,
+        "pose": "happy",
+        "facing": 1
+      },
+      {
+        "who": "D",
+        "x": 0.6,
+        "pose": "happy",
+        "facing": -1
       }
-    ]
+    ],
+    "props": [
+      {
+        "kind": "table",
+        "x": 0.5,
+        "y": 0.66,
+        "scale": 1.2,
+        "cue": "ညစာ ထမင်းဝိုင်း"
+      }
+    ],
+    "flash": false,
+    "camera": "push-in"
   },
   {
-    "bg": "street",
-    "camera": "pan-right",
-    "pose": "walk",
+    "meaning": "Neighbours gather in front of their houses and chat again.",
+    "bg": "snow",
+    "characters": [
+      {
+        "who": "E",
+        "x": 0.3,
+        "pose": "happy",
+        "facing": 1
+      },
+      {
+        "who": "F",
+        "x": 0.5,
+        "pose": "happy",
+        "facing": 1
+      },
+      {
+        "who": "P",
+        "x": 0.72,
+        "pose": "wave",
+        "facing": -1
+      }
+    ],
     "props": [
       {
         "kind": "house",
-        "x": 0.25,
+        "x": 0.2,
         "y": 0.66,
+        "scale": 1.1,
         "cue": "အိမ်ရှေ့"
-      },
-      {
-        "kind": "family",
-        "x": 0.7,
-        "y": 0.66,
-        "cue": "အိမ်နီးချင်းတွေ"
       }
-    ]
+    ],
+    "flash": false,
+    "camera": "static"
   },
   {
+    "meaning": "People pick up paper books again, grow trees, and enjoy slow, physical play.",
     "bg": "sky",
-    "camera": [
-      "push-in",
-      "pan-left"
+    "characters": [
+      {
+        "who": "P",
+        "x": 0.42,
+        "pose": "read",
+        "facing": 1
+      }
     ],
-    "pose": "happy",
     "props": [
       {
         "kind": "book",
-        "x": 0.25,
+        "x": 0.22,
         "y": 0.66,
-        "cue": "စာအုပ်တွေကို"
+        "scale": 1.0,
+        "cue": "စက္ကူ စာအုပ်တွေ"
       },
       {
-        "kind": "tree",
-        "x": 0.75,
-        "y": 0.66,
-        "cue": "သစ်ပင်"
-      }
-    ]
-  },
-  {
-    "bg": "plain",
-    "camera": "static",
-    "pose": "think",
-    "props": [
-      {
-        "kind": "dream",
-        "x": 0.5,
-        "y": 0.3,
-        "cue": "စိတ်ကူးယဉ်"
-      }
-    ]
-  },
-  {
-    "bg": "sky",
-    "camera": "push-in",
-    "pose": "stand",
-    "props": [
-      {
-        "kind": "phone",
+        "kind": "plant",
         "x": 0.7,
-        "y": 0.6,
+        "y": 0.66,
+        "scale": 1.1,
+        "cue": "စိုက်ပျိုးတာတွေ"
+      }
+    ],
+    "flash": false,
+    "camera": "pan-right"
+  },
+  {
+    "meaning": "A year without internet is not a realistic positive picture.",
+    "bg": "plain",
+    "characters": [
+      {
+        "who": "P",
+        "x": 0.42,
+        "pose": "think",
+        "facing": 1
+      }
+    ],
+    "props": [
+      {
+        "kind": "calendar",
+        "x": 0.66,
+        "y": 0.3,
+        "scale": 1.0,
+        "cue": "တစ်နှစ်လုံး"
+      }
+    ],
+    "flash": false,
+    "camera": "pull-out"
+  },
+  {
+    "meaning": "Turning the phone off for a weekend to rest is a luxury choice.",
+    "bg": "sky",
+    "characters": [
+      {
+        "who": "P",
+        "x": 0.42,
+        "pose": "happy",
+        "facing": 1
+      }
+    ],
+    "props": [
+      {
+        "kind": "nosignal",
+        "x": 0.66,
+        "y": 0.42,
+        "scale": 1.0,
         "cue": "ဖုန်းပိတ်"
       },
       {
         "kind": "label",
-        "text": "ဖုန်းပိတ်",
-        "cue": "ဖုန်းပိတ်",
-        "x": 0.56,
-        "y": 0.36,
+        "x": 0.66,
+        "y": 0.26,
         "scale": 1,
-        "tx": 0.7,
-        "ty": 0.52
+        "cue": "ဖုန်းပိတ်",
+        "text": "ဖုန်းပိတ်",
+        "tx": 0.66,
+        "ty": 0.36
       }
-    ]
+    ],
+    "flash": false,
+    "camera": "pan-left"
   },
   {
+    "meaning": "But a forced cut for a whole year is isolation from society.",
     "bg": "night",
-    "camera": "pull-out",
-    "pose": "sad",
+    "characters": [
+      {
+        "who": "P",
+        "x": 0.42,
+        "pose": "sad",
+        "facing": 1
+      }
+    ],
     "props": [
       {
         "kind": "nosignal",
-        "x": 0.5,
-        "y": 0.45,
+        "x": 0.66,
+        "y": 0.42,
         "scale": 1.1,
-        "cue": "ဖြတ်တောက်ခံရခြင်း"
+        "cue": "အဓမ္မ ဖြတ်တောက်ခံရခြင်း"
       }
-    ]
+    ],
+    "flash": false,
+    "camera": "push-in"
   },
   {
+    "meaning": "A mother who cannot hear her son's voice from abroad for a year, cannot reach a doctor in an emergency, and loses her job.",
     "bg": "room",
-    "camera": [
-      "push-in",
-      "pull-out"
-    ],
-    "pose": "sad",
-    "props": [
+    "characters": [
       {
-        "kind": "airplane",
-        "x": 0.75,
-        "y": 0.2,
-        "cue": "နိုင်ငံရပ်ခြား"
+        "who": "M",
+        "x": 0.34,
+        "pose": "hold",
+        "facing": 1
       },
       {
-        "kind": "family",
-        "x": 0.25,
-        "y": 0.66,
-        "cue": "မိသားစုဝင်"
+        "who": "D",
+        "x": 0.66,
+        "pose": "stand",
+        "facing": -1
       }
-    ]
+    ],
+    "props": [
+      {
+        "kind": "phone",
+        "x": 0.22,
+        "y": 0.46,
+        "scale": 0.9,
+        "cue": "မိခင်တစ်ယောက်ရဲ့"
+      },
+      {
+        "kind": "hospital",
+        "x": 0.82,
+        "y": 0.66,
+        "scale": 1.0,
+        "cue": "ဆရာဝန်နဲ့ ချိတ်ဆက်မရတဲ့"
+      },
+      {
+        "kind": "briefcase",
+        "x": 0.56,
+        "y": 0.66,
+        "scale": 0.9,
+        "cue": "အလုပ်အကိုင် မရှိတော့တဲ့"
+      }
+    ],
+    "flash": false,
+    "camera": "static"
   },
   {
+    "meaning": "Calm slowly turns into despair and loneliness.",
     "bg": "night",
-    "camera": "static",
-    "pose": "sad",
+    "characters": [
+      {
+        "who": "P",
+        "x": 0.42,
+        "pose": "sad",
+        "facing": 1
+      }
+    ],
     "props": [
       {
         "kind": "hourglass",
-        "x": 0.7,
+        "x": 0.66,
         "y": 0.66,
+        "scale": 1.0,
         "cue": "နှေးကွေးခြင်း"
       }
-    ]
+    ],
+    "flash": false,
+    "camera": "pan-right"
   },
   {
+    "meaning": "Looking at all the views we have discussed, two opposite truths stand side by side.",
     "bg": "plain",
-    "camera": "push-in",
-    "pose": "think",
+    "characters": [
+      {
+        "who": "P",
+        "x": 0.42,
+        "pose": "think",
+        "facing": 1
+      }
+    ],
     "props": [
       {
         "kind": "scales",
         "x": 0.5,
-        "y": 0.66,
+        "y": 0.36,
+        "scale": 1.1,
         "cue": "ဆန့်ကျင်ဘက်"
       }
-    ]
+    ],
+    "flash": false,
+    "camera": "pull-out"
   },
   {
-    "bg": "sky",
-    "camera": "static",
-    "pose": "happy",
+    "meaning": "On one hand, the internet is a right that cannot be refused.",
+    "bg": "plain",
+    "characters": [
+      {
+        "who": "P",
+        "x": 0.42,
+        "pose": "point",
+        "facing": 1
+      }
+    ],
     "props": [
       {
         "kind": "phone",
-        "x": 0.7,
-        "y": 0.55,
-        "cue": "တစ်ဖက်မှာတော့ အင်တာနက်ဟာ"
+        "x": 0.66,
+        "y": 0.44,
+        "scale": 1.0,
+        "cue": "အင်တာနက်ဟာ"
       }
-    ]
+    ],
+    "flash": false,
+    "camera": "pan-left"
   },
   {
+    "meaning": "The internet carries modern jobs, education resources, money flows and free access to information.",
     "bg": "street",
-    "camera": [
-      "pan-right",
-      "push-in"
+    "characters": [
+      {
+        "who": "P",
+        "x": 0.42,
+        "pose": "happy",
+        "facing": 1
+      }
     ],
-    "pose": "happy",
     "props": [
       {
         "kind": "briefcase",
-        "x": 0.25,
+        "x": 0.2,
         "y": 0.66,
-        "cue": "အလုပ်အကိုင်တွေ"
+        "scale": 1.0,
+        "cue": "ခေတ်မီ အလုပ်အကိုင်တွေ"
       },
       {
         "kind": "book",
-        "x": 0.7,
+        "x": 0.44,
         "y": 0.66,
-        "cue": "ပညာရေး"
+        "scale": 1.0,
+        "cue": "ပညာရေး အရင်းအမြစ်တွေ"
       },
       {
         "kind": "coin",
-        "x": 0.5,
-        "y": 0.35,
-        "cue": "ငွေကြေး"
+        "x": 0.7,
+        "y": 0.44,
+        "scale": 1.0,
+        "cue": "ငွေကြေး လည်ပတ်မှု"
       }
-    ]
+    ],
+    "flash": false,
+    "camera": "push-in"
   },
   {
-    "bg": "sunset",
-    "camera": "pull-out",
-    "pose": "sad",
+    "meaning": "Removing it breaks the steps people have climbed for generations.",
+    "bg": "sky",
+    "characters": [
+      {
+        "who": "P",
+        "x": 0.42,
+        "pose": "sad",
+        "facing": 1
+      }
+    ],
     "props": [
       {
-        "kind": "chartdown",
-        "x": 0.7,
-        "y": 0.4,
-        "cue": "ရိုက်ချိုး"
+        "kind": "steps",
+        "x": 0.66,
+        "y": 0.66,
+        "scale": 1.2,
+        "cue": "လှေကားထစ်တွေကို"
       }
-    ]
+    ],
+    "flash": false,
+    "camera": "static"
   },
   {
-    "bg": "night",
-    "camera": "push-in",
-    "pose": "think",
+    "meaning": "On the other side, the internet has also become a dependence that quietly swallowed us.",
+    "bg": "room",
+    "characters": [
+      {
+        "who": "P",
+        "x": 0.42,
+        "pose": "hold",
+        "facing": 1
+      }
+    ],
     "props": [
       {
         "kind": "phone",
-        "x": 0.7,
-        "y": 0.55,
-        "cue": "အင်တာနက်ဟာ"
+        "x": 0.66,
+        "y": 0.44,
+        "scale": 1.0,
+        "cue": "မှီခိုမှုတစ်ခုလည်း"
       }
-    ]
+    ],
+    "flash": false,
+    "camera": "pan-right"
   },
   {
+    "meaning": "It changed our patience.",
     "bg": "room",
-    "camera": "static",
-    "pose": "sad",
+    "characters": [
+      {
+        "who": "P",
+        "x": 0.42,
+        "pose": "sad",
+        "facing": 1
+      }
+    ],
     "props": [
       {
         "kind": "clock",
-        "x": 0.7,
+        "x": 0.66,
         "y": 0.3,
-        "cue": "စိတ်ရှည်"
+        "scale": 1.0,
+        "cue": "စိတ်ရှည်သည်းခံနိုင်စွမ်း"
       }
-    ]
+    ],
+    "flash": false,
+    "camera": "pull-out"
   },
   {
+    "meaning": "It weakened family ties in the real world, local economies, and our ability to solve emergencies.",
     "bg": "street",
-    "camera": [
-      "pan-right",
-      "pan-left"
+    "characters": [
+      {
+        "who": "P",
+        "x": 0.42,
+        "pose": "phone",
+        "facing": 1
+      }
     ],
-    "pose": "think",
     "props": [
       {
-        "kind": "family",
+        "kind": "house",
         "x": 0.2,
         "y": 0.66,
-        "cue": "မိသားစု"
+        "scale": 1.1,
+        "cue": "မိသားစု ဆက်ဆံရေး"
       },
       {
         "kind": "tower",
-        "x": 0.75,
-        "y": 0.68,
-        "scale": 0.6,
+        "x": 0.8,
+        "y": 0.66,
+        "scale": 1.1,
         "cue": "ကြိုးမဲ့"
-      },
-      {
-        "kind": "label",
-        "text": "ကြိုးမဲ့",
-        "cue": "ကြိုးမဲ့",
-        "x": 0.61,
-        "y": 0.44,
-        "scale": 1,
-        "tx": 0.75,
-        "ty": 0.6
       }
-    ]
+    ],
+    "flash": false,
+    "camera": "pan-left"
   },
   {
+    "meaning": "So to the question of opportunity or dependence, the simple answer is both.",
     "bg": "plain",
-    "camera": "static",
-    "pose": "think",
+    "characters": [
+      {
+        "who": "P",
+        "x": 0.42,
+        "pose": "point",
+        "facing": 1
+      }
+    ],
     "props": [
       {
         "kind": "scales",
         "x": 0.5,
-        "y": 0.66,
-        "cue": "အခွင့်အရေးလား"
+        "y": 0.36,
+        "scale": 1.1,
+        "cue": "နှစ်ခုစလုံး"
       }
-    ]
+    ],
+    "flash": false,
+    "camera": "push-in"
   },
   {
-    "bg": "room",
-    "camera": "push-in",
-    "pose": "think",
+    "meaning": "The deeper question is not whether the internet is good or bad.",
+    "bg": "plain",
+    "characters": [
+      {
+        "who": "P",
+        "x": 0.42,
+        "pose": "think",
+        "facing": 1
+      }
+    ],
     "props": [
       {
         "kind": "bulb",
-        "x": 0.7,
-        "y": 0.3,
+        "x": 0.5,
+        "y": 0.28,
+        "scale": 1.1,
         "cue": "မေးခွန်း"
       }
     ],
-    "flash": true
+    "flash": false,
+    "camera": "static"
   },
   {
-    "bg": "sky",
-    "camera": [
-      "push-in",
-      "pan-left"
+    "meaning": "If one day the internet is gone, which offline foundations should we build in advance?",
+    "bg": "snow",
+    "characters": [
+      {
+        "who": "P",
+        "x": 0.42,
+        "pose": "carry",
+        "facing": 1
+      }
     ],
-    "pose": "point",
     "props": [
       {
-        "kind": "house",
-        "x": 0.25,
+        "kind": "shovel",
+        "x": 0.2,
         "y": 0.66,
-        "cue": "အုတ်မြစ်တွေကို"
+        "scale": 1.1,
+        "cue": "တည်ဆောက်"
       },
       {
-        "kind": "plant",
-        "x": 0.75,
+        "kind": "house",
+        "x": 0.7,
         "y": 0.66,
-        "cue": "အခြေခံ"
+        "scale": 1.1,
+        "cue": "အုတ်မြစ်"
       }
-    ]
+    ],
+    "flash": false,
+    "camera": "pan-right"
   },
   {
+    "meaning": "Now let us go back for a moment to the quiet morning we imagined at the start.",
     "bg": "sky",
-    "camera": "push-in",
-    "pose": "stand",
+    "characters": [
+      {
+        "who": "P",
+        "x": 0.42,
+        "pose": "stand",
+        "facing": 1
+      }
+    ],
     "props": [
       {
         "kind": "sun",
-        "x": 0.3,
-        "y": 0.25,
+        "x": 0.5,
+        "y": 0.26,
+        "scale": 1.0,
         "cue": "မနက်ခင်း"
       }
-    ]
+    ],
+    "flash": false,
+    "camera": "pull-out"
   },
   {
-    "bg": "room",
-    "camera": [
-      "push-in",
-      "static"
+    "meaning": "In your bedroom, holding a phone with no signal, you realise this will not come back tomorrow or next month.",
+    "bg": "bedroom",
+    "characters": [
+      {
+        "who": "P",
+        "x": 0.42,
+        "pose": "hold",
+        "facing": 1
+      }
     ],
-    "pose": "sad",
     "props": [
       {
         "kind": "nosignal",
-        "x": 0.6,
-        "y": 0.5,
+        "x": 0.66,
+        "y": 0.44,
         "scale": 1.1,
-        "cue": "လိုင်းတိုင်"
-      }
-    ]
-  },
-  {
-    "bg": "night",
-    "camera": [
-      "pan-left",
-      "pull-out"
-    ],
-    "pose": "think",
-    "props": [
-      {
-        "kind": "phone",
-        "x": 0.7,
-        "y": 0.6,
-        "cue": "ဖန်သားပြင်"
+        "cue": "လိုင်းတိုင် လုံးဝ မရှိတော့"
       },
       {
-        "kind": "label",
-        "text": "ဖန်သားပြင်",
-        "cue": "ဖန်သားပြင်",
-        "x": 0.56,
-        "y": 0.36,
-        "scale": 1,
-        "tx": 0.7,
-        "ty": 0.52
+        "kind": "calendar",
+        "x": 0.22,
+        "y": 0.3,
+        "scale": 1.0,
+        "cue": "တစ်နှစ်လုံး"
       }
-    ]
+    ],
+    "flash": false,
+    "camera": "pan-left"
   },
   {
-    "bg": "plain",
-    "camera": [
-      "push-in",
-      "static"
+    "meaning": "Looking around after all the screens go dark, what do you do first, and who do you go to first?",
+    "bg": "night",
+    "characters": [
+      {
+        "who": "P",
+        "x": 0.42,
+        "pose": "walk",
+        "facing": 1
+      },
+      {
+        "who": "F",
+        "x": 0.7,
+        "pose": "walk",
+        "facing": -1
+      }
     ],
-    "pose": "happy",
+    "props": [
+      {
+        "kind": "tv",
+        "x": 0.66,
+        "y": 0.36,
+        "scale": 1.1,
+        "cue": "ဖန်သားပြင်တွေ"
+      }
+    ],
+    "flash": false,
+    "camera": "push-in"
+  },
+  {
+    "meaning": "The answer you feel will tell you clearly what you truly value.",
+    "bg": "sunset",
+    "characters": [
+      {
+        "who": "P",
+        "x": 0.42,
+        "pose": "think",
+        "facing": 1
+      }
+    ],
     "props": [
       {
         "kind": "heart",
-        "x": 0.7,
+        "x": 0.66,
         "y": 0.3,
+        "scale": 1.1,
         "cue": "တန်ဖိုးထား"
       }
-    ]
+    ],
+    "flash": false,
+    "camera": "static"
   },
   {
-    "bg": "room",
-    "camera": "push-in",
-    "pose": "point",
+    "meaning": "In closing, I want to leave you one question to answer yourself.",
+    "bg": "plain",
+    "characters": [
+      {
+        "who": "P",
+        "x": 0.42,
+        "pose": "point",
+        "facing": 1
+      }
+    ],
     "props": [
       {
         "kind": "bulb",
         "x": 0.5,
-        "y": 0.3,
-        "cue": "မေးခွန်းတစ်ခု"
+        "y": 0.28,
+        "scale": 1.1,
+        "cue": "မေးခွန်း"
       }
-    ]
+    ],
+    "flash": true,
+    "camera": "pan-right"
   },
   {
+    "meaning": "If a year without internet comes to our door.",
     "bg": "night",
-    "camera": "pull-out",
-    "pose": "sad",
+    "characters": [
+      {
+        "who": "P",
+        "x": 0.42,
+        "pose": "stand",
+        "facing": 1
+      }
+    ],
     "props": [
       {
         "kind": "closed",
-        "x": 0.5,
+        "x": 0.66,
         "y": 0.66,
+        "scale": 1.1,
         "cue": "တံခါးဝ"
       }
-    ]
+    ],
+    "flash": false,
+    "camera": "pull-out"
   },
   {
+    "meaning": "Will that year destroy the life you built, or help you see again what matters most?",
     "bg": "sunset",
-    "camera": "push-in",
-    "pose": "happy",
+    "characters": [
+      {
+        "who": "P",
+        "x": 0.42,
+        "pose": "think",
+        "facing": 1
+      }
+    ],
     "props": [
+      {
+        "kind": "house",
+        "x": 0.3,
+        "y": 0.66,
+        "scale": 1.1,
+        "cue": "ဘဝ"
+      },
       {
         "kind": "heart",
         "x": 0.7,
         "y": 0.3,
+        "scale": 1.1,
         "cue": "အရေးကြီးဆုံး"
-      },
-      {
-        "kind": "house",
-        "x": 0.25,
-        "y": 0.66,
-        "cue": "တည်ဆောက်ထားတဲ့"
       }
-    ]
+    ],
+    "flash": false,
+    "camera": "pan-left"
   }
 ]

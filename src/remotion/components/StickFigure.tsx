@@ -89,6 +89,48 @@ function rigFor(pose: Pose, f: number, fps: number): Rig {
         thighF: 90, shinF: 0, thighB: 88, shinB: 2,
         bob: 0, headTilt: 0, expression: "neutral",
       };
+    case "phone":
+      // one hand up to the ear, the other arm hanging
+      return {
+        armF: 150, foreF: 168, armB: -12, foreB: -10,
+        thighF: 5, shinF: 3, thighB: -5, shinB: -3,
+        bob: sin(f, fps, 0.5, 1), headTilt: 8, expression: "neutral",
+      };
+    case "hold":
+      // a phone held out in front at chest height, looking at it
+      return {
+        armF: 92, foreF: 136, armB: 70, foreB: 120,
+        thighF: 5, shinF: 3, thighB: -5, shinB: -3,
+        bob: sin(f, fps, 0.5, 1), headTilt: 6, expression: "think",
+      };
+    case "type":
+      // both hands forward at the desk or a laptop
+      return {
+        armF: 80, foreF: 104, armB: 80, foreB: 104,
+        thighF: 6, shinF: 4, thighB: -6, shinB: -4,
+        bob: sin(f, fps, 2.5, 1), headTilt: 8, expression: "neutral",
+      };
+    case "carry":
+      // both arms forward holding something at the waist
+      return {
+        armF: 62, foreF: 96, armB: 62, foreB: 96,
+        thighF: 6, shinF: 4, thighB: -6, shinB: -4,
+        bob: sin(f, fps, 0.6, 1), headTilt: 0, expression: "neutral",
+      };
+    case "read":
+      // holding a book or paper up at the chest
+      return {
+        armF: 70, foreF: 130, armB: 66, foreB: 124,
+        thighF: 6, shinF: 4, thighB: -6, shinB: -4,
+        bob: sin(f, fps, 0.4, 1), headTilt: 10, expression: "neutral",
+      };
+    case "lie":
+      // lying flat: the body is drawn standing and rotated down onto the ground by the caller
+      return {
+        armF: 8, foreF: 12, armB: -8, foreB: -12,
+        thighF: 2, shinF: 0, thighB: -2, shinB: 0,
+        bob: 0, headTilt: 0, expression: "sad",
+      };
     default:
       // Standing: small breathing motion, arms relaxed with a slight elbow bend.
       return {
@@ -159,8 +201,10 @@ export const StickFigure: React.FC<{
   color: string; // shirt colour
   lower?: string; // longyi base colour; defaults to the plaid green
   backpack?: boolean;
+  hat?: "none" | "cap" | "helmet";
+  hatColor?: string;
   scale: number;
-}> = ({ x, groundY, facing, pose, color, lower, backpack, scale }) => {
+}> = ({ x, groundY, facing, pose, color, lower, backpack, hat = "none", hatColor = "#d1473a", scale }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
   const r = rigFor(pose, frame, fps);
@@ -172,7 +216,9 @@ export const StickFigure: React.FC<{
   const footB = at(kneeB.x, kneeB.y, L.shin, r.shinB);
   const lowest = Math.max(footF.y, footB.y);
   // Feet stay planted on the ground line; the bob moves only the upper body, like a real walker's torso.
-  const hipY = -lowest;
+  const lying = pose === "lie";
+  // a lying figure rests with its hip on the ground line; it is rotated flat below
+  const hipY = lying ? 0 : -lowest;
   const seated = pose === "sit";
 
   const shoulder = { x: 0, y: hipY - L.torso - r.bob };
@@ -196,6 +242,7 @@ export const StickFigure: React.FC<{
   return (
     <g transform={`translate(${x} ${groundY}) scale(${facing * scale} ${scale})`}>
       <ellipse cx={0} cy={0} rx={shadowRx} ry={6} fill="rgba(0,0,0,0.16)" />
+      <g transform={lying ? "rotate(-90)" : undefined}>
 
       {backpack && <rect x={-30} y={shoulder.y + 4} width={22} height={L.torso * 0.85} rx={8} fill={BACKPACK} />}
 
@@ -252,9 +299,22 @@ export const StickFigure: React.FC<{
         <circle cx={3.2} cy={-2.5} r={2.5} fill="#111" />
         <circle cx={11.2} cy={-2.5} r={2.5} fill="#111" />
         <Face expression={r.expression} />
+        {hat === "cap" && (
+          <g>
+            <path d={`M ${-L.head * 0.95} -4 A ${L.head * 0.98} ${L.head * 0.98} 0 0 1 ${L.head * 0.95} -4 Z`} fill={hatColor} />
+            <path d={`M 4 -8 L ${L.head * 1.5} -6 L ${L.head * 1.5} -2 L 4 -2 Z`} fill={shade(hatColor)} />
+          </g>
+        )}
+        {hat === "helmet" && (
+          <g>
+            <path d={`M ${-L.head * 1.02} -2 A ${L.head * 1.04} ${L.head * 1.04} 0 0 1 ${L.head * 1.02} -2 Z`} fill={hatColor} />
+            <path d={`M -2 -4 L ${L.head * 1.3} -4 L ${L.head * 1.3} 0 L -2 0 Z`} fill={shade(hatColor)} opacity={0.6} />
+          </g>
+        )}
       </g>
       <g transform={`translate(0 ${neckY})`}>
         <rect x={-4} y={-2} width={8} height={L.neck + 2} fill={SKIN} />
+      </g>
       </g>
     </g>
   );

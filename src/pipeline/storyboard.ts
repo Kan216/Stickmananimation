@@ -19,6 +19,11 @@ const PALETTES: Record<BackgroundKind, { base: string; accent: string }> = {
   street: { base: "#b8d8ea", accent: "#e9b872" },
   sunset: { base: "#f4a46a", accent: "#f7d27a" },
   plain: { base: "#f3e8d2", accent: "#3b6fd6" },
+  snow: { base: "#dfe9f2", accent: "#f2c14e" },
+  hall: { base: "#e9e0cf", accent: "#d1473a" },
+  studio: { base: "#1d3360", accent: "#e0523a" },
+  bedroom: { base: "#a9c2e0", accent: "#e8a33d" },
+  kitchen: { base: "#e9e3d6", accent: "#3f8f5a" },
 };
 
 // Clothing colours for characters (the head is always black, as in the reference).

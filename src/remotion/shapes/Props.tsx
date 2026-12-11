@@ -87,6 +87,209 @@ const SHAPES: Record<string, (accent: string) => React.ReactNode> = {
       <circle cx={0} cy={-34} r={5} fill="#e0523a" />
     </>
   ),
+  // Literal props for the story: each one is something a sentence names.
+  bed: () => (
+    <>
+      <rect x={-72} y={-34} width={8} height={60} fill="#8a5a3c" />
+      <rect x={-72} y={0} width={144} height={14} rx={4} fill="#6fa8dc" />
+      <rect x={-40} y={-12} width={74} height={14} rx={4} fill="#e8a33d" />
+      <rect x={-68} y={-22} width={24} height={12} rx={5} fill="#ffffff" />
+      <rect x={-72} y={14} width={8} height={12} fill="#8a5a3c" />
+      <rect x={64} y={14} width={8} height={12} fill="#8a5a3c" />
+    </>
+  ),
+  sofa: () => (
+    <>
+      <rect x={-72} y={-44} width={144} height={46} rx={12} fill="#3f7f8c" />
+      <rect x={-78} y={-18} width={156} height={30} rx={10} fill="#4e95a3" />
+      <rect x={-84} y={-24} width={16} height={38} rx={7} fill="#3a7483" />
+      <rect x={68} y={-24} width={16} height={38} rx={7} fill="#3a7483" />
+      <rect x={-60} y={12} width={8} height={10} fill="#333" />
+      <rect x={52} y={12} width={8} height={10} fill="#333" />
+    </>
+  ),
+  tv: () => (
+    <>
+      <rect x={-74} y={-80} width={148} height={96} rx={6} fill="#1e2430" />
+      <rect x={-66} y={-72} width={132} height={80} fill="#2b3a52" />
+      <rect x={-10} y={16} width={20} height={10} fill="#333" />
+      <rect x={-34} y={26} width={68} height={6} rx={3} fill="#333" />
+    </>
+  ),
+  battery: () => (
+    <>
+      <rect x={-44} y={-26} width={88} height={50} rx={6} fill="#2d2d2d" />
+      <rect x={-34} y={-34} width={16} height={10} fill="#bbbbbb" />
+      <rect x={18} y={-34} width={16} height={10} fill="#bbbbbb" />
+      <text x={0} y={7} textAnchor="middle" fontSize={24} fontWeight={700} fill="#f2c14e" fontFamily="sans-serif">12 V</text>
+    </>
+  ),
+  snowpile: () => (
+    <>
+      <rect x={-110} y={-18} width={70} height={42} rx={8} fill="#cfe1f2" />
+      <rect x={-56} y={-40} width={78} height={64} rx={8} fill="#e6f0fa" />
+      <rect x={6} y={-24} width={70} height={48} rx={8} fill="#cfe1f2" />
+      <rect x={-30} y={-6} width={60} height={30} rx={6} fill="#ffffff" />
+    </>
+  ),
+  shovel: () => (
+    <>
+      <rect x={-3} y={-74} width={6} height={100} rx={3} fill="#8a6240" />
+      <path d="M -16 22 L 16 22 L 13 46 L -13 46 Z" fill="#9aa3ad" />
+    </>
+  ),
+  snowman: () => (
+    <>
+      <circle cx={0} cy={-26} r={26} fill="#ffffff" />
+      <circle cx={0} cy={-64} r={18} fill="#ffffff" />
+      <circle cx={0} cy={-90} r={13} fill="#ffffff" />
+      <rect x={-14} y={-112} width={28} height={10} fill="#222" />
+      <rect x={-10} y={-124} width={20} height={14} fill="#222" />
+      <circle cx={-4} cy={-92} r={2} fill="#222" />
+      <circle cx={4} cy={-92} r={2} fill="#222" />
+      <polygon points="0,-88 14,-84 0,-80" fill="#f08a3a" />
+    </>
+  ),
+  sled: () => (
+    <>
+      <rect x={-72} y={12} width={144} height={5} rx={2} fill="#6b4a2e" />
+      <rect x={-60} y={-8} width={120} height={22} rx={6} fill="#d1473a" />
+    </>
+  ),
+  cable: () => (
+    <path d="M -240 0 Q -120 -26 0 0 T 240 0" stroke="#222" strokeWidth={7} fill="none" strokeLinecap="round" />
+  ),
+  router: () => (
+    <>
+      <rect x={-50} y={-20} width={100} height={40} rx={8} fill="#f2f2f2" stroke="#bbbbbb" strokeWidth={3} />
+      <line x1={-30} y1={-20} x2={-40} y2={-72} stroke="#333" strokeWidth={4} strokeLinecap="round" />
+      <line x1={30} y1={-20} x2={40} y2={-72} stroke="#333" strokeWidth={4} strokeLinecap="round" />
+      <circle cx={-26} cy={0} r={5} fill="#4caf50" />
+      <circle cx={-10} cy={0} r={5} fill="#4caf50" />
+      <circle cx={6} cy={0} r={5} fill="#c9d2dc" />
+      <circle cx={22} cy={0} r={5} fill="#c9d2dc" />
+    </>
+  ),
+  fridge: () => (
+    <>
+      <rect x={-46} y={-108} width={92} height={128} rx={8} fill="#f4f7fa" stroke="#c9d2dc" strokeWidth={3} />
+      <line x1={-46} y1={-38} x2={46} y2={-38} stroke="#c9d2dc" strokeWidth={3} />
+      <rect x={30} y={-90} width={6} height={36} rx={3} fill="#9aa3ad" />
+      <rect x={30} y={-44} width={6} height={20} rx={3} fill="#9aa3ad" />
+    </>
+  ),
+  bookshelf: () => (
+    <>
+      <rect x={-60} y={-112} width={120} height={132} rx={4} fill="#8a5a3c" />
+      {[-86, -52, -18, 16].map((yy, i) => (
+        <g key={i}>
+          <rect x={-52} y={yy} width={104} height={4} fill="#5e3d27" />
+          <rect x={-48} y={yy - 26} width={10} height={26} fill={["#d1473a", "#3f7f8c", "#f2c14e", "#3f9a6b"][i]} />
+          <rect x={-34} y={yy - 22} width={12} height={22} fill="#2b4c8c" />
+          <rect x={-18} y={yy - 26} width={9} height={26} fill="#e8a33d" />
+          <rect x={8} y={yy - 24} width={12} height={24} fill="#d1473a" />
+        </g>
+      ))}
+    </>
+  ),
+  cup: () => (
+    <>
+      <ellipse cx={0} cy={0} rx={26} ry={5} fill="#e6e0d4" />
+      <path d="M -16 -26 L 16 -26 L 13 -2 L -13 -2 Z" fill="#ffffff" stroke="#bbbbbb" strokeWidth={2} />
+      <path d="M 14 -20 Q 28 -18 14 -8" stroke="#bbbbbb" strokeWidth={4} fill="none" />
+    </>
+  ),
+  flag: () => (
+    <>
+      <rect x={-3} y={-100} width={6} height={120} fill="#8a8a8a" />
+      <polygon points="3,-100 52,-84 3,-68" fill="#d1473a" />
+    </>
+  ),
+  pole: () => (
+    <>
+      <rect x={-6} y={-124} width={12} height={144} fill="#5a4632" />
+      <rect x={-42} y={-112} width={84} height={8} fill="#5a4632" />
+      <line x1={-42} y1={-108} x2={-120} y2={-96} stroke="#333" strokeWidth={2} />
+      <line x1={42} y1={-108} x2={120} y2={-96} stroke="#333" strokeWidth={2} />
+    </>
+  ),
+  mic: () => (
+    <>
+      <rect x={-2} y={-92} width={4} height={92} fill="#333" />
+      <circle cx={0} cy={-100} r={12} fill="#222" />
+      <ellipse cx={0} cy={0} rx={18} ry={5} fill="#333" />
+    </>
+  ),
+  camera: () => (
+    <>
+      <line x1={-18} y1={20} x2={-6} y2={-40} stroke="#333" strokeWidth={4} />
+      <line x1={18} y1={20} x2={6} y2={-40} stroke="#333" strokeWidth={4} />
+      <rect x={-34} y={-72} width={64} height={38} rx={6} fill="#2b2b2b" />
+      <circle cx={24} cy={-53} r={11} fill="#4a6fa5" />
+    </>
+  ),
+  steps: () => (
+    <>
+      <rect x={-70} y={-16} width={140} height={36} fill="#c9a77c" />
+      <rect x={-50} y={-40} width={100} height={26} fill="#b58f62" />
+      <rect x={-30} y={-62} width={60} height={24} fill="#9c7a52" />
+    </>
+  ),
+  // floating: a map board, a calendar, a dial gauge, a thermometer, a notice board, a map pin
+  map: () => (
+    <>
+      <rect x={-84} y={-64} width={168} height={128} rx={6} fill="#e9dcb8" stroke="#b49a66" strokeWidth={4} />
+      <path d="M -62 -30 Q -22 -52 10 -32 Q 42 -12 32 22 Q 2 44 -42 26 Z" fill="#8fc08e" stroke="#5f8f5e" strokeWidth={2} />
+      <circle cx={-16} cy={-6} r={5} fill="#e0523a" />
+      <circle cx={18} cy={4} r={5} fill="#e0523a" />
+      <circle cx={-34} cy={14} r={5} fill="#e0523a" />
+      <circle cx={6} cy={20} r={5} fill="#e0523a" />
+    </>
+  ),
+  calendar: () => (
+    <>
+      <rect x={-56} y={-58} width={112} height={116} rx={8} fill="#ffffff" stroke="#c9d2dc" strokeWidth={3} />
+      <rect x={-56} y={-58} width={112} height={28} rx={8} fill="#d1473a" />
+      {[0, 1, 2, 3, 4].map((r) =>
+        [0, 1, 2, 3, 4].map((c) => (
+          <rect key={`${r}-${c}`} x={-44 + c * 20} y={-22 + r * 18} width={14} height={11} rx={2} fill="#dfe6ee" />
+        )),
+      )}
+      <circle cx={-14} cy={-4} r={8} fill="none" stroke="#d1473a" strokeWidth={3} />
+    </>
+  ),
+  gauge: () => (
+    <>
+      <circle r={48} fill="#f4f1ea" stroke="#5b5b5b" strokeWidth={7} />
+      {[-120, -60, 0, 60, 120].map((a, i) => (
+        <line key={i} x1={0} y1={-40} x2={0} y2={-30} stroke="#333" strokeWidth={3} transform={`rotate(${a})`} />
+      ))}
+      <line x1={0} y1={0} x2={24} y2={-24} stroke="#d1473a" strokeWidth={4} strokeLinecap="round" />
+      <circle r={5} fill="#333" />
+    </>
+  ),
+  thermo: () => (
+    <>
+      <rect x={-8} y={-70} width={16} height={108} rx={8} fill="#ffffff" stroke="#333" strokeWidth={3} />
+      <circle cx={0} cy={44} r={14} fill="#d1473a" stroke="#333" strokeWidth={3} />
+      <rect x={-4} y={-30} width={8} height={70} fill="#d1473a" />
+    </>
+  ),
+  board: () => (
+    <>
+      <rect x={-72} y={-62} width={144} height={108} rx={4} fill="#b9824f" stroke="#8a5a3c" strokeWidth={5} />
+      <rect x={-58} y={-48} width={44} height={56} fill="#ffffff" />
+      <rect x={-6} y={-48} width={58} height={56} fill="#ffffff" />
+      {[-40, -30, -20].map((yy, i) => <rect key={i} x={-52} y={yy} width={32} height={4} fill="#9aa3ad" />)}
+      {[-40, -30, -20].map((yy, i) => <rect key={`b${i}`} x={0} y={yy} width={44} height={4} fill="#9aa3ad" />)}
+    </>
+  ),
+  pin: () => (
+    <>
+      <path d="M 0 30 C -16 8 -22 -6 -22 -18 A 22 22 0 0 1 22 -18 C 22 -6 16 8 0 30 Z" fill="#e0523a" stroke="#ffffff" strokeWidth={3} />
+      <circle cx={0} cy={-18} r={7} fill="#ffffff" />
+    </>
+  ),
   car: () => (
     <>
       <rect x={-70} y={-5} width={140} height={44} rx={10} fill="#3b6fd6" />
@@ -555,6 +758,8 @@ export const GROUNDED: Record<string, number> = {
   house: 80, truck: 50, car: 40, table: 88, lamp: 80, plant: 50, tree: 90, pagoda: 90, chair: 40, hospital: 80, closed: 60, bag: 46,
   stall: 50, shutter: 60, shop: 60, ship: 38, cart: 46, parcel: 40, candles: 60, suitcase: 40, briefcase: 40, desk: 60, family: 60, hourglass: 60, scales: 56,
   book: 38, radio: 34, tower: 90,
+  bed: 26, sofa: 26, tv: 30, battery: 24, snowpile: 24, shovel: 40, snowman: 0, sled: 16, router: 20, fridge: 20,
+  bookshelf: 20, cup: 4, flag: 20, pole: 20, mic: 0, camera: 20, steps: 20,
 };
 
 // Gravity drop with one damped bounce and a squash on impact. Returns a vertical offset

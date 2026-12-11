@@ -15,7 +15,9 @@ export interface Segment {
   words?: Word[];
 }
 
-export type Pose = "stand" | "walk" | "point" | "think" | "wave" | "sad" | "happy" | "sit";
+// phone = holds a phone to the ear; type = hands on a laptop; carry = holds a box at the waist;
+// read = holds a book or paper at the chest; hold = holds a phone out at the chest; lie = lying flat (on a bed)
+export type Pose = "stand" | "walk" | "point" | "think" | "wave" | "sad" | "happy" | "sit" | "phone" | "type" | "carry" | "read" | "hold" | "lie";
 
 export type CameraMove = "static" | "push-in" | "pull-out" | "pan-left" | "pan-right";
 
@@ -30,7 +32,7 @@ export type Transition = "fade" | "slide-left" | "slide-up" | "cut" | "black" | 
 // sunset = dusk sky with a golden pagoda and river (Yangon/Bagan look)
 // sky    = open outdoor park with trees and grass
 // plain  = flat colour only
-export type BackgroundKind = "sky" | "night" | "room" | "street" | "sunset" | "plain";
+export type BackgroundKind = "sky" | "night" | "room" | "street" | "sunset" | "plain" | "snow" | "hall" | "studio" | "bedroom" | "kitchen";
 
 export interface PropPlacement {
   kind: string; // key into the prop library (house, tree, coin, phone, ...)
@@ -54,6 +56,12 @@ export interface CharacterPlacement {
   color: string; // shirt colour
   lower?: string; // longyi base colour (plaid is drawn over it); default green
   backpack?: boolean;
+  // cast identity: a cap or helmet in hatColor; size scales the figure (a child is smaller); y = 0..1 of
+  // frame height for the ground under this figure (a bed top, a step), default the set's floor line
+  hat?: "none" | "cap" | "helmet";
+  hatColor?: string;
+  size?: number;
+  y?: number;
 }
 
 export interface Scene {

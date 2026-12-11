@@ -5,14 +5,14 @@ import json, re, subprocess, sys
 SB = json.load(open('public/projects/burmese-internet/storyboard.json', encoding='utf-8'))
 ERRORS, WARN = [], []
 props_src = open('src/remotion/shapes/Props.tsx', encoding='utf-8').read()
-KINDS = set(re.findall(r'^  ([a-z]+): \(', props_src, re.M)) | {'waves', 'crowd', 'label', 'card', 'beam'}
-CALLOUTS = {'label', 'card'}   # text pinned to a cued word; the text must be a word from that narration
+KINDS = set(re.findall(r'^  ([a-z]+): \(', props_src, re.M)) | {'waves', 'crowd', 'label', 'card', 'beam', 'bubble'}
+CALLOUTS = {'label', 'card', 'bubble'}   # text pinned to a cued word; the text must be a word from that narration
 TRANSITIONS = {'cut', 'fade', 'black', 'flash', 'slide-left', 'slide-up'}
 _grounded_block = props_src[props_src.index('export const GROUNDED'):]
 GROUNDED = set(re.findall(r'([a-z]+): \d+', _grounded_block[:_grounded_block.index('};')]))
-POSES = {'stand', 'walk', 'point', 'think', 'wave', 'sad', 'happy', 'sit'}
+POSES = {'stand', 'walk', 'point', 'think', 'wave', 'sad', 'happy', 'sit', 'phone', 'type', 'carry', 'read', 'hold', 'lie'}
 CAMS = {'static', 'push-in', 'pull-out', 'pan-left', 'pan-right'}
-BGS = {'street', 'room', 'sky', 'sunset', 'night', 'plain'}
+BGS = {'street', 'room', 'sky', 'sunset', 'night', 'plain', 'snow', 'hall', 'studio', 'bedroom', 'kitchen'}
 
 scenes = SB['scenes']
 prev_end = 0.0
@@ -44,7 +44,7 @@ for i, s in enumerate(scenes):
                 ERRORS.append(f"{s['id']}: {p['kind']} has no text")
             elif p['text'] not in s['narration']:
                 ERRORS.append(f"{s['id']}: {p['kind']} text {p['text']!r} is not in the narration")
-        if p['kind'] not in GROUNDED | CALLOUTS | {'beam'} and p['y'] > 0.6:
+        if p['kind'] not in GROUNDED | CALLOUTS | {'beam', 'crowd'} and p['y'] > 0.6:
             WARN.append(f"{s['id']}: floating {p['kind']} at y={p['y']} sits low")
         if 'at' in p:
             if not (0 <= p['at'] < d):
@@ -58,11 +58,7 @@ for a, b in zip(scenes, scenes[1:]):
     run = run + 1 if a['camera']['move'] == b['camera']['move'] else 1
     if run > 2:
         WARN.append(f"{b['id']}: {run} scenes in a row with camera {b['camera']['move']}")
-run = 1
-for a, b in zip(scenes, scenes[1:]):
-    run = run + 1 if a['background'] == b['background'] else 1
-    if run > 3:
-        WARN.append(f"{b['id']}: {run} scenes on the {b['background']} background in a row")
+# background runs are counted per group in build_storyboard.py (the pieces of a group share a setting)
 
 # chapter breaks and flashes: a few, so they stay events
 blacks = [s['id'] for s in scenes if s['transitionIn'] == 'black']
