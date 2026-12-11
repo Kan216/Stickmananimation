@@ -10,3 +10,6 @@ public/projects/
 # Sound effects and background music are made by examples/burmese-covid/make_sound.py and committed
 !public/sfx/*.wav
 !public/sfx/*.mp3
+
+# Python bytecode caches
+__pycache__/
