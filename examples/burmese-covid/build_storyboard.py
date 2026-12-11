@@ -29,6 +29,7 @@ SETTINGS = [
   ("sky",    [{"kind": "tree", "x": 0.8, "y": 0.7}, {"kind": "plant", "x": 0.2, "y": 0.72}], "stand", ["pan-right", "pan-left"]),
   ("sunset", [{"kind": "sun", "x": 0.75, "y": 0.3}],                             "point",  ["push-in", "static"]),
 ]
+AIRBORNE = {"sun", "moon", "heart", "coin"}
 POSE_CYCLE = ["walk", "point", "think", "stand", "wave", "sit", "happy", "stand"]
 PALETTE = {
   "night": {"base": "#1f2a44", "accent": "#f2c14e"}, "street": {"base": "#7d8ea0", "accent": "#e0b04a"},
@@ -95,7 +96,10 @@ for i, par in enumerate(paras):
         pose = kpose or pose_override or POSE_CYCLE[pose_i % len(POSE_CYCLE)]
         pose_i += 1
         if kprop:
-            prop = [{"kind": kprop, "x": 0.2 if j % 2 == 0 else 0.78, "y": 0.66}]
+            # Airborne props (sun, moon, hearts, coins) stay high in the sky; ground props sit on the floor line.
+            airborne = kprop in AIRBORNE
+            prop = [{"kind": kprop, "x": 0.2 if j % 2 == 0 else 0.78,
+                     "y": 0.24 if airborne else 0.66}]
         else:
             prop = [props[j % len(props)]] if props else []
         cam = cams[j % len(cams)]
