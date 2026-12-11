@@ -1,6 +1,6 @@
 [
   {
-    "meaning": "0 One morning you wake up in bed.",
+    "meaning": "0 One morning you wake up.",
     "bg": "bedroom",
     "characters": [
       {
@@ -21,7 +21,7 @@
       {
         "kind": "bubble",
         "x": 0.52,
-        "y": 0.5,
+        "y": 0.42,
         "scale": 1,
         "cue": "နိုးလာတဲ့",
         "text": "နိုးလာတဲ့"
@@ -31,7 +31,7 @@
     "camera": "push-in"
   },
   {
-    "meaning": "1 The dog or cat that waits by your bed looks at you and calls your name in human speech.",
+    "meaning": "1 The puppy or kitten by your bed calls your name in human speech.",
     "bg": "bedroom",
     "characters": [
       {
@@ -43,14 +43,14 @@
     ],
     "props": [
       {
-        "kind": "animal:dog",
+        "kind": "dog",
         "x": 0.66,
         "y": 0.6,
         "scale": 1.2,
         "cue": "ခွေးလေး"
       },
       {
-        "kind": "animal:cat",
+        "kind": "cat",
         "x": 0.8,
         "y": 0.6,
         "scale": 1.0,
@@ -59,7 +59,7 @@
       {
         "kind": "bubble",
         "x": 0.66,
-        "y": 0.36,
+        "y": 0.3,
         "scale": 1,
         "cue": "နာမည်",
         "text": "နာမည်"
@@ -69,7 +69,7 @@
     "camera": "static"
   },
   {
-    "meaning": "2 Not only pets.",
+    "meaning": "2 Pets are not the only ones.",
     "bg": "room",
     "characters": [
       {
@@ -93,7 +93,7 @@
     "camera": "pan-right"
   },
   {
-    "meaning": "3 Outside the window, birds on the power lines chat, a street dog sighs, and cows, chickens and pigs from the farms all start talking.",
+    "meaning": "3 Birds on the wires, a street dog, cows, chickens and pigs from the farms all start talking.",
     "bg": "street",
     "characters": [
       {
@@ -105,35 +105,35 @@
     ],
     "props": [
       {
-        "kind": "animal:bird",
+        "kind": "bird",
         "x": 0.2,
         "y": 0.22,
         "scale": 1.0,
         "cue": "စာကလေးတွေ"
       },
       {
-        "kind": "animal:dog",
+        "kind": "dog",
         "x": 0.7,
         "y": 0.66,
         "scale": 1.1,
         "cue": "ခွေးလေခွေးလွင့်"
       },
       {
-        "kind": "animal:cow",
+        "kind": "cow",
         "x": 0.84,
         "y": 0.5,
         "scale": 1.1,
         "cue": "နွားတွေ"
       },
       {
-        "kind": "animal:chicken",
+        "kind": "chicken",
         "x": 0.6,
         "y": 0.6,
         "scale": 0.9,
         "cue": "ကြက်တွေ"
       },
       {
-        "kind": "animal:pig",
+        "kind": "pig",
         "x": 0.9,
         "y": 0.66,
         "scale": 1.0,
@@ -144,7 +144,7 @@
     "camera": "pull-out"
   },
   {
-    "meaning": "4 But this will not happen forever.",
+    "meaning": "4 But this does not last forever.",
     "bg": "sunset",
     "characters": [
       {
@@ -160,15 +160,15 @@
         "x": 0.52,
         "y": 0.22,
         "scale": 1,
-        "cue": "အမြဲတမ်း မဟုတ်",
-        "text": "အမြဲတမ်း မဟုတ်"
+        "cue": "မဟုတ်ပါဘူး",
+        "text": "မဟုတ်ပါဘူး"
       }
     ],
     "flash": false,
     "camera": "pan-left"
   },
   {
-    "meaning": "5 It lasts twenty-four hours.",
+    "meaning": "5 Twenty-four hours.",
     "bg": "sunset",
     "characters": [
       {
@@ -184,14 +184,15 @@
         "x": 0.7,
         "y": 0.3,
         "scale": 1.0,
-        "cue": "နှစ်ဆယ့်လေးနာရီ"
+        "cue": "နှစ်ဆယ့်လေးနာရီ",
+        "text": "နှစ်ဆယ့်လေးနာရီ"
       }
     ],
     "flash": false,
     "camera": "push-in"
   },
   {
-    "meaning": "6 For one whole day, animals on land, in the water and in the sky are allowed to speak human words.",
+    "meaning": "6 For one whole day, animals on land, in water and in the sky can speak human words.",
     "bg": "sky",
     "characters": [
       {
@@ -203,32 +204,32 @@
     ],
     "props": [
       {
-        "kind": "animal:fish",
+        "kind": "elephant",
+        "x": 0.8,
+        "y": 0.62,
+        "scale": 1.1,
+        "cue": "ကုန်းပေါ်က"
+      },
+      {
+        "kind": "fish",
         "x": 0.2,
         "y": 0.62,
         "scale": 1.0,
         "cue": "ရေထဲက"
       },
       {
-        "kind": "animal:bird",
+        "kind": "bird",
         "x": 0.7,
         "y": 0.2,
         "scale": 1.0,
         "cue": "ကောင်းကင်ပေါ်က"
-      },
-      {
-        "kind": "animal:elephant",
-        "x": 0.8,
-        "y": 0.62,
-        "scale": 1.1,
-        "cue": "ကုန်းပေါ်က"
       }
     ],
     "flash": false,
     "camera": "static"
   },
   {
-    "meaning": "7 They explain what hurts them, what scares them and what they want, in words humans understand.",
+    "meaning": "7 They explain what hurts them, what scares them and what they want.",
     "bg": "room",
     "characters": [
       {
@@ -260,7 +261,7 @@
     "camera": "pan-right"
   },
   {
-    "meaning": "8 Then, the next day at dusk, they all fall silent again for the rest of their lives.",
+    "meaning": "8 The next evening at dusk, they all fall silent for the rest of their lives.",
     "bg": "sunset",
     "characters": [
       {
@@ -272,11 +273,11 @@
     ],
     "props": [
       {
-        "kind": "calendar",
+        "kind": "sun",
         "x": 0.7,
         "y": 0.32,
         "scale": 1.1,
-        "cue": "နောက်တစ်နေ့"
+        "cue": "မိုးသောက်ချိန်"
       },
       {
         "kind": "card",
@@ -291,7 +292,7 @@
     "camera": "pull-out"
   },
   {
-    "meaning": "9 At first glance it sounds like a lovely children's story you once read.",
+    "meaning": "9 At first it sounds like a lovely children's story.",
     "bg": "room",
     "characters": [
       {
@@ -322,7 +323,7 @@
     "camera": "pan-left"
   },
   {
-    "meaning": "10 But if you stop for five seconds and think it through, a chilling truth comes into view.",
+    "meaning": "10 But if you stop for five seconds and think, a chilling truth appears.",
     "bg": "night",
     "characters": [
       {
@@ -353,7 +354,7 @@
     "camera": "push-in"
   },
   {
-    "meaning": "11 If animals could talk for one day, would that day melt our hearts with kindness, or shatter the mirror in which humans look at themselves?",
+    "meaning": "11 Would that one day melt our hearts with kindness, or shatter the mirror in which humans look at themselves?",
     "bg": "room",
     "characters": [
       {
@@ -369,22 +370,23 @@
         "x": 0.7,
         "y": 0.4,
         "scale": 1.1,
-        "cue": "ကြည့်မှန်"
+        "cue": "ကြည့်မှန်",
+        "text": "ကြည့်မှန်"
       },
       {
         "kind": "card",
         "x": 0.28,
         "y": 0.2,
         "scale": 1,
-        "cue": "ကြည့်မှန်",
-        "text": "ကြည့်မှန်"
+        "cue": "သနားကြင်နာမှု",
+        "text": "သနားကြင်နာမှု"
       }
     ],
     "flash": false,
     "camera": "static"
   },
   {
-    "meaning": "12 Let us watch this twenty-four-hour storm together, from sunrise until midnight.",
+    "meaning": "12 Let us watch this storm together, from sunrise to midnight.",
     "bg": "sky",
     "characters": [
       {
@@ -400,7 +402,7 @@
         "x": 0.5,
         "y": 0.26,
         "scale": 1.0,
-        "cue": "မနက်မိုးလင်း"
+        "cue": "မနက်မိုးလင်းချိန်"
       },
       {
         "kind": "moon",
@@ -414,7 +416,7 @@
     "camera": "pan-right"
   },
   {
-    "meaning": "13 Listening to what animals say is a test of human ethics, not only about animals.",
+    "meaning": "13 Listening to animals is a test of our own ethics, not only about animals.",
     "bg": "hall",
     "characters": [
       {
@@ -430,7 +432,8 @@
         "x": 0.7,
         "y": 0.4,
         "scale": 1.1,
-        "cue": "ကိုယ်ကျင့်တရား"
+        "cue": "ကိုယ်ကျင့်တရား",
+        "text": "ကိုယ်ကျင့်တရား"
       },
       {
         "kind": "card",
@@ -445,7 +448,7 @@
     "camera": "pull-out"
   },
   {
-    "meaning": "14 In truth, animals are not silent right now.",
+    "meaning": "14 In truth, animals are not silent even now.",
     "bg": "room",
     "characters": [
       {
@@ -469,7 +472,7 @@
     "camera": "pan-left"
   },
   {
-    "meaning": "15 Science shows they have remarkable communication systems of their own.",
+    "meaning": "15 Biology shows they have remarkable communication systems of their own.",
     "bg": "room",
     "characters": [
       {
@@ -485,16 +488,16 @@
         "x": 0.5,
         "y": 0.2,
         "scale": 1,
-        "cue": "ဆက်သွယ်ရေး စနစ်",
-        "text": "ဆက်သွယ်ရေး စနစ်"
+        "cue": "ဆက်သွယ်ရေး",
+        "text": "ဆက်သွယ်ရေး"
       }
     ],
     "flash": false,
     "camera": "push-in"
   },
   {
-    "meaning": "16 Bees dance in geometric patterns to show where the nectar is, and elephants talk over vast distances through low frequency sounds humans cannot hear.",
-    "bg": "sun",
+    "meaning": "16 Bees dance in geometric patterns, elephants talk over long distances, whales sing across oceans.",
+    "bg": "sky",
     "characters": [
       {
         "who": "P",
@@ -505,35 +508,32 @@
     ],
     "props": [
       {
-        "kind": "animal:bee",
+        "kind": "bee",
         "x": 0.66,
         "y": 0.42,
         "scale": 1.2,
         "cue": "ပျားတွေ"
       },
       {
-        "kind": "animal:elephant",
+        "kind": "elephant",
         "x": 0.84,
         "y": 0.62,
         "scale": 1.1,
         "cue": "ဆင်တွေ"
       },
       {
-        "kind": "label",
-        "x": 0.66,
-        "y": 0.24,
-        "scale": 1,
-        "cue": "ပန်းဝတ်ရည်",
-        "text": "ပန်းဝတ်ရည်",
-        "tx": 0.66,
-        "ty": 0.36
+        "kind": "whale",
+        "x": 0.52,
+        "y": 0.7,
+        "scale": 1.2,
+        "cue": "ဝေလငါးကြီးတွေ"
       }
     ],
     "flash": false,
     "camera": "static"
   },
   {
-    "meaning": "17 Today scientists use artificial intelligence to start decoding meaning in whale songs, dolphin clicks and bird alarm calls.",
+    "meaning": "17 Scientists now use artificial intelligence to decode whale songs and bird alarm calls.",
     "bg": "sky",
     "characters": [
       {
@@ -545,18 +545,19 @@
     ],
     "props": [
       {
-        "kind": "animal:whale",
+        "kind": "whale",
         "x": 0.7,
         "y": 0.5,
         "scale": 1.2,
         "cue": "ဝေလငါးတွေ"
       },
       {
-        "kind": "chartup",
+        "kind": "card",
         "x": 0.22,
-        "y": 0.44,
+        "y": 0.24,
         "scale": 1.0,
-        "cue": "AI"
+        "cue": "ဉာဏ်ရည်တု",
+        "text": "ဉာဏ်ရည်တု"
       }
     ],
     "flash": false,
@@ -587,7 +588,7 @@
     "camera": "pull-out"
   },
   {
-    "meaning": "19 But it removes the excuse we always use: that we do not know what they feel.",
+    "meaning": "19 It removes the excuse we always use: that we do not know what they feel.",
     "bg": "room",
     "characters": [
       {
@@ -617,7 +618,7 @@
     "camera": "pan-left"
   },
   {
-    "meaning": "20 In the first hours of the morning, strange conversations start in people's homes.",
+    "meaning": "20 In the first hours of morning, strange conversations start in homes.",
     "bg": "bedroom",
     "characters": [
       {
@@ -640,7 +641,7 @@
     "camera": "push-in"
   },
   {
-    "meaning": "21 Your beloved dog explains why it feels lonely and afraid each time you leave for work.",
+    "meaning": "21 Your beloved dog explains why it feels lonely and afraid whenever you leave for work.",
     "bg": "street",
     "characters": [
       {
@@ -658,7 +659,7 @@
     ],
     "props": [
       {
-        "kind": "animal:dog",
+        "kind": "dog",
         "x": 0.64,
         "y": 0.6,
         "scale": 1.2,
@@ -677,7 +678,7 @@
     "camera": "static"
   },
   {
-    "meaning": "22 In the evenings, when you stare at a screen instead of walking it, the dog says how sad it feels.",
+    "meaning": "22 At night, when you stare at a screen instead of walking it, the dog says how sad it is.",
     "bg": "room",
     "characters": [
       {
@@ -689,7 +690,7 @@
     ],
     "props": [
       {
-        "kind": "animal:dog",
+        "kind": "dog",
         "x": 0.22,
         "y": 0.6,
         "scale": 1.2,
@@ -700,14 +701,22 @@
         "x": 0.7,
         "y": 0.36,
         "scale": 1.1,
-        "cue": "မျက်နှာပြင်"
+        "cue": "မှန်ဘောင်"
+      },
+      {
+        "kind": "bubble",
+        "x": 0.5,
+        "y": 0.22,
+        "scale": 1,
+        "cue": "ဝမ်းနည်း",
+        "text": "ဝမ်းနည်း"
       }
     ],
     "flash": false,
     "camera": "pan-right"
   },
   {
-    "meaning": "23 A stray dog by the tea shop explains how frightening it is to run between car wheels, and how painful hunger is.",
+    "meaning": "23 A stray dog by the tea shop describes running between car wheels and the pain of hunger.",
     "bg": "street",
     "characters": [
       {
@@ -719,7 +728,7 @@
     ],
     "props": [
       {
-        "kind": "animal:dog",
+        "kind": "dog",
         "x": 0.7,
         "y": 0.62,
         "scale": 1.2,
@@ -745,7 +754,7 @@
     "camera": "pull-out"
   },
   {
-    "meaning": "24 That morning there can be laughter and warm confessions, and also unexpected feelings of guilt.",
+    "meaning": "24 That morning there may be laughter and warm confessions, and unexpected guilt.",
     "bg": "sunset",
     "characters": [
       {
@@ -757,7 +766,7 @@
       {
         "who": "F",
         "x": 0.66,
-        "pose": "smile",
+        "pose": "happy",
         "facing": -1
       }
     ],
@@ -794,7 +803,7 @@
         "cue": "လှောင်အိမ်"
       },
       {
-        "kind": "animal:bird",
+        "kind": "bird",
         "x": 0.7,
         "y": 0.3,
         "scale": 0.9,
@@ -813,7 +822,7 @@
     "camera": "push-in"
   },
   {
-    "meaning": "26 A guard dog on a short iron chain asks what crime it committed to deserve this.",
+    "meaning": "26 A guard dog on a short iron chain asks what it did to deserve this.",
     "bg": "night",
     "characters": [
       {
@@ -825,7 +834,7 @@
     ],
     "props": [
       {
-        "kind": "animal:dog",
+        "kind": "dog",
         "x": 0.66,
         "y": 0.6,
         "scale": 1.2,
@@ -866,7 +875,7 @@
     "camera": "pan-right"
   },
   {
-    "meaning": "28 Across the world, animals on farms, in slaughterhouses and in markets all start speaking.",
+    "meaning": "28 Across the world, animals on farms, in slaughterhouses and markets all start speaking.",
     "bg": "street",
     "characters": [
       {
@@ -878,28 +887,28 @@
     ],
     "props": [
       {
-        "kind": "animal:goat",
+        "kind": "goat",
         "x": 0.22,
         "y": 0.6,
         "scale": 1.0,
         "cue": "ဆိတ်တွေ"
       },
       {
-        "kind": "animal:pig",
+        "kind": "pig",
         "x": 0.46,
         "y": 0.66,
         "scale": 1.0,
         "cue": "ဝက်တွေ"
       },
       {
-        "kind": "animal:cow",
+        "kind": "cow",
         "x": 0.66,
         "y": 0.62,
         "scale": 1.1,
         "cue": "နွားတွေ"
       },
       {
-        "kind": "animal:chicken",
+        "kind": "chicken",
         "x": 0.86,
         "y": 0.66,
         "scale": 0.9,
@@ -910,7 +919,7 @@
     "camera": "pull-out"
   },
   {
-    "meaning": "29 A dairy cow cries out, because her newborn calf was taken from her.",
+    "meaning": "29 A dairy cow cries because her newborn calf was taken from her.",
     "bg": "plain",
     "characters": [
       {
@@ -922,14 +931,14 @@
     ],
     "props": [
       {
-        "kind": "animal:cow",
+        "kind": "cow",
         "x": 0.66,
         "y": 0.6,
         "scale": 1.3,
         "cue": "နို့စားနွား"
       },
       {
-        "kind": "animal:cow",
+        "kind": "cow",
         "x": 0.3,
         "y": 0.66,
         "scale": 0.8,
@@ -948,7 +957,7 @@
     "camera": "pan-left"
   },
   {
-    "meaning": "30 Packed chickens in a cramped cage gasp for air and beg for a drop of water.",
+    "meaning": "30 Chickens packed in a cramped cage gasp for air and beg for a drop of water.",
     "bg": "room",
     "characters": [
       {
@@ -967,7 +976,7 @@
         "cue": "လှောင်ခြင်း"
       },
       {
-        "kind": "animal:chicken",
+        "kind": "chicken",
         "x": 0.66,
         "y": 0.62,
         "scale": 1.0,
@@ -1010,7 +1019,7 @@
     "camera": "static"
   },
   {
-    "meaning": "32 At breakfast you kiss the puppy and love it.",
+    "meaning": "32 At breakfast you kiss your puppy and love it.",
     "bg": "bedroom",
     "characters": [
       {
@@ -1022,7 +1031,7 @@
     ],
     "props": [
       {
-        "kind": "animal:dog",
+        "kind": "dog",
         "x": 0.66,
         "y": 0.66,
         "scale": 1.1,
@@ -1039,19 +1048,19 @@
     "camera": "pan-right"
   },
   {
-    "meaning": "33 At lunch you calmly eat pork, though the pig is about as intelligent and feeling as the puppy.",
+    "meaning": "33 At lunch you calmly eat pork, though the pig's mind is nearly as sharp and feeling as the puppy's.",
     "bg": "room",
     "characters": [
       {
         "who": "P",
         "x": 0.42,
-        "pose": "eat",
+        "pose": "hold",
         "facing": 1
       }
     ],
     "props": [
       {
-        "kind": "animal:pig",
+        "kind": "pig",
         "x": 0.7,
         "y": 0.62,
         "scale": 1.1,
@@ -1070,7 +1079,7 @@
     "camera": "pull-out"
   },
   {
-    "meaning": "34 When cows and pigs describe their fear, pain and wish to live in words humans understand.",
+    "meaning": "34 When cows and pigs describe their fear and pain in words we understand.",
     "bg": "room",
     "characters": [
       {
@@ -1082,18 +1091,26 @@
     ],
     "props": [
       {
-        "kind": "animal:cow",
+        "kind": "cow",
         "x": 0.22,
         "y": 0.62,
         "scale": 1.1,
-        "cue": "ကြောက်ရွံ့"
+        "cue": "နွားတွေ"
       },
       {
-        "kind": "animal:pig",
+        "kind": "pig",
         "x": 0.7,
         "y": 0.62,
         "scale": 1.1,
-        "cue": "နာကျင်"
+        "cue": "ဝက်တွေ"
+      },
+      {
+        "kind": "bubble",
+        "x": 0.5,
+        "y": 0.2,
+        "scale": 1,
+        "cue": "ကြောက်ရွံ့မှု",
+        "text": "ကြောက်ရွံ့မှု"
       }
     ],
     "flash": false,
@@ -1116,7 +1133,7 @@
         "x": 0.5,
         "y": 0.42,
         "scale": 1.2,
-        "cue": "တံတိုင်း"
+        "cue": "တံတိုင်းကြီး"
       }
     ],
     "flash": false,
@@ -1139,7 +1156,7 @@
         "x": 0.66,
         "y": 0.3,
         "scale": 1.0,
-        "cue": "ရာစုနှစ် နှစ်ခု"
+        "cue": "ရာစုနှစ်"
       }
     ],
     "flash": false,
@@ -1177,7 +1194,7 @@
     "camera": "pan-right"
   },
   {
-    "meaning": "38 When deciding whether to show animals kindness, the main question is whether they can suffer.",
+    "meaning": "38 The main question for kindness to animals is whether they can think.",
     "bg": "room",
     "characters": [
       {
@@ -1193,15 +1210,15 @@
         "x": 0.5,
         "y": 0.22,
         "scale": 1,
-        "cue": "နာကျင်ခံစား",
-        "text": "နာကျင်ခံစား"
+        "cue": "စဉ်းစားတွေးခေါ်",
+        "text": "စဉ်းစားတွေးခေါ်"
       }
     ],
     "flash": false,
     "camera": "pull-out"
   },
   {
-    "meaning": "39 Not whether they can think or speak, but whether they can feel pain.",
+    "meaning": "39 It is not whether they can speak, but whether they can feel pain.",
     "bg": "room",
     "characters": [
       {
@@ -1217,8 +1234,8 @@
         "x": 0.5,
         "y": 0.2,
         "scale": 1,
-        "cue": "နာကျင်",
-        "text": "နာကျင်"
+        "cue": "နာကျင်ခံစား",
+        "text": "နာကျင်ခံစား"
       }
     ],
     "flash": false,
@@ -1265,7 +1282,7 @@
         "x": 0.5,
         "y": 0.28,
         "scale": 1.1,
-        "cue": "မေးခွန်း"
+        "cue": "မေးခွန်းကြီး"
       }
     ],
     "flash": true,
@@ -1284,26 +1301,26 @@
     ],
     "props": [
       {
-        "kind": "animal:cow",
+        "kind": "cow",
         "x": 0.7,
         "y": 0.62,
         "scale": 1.0,
-        "cue": "ပြောလာ"
+        "cue": "စကားပြော"
       },
       {
         "kind": "card",
         "x": 0.3,
         "y": 0.22,
         "scale": 1,
-        "cue": "စားမှု",
-        "text": "စားမှု"
+        "cue": "အသားစား",
+        "text": "အသားစား"
       }
     ],
     "flash": false,
     "camera": "pan-right"
   },
   {
-    "meaning": "43 Must a creature speak human words to earn compassion and the right to live, or is feeling pain enough?",
+    "meaning": "43 Must a creature speak human words to earn compassion and the right to live, or is pain enough?",
     "bg": "room",
     "characters": [
       {
@@ -1319,7 +1336,7 @@
         "x": 0.7,
         "y": 0.4,
         "scale": 1.1,
-        "cue": "ကြင်နာမှု"
+        "cue": "သနားညှာတာမှု"
       },
       {
         "kind": "bubble",
@@ -1352,13 +1369,21 @@
         "scale": 1,
         "cue": "စီးပွားရေး",
         "text": "စီးပွားရေး"
+      },
+      {
+        "kind": "card",
+        "x": 0.3,
+        "y": 0.42,
+        "scale": 1,
+        "cue": "ယဉ်ကျေးမှု",
+        "text": "ယဉ်ကျေးမှု"
       }
     ],
     "flash": false,
     "camera": "pan-left"
   },
   {
-    "meaning": "45 Across the world, meat farming, dairy, fishing, leather and drug testing are huge industries worth billions of dollars.",
+    "meaning": "45 Meat farming, dairy, fishing, leather and drug testing are industries worth billions of dollars.",
     "bg": "street",
     "characters": [
       {
@@ -1377,14 +1402,14 @@
         "cue": "ဒေါ်လာ ဘီလီယံ"
       },
       {
-        "kind": "animal:fish",
+        "kind": "fish",
         "x": 0.22,
         "y": 0.6,
         "scale": 1.0,
         "cue": "ငါးဖမ်း"
       },
       {
-        "kind": "animal:cow",
+        "kind": "cow",
         "x": 0.46,
         "y": 0.66,
         "scale": 1.0,
@@ -1419,7 +1444,7 @@
     "camera": "static"
   },
   {
-    "meaning": "47 If animals began to speak, slaughterhouse workers could no longer work, markets would stop, and millions of families would be shaken.",
+    "meaning": "47 If animals began to speak, slaughterhouse workers could not work and markets would stop.",
     "bg": "street",
     "characters": [
       {
@@ -1457,7 +1482,7 @@
   },
   {
     "meaning": "48 Look at farming in Myanmar and across Asia.",
-    "bg": "sun",
+    "bg": "sky",
     "characters": [
       {
         "who": "P",
@@ -1473,14 +1498,22 @@
         "y": 0.4,
         "scale": 1.0,
         "cue": "မြန်မာနိုင်ငံ"
+      },
+      {
+        "kind": "card",
+        "x": 0.3,
+        "y": 0.2,
+        "scale": 1,
+        "cue": "လယ်ယာစိုက်ပျိုးရေး",
+        "text": "လယ်ယာစိုက်ပျိုးရေး"
       }
     ],
     "flash": false,
     "camera": "pull-out"
   },
   {
-    "meaning": "49 Under the scorching sun, working cattle pull the plough through mud, buffalo wade through fields, horses carry loads and elephants haul logs.",
-    "bg": "sun",
+    "meaning": "49 Under the scorching sun, working cattle pull ploughs, buffalo wade fields, horses carry loads, elephants haul logs.",
+    "bg": "street",
     "characters": [
       {
         "who": "E",
@@ -1491,33 +1524,33 @@
     ],
     "props": [
       {
-        "kind": "animal:cow",
+        "kind": "cow",
         "x": 0.2,
         "y": 0.62,
         "scale": 1.0,
         "cue": "ခိုင်းနွား"
       },
       {
-        "kind": "animal:elephant",
+        "kind": "elephant",
         "x": 0.8,
         "y": 0.6,
         "scale": 1.2,
         "cue": "ဆင်တွေ"
       },
       {
-        "kind": "animal:horse",
+        "kind": "horse",
         "x": 0.6,
         "y": 0.66,
         "scale": 1.1,
-        "cue": "မြင်း"
+        "cue": "မြင်းတွေ"
       }
     ],
     "flash": false,
     "camera": "pan-left"
   },
   {
-    "meaning": "50 Many farmers love their cattle like family, but when an exhausted ox says its shoulders hurt badly, our old work relationships must be questioned.",
-    "bg": "sun",
+    "meaning": "50 Many farmers love their cattle like family, but the old working relationship must be questioned.",
+    "bg": "sky",
     "characters": [
       {
         "who": "E",
@@ -1534,7 +1567,31 @@
     ],
     "props": [
       {
-        "kind": "animal:cow",
+        "kind": "bubble",
+        "x": 0.66,
+        "y": 0.3,
+        "scale": 1,
+        "cue": "မိသားစုဝင်",
+        "text": "မိသားစုဝင်"
+      }
+    ],
+    "flash": false,
+    "camera": "push-in"
+  },
+  {
+    "meaning": "51 When an exhausted ox says its shoulders hurt badly, our old work relationships must be questioned.",
+    "bg": "plain",
+    "characters": [
+      {
+        "who": "E",
+        "x": 0.42,
+        "pose": "sad",
+        "facing": 1
+      }
+    ],
+    "props": [
+      {
+        "kind": "cow",
         "x": 0.66,
         "y": 0.62,
         "scale": 1.2,
@@ -1550,11 +1607,11 @@
       }
     ],
     "flash": false,
-    "camera": "push-in"
+    "camera": "static"
   },
   {
-    "meaning": "51 Buddhism and many other faiths, based on compassion for all beings, already recognise animals as beings that can feel.",
-    "bg": "sky",
+    "meaning": "52 Buddhism and many faiths, based on compassion, already recognise animals as beings that feel.",
+    "bg": "hall",
     "characters": [
       {
         "who": "P",
@@ -1569,8 +1626,8 @@
         "x": 0.5,
         "y": 0.2,
         "scale": 1,
-        "cue": "မေတ္တာ",
-        "text": "မေတ္တာ"
+        "cue": "မေတ္တာတရား",
+        "text": "မေတ္တာတရား"
       },
       {
         "kind": "lotus",
@@ -1581,10 +1638,10 @@
       }
     ],
     "flash": false,
-    "camera": "static"
+    "camera": "pan-right"
   },
   {
-    "meaning": "52 Our culture has traditions of releasing animals, yet our daily eating habits often contradict compassion.",
+    "meaning": "53 Our culture has traditions of releasing lives, yet daily eating often contradicts compassion.",
     "bg": "room",
     "characters": [
       {
@@ -1600,15 +1657,23 @@
         "x": 0.5,
         "y": 0.2,
         "scale": 1,
+        "cue": "ဇီဝိတဒါန",
+        "text": "ဇီဝိတဒါန"
+      },
+      {
+        "kind": "bubble",
+        "x": 0.7,
+        "y": 0.4,
+        "scale": 1,
         "cue": "ဝိရောဓိ",
         "text": "ဝိရောဓိ"
       }
     ],
     "flash": false,
-    "camera": "pan-right"
+    "camera": "pull-out"
   },
   {
-    "meaning": "53 Talking animals would drag that hidden contradiction into the open.",
+    "meaning": "54 Talking animals would drag that hidden contradiction into the open.",
     "bg": "room",
     "characters": [
       {
@@ -1624,15 +1689,23 @@
         "x": 0.5,
         "y": 0.24,
         "scale": 1,
-        "cue": "ဖုံးကွယ်",
-        "text": "ဖုံးကွယ်"
+        "cue": "ဖုံးကွယ်နေတဲ့",
+        "text": "ဖုံးကွယ်နေတဲ့"
+      },
+      {
+        "kind": "card",
+        "x": 0.7,
+        "y": 0.4,
+        "scale": 1,
+        "cue": "ဝိရောဓိ",
+        "text": "ဝိရောဓိ"
       }
     ],
     "flash": false,
-    "camera": "pull-out"
+    "camera": "pan-left"
   },
   {
-    "meaning": "54 Would animals speaking throw the food chain and the economy into an alarming crisis?",
+    "meaning": "55 Would it throw the food chain and the economy into a crisis?",
     "bg": "street",
     "characters": [
       {
@@ -1660,11 +1733,11 @@
       }
     ],
     "flash": false,
-    "camera": "pan-left"
+    "camera": "push-in"
   },
   {
-    "meaning": "55 Or would it push humans toward a new, more compassionate way to make a living without causing animals pain?",
-    "bg": "sun",
+    "meaning": "56 Or would it push humans toward a new, more compassionate way to make a living?",
+    "bg": "sky",
     "characters": [
       {
         "who": "P",
@@ -1683,35 +1756,11 @@
       }
     ],
     "flash": false,
-    "camera": "push-in"
-  },
-  {
-    "meaning": "56 That question is worth thinking about.",
-    "bg": "sun",
-    "characters": [
-      {
-        "who": "P",
-        "x": 0.42,
-        "pose": "think",
-        "facing": 1
-      }
-    ],
-    "props": [
-      {
-        "kind": "card",
-        "x": 0.5,
-        "y": 0.22,
-        "scale": 1,
-        "cue": "စဉ်းစား",
-        "text": "စဉ်းစား"
-      }
-    ],
-    "flash": false,
     "camera": "static"
   },
   {
-    "meaning": "57 At noon the loudest voices come not from living rooms and farms but from forests, rivers and oceans.",
-    "bg": "sun",
+    "meaning": "58 At noon the loudest voices come from forests, rivers and oceans.",
+    "bg": "plain",
     "characters": [
       {
         "who": "P",
@@ -1726,22 +1775,22 @@
         "x": 0.7,
         "y": 0.22,
         "scale": 1.1,
-        "cue": "မွန်းလွဲ"
+        "cue": "မွန်းလွဲပိုင်း"
       },
       {
         "kind": "tree",
         "x": 0.2,
         "y": 0.6,
         "scale": 1.2,
-        "cue": "သစ်တော"
+        "cue": "သစ်တောကြီးတွေ"
       }
     ],
     "flash": false,
     "camera": "pan-right"
   },
   {
-    "meaning": "58 Whales and dolphins in the sea describe the deafening noise of ship sonar.",
-    "bg": "sea",
+    "meaning": "59 Whales and porpoises describe the deafening ship sonar in the sea.",
+    "bg": "sky",
     "characters": [
       {
         "who": "P",
@@ -1752,14 +1801,14 @@
     ],
     "props": [
       {
-        "kind": "animal:whale",
+        "kind": "whale",
         "x": 0.66,
         "y": 0.56,
         "scale": 1.2,
         "cue": "ဝေလငါး"
       },
       {
-        "kind": "animal:fish",
+        "kind": "fish",
         "x": 0.3,
         "y": 0.7,
         "scale": 1.0,
@@ -1777,8 +1826,8 @@
     "camera": "pull-out"
   },
   {
-    "meaning": "59 Sea turtles explain the pain in their stomachs after mistaking plastic bags for jellyfish.",
-    "bg": "sea",
+    "meaning": "60 Sea turtles describe the pain after mistaking plastic bags for jellyfish.",
+    "bg": "sky",
     "characters": [
       {
         "who": "P",
@@ -1789,7 +1838,7 @@
     ],
     "props": [
       {
-        "kind": "animal:turtle",
+        "kind": "turtle",
         "x": 0.66,
         "y": 0.62,
         "scale": 1.2,
@@ -1807,8 +1856,8 @@
     "camera": "pan-left"
   },
   {
-    "meaning": "60 Elephants and birds in the deep forest explain how forest fires, deforestation and polluted rivers make their homes disappear.",
-    "bg": "forest",
+    "meaning": "61 Elephants and birds in the deep forest explain how fires, logging and polluted rivers destroy their homes.",
+    "bg": "plain",
     "characters": [
       {
         "who": "P",
@@ -1819,32 +1868,39 @@
     ],
     "props": [
       {
-        "kind": "animal:elephant",
+        "kind": "elephant",
         "x": 0.22,
         "y": 0.62,
         "scale": 1.2,
         "cue": "တောနက်"
       },
       {
-        "kind": "fire",
+        "kind": "flame",
         "x": 0.7,
         "y": 0.44,
         "scale": 1.0,
         "cue": "တောမီး"
       },
       {
-        "kind": "animal:bird",
+        "kind": "bird",
         "x": 0.7,
         "y": 0.24,
         "scale": 0.9,
         "cue": "ငှက်တွေ"
+      },
+      {
+        "kind": "waves",
+        "x": 0.5,
+        "y": 0.56,
+        "scale": 1.0,
+        "cue": "မြစ်ရေ"
       }
     ],
     "flash": false,
     "camera": "push-in"
   },
   {
-    "meaning": "61 We humans treat climate change and environmental destruction like columns of numbers in tables, or paper in treaties.",
+    "meaning": "62 We treat climate change like columns of numbers and paper in treaties.",
     "bg": "hall",
     "characters": [
       {
@@ -1875,8 +1931,8 @@
     "camera": "static"
   },
   {
-    "meaning": "62 Yet millions of eyewitnesses live in the middle of this crisis, watching breeding seasons fail and rivers warm.",
-    "bg": "sun",
+    "meaning": "63 Yet millions of eyewitnesses live in the middle of this crisis, watching seasons fail.",
+    "bg": "sky",
     "characters": [
       {
         "who": "P",
@@ -1887,25 +1943,25 @@
     ],
     "props": [
       {
-        "kind": "animal:bird",
+        "kind": "bird",
         "x": 0.22,
         "y": 0.24,
         "scale": 0.9,
         "cue": "သားပေါက်ရာသီ"
       },
       {
-        "kind": "waves",
-        "x": 0.5,
-        "y": 0.46,
-        "scale": 1.0,
-        "cue": "မြစ်ရေ"
+        "kind": "wall",
+        "x": 0.7,
+        "y": 0.56,
+        "scale": 1.2,
+        "cue": "ကွန်ကရစ် နံရံ"
       }
     ],
     "flash": false,
     "camera": "pan-right"
   },
   {
-    "meaning": "63 Migration routes are blocked by concrete walls, and nobody can look away.",
+    "meaning": "64 Migration routes are blocked by concrete walls, and nobody can look away.",
     "bg": "plain",
     "characters": [
       {
@@ -1916,13 +1972,6 @@
       }
     ],
     "props": [
-      {
-        "kind": "wall",
-        "x": 0.7,
-        "y": 0.56,
-        "scale": 1.2,
-        "cue": "ကွန်ကရစ် နံရံ"
-      },
       {
         "kind": "card",
         "x": 0.5,
@@ -1936,8 +1985,8 @@
     "camera": "pull-out"
   },
   {
-    "meaning": "64 Hearing the voices of wild animals humbles our pride with a truth.",
-    "bg": "forest",
+    "meaning": "65 Hearing wild animals humbles our pride with a truth.",
+    "bg": "plain",
     "characters": [
       {
         "who": "P",
@@ -1948,7 +1997,7 @@
     ],
     "props": [
       {
-        "kind": "animal:elephant",
+        "kind": "elephant",
         "x": 0.7,
         "y": 0.62,
         "scale": 1.1,
@@ -1967,8 +2016,8 @@
     "camera": "pan-left"
   },
   {
-    "meaning": "65 This earth is not the home of one species of humans who stand on two legs and speak loudly.",
-    "bg": "sun",
+    "meaning": "66 This earth is not the home of one species that stands on two legs and speaks loudly.",
+    "bg": "sky",
     "characters": [
       {
         "who": "P",
@@ -1990,8 +2039,8 @@
     "camera": "push-in"
   },
   {
-    "meaning": "66 It is one shared roof with billions of neighbours who quietly pay for our comfort.",
-    "bg": "sun",
+    "meaning": "67 It is one shared roof with billions of neighbours who quietly pay for our comfort.",
+    "bg": "sky",
     "characters": [
       {
         "who": "P",
@@ -2009,7 +2058,7 @@
         "cue": "အမိုး"
       },
       {
-        "kind": "animal:bird",
+        "kind": "bird",
         "x": 0.22,
         "y": 0.26,
         "scale": 0.9,
@@ -2020,8 +2069,8 @@
     "camera": "static"
   },
   {
-    "meaning": "67 So when nature itself speaks in human words, will we become real guardians?",
-    "bg": "sun",
+    "meaning": "68 So when nature speaks in human words, will we become real guardians?",
+    "bg": "sky",
     "characters": [
       {
         "who": "P",
@@ -2043,7 +2092,7 @@
     "camera": "pan-right"
   },
   {
-    "meaning": "68 Or will we forget, as usual, once they fall silent again after a day?",
+    "meaning": "69 Or will we forget, as usual, once they fall silent again?",
     "bg": "sunset",
     "characters": [
       {
@@ -2067,7 +2116,7 @@
     "camera": "pull-out"
   },
   {
-    "meaning": "69 The time nears midnight.",
+    "meaning": "70 The time nears midnight.",
     "bg": "night",
     "characters": [
       {
@@ -2090,7 +2139,7 @@
     "camera": "pan-left"
   },
   {
-    "meaning": "70 At 11:59, the last soft farewells from bedrooms, grazing fields and forests fade away one by one.",
+    "meaning": "71 At 11:59 the last soft farewells from bedrooms, fields and forests fade away.",
     "bg": "night",
     "characters": [
       {
@@ -2109,7 +2158,7 @@
         "cue": "၁၁ နာရီ ၅၉ မိနစ်"
       },
       {
-        "kind": "animal:bird",
+        "kind": "bird",
         "x": 0.22,
         "y": 0.26,
         "scale": 0.9,
@@ -2120,8 +2169,8 @@
     "camera": "push-in"
   },
   {
-    "meaning": "71 After midnight the whole world returns to barking dogs, birdsong and mooing cows.",
-    "bg": "night",
+    "meaning": "72 After midnight the world returns to barking dogs, birdsong and mooing cows.",
+    "bg": "room",
     "characters": [
       {
         "who": "P",
@@ -2132,25 +2181,25 @@
     ],
     "props": [
       {
-        "kind": "animal:dog",
+        "kind": "dog",
         "x": 0.3,
         "y": 0.62,
         "scale": 1.1,
-        "cue": "ဟောင်သံ"
+        "cue": "ခွေးဟောင်သံ"
       },
       {
-        "kind": "animal:cow",
+        "kind": "cow",
         "x": 0.7,
         "y": 0.62,
         "scale": 1.1,
-        "cue": "အော်သံ"
+        "cue": "နွားအော်သံ"
       }
     ],
     "flash": false,
     "camera": "static"
   },
   {
-    "meaning": "72 But nothing can go back to how it was.",
+    "meaning": "73 But nothing can go back to how it was.",
     "bg": "night",
     "characters": [
       {
@@ -2174,7 +2223,7 @@
     "camera": "pan-right"
   },
   {
-    "meaning": "73 Because you have heard a voice that asked for forgiveness, explained, or forgave.",
+    "meaning": "74 Because you have heard a voice that asked forgiveness, explained, or forgave.",
     "bg": "night",
     "characters": [
       {
@@ -2198,7 +2247,7 @@
     "camera": "pull-out"
   },
   {
-    "meaning": "74 Looking back over the two views we have explored, the answer is very clear.",
+    "meaning": "75 Looking back at the two views, the answer is clear.",
     "bg": "plain",
     "characters": [
       {
@@ -2221,8 +2270,8 @@
     "camera": "pan-left"
   },
   {
-    "meaning": "75 On one side, animals speaking for one day would awaken our compassion, make food cruelty visible, and spark urgent action to protect ecosystems.",
-    "bg": "sun",
+    "meaning": "76 On one side, animals speaking would awaken compassion and make food cruelty visible.",
+    "bg": "sky",
     "characters": [
       {
         "who": "P",
@@ -2251,7 +2300,7 @@
     "camera": "push-in"
   },
   {
-    "meaning": "76 On the other side, sudden economic shock, cultural and livelihood crises, and uncertainty about whether humans would change at all.",
+    "meaning": "77 On the other side, sudden economic shock, cultural crises and uncertainty about whether humans would change.",
     "bg": "street",
     "characters": [
       {
@@ -2274,15 +2323,15 @@
         "x": 0.3,
         "y": 0.2,
         "scale": 1,
-        "cue": "မသေချာ",
-        "text": "မသေချာ"
+        "cue": "မသေချာမှု",
+        "text": "မသေချာမှု"
       }
     ],
     "flash": false,
     "camera": "static"
   },
   {
-    "meaning": "77 So the answer is both.",
+    "meaning": "78 So the answer is both.",
     "bg": "plain",
     "characters": [
       {
@@ -2305,8 +2354,8 @@
     "camera": "pan-right"
   },
   {
-    "meaning": "78 The more important question is how we should treat creatures that feel pain and fear, even though they cannot speak our language.",
-    "bg": "plain",
+    "meaning": "79 The more important question is how we should treat creatures that feel pain and fear.",
+    "bg": "hall",
     "characters": [
       {
         "who": "P",
@@ -2321,15 +2370,15 @@
         "x": 0.5,
         "y": 0.24,
         "scale": 1,
-        "cue": "နာကျင်ခံစား",
-        "text": "နာကျင်ခံစား"
+        "cue": "အရေးကြီးတဲ့",
+        "text": "အရေးကြီးတဲ့"
       }
     ],
     "flash": false,
     "camera": "pull-out"
   },
   {
-    "meaning": "79 Living alongside creatures that cannot speak our words but feel hunger, joy, fear and pain fully is the real question.",
+    "meaning": "80 Living with creatures that cannot speak our words but feel hunger, joy, fear and pain is the real question.",
     "bg": "plain",
     "characters": [
       {
@@ -2345,15 +2394,22 @@
         "x": 0.5,
         "y": 0.3,
         "scale": 1.1,
-        "cue": "ကြင်နာ"
+        "cue": "ပျော်ရွှင်မှု"
+      },
+      {
+        "kind": "heart",
+        "x": 0.3,
+        "y": 0.34,
+        "scale": 1.0,
+        "cue": "နာကျင်မှု"
       }
     ],
     "flash": false,
     "camera": "pan-left"
   },
   {
-    "meaning": "80 Okay.",
-    "bg": "plain",
+    "meaning": "81 Okay.",
+    "bg": "sky",
     "characters": [
       {
         "who": "P",
@@ -2367,8 +2423,8 @@
     "camera": "push-in"
   },
   {
-    "meaning": "81 Now let us return to the morning from the beginning.",
-    "bg": "bedroom",
+    "meaning": "82 Now let us return to tomorrow morning from the beginning.",
+    "bg": "plain",
     "characters": [
       {
         "who": "P",
@@ -2383,14 +2439,14 @@
         "x": 0.7,
         "y": 0.24,
         "scale": 1.0,
-        "cue": "မနက်ဖြန်"
+        "cue": "မနက်ခင်း"
       }
     ],
     "flash": false,
     "camera": "static"
   },
   {
-    "meaning": "82 Imagine a small pet with its tail wagging at your feet.",
+    "meaning": "83 Imagine a small pet with its tail wagging at your feet.",
     "bg": "bedroom",
     "characters": [
       {
@@ -2402,7 +2458,7 @@
     ],
     "props": [
       {
-        "kind": "animal:dog",
+        "kind": "dog",
         "x": 0.66,
         "y": 0.62,
         "scale": 1.2,
@@ -2419,7 +2475,7 @@
     "camera": "pan-right"
   },
   {
-    "meaning": "83 Or round eyes looking up at you, waiting for your kindness without understanding a word you say.",
+    "meaning": "84 Or round eyes looking up at you, waiting for your kindness without understanding a word.",
     "bg": "bedroom",
     "characters": [
       {
@@ -2431,25 +2487,27 @@
     ],
     "props": [
       {
-        "kind": "animal:cat",
+        "kind": "cat",
         "x": 0.66,
         "y": 0.62,
         "scale": 1.1,
-        "cue": "မျက်လုံးဝိုင်း"
+        "cue": "မျက်လုံးဝိုင်းလေး"
       },
       {
-        "kind": "heart",
+        "kind": "bubble",
         "x": 0.7,
         "y": 0.3,
-        "scale": 1.0
+        "scale": 1,
+        "cue": "စကား တစ်လုံး",
+        "text": "စကား တစ်လုံး"
       }
     ],
     "flash": false,
     "camera": "pull-out"
   },
   {
-    "meaning": "84 If your pet, or an animal near you, could say one sentence to you right now.",
-    "bg": "bedroom",
+    "meaning": "85 If your pet could say one sentence to you right now.",
+    "bg": "room",
     "characters": [
       {
         "who": "P",
@@ -2464,15 +2522,15 @@
         "x": 0.5,
         "y": 0.24,
         "scale": 1,
-        "cue": "စကားတစ်ခွန်း",
-        "text": "စကားတစ်ခွန်း"
+        "cue": "အိမ်မွေးတိရစ္ဆာန်လေး",
+        "text": "အိမ်မွေးတိရစ္ဆာန်လေး"
       }
     ],
     "flash": false,
     "camera": "pan-left"
   },
   {
-    "meaning": "85 Or if an animal near you could speak one sentence to you right now.",
+    "meaning": "86 Or if an animal near you could say one sentence to you right now.",
     "bg": "bedroom",
     "characters": [
       {
@@ -2488,15 +2546,23 @@
         "x": 0.5,
         "y": 0.24,
         "scale": 1,
-        "cue": "တိရစ္ဆာန်",
-        "text": "တိရစ္ဆာန်"
+        "cue": "တိရစ္ဆာန်တစ်ကောင်",
+        "text": "တိရစ္ဆာန်တစ်ကောင်"
+      },
+      {
+        "kind": "card",
+        "x": 0.7,
+        "y": 0.4,
+        "scale": 1,
+        "cue": "စကားတစ်ခွန်း",
+        "text": "စကားတစ်ခွန်း"
       }
     ],
     "flash": false,
     "camera": "push-in"
   },
   {
-    "meaning": "86 What do you think it would say?",
+    "meaning": "87 What do you think it would want to say?",
     "bg": "bedroom",
     "characters": [
       {
@@ -2512,15 +2578,15 @@
         "x": 0.5,
         "y": 0.22,
         "scale": 1,
-        "cue": "ဘာပြောချင်နေမလဲ",
-        "text": "ဘာပြောချင်နေမလဲ"
+        "cue": "ဘာပြောချင်နေမယ်",
+        "text": "ဘာပြောချင်နေမယ်"
       }
     ],
     "flash": false,
     "camera": "static"
   },
   {
-    "meaning": "87 And are you really ready to hear the answer?",
+    "meaning": "88 And are you really ready to hear the answer?",
     "bg": "night",
     "characters": [
       {
