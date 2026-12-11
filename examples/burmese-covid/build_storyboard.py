@@ -173,7 +173,7 @@ for i, par in enumerate(paras):
 
 sb = {"title": "ကိုဗစ်သာ မဖြစ်ခဲ့ရင်", "fps": 30, "width": 1920, "height": 1080,
       "durationSec": TOTAL, "audioSrc": "projects/burmese-covid/audio.mp3",
-      "musicSrc": "sfx/bgm.mp3", "musicVolume": 0.4, "letterbox": 0, "segments": segments, "scenes": scenes}
+      "musicSrc": "sfx/bgm.mp3", "musicVolume": 0.25, "letterbox": 0, "segments": segments, "scenes": scenes}
 for path in ['public/projects/burmese-covid/storyboard.json', 'src/remotion/active-storyboard.json']:
     json.dump(sb, open(path, 'w', encoding='utf-8'), ensure_ascii=False, indent=2)
 print(len(scenes), 'scenes,', len(segments), 'captions')

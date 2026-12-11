@@ -7,8 +7,8 @@ import { Subtitles } from "./components/Subtitles";
 export type ExplainerProps = { storyboard: Storyboard } & Record<string, unknown>;
 
 // Sound effect levels (the narration itself is about -19 dB on average).
-const SFX_POP = 0.5;
-const SFX_WHOOSH = 0.5;
+const SFX_POP = 0.3;
+const SFX_WHOOSH = 0.3;
 
 // Each scene is a Sequence placed at its audio timestamp. An incoming scene
 // with a transition overlaps the tail of the previous one, so the outgoing

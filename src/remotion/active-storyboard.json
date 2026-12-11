@@ -6,7 +6,7 @@
   "durationSec": 205.6,
   "audioSrc": "projects/burmese-covid/audio.mp3",
   "musicSrc": "sfx/bgm.mp3",
-  "musicVolume": 0.4,
+  "musicVolume": 0.25,
   "letterbox": 0,
   "segments": [
     {
