@@ -33,6 +33,12 @@
   <label for="text">Text</label>
   <textarea id="text">မင်္ဂလာပါ။ ဒါက စမ်းသပ်အသံ ဖြစ်ပါတယ်။</textarea>
 
+  <label for="profile">Voice profile</label>
+  <select id="profile" style="width:100%;padding:10px;border:1px solid #ccc;border-radius:8px;font:inherit;">
+    <option value="">Custom (type control below)</option>
+    <option value="A warm, mature man in his mid-40s, low resonant voice, storytelling style: unhurried, expressive, gentle pauses, friendly and reflective">Mid-age man · storytelling</option>
+  </select>
+
   <label for="control">Control (optional)</label>
   <input type="text" id="control" placeholder="e.g. Speak slowly and naturally" />
 
@@ -79,6 +85,9 @@
     $("status").className = isError ? "error" : "";
   };
 
+  $("profile").onchange = () => {
+    if ($("profile").value) $("control").value = $("profile").value;
+  };
   $("cfg").oninput = () => ($("cfgVal").textContent = $("cfg").value);
   $("steps").oninput = () => ($("stepsVal").textContent = $("steps").value);
 
