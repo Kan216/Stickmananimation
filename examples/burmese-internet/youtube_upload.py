@@ -135,6 +135,27 @@ def upload(client, token_path, video, title, description, publish_at):
     with urllib.request.urlopen(put) as r:
         result = json.load(r)
     print(f"Uploaded: https://youtu.be/{result['id']} (private until {publish_at}, then public)")
+    return result["id"]
+
+
+def set_thumbnail(client, token_path, video_id, image):
+    # YouTube limits custom thumbnails to 2 MB; the channel must be verified for custom thumbnails.
+    data = Path(image).read_bytes()
+    if len(data) > 2 * 1024 * 1024:
+        sys.exit(f"Thumbnail is {len(data)} bytes; YouTube allows at most 2 MB.")
+    mime = "image/png" if data[:8] == b"\x89PNG\r\n\x1a\n" else "image/jpeg"
+    req = urllib.request.Request(
+        "https://www.googleapis.com/upload/youtube/v3/thumbnails/set"
+        f"?uploadType=media&videoId={urllib.parse.quote(video_id)}",
+        data=data, method="POST",
+        headers={"Authorization": "Bearer " + access_token(client, token_path),
+                 "Content-Type": mime})
+    try:
+        with urllib.request.urlopen(req):
+            pass
+    except urllib.error.HTTPError as e:
+        sys.exit(f"Thumbnail upload refused ({e.code}): {e.read().decode(errors='replace')}")
+    print(f"Thumbnail set on https://youtu.be/{video_id}")
 
 
 def main():
@@ -152,6 +173,13 @@ def main():
     up.add_argument("--title", required=True)
     up.add_argument("--description", default="")
     up.add_argument("--publish-at", required=True, help="RFC 3339 UTC, e.g. 2026-12-11T13:00:00Z")
+    up.add_argument("--thumbnail", help="PNG or JPEG, at most 2 MB, 1280x720 recommended")
+
+    th = sub.add_parser("thumbnail", help="set the thumbnail of a video already on YouTube")
+    th.add_argument("--client-secret", required=True)
+    th.add_argument("--token", default=str(DEFAULT_TOKEN))
+    th.add_argument("--video-id", required=True)
+    th.add_argument("--image", required=True)
 
     a = p.parse_args()
     client = load_client(a.client_secret)
@@ -161,7 +189,12 @@ def main():
     else:
         if not token_path.exists():
             sys.exit("No token yet. Run the login command first.")
-        upload(client, token_path, a.video, a.title, a.description, a.publish_at)
+        if a.cmd == "upload":
+            video_id = upload(client, token_path, a.video, a.title, a.description, a.publish_at)
+            if a.thumbnail:
+                set_thumbnail(client, token_path, video_id, a.thumbnail)
+        elif a.cmd == "thumbnail":
+            set_thumbnail(client, token_path, a.video_id, a.image)
 
 
 if __name__ == "__main__":
