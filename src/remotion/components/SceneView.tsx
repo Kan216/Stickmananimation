@@ -118,8 +118,6 @@ export const SceneView: React.FC<{
 // Props and figures for a scene, shared by the scene and its floor reflection.
 // Callouts (labels, bubbles, cards) are not mirrored: only the set and the cast are.
 function renderContent(scene: Scene, width: number, height: number, groundY: number, fps: number, mirror = false) {
-  // a speech bubble points at the first character's head (the figure is about 390 px tall at scale 2.4)
-  const speaker = scene.characters[0];
   return (
     <>
       {scene.props.map((p, i) => {
@@ -138,17 +136,8 @@ function renderContent(scene: Scene, width: number, height: number, groundY: num
             );
           case "card":
             return <Card key={`card-${i}`} x={p.x * width} y={p.y * height} text={p.text ?? ""} delay={delay} cued={cued} />;
-          case "bubble": {
-            // the tail points at the speaker's head: a lying figure's head is at its own ground line
-            const sg = speaker?.y !== undefined ? speaker.y * height : groundY;
-            const tx = speaker ? speaker.x * width : p.x * width;
-            const ty = speaker
-              ? speaker.pose === "lie" ? sg - 50 : sg - 390 * 2.4 * (speaker.size ?? 1) * 0.92
-              : p.y * height + 200;
-            return (
-              <Bubble key={`bubble-${i}`} x={p.x * width} y={p.y * height} text={p.text ?? ""} scale={p.scale} delay={delay} cued={cued} tx={tx} ty={ty} />
-            );
-          }
+          case "bubble":
+            return <Bubble key={`bubble-${i}`} x={p.x * width} y={p.y * height} text={p.text ?? ""} scale={p.scale} delay={delay} cued={cued} />;
           case "beam":
             return <Beam key={`beam-${i}`} x={p.x * width} y={p.y * height} width={p.scale * 260} floorY={groundY} delay={delay} cued={cued} />;
           default:

@@ -408,9 +408,13 @@ const Kitchen: React.FC<{ W: number; H: number; layer: LayerFn }> = ({ W, H, lay
       {layer(1, (
         <>
           <rect x={-W} y={floorY} width={3 * W} height={H - floorY} fill="#3f8f5a" />
-          {Array.from({ length: 40 }, (_, i) => (
-            <rect key={i} x={-W + (i % 20) * 160 + (Math.floor(i / 20) % 2) * 80} y={floorY + Math.floor(i / 20) * 60} width={80} height={60} fill="#f4f4f4" />
-          ))}
+          {/* checker tiles over the whole floor: 80 px squares in 60 px rows, from the far left to the far right */}
+          {Array.from({ length: 72 * 6 }, (_, i) => {
+            const col = i % 72, row = Math.floor(i / 72);
+            return (col + row) % 2 === 0 ? (
+              <rect key={i} x={-W + col * 80} y={floorY + row * 60} width={80} height={60} fill="#f4f4f4" />
+            ) : null;
+          })}
         </>
       ))}
     </>
