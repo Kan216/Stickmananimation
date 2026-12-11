@@ -218,21 +218,12 @@
       "props": [
         {
           "kind": "moon",
-          "x": 0.78,
-          "y": 0.24,
-          "scale": 1
+          "x": 0.5,
+          "y": 0.3,
+          "scale": 1.3
         }
       ],
-      "characters": [
-        {
-          "id": "protagonist",
-          "x": 0.42,
-          "facing": 1,
-          "pose": "think",
-          "color": "#f2dca6",
-          "backpack": true
-        }
-      ],
+      "characters": [],
       "camera": {
         "move": "push-in",
         "amount": 0.12
@@ -287,22 +278,13 @@
       },
       "props": [
         {
-          "kind": "house",
-          "x": 0.2,
-          "y": 0.66,
-          "scale": 1
+          "kind": "mask",
+          "x": 0.5,
+          "y": 0.3,
+          "scale": 1.3
         }
       ],
-      "characters": [
-        {
-          "id": "protagonist",
-          "x": 0.42,
-          "facing": 1,
-          "pose": "walk",
-          "color": "#f2dca6",
-          "backpack": true
-        }
-      ],
+      "characters": [],
       "camera": {
         "move": "pan-right",
         "amount": 0.06
@@ -322,22 +304,13 @@
       },
       "props": [
         {
-          "kind": "car",
-          "x": 0.78,
+          "kind": "closed",
+          "x": 0.5,
           "y": 0.66,
-          "scale": 1
+          "scale": 1.3
         }
       ],
-      "characters": [
-        {
-          "id": "protagonist",
-          "x": 0.42,
-          "facing": 1,
-          "pose": "happy",
-          "color": "#f2dca6",
-          "backpack": true
-        }
-      ],
+      "characters": [],
       "camera": {
         "move": "pan-left",
         "amount": 0.06
@@ -358,21 +331,12 @@
       "props": [
         {
           "kind": "moon",
-          "x": 0.2,
-          "y": 0.24,
-          "scale": 1
+          "x": 0.5,
+          "y": 0.3,
+          "scale": 1.3
         }
       ],
-      "characters": [
-        {
-          "id": "protagonist",
-          "x": 0.42,
-          "facing": 1,
-          "pose": "think",
-          "color": "#f2dca6",
-          "backpack": true
-        }
-      ],
+      "characters": [],
       "camera": {
         "move": "static",
         "amount": 0.06
@@ -427,22 +391,13 @@
       },
       "props": [
         {
-          "kind": "plant",
-          "x": 0.2,
-          "y": 0.66,
-          "scale": 1
+          "kind": "globe",
+          "x": 0.5,
+          "y": 0.3,
+          "scale": 1.3
         }
       ],
-      "characters": [
-        {
-          "id": "protagonist",
-          "x": 0.42,
-          "facing": 1,
-          "pose": "walk",
-          "color": "#f2dca6",
-          "backpack": true
-        }
-      ],
+      "characters": [],
       "camera": {
         "move": "pan-right",
         "amount": 0.06
@@ -463,21 +418,12 @@
       "props": [
         {
           "kind": "table",
-          "x": 0.78,
+          "x": 0.5,
           "y": 0.66,
-          "scale": 1
+          "scale": 1.3
         }
       ],
-      "characters": [
-        {
-          "id": "protagonist",
-          "x": 0.42,
-          "facing": 1,
-          "pose": "sit",
-          "color": "#f2dca6",
-          "backpack": true
-        }
-      ],
+      "characters": [],
       "camera": {
         "move": "push-in",
         "amount": 0.12
@@ -567,22 +513,13 @@
       },
       "props": [
         {
-          "kind": "car",
-          "x": 0.2,
-          "y": 0.66,
-          "scale": 1
+          "kind": "clock",
+          "x": 0.5,
+          "y": 0.3,
+          "scale": 1.3
         }
       ],
-      "characters": [
-        {
-          "id": "protagonist",
-          "x": 0.42,
-          "facing": 1,
-          "pose": "walk",
-          "color": "#f2dca6",
-          "backpack": true
-        }
-      ],
+      "characters": [],
       "camera": {
         "move": "pan-right",
         "amount": 0.06
@@ -637,22 +574,13 @@
       },
       "props": [
         {
-          "kind": "phone",
-          "x": 0.2,
+          "kind": "bag",
+          "x": 0.5,
           "y": 0.66,
-          "scale": 1
+          "scale": 1.3
         }
       ],
-      "characters": [
-        {
-          "id": "protagonist",
-          "x": 0.42,
-          "facing": 1,
-          "pose": "happy",
-          "color": "#f2dca6",
-          "backpack": true
-        }
-      ],
+      "characters": [],
       "camera": {
         "move": "pull-out",
         "amount": 0.12
@@ -708,21 +636,12 @@
       "props": [
         {
           "kind": "heart",
-          "x": 0.2,
-          "y": 0.24,
-          "scale": 1
+          "x": 0.5,
+          "y": 0.3,
+          "scale": 1.3
         }
       ],
-      "characters": [
-        {
-          "id": "protagonist",
-          "x": 0.42,
-          "facing": 1,
-          "pose": "sad",
-          "color": "#f2dca6",
-          "backpack": true
-        }
-      ],
+      "characters": [],
       "camera": {
         "move": "pull-out",
         "amount": 0.12
@@ -743,21 +662,12 @@
       "props": [
         {
           "kind": "phone",
-          "x": 0.78,
-          "y": 0.66,
-          "scale": 1
+          "x": 0.5,
+          "y": 0.55,
+          "scale": 1.3
         }
       ],
-      "characters": [
-        {
-          "id": "protagonist",
-          "x": 0.42,
-          "facing": 1,
-          "pose": "point",
-          "color": "#f2dca6",
-          "backpack": true
-        }
-      ],
+      "characters": [],
       "camera": {
         "move": "push-in",
         "amount": 0.12
@@ -805,32 +715,23 @@
       "start": 88.7,
       "end": 94.17,
       "narration": "ကိုဗစ်ကြောင့် လေကြောင်းလိုင်းတွေ ရပ်တန့်ခဲ့ရတာ၊ ကုန်စည်စီးဆင်းမှုတွေ ပြတ်တောက်ခဲ့ရတာနဲ့ စီးပွားရေးလုပ်ငန်းငယ်လေးတွေ",
-      "background": "street",
+      "background": "sky",
       "palette": {
-        "base": "#7d8ea0",
-        "accent": "#e0b04a"
+        "base": "#8ecbe8",
+        "accent": "#8fc08e"
       },
       "props": [
         {
-          "kind": "house",
-          "x": 0.2,
-          "y": 0.66,
-          "scale": 1
+          "kind": "airplane",
+          "x": 0.5,
+          "y": 0.3,
+          "scale": 1.3
         }
       ],
-      "characters": [
-        {
-          "id": "protagonist",
-          "x": 0.42,
-          "facing": 1,
-          "pose": "sad",
-          "color": "#f2dca6",
-          "backpack": true
-        }
-      ],
+      "characters": [],
       "camera": {
-        "move": "push-in",
-        "amount": 0.12
+        "move": "pan-left",
+        "amount": 0.06
       },
       "transitionIn": "fade",
       "transitionDuration": 0.5
@@ -847,25 +748,16 @@
       },
       "props": [
         {
-          "kind": "car",
-          "x": 0.78,
+          "kind": "closed",
+          "x": 0.5,
           "y": 0.66,
-          "scale": 1
+          "scale": 1.3
         }
       ],
-      "characters": [
-        {
-          "id": "protagonist",
-          "x": 0.42,
-          "facing": 1,
-          "pose": "stand",
-          "color": "#f2dca6",
-          "backpack": true
-        }
-      ],
+      "characters": [],
       "camera": {
-        "move": "pan-left",
-        "amount": 0.06
+        "move": "push-in",
+        "amount": 0.12
       },
       "transitionIn": "fade",
       "transitionDuration": 0.5
@@ -918,21 +810,12 @@
       "props": [
         {
           "kind": "coin",
-          "x": 0.78,
-          "y": 0.24,
-          "scale": 1
+          "x": 0.5,
+          "y": 0.3,
+          "scale": 1.3
         }
       ],
-      "characters": [
-        {
-          "id": "protagonist",
-          "x": 0.42,
-          "facing": 1,
-          "pose": "sad",
-          "color": "#f2dca6",
-          "backpack": true
-        }
-      ],
+      "characters": [],
       "camera": {
         "move": "push-in",
         "amount": 0.12
@@ -988,21 +871,12 @@
       "props": [
         {
           "kind": "house",
-          "x": 0.78,
+          "x": 0.5,
           "y": 0.66,
-          "scale": 1
+          "scale": 1.3
         }
       ],
-      "characters": [
-        {
-          "id": "protagonist",
-          "x": 0.42,
-          "facing": 1,
-          "pose": "happy",
-          "color": "#f2dca6",
-          "backpack": true
-        }
-      ],
+      "characters": [],
       "camera": {
         "move": "push-in",
         "amount": 0.12
@@ -1058,21 +932,12 @@
       "props": [
         {
           "kind": "book",
-          "x": 0.78,
+          "x": 0.5,
           "y": 0.66,
-          "scale": 1
+          "scale": 1.3
         }
       ],
-      "characters": [
-        {
-          "id": "protagonist",
-          "x": 0.42,
-          "facing": 1,
-          "pose": "point",
-          "color": "#f2dca6",
-          "backpack": true
-        }
-      ],
+      "characters": [],
       "camera": {
         "move": "push-in",
         "amount": 0.12
@@ -1093,21 +958,12 @@
       "props": [
         {
           "kind": "heart",
-          "x": 0.2,
-          "y": 0.24,
-          "scale": 1
+          "x": 0.5,
+          "y": 0.3,
+          "scale": 1.3
         }
       ],
-      "characters": [
-        {
-          "id": "protagonist",
-          "x": 0.42,
-          "facing": 1,
-          "pose": "think",
-          "color": "#f2dca6",
-          "backpack": true
-        }
-      ],
+      "characters": [],
       "camera": {
         "move": "push-in",
         "amount": 0.12
@@ -1198,21 +1054,12 @@
       "props": [
         {
           "kind": "lamp",
-          "x": 0.78,
+          "x": 0.5,
           "y": 0.66,
-          "scale": 1
+          "scale": 1.3
         }
       ],
-      "characters": [
-        {
-          "id": "protagonist",
-          "x": 0.42,
-          "facing": 1,
-          "pose": "stand",
-          "color": "#f2dca6",
-          "backpack": true
-        }
-      ],
+      "characters": [],
       "camera": {
         "move": "static",
         "amount": 0.06
@@ -1233,21 +1080,12 @@
       "props": [
         {
           "kind": "heart",
-          "x": 0.2,
-          "y": 0.24,
-          "scale": 1
+          "x": 0.5,
+          "y": 0.3,
+          "scale": 1.3
         }
       ],
-      "characters": [
-        {
-          "id": "protagonist",
-          "x": 0.42,
-          "facing": 1,
-          "pose": "sad",
-          "color": "#f2dca6",
-          "backpack": true
-        }
-      ],
+      "characters": [],
       "camera": {
         "move": "pull-out",
         "amount": 0.12
@@ -1305,19 +1143,10 @@
           "kind": "book",
           "x": 0.2,
           "y": 0.66,
-          "scale": 1
+          "scale": 1.3
         }
       ],
-      "characters": [
-        {
-          "id": "protagonist",
-          "x": 0.42,
-          "facing": 1,
-          "pose": "happy",
-          "color": "#f2dca6",
-          "backpack": true
-        }
-      ],
+      "characters": [],
       "camera": {
         "move": "push-in",
         "amount": 0.12
@@ -1337,22 +1166,13 @@
       },
       "props": [
         {
-          "kind": "heart",
-          "x": 0.78,
-          "y": 0.24,
+          "kind": "crowd",
+          "x": 0.5,
+          "y": 0.66,
           "scale": 1
         }
       ],
-      "characters": [
-        {
-          "id": "protagonist",
-          "x": 0.42,
-          "facing": 1,
-          "pose": "happy",
-          "color": "#f2dca6",
-          "backpack": true
-        }
-      ],
+      "characters": [],
       "camera": {
         "move": "static",
         "amount": 0.06
@@ -1408,21 +1228,12 @@
       "props": [
         {
           "kind": "plant",
-          "x": 0.8,
+          "x": 0.5,
           "y": 0.66,
-          "scale": 1
+          "scale": 1.3
         }
       ],
-      "characters": [
-        {
-          "id": "protagonist",
-          "x": 0.42,
-          "facing": 1,
-          "pose": "stand",
-          "color": "#f2dca6",
-          "backpack": true
-        }
-      ],
+      "characters": [],
       "camera": {
         "move": "pan-right",
         "amount": 0.06
@@ -1442,22 +1253,13 @@
       },
       "props": [
         {
-          "kind": "heart",
-          "x": 0.2,
-          "y": 0.24,
-          "scale": 1
+          "kind": "hospital",
+          "x": 0.5,
+          "y": 0.66,
+          "scale": 1.3
         }
       ],
-      "characters": [
-        {
-          "id": "protagonist",
-          "x": 0.42,
-          "facing": 1,
-          "pose": "point",
-          "color": "#f2dca6",
-          "backpack": true
-        }
-      ],
+      "characters": [],
       "camera": {
         "move": "pan-left",
         "amount": 0.06
@@ -1512,22 +1314,13 @@
       },
       "props": [
         {
-          "kind": "house",
-          "x": 0.2,
-          "y": 0.66,
-          "scale": 1
+          "kind": "clock",
+          "x": 0.5,
+          "y": 0.3,
+          "scale": 1.3
         }
       ],
-      "characters": [
-        {
-          "id": "protagonist",
-          "x": 0.42,
-          "facing": 1,
-          "pose": "think",
-          "color": "#f2dca6",
-          "backpack": true
-        }
-      ],
+      "characters": [],
       "camera": {
         "move": "pan-left",
         "amount": 0.06

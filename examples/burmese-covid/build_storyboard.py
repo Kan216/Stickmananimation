@@ -50,7 +50,7 @@ SETTINGS = [
   ("sky",    [{"kind": "tree", "x": 0.8, "y": 0.7}, {"kind": "plant", "x": 0.2, "y": 0.72}], "stand", ["pan-right", "pan-left"]),
   ("sunset", [{"kind": "sun", "x": 0.75, "y": 0.3}],                             "point",  ["push-in", "static"]),
 ]
-AIRBORNE = {"sun", "moon", "heart", "coin"}
+AIRBORNE = {"sun", "moon", "heart", "coin", "clock", "mask", "globe", "airplane"}
 POSE_CYCLE = ["walk", "point", "think", "stand", "wave", "sit", "happy", "stand"]
 PALETTE = {
   "night": {"base": "#1f2a44", "accent": "#f2c14e"}, "street": {"base": "#7d8ea0", "accent": "#e0b04a"},
@@ -126,7 +126,9 @@ for i, par in enumerate(paras):
         if len(scenes) < len(SHOTS):
             shot = SHOTS[len(scenes)]
             scene_bg, pose, cam = shot["bg"], shot["pose"], shot["camera"]
-            prop = [{"kind": shot["prop"], "x": shot["x"], "y": shot["y"]}]
+            # "scale" makes a hero prop larger; "character": false leaves the figure out of the scene
+            prop = [{"kind": shot["prop"], "x": shot["x"], "y": shot["y"], "scale": shot.get("scale", 1)}]
+            show_character = shot.get("character", True)
         else:
             kpose = keyword(sent, KEY_POSES)
             kprop = keyword(sent, KEY_PROPS)
@@ -138,13 +140,14 @@ for i, par in enumerate(paras):
             else:
                 prop = [props[j % len(props)]] if props else []
             cam = cams[j % len(cams)]
+            show_character = True
         pose_i += 1
         sid = f"scene-{len(scenes)+1:03d}"
         scenes.append({
             "id": sid, "start": round(s, 2), "end": round(e, 2), "narration": sent,
             "background": scene_bg, "palette": PALETTE[scene_bg], "props": [dict(p, scale=p.get("scale", 1)) for p in prop],
-            "characters": [{"id": "protagonist", "x": 0.42, "facing": 1, "pose": pose,
-                            "color": "#f2dca6", "backpack": True}],
+            "characters": ([{"id": "protagonist", "x": 0.42, "facing": 1, "pose": pose,
+                             "color": "#f2dca6", "backpack": True}] if show_character else []),
             "camera": {"move": cam, "amount": 0.12 if cam.startswith(("push", "pull")) else 0.06},
             "transitionIn": "fade", "transitionDuration": 0.5,
         })

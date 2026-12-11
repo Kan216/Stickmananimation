@@ -139,6 +139,66 @@ const SHAPES: Record<string, (accent: string) => React.ReactNode> = {
       <line x1={0} y1={-38} x2={0} y2={38} stroke="#ffffff" strokeWidth={3} />
     </>
   ),
+  // Context props: objects that carry a sentence's meaning on their own.
+  clock: () => (
+    <>
+      <circle r={56} fill="#ffffff" stroke="#2f7d6b" strokeWidth={10} />
+      <line x1={0} y1={0} x2={0} y2={-34} stroke="#222222" strokeWidth={6} strokeLinecap="round" />
+      <line x1={0} y1={0} x2={24} y2={10} stroke="#222222" strokeWidth={5} strokeLinecap="round" />
+      <circle r={6} fill="#d1473a" />
+    </>
+  ),
+  mask: () => (
+    <>
+      <path d="M -60 -20 Q 0 -40 60 -20 L 60 20 Q 0 50 -60 20 Z" fill="#bfe3f5" />
+      <path d="M -60 -8 Q 0 -28 60 -8" stroke="#ffffff" strokeWidth={4} fill="none" opacity={0.7} />
+      <path d="M -60 4 Q 0 -14 60 4" stroke="#ffffff" strokeWidth={3} fill="none" opacity={0.5} />
+      <path d="M -60 -20 Q -72 0 -60 20" stroke="#8fb9d0" strokeWidth={4} fill="none" />
+      <path d="M 60 -20 Q 72 0 60 20" stroke="#8fb9d0" strokeWidth={4} fill="none" />
+    </>
+  ),
+  globe: () => (
+    <>
+      <circle r={58} fill="#4f9d69" />
+      <path d="M -22 -40 Q -36 -12 -12 8 Q 6 28 -14 46 Q -32 22 -36 -4 Q -40 -30 -22 -40 Z" fill="#8fc08e" />
+      <path d="M 20 -36 Q 42 -22 36 4 Q 30 26 46 36 Q 62 10 54 -14 Q 46 -36 20 -36 Z" fill="#8fc08e" />
+      <circle r={58} fill="none" stroke="#2f7d6b" strokeWidth={4} />
+    </>
+  ),
+  airplane: () => (
+    <>
+      <rect x={-70} y={-8} width={140} height={16} rx={8} fill="#f4f1ea" />
+      <polygon points="-10,-6 -34,-44 -22,-44 14,-6" fill="#d8d2c4" />
+      <polygon points="-10,6 -34,44 -22,44 14,6" fill="#d8d2c4" />
+      <polygon points="-62,-6 -74,-30 -66,-30 -50,-6" fill="#d8d2c4" />
+      <rect x={-40} y={-3} width={60} height={5} rx={2} fill="#9fd3ff" />
+    </>
+  ),
+  hospital: () => (
+    <>
+      <rect x={-70} y={-40} width={140} height={120} fill="#ffffff" />
+      <rect x={-70} y={-40} width={140} height={10} fill="#e0e0e0" />
+      <rect x={-56} y={-22} width={24} height={20} fill="#9fd3ff" />
+      <rect x={32} y={-22} width={24} height={20} fill="#9fd3ff" />
+      <rect x={-12} y={-20} width={24} height={60} fill="#d1473a" />
+      <rect x={-30} y={-2} width={60} height={24} fill="#d1473a" />
+      <rect x={-14} y={44} width={28} height={36} fill="#8a6a4a" />
+    </>
+  ),
+  closed: () => (
+    <>
+      <rect x={-4} y={0} width={8} height={60} fill="#6b4a2e" />
+      <rect x={-60} y={-40} width={120} height={46} rx={8} fill="#d1473a" />
+      <text x={0} y={-8} textAnchor="middle" fontSize={22} fontWeight={700} fill="#ffffff" fontFamily="sans-serif">CLOSED</text>
+    </>
+  ),
+  bag: () => (
+    <>
+      <path d="M -28 -20 Q -28 -50 0 -50 Q 28 -50 28 -20" stroke="#8a6a4a" strokeWidth={6} fill="none" />
+      <rect x={-40} y={-20} width={80} height={66} rx={6} fill="#e9a52e" />
+      <rect x={-40} y={-20} width={80} height={10} fill="#d4891c" />
+    </>
+  ),
 };
 
 export const PROP_KINDS = [...Object.keys(SHAPES), "waves"];
@@ -174,7 +234,7 @@ export const WaveArcs: React.FC<{ x: number; y: number; scale: number; delay: nu
 
 // Props that stand on the floor. BASE is the distance from the shape's origin down to
 // the floor, so the prop's bottom sits on the ground line instead of hovering.
-export const GROUNDED: Record<string, number> = { house: 80, truck: 50, car: 40, table: 88, lamp: 80, plant: 50, tree: 90, pagoda: 90, chair: 40 };
+export const GROUNDED: Record<string, number> = { house: 80, truck: 50, car: 40, table: 88, lamp: 80, plant: 50, tree: 90, pagoda: 90, chair: 40, hospital: 80, closed: 60, bag: 46 };
 
 // Gravity drop with one damped bounce and a squash on impact. Returns a vertical offset
 // (negative = above the floor) and the squash factor for that instant.

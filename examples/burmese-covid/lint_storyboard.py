@@ -15,9 +15,9 @@ ROOT = Path(__file__).resolve().parents[2]
 STORYBOARD = ROOT / "src/remotion/active-storyboard.json"
 AUDIO = ROOT / "public/projects/burmese-covid/audio.mp3"
 
-AIRBORNE = {"sun", "moon", "heart", "coin"}
+AIRBORNE = {"sun", "moon", "heart", "coin", "clock", "mask", "globe", "airplane"}
 GROUND = {"house", "car", "truck", "table", "chair", "lamp", "plant", "tree", "pagoda",
-          "book", "phone", "flame"}
+          "book", "phone", "flame", "hospital", "closed", "bag"}
 MIN_SCENE, MAX_SCENE = 3.0, 9.0
 MAX_BG_RUN, MAX_CAM_RUN = 3, 2
 
