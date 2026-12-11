@@ -45,8 +45,10 @@ img.paste(fig, (W - pw - 10, 120), m)
 
 # 3) hook text on the left: two lines from the script's own wording
 #    "အင်တာနက် တစ်နှစ်လုံး ပြတ်တောက်သွားရင်"
-# Padauk Bold (SIL OFL, see fonts/OFL-Padauk.txt): wider and rounder than Noto, with clear medial marks
-bold = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'fonts', 'Padauk-Bold.ttf')
+# Hook font. Default: Noto Sans Myanmar Black (SIL OFL, see fonts/OFL-NotoMyanmar.txt): the heaviest
+# option that stays readable at phone size. Alternatives in fonts/: Padauk-Bold.ttf (lighter).
+# Override with THUMB_FONT=/path/to/font.ttf to compare other Burmese faces.
+bold = os.environ.get('THUMB_FONT') or os.path.join(os.path.dirname(os.path.abspath(__file__)), 'fonts', 'NotoSansMyanmar-Black.ttf')
 LINES = ['တစ်နှစ်လုံး', 'ပြတ်တောက်', 'သွားရင်?']
 max_w = 540
 
