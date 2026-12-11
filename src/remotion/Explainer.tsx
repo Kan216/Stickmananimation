@@ -25,8 +25,11 @@ export const Explainer: React.FC<ExplainerProps> = ({ storyboard: sb }) => {
         const from = toFrames(scene.start);
         const overlap = next ? toFrames(next.transitionDuration) : 0;
         const length = Math.max(1, toFrames(scene.end) - from + overlap);
+        // keep the outgoing scene on screen until the next one has faded in, so the pause between
+        // paragraphs is a crossfade rather than a black flash
+        const shown = next ? Math.max(length, toFrames(next.start) + overlap - from) : length;
         return (
-          <Sequence key={scene.id} from={from} durationInFrames={length} layout="none">
+          <Sequence key={scene.id} from={from} durationInFrames={shown} layout="none">
             <AbsoluteFill style={{ zIndex: i }}>
               <SceneView scene={scene} width={sb.width} height={sb.height} length={length} />
             </AbsoluteFill>
