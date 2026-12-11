@@ -23,6 +23,14 @@ Research basis (sources consulted):
 - Legs in opposite phase. The swinging-forward leg bends its knee: `shin = thigh - max(0, thigh) * 0.9`.
 - Arms counter-swing to the legs, with a bent elbow.
 
+## Weight and contact (research round 2)
+- Contact pose is the key frame: both feet on the floor. Hold it one frame so the foot does not slide.
+  Source: https://www.pluralsight.com/blog/tutorials/12-steps-walk-cycle-animation
+- On each step the hips dip toward the planted foot and rotate slightly to follow it; the centre of
+  gravity moves in an S-curve. Source: https://animost.com/tutorials/tips-for-animating-walk-cycles/
+- Bounce height is an emotion lever: smaller for sad, normal for neutral, larger for happy.
+- Only the upper body bobs; the lowest foot stays on the ground line. See `motion-physics` for the full rules.
+
 ## Look
 - Flat, outline-free shapes. Tapered limbs with round joints.
 - Sleeves are a darker shade of the shirt so arms read against the torso.
