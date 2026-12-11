@@ -22,7 +22,8 @@ const PLAID = "#2f6b4f";
 const PLAID_LINE = "#8fc08e";
 const BACKPACK = "#8a6240";
 
-type Expression = "smile" | "happy" | "sad" | "think" | "neutral";
+// Pose-driven expressions (the video) plus close-up faces for thumbnails.
+type Expression = "smile" | "happy" | "sad" | "think" | "neutral" | "shock" | "smug" | "angry" | "worried";
 
 interface Rig {
   armF: number; foreF: number; armB: number; foreB: number; // absolute angles of each segment
@@ -174,6 +175,10 @@ function Face({ expression }: { expression: Expression }) {
     happy: ["M -3 -16 Q 2 -20 7 -16", "M 9 -16 Q 14 -20 19 -16"],
     sad: ["M -3 -10 L 7 -15", "M 9 -15 L 19 -10"],
     think: ["M -3 -13 L 7 -13", "M 9 -17 L 19 -19"],
+    shock: ["M -3 -18 Q 2 -22 7 -18", "M 9 -18 Q 14 -22 19 -18"],
+    smug: ["M -3 -12 L 7 -12", "M 9 -17 Q 14 -19 19 -15"],
+    angry: ["M -3 -16 L 7 -10", "M 9 -10 L 19 -16"],
+    worried: ["M -3 -11 L 7 -16", "M 9 -16 L 19 -11"],
   };
   const mouth: Record<Expression, string> = {
     neutral: "M 5 9 L 11 9",
@@ -181,6 +186,10 @@ function Face({ expression }: { expression: Expression }) {
     happy: "M 2 7 Q 8 15 14 7",
     sad: "M 4 12 Q 8 7 12 12",
     think: "M 5 10 L 11 10",
+    shock: "M 6.5 9 m -2.5 0 a 2.5 3 0 1 0 5 0 a 2.5 3 0 1 0 -5 0",
+    smug: "M 4 9 Q 9 12 13 7",
+    angry: "M 4 11 Q 8 8 12 11",
+    worried: "M 4 11 Q 6 8 8 10.5 T 12 10",
   };
   const [bl, br] = brows[expression];
   const stroke = { stroke: "#ffffff", strokeWidth: 2.2, strokeLinecap: "round" as const, fill: "none" };
@@ -189,6 +198,40 @@ function Face({ expression }: { expression: Expression }) {
       <path d={bl} {...stroke} />
       <path d={br} {...stroke} />
       <path d={mouth[expression]} {...stroke} />
+    </>
+  );
+}
+
+// Eyes for each expression. The default matches the original eyes exactly; "shock" widens them,
+// "smug" drops heavy lids over them.
+function Eyes({ expression }: { expression: Expression }) {
+  if (expression === "shock") {
+    return (
+      <>
+        <circle cx={2} cy={-3} r={7} fill="#ffffff" />
+        <circle cx={10} cy={-3} r={7} fill="#ffffff" />
+        <circle cx={2.4} cy={-2.6} r={2} fill="#111" />
+        <circle cx={10.4} cy={-2.6} r={2} fill="#111" />
+      </>
+    );
+  }
+  if (expression === "smug") {
+    return (
+      <>
+        <circle cx={2} cy={-3} r={5.8} fill="#ffffff" />
+        <circle cx={10} cy={-3} r={5.8} fill="#ffffff" />
+        <circle cx={3.6} cy={-1.4} r={2.5} fill="#111" />
+        <circle cx={11.6} cy={-1.4} r={2.5} fill="#111" />
+        <rect x={-5} y={-10} width={24} height={6.6} fill={SKIN} />
+      </>
+    );
+  }
+  return (
+    <>
+      <circle cx={2} cy={-3} r={5.8} fill="#ffffff" />
+      <circle cx={10} cy={-3} r={5.8} fill="#ffffff" />
+      <circle cx={3.2} cy={-2.5} r={2.5} fill="#111" />
+      <circle cx={11.2} cy={-2.5} r={2.5} fill="#111" />
     </>
   );
 }
@@ -204,10 +247,12 @@ export const StickFigure: React.FC<{
   hat?: "none" | "cap" | "helmet";
   hatColor?: string;
   scale: number;
-}> = ({ x, groundY, facing, pose, color, lower, backpack, hat = "none", hatColor = "#d1473a", scale }) => {
+  expression?: Expression; // overrides the expression the pose would give (thumbnails use this)
+}> = ({ x, groundY, facing, pose, color, lower, backpack, hat = "none", hatColor = "#d1473a", scale, expression }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
   const r = rigFor(pose, frame, fps);
+  const expr = expression ?? r.expression;
 
   // Hip is at the origin while we work out the legs; then we lift it so the lowest foot is on the ground.
   const kneeF = at(0, 0, L.thigh, r.thighF);
@@ -294,11 +339,8 @@ export const StickFigure: React.FC<{
       <g transform={`translate(0 ${headY}) rotate(${r.headTilt})`}>
         <circle cx={0} cy={0} r={L.head} fill={SKIN} />
         <path d={`M ${-L.head * 0.7} ${-L.head * 0.2} A ${L.head * 0.85} ${L.head * 0.85} 0 0 1 ${-L.head * 0.2} ${-L.head * 0.85}`} stroke="#ffffff" strokeWidth={2.2} strokeLinecap="round" fill="none" opacity={0.3} />
-        <circle cx={2} cy={-3} r={5.8} fill="#ffffff" />
-        <circle cx={10} cy={-3} r={5.8} fill="#ffffff" />
-        <circle cx={3.2} cy={-2.5} r={2.5} fill="#111" />
-        <circle cx={11.2} cy={-2.5} r={2.5} fill="#111" />
-        <Face expression={r.expression} />
+        <Eyes expression={expr} />
+        <Face expression={expr} />
         {hat === "cap" && (
           <g>
             <path d={`M ${-L.head * 0.95} -4 A ${L.head * 0.98} ${L.head * 0.98} 0 0 1 ${L.head * 0.95} -4 Z`} fill={hatColor} />
