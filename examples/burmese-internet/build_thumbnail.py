@@ -45,7 +45,8 @@ img.paste(fig, (W - pw - 10, 120), m)
 
 # 3) hook text on the left: two lines from the script's own wording
 #    "အင်တာနက် တစ်နှစ်လုံး ပြတ်တောက်သွားရင်"
-bold = '/usr/share/fonts/truetype/noto/NotoSansMyanmar-Bold.ttf'
+# Padauk Bold (SIL OFL, see fonts/OFL-Padauk.txt): wider and rounder than Noto, with clear medial marks
+bold = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'fonts', 'Padauk-Bold.ttf')
 LINES = ['တစ်နှစ်လုံး', 'ပြတ်တောက်', 'သွားရင်?']
 max_w = 540
 
@@ -64,13 +65,13 @@ def shadowed(xy, s, font, fill, stroke):
     ImageDraw.Draw(img).text(xy, s, font=font, fill=fill, stroke_width=12, stroke_fill=stroke)
 
 # navy text on white; the last line in orange with a navy outline so it stays readable
-y = 230
+y = 215
 for i, s in enumerate(LINES):
     if i < 2:
         shadowed((44, y), s, f, NAVY, 'white')
     else:
         shadowed((44, y), s, f, (255, 122, 0), NAVY)
-    y += int(f.size * 1.18)
+    y += int(f.size * 1.3)   # Burmese medial marks rise and fall; tight leading makes lines collide
 
 # 4) channel logo, top-left above the hook (the bottom-right corner is kept clear for the duration badge)
 if LOGO and os.path.exists(LOGO):
