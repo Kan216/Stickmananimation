@@ -6,6 +6,10 @@ import { Subtitles } from "./components/Subtitles";
 // Remotion requires composition props to be Record<string, unknown>-compatible.
 export type ExplainerProps = { storyboard: Storyboard } & Record<string, unknown>;
 
+// Sound effect levels (the narration itself is about -19 dB on average).
+const SFX_POP = 0.5;
+const SFX_WHOOSH = 0.5;
+
 // Each scene is a Sequence placed at its audio timestamp. An incoming scene
 // with a transition overlaps the tail of the previous one, so the outgoing
 // scene stays on screen underneath while the new one fades or slides in.
@@ -28,6 +32,28 @@ export const Explainer: React.FC<ExplainerProps> = ({ storyboard: sb }) => {
             </AbsoluteFill>
           </Sequence>
         );
+      })}
+
+      {/* sound effects, made in code by examples/burmese-covid/make_sound.py:
+          a pop when a prop springs in on its word, a whoosh when a scene opens on a camera pan */}
+      {sb.scenes.flatMap((scene) => {
+        const from = toFrames(scene.start);
+        const pops = scene.props
+          .filter((p) => p.at !== undefined)
+          .map((p, j) => (
+            <Sequence key={`pop-${scene.id}-${j}`} from={from + toFrames(p.at ?? 0)} durationInFrames={Math.round(fps * 0.5)} layout="none">
+              <Audio src={staticFile("sfx/pop.wav")} volume={SFX_POP} />
+            </Sequence>
+          ));
+        const panning = scene.camera.move === "pan-left" || scene.camera.move === "pan-right";
+        const whoosh = panning
+          ? [
+              <Sequence key={`whoosh-${scene.id}`} from={from} durationInFrames={Math.round(fps * 1.2)} layout="none">
+                <Audio src={staticFile("sfx/whoosh.wav")} volume={SFX_WHOOSH} />
+              </Sequence>,
+            ]
+          : [];
+        return [...whoosh, ...pops];
       })}
 
       <Subtitles segments={sb.segments} />

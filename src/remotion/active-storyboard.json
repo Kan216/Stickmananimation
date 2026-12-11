@@ -5,7 +5,8 @@
   "height": 1080,
   "durationSec": 205.6,
   "audioSrc": "projects/burmese-covid/audio.mp3",
-  "musicVolume": 0.0,
+  "musicSrc": "sfx/bgm.mp3",
+  "musicVolume": 0.4,
   "letterbox": 0,
   "segments": [
     {

@@ -3,6 +3,7 @@ import type { Scene } from "../../types";
 import { Background } from "../shapes/Background";
 import { Prop, WaveArcs } from "../shapes/Props";
 import { Crowd } from "../shapes/Crowd";
+import { Ambient } from "../shapes/Ambient";
 import { StickFigure } from "./StickFigure";
 
 // One scene: background, props, characters, camera move and the entrance
@@ -69,6 +70,8 @@ export const SceneView: React.FC<{ scene: Scene; width: number; height: number; 
             </mask>
           </defs>
           <g transform={`translate(${-pan} 0)`}>
+            {/* environment life behind the props: clouds, birds, leaves, stars, dust */}
+            <Ambient kind={scene.background} seed={scene.id} width={width} height={height} />
             {/* glossy-floor reflection: the same props and figures mirrored below the ground line, fading out */}
             <g mask={`url(#refl-${scene.id})`}>
               <g transform={`translate(0 ${2 * groundY}) scale(1 -1)`} opacity={0.32}>

@@ -549,7 +549,8 @@ export const Prop: React.FC<{
   const ph = grounded ? physics(tSec, drop) : { off: 0, squash: 0 };
   // a cued floating prop pops in with a springy overshoot; the COVID character wobbles while it is on screen
   const pop = cued && !grounded ? (tSec < 0 ? 0 : spring({ frame: frame - delay, fps, config: { damping: 9, stiffness: 200, mass: 0.6 } })) : 1;
-  const wobble = kind === "virus" ? Math.sin(tSec * 3) * 6 : 0;
+  // the COVID character wobbles; trees and plants sway a little in a breeze
+  const wobble = kind === "virus" ? Math.sin(tSec * 3) * 6 : kind === "tree" || kind === "plant" ? Math.sin(tSec * 1.2) * 1.2 : 0;
   const appear = interpolate(tSec, [0, 0.12], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
   const sx = scale * (1 + ph.squash * 0.6);
   const sy = scale * (1 - ph.squash);
