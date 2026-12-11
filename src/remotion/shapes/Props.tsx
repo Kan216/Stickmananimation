@@ -147,6 +147,26 @@ export const WaveArcs: React.FC<{ x: number; y: number; scale: number; delay: nu
   );
 };
 
+// Props that stand on the floor. BASE is the distance from the shape's origin down to
+// the floor, so the prop's bottom sits on the ground line instead of hovering.
+export const GROUNDED: Record<string, number> = { house: 80, truck: 50, car: 40, table: 88, lamp: 80, plant: 50, tree: 90, pagoda: 90, chair: 40 };
+
+// Gravity drop with one damped bounce and a squash on impact. Returns a vertical offset
+// (negative = above the floor) and the squash factor for that instant.
+function physics(tSec: number, dropPx: number) {
+  const T = 0.42; // fall time to the floor, seconds
+  if (tSec < 0) return { off: -dropPx, squash: 0 };
+  if (tSec < T) {
+    const u = tSec / T;
+    return { off: -dropPx * (1 - u * u), squash: 0 };
+  }
+  const tau = tSec - T;
+  const amp = dropPx * 0.14 * Math.exp(-tau * 9);
+  const bounce = -amp * Math.abs(Math.sin(tau * 13));
+  const squash = Math.exp(-tau * 16) * 0.14;
+  return { off: bounce, squash };
+}
+
 export const Prop: React.FC<{
   kind: string;
   x: number;
@@ -154,16 +174,32 @@ export const Prop: React.FC<{
   scale: number;
   accent: string;
   delay: number;
-}> = ({ kind, x, y, scale, accent, delay }) => {
+  groundY: number;
+}> = ({ kind, x, y, scale, accent, delay, groundY }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
   const shape = SHAPES[kind];
   if (!shape) return null;
-  const pop = spring({ frame: frame - delay, fps, config: { damping: 12, stiffness: 140 } });
-  const bob = interpolate(Math.sin((frame / fps) * Math.PI * 1.2 + delay), [-1, 1], [-3, 3]);
+  const grounded = GROUNDED[kind] !== undefined;
+  // floor props rest on the floor line; floating props (sun, moon, hearts) keep their height
+  const restY = grounded ? groundY - GROUNDED[kind] * scale : y;
+  const drop = grounded ? 150 * scale : 0;
+  const tSec = (frame - delay) / fps;
+  const ph = grounded ? physics(tSec, drop) : { off: 0, squash: 0 };
+  const appear = interpolate(tSec, [0, 0.12], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
+  const sx = scale * (1 + ph.squash * 0.6);
+  const sy = scale * (1 - ph.squash);
+  const airborne = Math.min(1, Math.abs(ph.off) / Math.max(1, drop));
+  const shadowOp = grounded ? 0.28 * appear * (1 - airborne * 0.6) : 0;
+  const shadowW = 70 * scale * (1 - airborne * 0.35);
   return (
-    <g transform={`translate(${x} ${y + bob}) scale(${scale * pop})`} opacity={interpolate(pop, [0, 0.3], [0, 1], { extrapolateRight: "clamp" })}>
-      {shape(accent)}
-    </g>
+    <>
+      {grounded && (
+        <ellipse cx={x} cy={groundY + 2} rx={shadowW} ry={Math.max(3, 9 * scale * (1 - airborne * 0.5))} fill="#000" opacity={shadowOp} />
+      )}
+      <g transform={`translate(${x} ${restY + ph.off * (grounded ? 1 : 0)}) scale(${sx} ${sy})`} opacity={appear}>
+        {shape(accent)}
+      </g>
+    </>
   );
 };

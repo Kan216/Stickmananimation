@@ -102,7 +102,7 @@ for i, par in enumerate(paras):
         sid = f"scene-{len(scenes)+1:03d}"
         scenes.append({
             "id": sid, "start": round(s, 2), "end": round(e, 2), "narration": sent,
-            "background": bg, "palette": PALETTE[bg], "props": prop,
+            "background": bg, "palette": PALETTE[bg], "props": [dict(p, scale=p.get("scale", 1)) for p in prop],
             "characters": [{"id": "protagonist", "x": 0.42, "facing": 1, "pose": pose,
                             "color": "#f2dca6", "backpack": True}],
             "camera": {"move": cam, "amount": 0.12 if cam.startswith(("push", "pull")) else 0.06},

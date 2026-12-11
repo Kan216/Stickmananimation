@@ -51,7 +51,8 @@ export const SceneView: React.FC<{ scene: Scene; width: number; height: number; 
       break;
   }
   const camTransform = `scale(${zoom})`;
-  const groundY = height * 0.74; // above the caption card, on the floor line of the room and street sets
+  // each set has its own floor line; figures and floor props stand exactly on it
+  const groundY = height * (scene.background === "room" ? 0.74 : 0.8);
 
   return (
     <AbsoluteFill style={{ opacity, transform: translate }}>
@@ -92,7 +93,7 @@ function renderContent(scene: Scene, width: number, height: number, groundY: num
         ) : p.kind === "crowd" ? (
           <Crowd key={`crowd-${i}`} x={p.x * width - 150} groundY={groundY} count={4} spacing={120} scale={1.8} />
         ) : (
-          <Prop key={`${p.kind}-${i}`} kind={p.kind} x={p.x * width} y={p.y * height} scale={p.scale * 1.6} accent={scene.palette.accent} delay={i * 4} />
+          <Prop key={`${p.kind}-${i}`} kind={p.kind} x={p.x * width} y={p.y * height} scale={p.scale * 1.6} accent={scene.palette.accent} delay={i * 4} groundY={groundY} />
         ),
       )}
       {scene.characters.map((c) => (

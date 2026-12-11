@@ -171,10 +171,11 @@ export const StickFigure: React.FC<{
   const kneeB = at(0, 0, L.thigh, r.thighB);
   const footB = at(kneeB.x, kneeB.y, L.shin, r.shinB);
   const lowest = Math.max(footF.y, footB.y);
-  const hipY = -lowest - r.bob;
+  // Feet stay planted on the ground line; the bob moves only the upper body, like a real walker's torso.
+  const hipY = -lowest;
   const seated = pose === "sit";
 
-  const shoulder = { x: 0, y: hipY - L.torso };
+  const shoulder = { x: 0, y: hipY - L.torso - r.bob };
   const neckY = shoulder.y - L.neck;
   const headY = neckY - L.head;
   const hip = { x: 0, y: hipY };
