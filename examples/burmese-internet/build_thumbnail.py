@@ -4,11 +4,10 @@
 # Output:  out/thumbnail-internet-1yr.png
 # Run from the repo root: python3 examples/burmese-internet/build_thumbnail.py
 # Burmese text is drawn with PIL + Raqm (ffmpeg drawtext breaks the medial marks).
-import math
 import os
 import sys
 
-from PIL import Image, ImageChops, ImageDraw, ImageEnhance, ImageFilter, ImageFont, features
+from PIL import Image, ImageDraw, ImageEnhance, ImageFilter, ImageFont, features
 
 assert features.check('raqm'), 'Raqm is required for Burmese text'
 
@@ -17,19 +16,15 @@ RAW = 'out/thumb-raw-g07.png'
 LOGO = sys.argv[1] if len(sys.argv) > 1 else None
 OUT = 'out/thumbnail-internet-1yr.png'
 
-# 1) navy background with a warm sunset glow on the right, matching the channel logo
-bg = Image.new('RGB', (W, H)); px = bg.load()
-for y in range(H):
-    for x in range(W):
-        t = (x / W) * 0.5 + (y / H) * 0.5
-        px[x, y] = (int(14 + 40 * t), int(22 + 16 * t), int(60 + 50 * (1 - t)))
-glow = Image.new('RGB', (W, H), (0, 0, 0)); gd = ImageDraw.Draw(glow)
-cx, cy, R = 960, 330, 470
+# 1) white background with a soft sunset glow behind the subject (orange fades to transparent)
+NAVY = (11, 31, 77)
+glow = Image.new('RGBA', (W, H), (0, 0, 0, 0)); gd = ImageDraw.Draw(glow)
+cx, cy, R = 960, 330, 520
 for r in range(R, 0, -4):
     k = 1 - r / R
-    gd.ellipse((cx - r, cy - r, cx + r, cy + r),
-               fill=(int(255 * k ** 1.7), int(150 * k ** 1.7), int(30 * k ** 1.7)))
-img = ImageChops.add(bg, glow.filter(ImageFilter.GaussianBlur(24)))
+    gd.ellipse((cx - r, cy - r, cx + r, cy + r), fill=(255, int(150 + 60 * k), int(60 * k), int(170 * k ** 1.5)))
+glow = glow.filter(ImageFilter.GaussianBlur(24))
+img = Image.alpha_composite(Image.new('RGBA', (W, H), (255, 255, 255, 255)), glow).convert('RGB')
 
 # 2) subject panel: figure and crossed-out phone, cropped above the caption card,
 #    colour-boosted, edges feathered into the background with a radial mask
@@ -64,15 +59,17 @@ while size > 40:
         break
     size -= 4
 
-def shadowed(xy, s, font, fill):
-    sh = Image.new('L', (W, H), 0)
-    ImageDraw.Draw(sh).text((xy[0] + 8, xy[1] + 10), s, font=font, fill=255, stroke_width=12, stroke_fill=255)
-    img.paste((0, 0, 0), (0, 0), sh.filter(ImageFilter.GaussianBlur(6)))
-    ImageDraw.Draw(img).text(xy, s, font=font, fill=fill, stroke_width=12, stroke_fill='black')
+def shadowed(xy, s, font, fill, stroke):
+    # no drop shadow on white: a grey shadow reads as blur on a light background
+    ImageDraw.Draw(img).text(xy, s, font=font, fill=fill, stroke_width=12, stroke_fill=stroke)
 
+# navy text on white; the last line in orange with a navy outline so it stays readable
 y = 230
 for i, s in enumerate(LINES):
-    shadowed((44, y), s, f, 'white' if i < 2 else '#ffe400')
+    if i < 2:
+        shadowed((44, y), s, f, NAVY, 'white')
+    else:
+        shadowed((44, y), s, f, (255, 122, 0), NAVY)
     y += int(f.size * 1.18)
 
 # 4) channel logo, top-left above the hook (the bottom-right corner is kept clear for the duration badge)
