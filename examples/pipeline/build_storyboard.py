@@ -150,12 +150,16 @@ for gi, g in enumerate(groups):
                 pos = g['text'].find(it['cue'])
                 a, b = offs[k]
                 if not (a <= pos < b):
-                    continue  # this cue belongs to another piece of the group
+                    if pos >= b:
+                        continue  # this cue is spoken in a later piece: not yet on screen
+                    # spoken in an earlier piece (pos < a): it stays on screen once popped in
+                    p['at'] = 0.0  # already on screen: no cue word is needed in this piece
+                    props.append(p)
+                    continue
                 rel = pos - a
                 p['at'] = round(max(0.0, rel / max(1, b - a) * (e - s) - 0.2), 2)
                 p['cue'] = it['cue']
-            elif k != 0:
-                continue  # uncued props appear once, in the first piece
+            # uncued props are static drawn objects: they stay on screen through every piece of the group
             props.append(p)
         cam = cams[cam_i % len(cams)]
         cam_i += 1
