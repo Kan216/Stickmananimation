@@ -15,7 +15,9 @@ each non-empty line is one paragraph.
 
 Per script <name> the outputs are:
   examples/<name>/script-my.txt        cleaned script (blank-line paragraphs)
-  examples/<name>/shots.json           shot plan (a hand-written one is kept; otherwise a default is made)
+  examples/<name>/shots.json           shot plan (a hand-written one is kept; otherwise plan_shots.py makes one
+                                       from the narration: props, word cards, settings and poses per sentence)
+  examples/<name>/plan_report.txt      what the generated plan uses (settings, props, sentences with no prop)
   out/<name>/narration.wav             narration (skipped if it already exists; --force-tts to redo)
   out/<name>/chunks/                   finished render chunks (c0000.mp4 ...)
   out/<name>/<name>.mp4                final joined video
@@ -37,8 +39,6 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
 PIPE = ROOT / "examples" / "pipeline"
 TTS = ROOT / ".claude" / "skills" / "ttsc-voxcpm2" / "scripts" / "ttsc_voxcpm2.py"
-BGS = ["room", "street", "sky", "sunset", "night", "plain", "hall", "bedroom"]
-CAMS = ["push-in", "static", "pan-right", "pull-out", "pan-left"]
 
 
 def run(cmd, env=None, check=True):
@@ -61,13 +61,6 @@ def paragraphs(raw: str):
     else:
         parts = raw.splitlines()
     return [c for c in (clean(p) for p in parts) if c]
-
-
-def default_shots(n: int):
-    """One setting-and-camera entry per sentence, no props. Replace with a hand-written plan for a real episode."""
-    return [{"meaning": f"sentence {i}", "bg": BGS[(i // 3) % len(BGS)],
-             "characters": [{"who": "P", "x": 0.42, "pose": "stand", "facing": 1}],
-             "props": [], "flash": False, "camera": CAMS[i % len(CAMS)]} for i in range(n)]
 
 
 def remotion_args(extra):
@@ -125,8 +118,10 @@ def process(script: Path, args) -> Path:
     if args.shots:
         shutil.copyfile(args.shots, shots_file)
     elif not shots_file.exists():
-        shots_file.write_text(json.dumps(default_shots(len(timings)), ensure_ascii=False, indent=2), encoding="utf-8")
-        print(f"no shot plan given: wrote a default one for {len(timings)} sentences")
+        # new scene assets from the narration: props cued to their words, a word card per scene, settings and
+        # poses from each sentence's own words (see plan_shots.py). A hand-written plan replaces it when given.
+        run([sys.executable, PIPE / "plan_shots.py", proj_dir / "script-my.txt", "--out", shots_file])
+        print(f"generated the shot plan from the narration: {shots_file}")
 
     # 5. storyboard and lint
     run([sys.executable, PIPE / "build_storyboard.py"], env=env)

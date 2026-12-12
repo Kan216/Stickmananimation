@@ -95,6 +95,10 @@ repetition.
 ## Known gaps
 - Cue timing is by character position in the sentence, not measured from the audio. A word
   can land a few tenths of a second early or late; check the first render before trusting a cue.
-- Keyword coverage is about 25 terms, so many captions use the paragraph's default prop.
+- Keyword coverage is about 50 Burmese terms (`examples/pipeline/plan_shots.py`). Abstract
+  sentences often get no prop; they show a word card (a phrase of their own sentence), a setting
+  and a pose. Check each episode's `plan_report.txt` and draw new prop kinds for missing concepts.
+- Settings `studio`, `hall`, `bedroom`, `kitchen` have no scenery in `Background.tsx`; they show a
+  flat colour. Use the drawn settings (room, street, sky, sunset, night) unless scenery is added.
 - The character is one figure; there is no second character or hand-held prop variety.
 - Camera moves are simple (push, pull, pan). No cut-on-action or match-cut.

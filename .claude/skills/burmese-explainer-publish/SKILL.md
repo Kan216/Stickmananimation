@@ -10,11 +10,33 @@ Paths are from the repo root. The episode lives in `examples/burmese-internet/`
 `public/projects/burmese-internet/` and are not committed.
 
 ## What is automatic and what is not
-- Automatic: timings, storyboard, lint, thumbnail build, render, upload, thumbnail set.
-- Not automatic: the shot plan (`shots_spec.py`). It holds one hand-written entry per
-  narration group (subject, background, props, cue words). A new script needs a new shot
-  plan written by hand. Re-running the pipeline on the same script and audio needs no
-  new plan.
+- Automatic: scene assets from the narration (`examples/pipeline/plan_shots.py`), timings,
+  storyboard, lint, render, chunk join. The shot plan is generated from each sentence's own
+  words: props cued to the word that brings them in, a word card per scene quoting a phrase of
+  that sentence, a setting and pose from its meaning, and a camera move that never repeats
+  more than twice. Each new scene is checked against the other episodes' shots so no scene is
+  a copy of an earlier one.
+- Not automatic: checking the picture against the meaning. Read `examples/<name>/plan_report.txt`
+  and the stills, and edit `examples/<name>/shots.json` where a prop or setting does not
+  match its sentence. Concepts the prop library lacks need a new prop kind in
+  `src/remotion/shapes/Props.tsx` (draw it, add it to the lint's GROUNDED list if it stands on
+  the floor). A hand-written `shots_spec.py` plan still works and replaces the generated one.
+- Human gates: the title, description, publish time and thumbnail must be approved in
+  chat before any upload. Never upload or set a thumbnail on an approval you only inferred.
+
+## Narration to MP4 in one command (no TTS)
+When the narration WAV is already recorded, pass it in with `--audio`. Without `--audio` the
+pipeline calls the VoxCPM2 TTS server, which must not happen for an episode that already has
+its narration.
+```
+python3 examples/pipeline/script_to_mp4.py --script scripts/queue/<name>.txt --audio <narration>.wav
+```
+- `<name>` is the file stem; outputs go to `examples/<name>/` (script, shots, report) and
+  `out/<name>/` (chunks, final MP4). Paragraphs are separated by blank lines.
+- Render is split into chunks of 2000 frames and joined at the end. A stopped render resumes
+  from the finished chunks when the command is run again.
+- A hand-written `examples/<name>/shots.json` is kept as it is; delete it to regenerate.
+- The steps below are the same ones the command runs; use them to inspect or re-run one part.
 - Human gates: the title, description, publish time and thumbnail must be approved in
   chat before any upload. Never upload or set a thumbnail on an approval you only inferred.
 
@@ -38,12 +60,23 @@ python3 examples/burmese-internet/align_sentences.py <narration>.wav
 Writes `public/projects/burmese-internet/timings.json` (one start/end per sentence).
 
 ## 3. Shot plan
+For a new script with no hand-written plan, generate it from the narration:
+```
+python3 examples/pipeline/plan_shots.py examples/<name>/script-my.txt --out examples/<name>/shots.json
+```
+It writes one entry per sentence and `examples/<name>/plan_report.txt` (settings, props used,
+sentences with no cued prop). Then check it:
+1. Read the report. A setting used on almost every scene, or a prop kind that appears where
+   its word does not, means the word tables in `plan_shots.py` need a fix.
+2. Render stills of scenes that carry a prop, and compare each picture with its sentence.
+3. Edit the entries that do not match in `shots.json`. Props take `kind`, `x`, `y`, `scale`
+   and an optional `cue` (an exact word of that sentence; it pops in when the word is spoken).
+
+For the burmese-internet episode the hand-written plan is still used:
 ```
 python3 examples/burmese-internet/shots_spec.py
 ```
-Asserts the group count (95 for the current script) and writes `examples/burmese-internet/shots.json`.
-For a new script, edit `shots_spec.py` first. Every shot shows a subject from its sentence.
-A word card or bubble quotes a narration word. See `examples/burmese-internet/CONCEPT.md`.
+It asserts the group count (95 for the current script) and writes `examples/burmese-internet/shots.json`.
 
 ## 4. Storyboard and lint
 ```
