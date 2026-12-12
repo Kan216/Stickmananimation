@@ -95,10 +95,10 @@ repetition.
 ## Known gaps
 - Cue timing is by character position in the sentence, not measured from the audio. A word
   can land a few tenths of a second early or late; check the first render before trusting a cue.
-- Keyword coverage is about 50 Burmese terms (`examples/pipeline/plan_shots.py`). Abstract
-  sentences often get no prop; they show a word card (a phrase of their own sentence), a setting
-  and a pose. Check each episode's `plan_report.txt` and draw new prop kinds for missing concepts.
+- Episodes are planned by hand, one shot per sentence (see burmese-explainer-publish). Keyword
+  tables are only a fallback for the old burmese-covid and burmese-internet builds. A sentence
+  with no matching asset must get a new drawn asset, not a text card.
 - Settings `studio`, `hall`, `bedroom`, `kitchen` have no scenery in `Background.tsx`; they show a
-  flat colour. Use the drawn settings (room, street, sky, sunset, night) unless scenery is added.
+  flat colour. Draw scenery for a setting before using it.
 - The character is one figure; there is no second character or hand-held prop variety.
 - Camera moves are simple (push, pull, pan). No cut-on-action or match-cut.

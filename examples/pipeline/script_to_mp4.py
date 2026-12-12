@@ -15,9 +15,7 @@ each non-empty line is one paragraph.
 
 Per script <name> the outputs are:
   examples/<name>/script-my.txt        cleaned script (blank-line paragraphs)
-  examples/<name>/shots.json           shot plan (a hand-written one is kept; otherwise plan_shots.py makes one
-                                       from the narration: props, word cards, settings and poses per sentence)
-  examples/<name>/plan_report.txt      what the generated plan uses (settings, props, sentences with no prop)
+  examples/<name>/shots.json           hand-written shot plan, one entry per sentence (required)
   out/<name>/narration.wav             narration (skipped if it already exists; --force-tts to redo)
   out/<name>/chunks/                   finished render chunks (c0000.mp4 ...)
   out/<name>/<name>.mp4                final joined video
@@ -118,10 +116,8 @@ def process(script: Path, args) -> Path:
     if args.shots:
         shutil.copyfile(args.shots, shots_file)
     elif not shots_file.exists():
-        # new scene assets from the narration: props cued to their words, a word card per scene, settings and
-        # poses from each sentence's own words (see plan_shots.py). A hand-written plan replaces it when given.
-        run([sys.executable, PIPE / "plan_shots.py", proj_dir / "script-my.txt", "--out", shots_file])
-        print(f"generated the shot plan from the narration: {shots_file}")
+        # every episode gets a hand-written plan, one entry per sentence (see the publish skill)
+        raise RuntimeError(f"{shots_file} is missing: write the hand-made shot plan for this script first")
 
     # 5. storyboard and lint
     run([sys.executable, PIPE / "build_storyboard.py"], env=env)
