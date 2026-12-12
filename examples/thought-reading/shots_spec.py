@@ -179,7 +179,7 @@ G("50 When a friend asks you to taste the dish they cooked themselves, even if i
 G("51 If you could see every thought all the time, all those gentle shields would collapse, and every everyday relationship would become so fragile that it would bleed.",
   "night", [C("P", 0.42, "sad", 1)], [P("cross", 0.7, 0.4, 1.0, "နူးညံ့တဲ့ အကာအကွယ်")])
 G("52 On the other side, being able to see thoughts can also create beautiful moments.", "sky",
-  [C("P", 0.42, "happy", 1)], [P("lotus", 0.7, 0.5, 1.0, "လှပတဲ့ အခိုက်အတန့်")])
+  [C("P", 0.42, "happy", 1)], [P("lotus", 0.7, 0.5, 1.0, "လှပတဲ့")])
 
 # 53-56: a father who rarely shows love, a friend's gratitude, the doubts that burst out
 G("53 When children directly see the worry in the heart of a father who speaks little and does not show his love...",
