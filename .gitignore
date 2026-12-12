@@ -11,3 +11,4 @@ public/projects/
 # Reference voice clip for ttsc-voxcpm2 (AI-generated, approved for commit)
 !examples/voices/
 !examples/voices/**
+__pycache__/
