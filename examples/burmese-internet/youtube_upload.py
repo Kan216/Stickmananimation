@@ -105,10 +105,13 @@ def access_token(client, token_path):
     return tok["access_token"]
 
 
-def upload(client, token_path, video, title, description, publish_at):
+def upload(client, token_path, video, title, description, publish_at, tags=None):
     size = os.path.getsize(video)
+    snippet = {"title": title, "description": description, "categoryId": "27"}
+    if tags:
+        snippet["tags"] = tags
     meta = {
-        "snippet": {"title": title, "description": description, "categoryId": "27"},
+        "snippet": snippet,
         "status": {"privacyStatus": "private", "publishAt": publish_at,
                    "selfDeclaredMadeForKids": False},
     }
@@ -174,6 +177,7 @@ def main():
     up.add_argument("--description", default="")
     up.add_argument("--publish-at", required=True, help="RFC 3339 UTC, e.g. 2026-12-11T13:00:00Z")
     up.add_argument("--thumbnail", help="PNG or JPEG, at most 2 MB, 1280x720 recommended")
+    up.add_argument("--tags", help="comma-separated tags")
 
     th = sub.add_parser("thumbnail", help="set the thumbnail of a video already on YouTube")
     th.add_argument("--client-secret", required=True)
@@ -190,7 +194,8 @@ def main():
         if not token_path.exists():
             sys.exit("No token yet. Run the login command first.")
         if a.cmd == "upload":
-            video_id = upload(client, token_path, a.video, a.title, a.description, a.publish_at)
+            tags = [t.strip() for t in a.tags.split(",") if t.strip()] if a.tags else None
+            video_id = upload(client, token_path, a.video, a.title, a.description, a.publish_at, tags)
             if a.thumbnail:
                 set_thumbnail(client, token_path, video_id, a.thumbnail)
         elif a.cmd == "thumbnail":
