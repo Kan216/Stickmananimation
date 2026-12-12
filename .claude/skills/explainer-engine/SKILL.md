@@ -77,6 +77,12 @@ repetition.
 - Every scene has a visible change in motion: a character action, a prop landing or a camera
   move.
 
+### Richness
+- Every scene has at least two props tied to the sentence's words, plus the characters. A scene
+  with only a figure on a plain set is not allowed. The lint warns below two props.
+- Use a richer, named setting when the sentence names one; draw new props and settings rather
+  than reusing a generic one.
+
 ### Captions
 - One caption per scene, one sentence per caption where possible.
 - Captions sit in the bottom card (`Subtitles.tsx`); scenes keep key props out of that zone.

@@ -30,6 +30,13 @@ generator for these videos: it only reused the existing props and put text on sc
   Assets are made for this episode's sentences only; do not reuse an earlier episode's scene.
 - Variety: vary settings, cameras and poses. No more than three scenes in a row on one setting, no
   more than two in a row with one camera move, and the same pose not in consecutive scenes.
+- Richness (every video, not only one episode): each scene must look like the narration, not like
+  an empty set. Every shot entry has at least two props that relate to the sentence's words (for
+  example a clock and a bed for sleep, a factory and a worker for labour, a book and a lamp for
+  study), plus the characters. A plain room, plain street or plain sky with only a figure is not
+  enough. Use a richer setting when the sentence names a place (desk, classroom, market, hospital,
+  bedroom window). Draw new props and settings as real drawn objects, not flat shapes or text
+  cards. `lint_storyboard.py` warns about any scene with fewer than two props.
 - Human gates: the title, description, publish time and thumbnail must be approved in
   chat before any upload. Never upload or set a thumbnail on an approval you only inferred.
 

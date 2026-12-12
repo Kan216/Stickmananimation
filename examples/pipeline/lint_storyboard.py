@@ -62,6 +62,11 @@ for a, b in zip(scenes, scenes[1:]):
         WARN.append(f"{b['id']}: {run} scenes in a row with camera {b['camera']['move']}")
 # background runs are counted per group in build_storyboard.py (the pieces of a group share a setting)
 
+# richness: every scene needs at least two props tied to its sentence (see the skills' Richness rule)
+for s in scenes:
+    if len(s.get('props', [])) < 2:
+        WARN.append(f"{s['id']}: only {len(s.get('props', []))} prop(s); add props that match the sentence")
+
 # chapter breaks and flashes: a few, so they stay events
 blacks = [s['id'] for s in scenes if s['transitionIn'] == 'black']
 flashes = [s['id'] for s in scenes if s['transitionIn'] == 'flash']
