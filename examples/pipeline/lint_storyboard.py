@@ -14,7 +14,7 @@ _grounded_block = props_src[props_src.index('export const GROUNDED'):]
 GROUNDED = set(re.findall(r'([a-z]+): \d+', _grounded_block[:_grounded_block.index('};')]))
 POSES = {'stand', 'walk', 'point', 'think', 'wave', 'sad', 'happy', 'sit', 'phone', 'type', 'carry', 'read', 'hold', 'lie'}
 CAMS = {'static', 'push-in', 'pull-out', 'pan-left', 'pan-right'}
-BGS = {'street', 'room', 'sky', 'sunset', 'night', 'plain', 'snow', 'hall', 'studio', 'bedroom', 'kitchen'}
+BGS = {'street', 'room', 'sky', 'sunset', 'night', 'plain', 'snow', 'hall', 'studio', 'bedroom', 'kitchen', 'nightroom'}
 
 scenes = SB['scenes']
 prev_end = 0.0

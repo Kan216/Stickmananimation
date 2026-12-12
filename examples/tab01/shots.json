@@ -1,0 +1,2328 @@
+[
+ {
+  "meaning": "0 It is about eleven at night, and you glance at the clock beside your bed.",
+  "bg": "nightroom",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "lie",
+    "facing": 1,
+    "y": 0.765
+   }
+  ],
+  "props": [
+   {
+    "kind": "bed",
+    "x": 0.42,
+    "y": 0.66,
+    "scale": 1.0
+   },
+   {
+    "kind": "clock",
+    "x": 0.76,
+    "y": 0.4,
+    "scale": 1.0,
+    "cue": "နာရီလေး"
+   }
+  ],
+  "flash": false,
+  "camera": "push-in"
+ },
+ {
+  "meaning": "1 Normally your eyelids would grow heavy and you would sleep until morning.",
+  "bg": "nightroom",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "lie",
+    "facing": 1,
+    "y": 0.765
+   }
+  ],
+  "props": [
+   {
+    "kind": "bed",
+    "x": 0.42,
+    "y": 0.66,
+    "scale": 1.0
+   },
+   {
+    "kind": "zzz",
+    "x": 0.68,
+    "y": 0.3,
+    "scale": 1.0,
+    "cue": "မျက်ခွံတွေ"
+   }
+  ],
+  "flash": false,
+  "camera": "static"
+ },
+ {
+  "meaning": "2 But tonight that urge to sleep never arrives.",
+  "bg": "nightroom",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "sit",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "bed",
+    "x": 0.24,
+    "y": 0.66,
+    "scale": 1.0
+   }
+  ],
+  "flash": false,
+  "camera": "pan-right"
+ },
+ {
+  "meaning": "3 Three o'clock strikes, four o'clock strikes, and then the sun comes up.",
+  "bg": "sky",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "stand",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "clock",
+    "x": 0.22,
+    "y": 0.4,
+    "scale": 1.0,
+    "cue": "လေးနာရီ"
+   },
+   {
+    "kind": "sun",
+    "x": 0.74,
+    "y": 0.3,
+    "scale": 1.0,
+    "cue": "နေထွက်လာတယ်"
+   }
+  ],
+  "flash": false,
+  "camera": "pull-out"
+ },
+ {
+  "meaning": "4 Your brain is still clear, and your body still feels fresh.",
+  "bg": "sky",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "happy",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "brain",
+    "x": 0.74,
+    "y": 0.36,
+    "scale": 1.0,
+    "cue": "ဦးနှောက်"
+   }
+  ],
+  "flash": false,
+  "camera": "pan-left"
+ },
+ {
+  "meaning": "5 Suppose you never need sleep again, tonight, tomorrow night, and every night after.",
+  "bg": "room",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "stand",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "calendar",
+    "x": 0.74,
+    "y": 0.4,
+    "scale": 1.0,
+    "cue": "နောက်နေ့တွေ"
+   }
+  ],
+  "flash": false,
+  "camera": "push-in"
+ },
+ {
+  "meaning": "6 Let us work out how much of a human life is spent on sleep.",
+  "bg": "room",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "think",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "hourglass",
+    "x": 0.74,
+    "y": 0.4,
+    "scale": 1.0,
+    "cue": "အချိန်ပေးနေရသလဲ"
+   }
+  ],
+  "flash": false,
+  "camera": "static"
+ },
+ {
+  "meaning": "7 If a person lives to seventy-five years...",
+  "bg": "street",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "stand",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "calendar",
+    "x": 0.74,
+    "y": 0.4,
+    "scale": 1.0,
+    "cue": "ခုနစ်ဆယ့်ငါးနှစ်"
+   }
+  ],
+  "flash": false,
+  "camera": "pan-right"
+ },
+ {
+  "meaning": "8 Nearly twenty-five years of it pass with the eyes closed, unaware, lying in bed.",
+  "bg": "nightroom",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "lie",
+    "facing": 1,
+    "y": 0.765
+   }
+  ],
+  "props": [
+   {
+    "kind": "bed",
+    "x": 0.42,
+    "y": 0.66,
+    "scale": 1.0
+   },
+   {
+    "kind": "zzz",
+    "x": 0.7,
+    "y": 0.3,
+    "scale": 1.0,
+    "cue": "မျက်လုံးမှိတ်"
+   }
+  ],
+  "flash": false,
+  "camera": "pull-out"
+ },
+ {
+  "meaning": "9 The eight hours of each night that were always lost are now, suddenly, all back in your hands.",
+  "bg": "sunset",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "happy",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "clock",
+    "x": 0.74,
+    "y": 0.4,
+    "scale": 1.0,
+    "cue": "ရှစ်နာရီစာ"
+   }
+  ],
+  "flash": false,
+  "camera": "pan-left"
+ },
+ {
+  "meaning": "10 One day, most of us have grumbled that the clock should hold more hours.",
+  "bg": "room",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "think",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "clock",
+    "x": 0.74,
+    "y": 0.4,
+    "scale": 1.0,
+    "cue": "နာရီတွေ"
+   }
+  ],
+  "flash": false,
+  "camera": "push-in"
+ },
+ {
+  "meaning": "11 But think a little longer about the wish behind that complaint.",
+  "bg": "night",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "think",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "bulb",
+    "x": 0.74,
+    "y": 0.3,
+    "scale": 1.0,
+    "cue": "နောက်ကွယ်"
+   }
+  ],
+  "flash": false,
+  "camera": "static"
+ },
+ {
+  "meaning": "12 If humans no longer needed sleep, would those extra eight hours carry us toward a freer life?",
+  "bg": "sky",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "think",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "globe",
+    "x": 0.74,
+    "y": 0.4,
+    "scale": 1.0,
+    "cue": "ဘဝဆီ"
+   }
+  ],
+  "flash": false,
+  "camera": "pan-right"
+ },
+ {
+  "meaning": "13 Or would they push us into an exhaustion we have never known?",
+  "bg": "night",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "sad",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "cage",
+    "x": 0.74,
+    "y": 0.66,
+    "scale": 1.0,
+    "cue": "ပင်ပန်းနွမ်းနယ်မှု"
+   }
+  ],
+  "flash": false,
+  "camera": "pull-out"
+ },
+ {
+  "meaning": "14 Today, let us walk together into this new world where sleep has disappeared.",
+  "bg": "street",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "walk",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "globe",
+    "x": 0.74,
+    "y": 0.4,
+    "scale": 1.0,
+    "cue": "ကမ္ဘာသစ်ကြီး"
+   }
+  ],
+  "flash": false,
+  "camera": "pan-left"
+ },
+ {
+  "meaning": "15 The question of whether we need sleep is really a question about what we measure human life by.",
+  "bg": "sunset",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "think",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "scales",
+    "x": 0.74,
+    "y": 0.5,
+    "scale": 1.0,
+    "cue": "တိုင်းတာနေကြသလဲ"
+   }
+  ],
+  "flash": false,
+  "camera": "push-in"
+ },
+ {
+  "meaning": "16 First we must understand why sleep exists in nature at all.",
+  "bg": "sky",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "point",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "tree",
+    "x": 0.74,
+    "y": 0.66,
+    "scale": 1.0,
+    "cue": "သဘာဝတရား"
+   }
+  ],
+  "flash": false,
+  "camera": "static"
+ },
+ {
+  "meaning": "17 Looking back through evolution, lying helpless every night for eight hours was very dangerous for early humans and animals.",
+  "bg": "night",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "think",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "flame",
+    "x": 0.74,
+    "y": 0.55,
+    "scale": 1.0,
+    "cue": "အန္တရာယ်များတဲ့"
+   }
+  ],
+  "flash": false,
+  "camera": "pan-right"
+ },
+ {
+  "meaning": "18 Even when a predator attacked, they could not defend themselves.",
+  "bg": "night",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "sad",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "tiger",
+    "x": 0.74,
+    "y": 0.66,
+    "scale": 1.0,
+    "cue": "သားရဲတိရစ္ဆာန်တွေ"
+   }
+  ],
+  "flash": false,
+  "camera": "pull-out"
+ },
+ {
+  "meaning": "19 Nature usually removes useless weaknesses, but...",
+  "bg": "sky",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "stand",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "leaf",
+    "x": 0.74,
+    "y": 0.4,
+    "scale": 1.0,
+    "cue": "အသုံးမဝင်တဲ့"
+   }
+  ],
+  "flash": false,
+  "camera": "pan-left"
+ },
+ {
+  "meaning": "20 Looking at the creatures on Earth, nearly all of them still sleep, so sleep is something that cannot be avoided.",
+  "bg": "sky",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "point",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "dog",
+    "x": 0.74,
+    "y": 0.66,
+    "scale": 1.0,
+    "cue": "သတ္တဝါတိုင်းနီးပါး"
+   }
+  ],
+  "flash": false,
+  "camera": "push-in"
+ },
+ {
+  "meaning": "21 Modern neuroscience has revealed this secret.",
+  "bg": "room",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "point",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "brain",
+    "x": 0.74,
+    "y": 0.36,
+    "scale": 1.0,
+    "cue": "အာရုံကြော"
+   }
+  ],
+  "flash": false,
+  "camera": "static"
+ },
+ {
+  "meaning": "22 While we sleep soundly, the brain's cleaning system switches on...",
+  "bg": "nightroom",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "lie",
+    "facing": 1,
+    "y": 0.765
+   }
+  ],
+  "props": [
+   {
+    "kind": "bed",
+    "x": 0.42,
+    "y": 0.66,
+    "scale": 1.0
+   },
+   {
+    "kind": "brain",
+    "x": 0.74,
+    "y": 0.36,
+    "scale": 1.0,
+    "cue": "ဦးနှောက်ရဲ့"
+   }
+  ],
+  "flash": false,
+  "camera": "pan-right"
+ },
+ {
+  "meaning": "23 It washes away the waste that builds up from a day of work, and the protein fragments linked to diseases such as Alzheimer's.",
+  "bg": "night",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "think",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "pill",
+    "x": 0.74,
+    "y": 0.4,
+    "scale": 1.0,
+    "cue": "ရောဂါတွေနဲ့"
+   }
+  ],
+  "flash": false,
+  "camera": "pull-out"
+ },
+ {
+  "meaning": "24 At the same time it files memories away in order, repairs the body's cells, and in the dream stage heals wounds of emotion.",
+  "bg": "room",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "stand",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "book",
+    "x": 0.74,
+    "y": 0.5,
+    "scale": 1.0,
+    "cue": "မှတ်ဉာဏ်တွေကို"
+   }
+  ],
+  "flash": false,
+  "camera": "pan-left"
+ },
+ {
+  "meaning": "25 According to current biology, humans cannot survive without sleep.",
+  "bg": "room",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "think",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "heart",
+    "x": 0.74,
+    "y": 0.3,
+    "scale": 1.0,
+    "cue": "အသက်မရှင်နိုင်"
+   }
+  ],
+  "flash": false,
+  "camera": "push-in"
+ },
+ {
+  "meaning": "26 In rare genetic diseases where a person cannot sleep at all, the brain can be destroyed within a few months.",
+  "bg": "street",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "sad",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "hospital",
+    "x": 0.74,
+    "y": 0.66,
+    "scale": 1.0,
+    "cue": "ရှားပါး ရောဂါ"
+   }
+  ],
+  "flash": false,
+  "camera": "static"
+ },
+ {
+  "meaning": "27 Some aquatic creatures, such as dolphins, can sleep one half of the brain at a time.",
+  "bg": "sky",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "point",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "dolphin",
+    "x": 0.72,
+    "y": 0.42,
+    "scale": 1.0,
+    "cue": "လင်းပိုင်တွေ"
+   }
+  ],
+  "flash": false,
+  "camera": "pan-right"
+ },
+ {
+  "meaning": "28 In our thought experiment, future biotechnology or evolution lets humans repair the brain and body fully while they stay awake.",
+  "bg": "sunset",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "think",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "robot",
+    "x": 0.74,
+    "y": 0.66,
+    "scale": 1.0,
+    "cue": "ဇီဝနည်းပညာ"
+   }
+  ],
+  "flash": false,
+  "camera": "pull-out"
+ },
+ {
+  "meaning": "29 Let us assume that we can go without sleep and keep our health.",
+  "bg": "room",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "stand",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "pill",
+    "x": 0.74,
+    "y": 0.4,
+    "scale": 1.0,
+    "cue": "ကျန်းမာရေး"
+   }
+  ],
+  "flash": false,
+  "camera": "pan-left"
+ },
+ {
+  "meaning": "30 Once the limits of biology are passed, the real challenge moves into the economy, psychology and social justice.",
+  "bg": "street",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "think",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "scales",
+    "x": 0.74,
+    "y": 0.5,
+    "scale": 1.0,
+    "cue": "တရားမျှတမှု"
+   }
+  ],
+  "flash": false,
+  "camera": "push-in"
+ },
+ {
+  "meaning": "31 The first thing to consider is productivity and education.",
+  "bg": "street",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "point",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "factory",
+    "x": 0.74,
+    "y": 0.66,
+    "scale": 1.0,
+    "cue": "ကုန်ထုတ်စွမ်းအား"
+   }
+  ],
+  "flash": false,
+  "camera": "static"
+ },
+ {
+  "meaning": "32 If a person gained eight more hours each day, that is fifty-six more hours each week.",
+  "bg": "room",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "think",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "clock",
+    "x": 0.74,
+    "y": 0.4,
+    "scale": 1.0,
+    "cue": "ရှစ်နာရီ"
+   }
+  ],
+  "flash": false,
+  "camera": "pan-right"
+ },
+ {
+  "meaning": "33 Over a whole year, that adds up to nearly two thousand nine hundred and twenty hours more.",
+  "bg": "street",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "stand",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "calendar",
+    "x": 0.74,
+    "y": 0.4,
+    "scale": 1.0,
+    "cue": "တစ်နှစ်လုံးစာ"
+   }
+  ],
+  "flash": false,
+  "camera": "pull-out"
+ },
+ {
+  "meaning": "34 It is the same as gaining one hundred and twenty-one days.",
+  "bg": "sky",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "stand",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "hourglass",
+    "x": 0.74,
+    "y": 0.4,
+    "scale": 1.0,
+    "cue": "အချိန်ပို"
+   }
+  ],
+  "flash": false,
+  "camera": "pan-left"
+ },
+ {
+  "meaning": "35 That is like extending a person's waking life by nearly half.",
+  "bg": "sunset",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "happy",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "heart",
+    "x": 0.74,
+    "y": 0.4,
+    "scale": 1.0,
+    "cue": "ဘဝသက်တမ်း"
+   }
+  ],
+  "flash": false,
+  "camera": "push-in"
+ },
+ {
+  "meaning": "36 Think about how far human civilisation could advance with those extra hours.",
+  "bg": "sky",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "think",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "globe",
+    "x": 0.74,
+    "y": 0.4,
+    "scale": 1.0,
+    "cue": "လူသားယဉ်ကျေးမှုကြီး"
+   }
+  ],
+  "flash": false,
+  "camera": "static"
+ },
+ {
+  "meaning": "37 Medical scientists, engineers and researchers could spend many more hours each day on diseases not yet cured.",
+  "bg": "room",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "think",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "crowd",
+    "x": 0.78,
+    "y": 0.66,
+    "scale": 1.0
+   }
+  ],
+  "flash": false,
+  "camera": "pan-right"
+ },
+ {
+  "meaning": "38 Students could study new languages, music, art and crafts at ease, and still have many hours left for family.",
+  "bg": "sunset",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "happy",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "book",
+    "x": 0.74,
+    "y": 0.5,
+    "scale": 1.0,
+    "cue": "ကျောင်းစာတွေ"
+   },
+   {
+    "kind": "family",
+    "x": 0.22,
+    "y": 0.66,
+    "scale": 1.0,
+    "cue": "မိသားစုနဲ့"
+   }
+  ],
+  "flash": false,
+  "camera": "pull-out"
+ },
+ {
+  "meaning": "39 But we must not forget one lesson from history.",
+  "bg": "room",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "think",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "book",
+    "x": 0.74,
+    "y": 0.5,
+    "scale": 1.0,
+    "cue": "သမိုင်းထဲက"
+   }
+  ],
+  "flash": false,
+  "camera": "pan-left"
+ },
+ {
+  "meaning": "40 Centuries ago, when electric light bulbs were invented, factories began running at night...",
+  "bg": "night",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "stand",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "bulb",
+    "x": 0.74,
+    "y": 0.3,
+    "scale": 1.0,
+    "cue": "လျှပ်စစ်မီးသီးတွေ"
+   },
+   {
+    "kind": "factory",
+    "x": 0.22,
+    "y": 0.66,
+    "scale": 1.0,
+    "cue": "စက်ရုံတွေ"
+   }
+  ],
+  "flash": false,
+  "camera": "push-in"
+ },
+ {
+  "meaning": "41 When smartphones arrived, we thought work would become faster and we would rest more, but we ended up answering work messages until midnight.",
+  "bg": "night",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "sad",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "phone",
+    "x": 0.74,
+    "y": 0.5,
+    "scale": 1.0,
+    "cue": "စမတ်ဖုန်းတွေ"
+   }
+  ],
+  "flash": false,
+  "camera": "static"
+ },
+ {
+  "meaning": "42 If workers no longer needed sleep, would employers make them work sixteen hours a day?",
+  "bg": "room",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "think",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "desk",
+    "x": 0.74,
+    "y": 0.66,
+    "scale": 1.0,
+    "cue": "အလုပ်ရှင်တွေ"
+   }
+  ],
+  "flash": false,
+  "camera": "pan-right"
+ },
+ {
+  "meaning": "43 Rent and prices might rise until everyone has to hold two jobs to earn enough.",
+  "bg": "street",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "think",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "house",
+    "x": 0.74,
+    "y": 0.66,
+    "scale": 1.0,
+    "cue": "အိမ်ငှား"
+   },
+   {
+    "kind": "coin",
+    "x": 0.22,
+    "y": 0.4,
+    "scale": 1.0,
+    "cue": "ဝင်ငွေ"
+   }
+  ],
+  "flash": false,
+  "camera": "pull-out"
+ },
+ {
+  "meaning": "44 Here a sharp question appears.",
+  "bg": "sky",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "point",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "bulb",
+    "x": 0.74,
+    "y": 0.3,
+    "scale": 1.0,
+    "cue": "ထက်မြက်တဲ့"
+   }
+  ],
+  "flash": false,
+  "camera": "pan-left"
+ },
+ {
+  "meaning": "45 Since we no longer need sleep, will doubling our productivity give us a more efficient and free life?",
+  "bg": "street",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "think",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "chart",
+    "x": 0.74,
+    "y": 0.4,
+    "scale": 1.0,
+    "cue": "နှစ်ဆ"
+   }
+  ],
+  "flash": false,
+  "camera": "push-in"
+ },
+ {
+  "meaning": "46 Or will it push us toward a modern system of slavery, working twenty-four hours a day without rest?",
+  "bg": "night",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "sad",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "chain",
+    "x": 0.74,
+    "y": 0.6,
+    "scale": 1.0,
+    "cue": "ကျွန်စနစ်ကြီး"
+   }
+  ],
+  "flash": false,
+  "camera": "static"
+ },
+ {
+  "meaning": "47 The second area to examine is health and rest.",
+  "bg": "sky",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "point",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "heart",
+    "x": 0.74,
+    "y": 0.4,
+    "scale": 1.0,
+    "cue": "အနားယူမှု"
+   }
+  ],
+  "flash": false,
+  "camera": "pan-right"
+ },
+ {
+  "meaning": "48 Even if we believe the brain can be cleansed and muscles repaired while the body is awake...",
+  "bg": "room",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "stand",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "brain",
+    "x": 0.74,
+    "y": 0.36,
+    "scale": 1.0,
+    "cue": "ဦးနှောက်ကို"
+   }
+  ],
+  "flash": false,
+  "camera": "pull-out"
+ },
+ {
+  "meaning": "49 Sleep carries a responsibility deeper than biology, one of the mind.",
+  "bg": "nightroom",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "think",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "heart",
+    "x": 0.74,
+    "y": 0.4,
+    "scale": 1.0,
+    "cue": "စိတ်ပိုင်းဆိုင်ရာ"
+   }
+  ],
+  "flash": false,
+  "camera": "pan-left"
+ },
+ {
+  "meaning": "50 It is a curtain that separates yesterday from today, with a mercy of its own.",
+  "bg": "sunset",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "think",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "curtain",
+    "x": 0.6,
+    "y": 0.3,
+    "scale": 1.0,
+    "cue": "ကန့်လန့်ကာ"
+   }
+  ],
+  "flash": false,
+  "camera": "push-in"
+ },
+ {
+  "meaning": "51 Think back to a day in your life that hurt you deeply...",
+  "bg": "night",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "sad",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "heart",
+    "x": 0.74,
+    "y": 0.4,
+    "scale": 1.0,
+    "cue": "စိတ်ထိခိုက်"
+   }
+  ],
+  "flash": false,
+  "camera": "static"
+ },
+ {
+  "meaning": "52 A day of a fierce quarrel, a day you parted from someone you loved, or a day you committed a shameful mistake.",
+  "bg": "street",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "sad",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "flame",
+    "x": 0.74,
+    "y": 0.5,
+    "scale": 1.0,
+    "cue": "ပြင်းထန်တဲ့"
+   }
+  ],
+  "flash": false,
+  "camera": "pan-right"
+ },
+ {
+  "meaning": "53 On such days, sleeping at night cools the brain's heat, settles the edges of the wounds through dreams, and gives you strength to start again at dawn.",
+  "bg": "sky",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "happy",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "sun",
+    "x": 0.74,
+    "y": 0.3,
+    "scale": 1.0,
+    "cue": "မနက်မိုးလင်း"
+   }
+  ],
+  "flash": false,
+  "camera": "pull-out"
+ },
+ {
+  "meaning": "54 Without sleep, days would run on like a train with no brake, and the chance to begin again emotionally would be lost.",
+  "bg": "street",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "sad",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "train",
+    "x": 0.74,
+    "y": 0.66,
+    "scale": 1.0,
+    "cue": "ရထားကြီး"
+   }
+  ],
+  "flash": false,
+  "camera": "pan-left"
+ },
+ {
+  "meaning": "55 This point leads to another question.",
+  "bg": "sky",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "point",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "map",
+    "x": 0.74,
+    "y": 0.4,
+    "scale": 1.0,
+    "cue": "ဦးတည်သွား"
+   }
+  ],
+  "flash": false,
+  "camera": "push-in"
+ },
+ {
+  "meaning": "56 Is rest really nothing but being asleep?...",
+  "bg": "sunset",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "think",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "chair",
+    "x": 0.74,
+    "y": 0.66,
+    "scale": 1.0,
+    "cue": "အနားယူမှု"
+   }
+  ],
+  "flash": false,
+  "camera": "static"
+ },
+ {
+  "meaning": "57 If the body no longer asked for sleep, would we allow ourselves to sit quietly on a veranda, gazing at the sky, thinking freely without doing anything?",
+  "bg": "sky",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "sit",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "chair",
+    "x": 0.6,
+    "y": 0.66,
+    "scale": 1.0,
+    "cue": "ထိုင်ပြီး"
+   },
+   {
+    "kind": "bird",
+    "x": 0.22,
+    "y": 0.4,
+    "scale": 1.0,
+    "cue": "ကောင်းကင်"
+   }
+  ],
+  "flash": false,
+  "camera": "pan-right"
+ },
+ {
+  "meaning": "58 Or would we become people who never rest, shaming ourselves that sitting awake is just wasting time?",
+  "bg": "street",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "sad",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "clock",
+    "x": 0.74,
+    "y": 0.4,
+    "scale": 1.0,
+    "cue": "အချိန်ဖြုန်း"
+   }
+  ],
+  "flash": false,
+  "camera": "pull-out"
+ },
+ {
+  "meaning": "59 The third important area to consider is the gap between social classes.",
+  "bg": "room",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "think",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "scales",
+    "x": 0.74,
+    "y": 0.5,
+    "scale": 1.0,
+    "cue": "လူတန်းစား"
+   }
+  ],
+  "flash": false,
+  "camera": "pan-left"
+ },
+ {
+  "meaning": "60 If the ability to go without sleep appeared as a medicine or a brain technology, rather than arriving for everyone at once, who would be the first to buy and use it?",
+  "bg": "street",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "point",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "pill",
+    "x": 0.74,
+    "y": 0.4,
+    "scale": 1.0,
+    "cue": "ဆေးဝါးတစ်မျိုး"
+   }
+  ],
+  "flash": false,
+  "camera": "push-in"
+ },
+ {
+  "meaning": "61 It is clear...",
+  "bg": "sunset",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "stand",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "bulb",
+    "x": 0.74,
+    "y": 0.3,
+    "scale": 1.0,
+    "cue": "ရှင်းပါတယ်"
+   }
+  ],
+  "flash": false,
+  "camera": "static"
+ },
+ {
+  "meaning": "62 The wealthy, the powerful and the top company executives would get it first.",
+  "bg": "street",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "stand",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "coin",
+    "x": 0.74,
+    "y": 0.4,
+    "scale": 1.0,
+    "cue": "ငွေကြေး"
+   }
+  ],
+  "flash": false,
+  "camera": "pan-right"
+ },
+ {
+  "meaning": "63 Then human society would split into two...",
+  "bg": "street",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.3,
+    "pose": "think",
+    "facing": 1
+   },
+   {
+    "who": "F",
+    "x": 0.66,
+    "pose": "stand",
+    "facing": -1
+   }
+  ],
+  "props": [
+   {
+    "kind": "curtain",
+    "x": 0.5,
+    "y": 0.3,
+    "scale": 1.0,
+    "cue": "နှစ်ပိုင်း"
+   }
+  ],
+  "flash": false,
+  "camera": "pull-out"
+ },
+ {
+  "meaning": "64 A class that gains over a thousand extra hours a year, studying and earning day and night without needing sleep...",
+  "bg": "room",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.3,
+    "pose": "happy",
+    "facing": 1
+   },
+   {
+    "who": "F",
+    "x": 0.66,
+    "pose": "stand",
+    "facing": -1
+   }
+  ],
+  "props": [
+   {
+    "kind": "book",
+    "x": 0.74,
+    "y": 0.5,
+    "scale": 1.0,
+    "cue": "ပညာသင်"
+   }
+  ],
+  "flash": false,
+  "camera": "pan-left"
+ },
+ {
+  "meaning": "65 And a class that still spends a third of each day stuck in bed, forced to need sleep.",
+  "bg": "nightroom",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "lie",
+    "facing": 1,
+    "y": 0.765
+   }
+  ],
+  "props": [
+   {
+    "kind": "bed",
+    "x": 0.42,
+    "y": 0.66,
+    "scale": 1.0
+   },
+   {
+    "kind": "clock",
+    "x": 0.74,
+    "y": 0.4,
+    "scale": 1.0,
+    "cue": "တစ်နေ့တာရဲ့"
+   }
+  ],
+  "flash": false,
+  "camera": "push-in"
+ },
+ {
+  "meaning": "66 In history, every technology first reached the rich, and only when it became cheap did it spread to the public...",
+  "bg": "street",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "stand",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "laptop",
+    "x": 0.74,
+    "y": 0.45,
+    "scale": 1.0,
+    "cue": "နည်းပညာတိုင်း"
+   },
+   {
+    "kind": "stall",
+    "x": 0.22,
+    "y": 0.66,
+    "scale": 1.0,
+    "cue": "ဈေးပေါလာ"
+   }
+  ],
+  "flash": false,
+  "camera": "static"
+ },
+ {
+  "meaning": "67 In the decades in between, the gap between rich and poor could grow too large to close.",
+  "bg": "night",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "sad",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "chartdown",
+    "x": 0.74,
+    "y": 0.4,
+    "scale": 1.0,
+    "cue": "ကွာဟမှု"
+   }
+  ],
+  "flash": false,
+  "camera": "pan-right"
+ },
+ {
+  "meaning": "68 Even when prices fell, ordinary workers, afraid of losing their jobs, could be pressed to give up sleep they did not want to give up.",
+  "bg": "room",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "sad",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "mat",
+    "x": 0.42,
+    "y": 0.66,
+    "scale": 1.0,
+    "cue": "အခြေခံ အလုပ်သမား"
+   }
+  ],
+  "flash": false,
+  "camera": "pull-out"
+ },
+ {
+  "meaning": "69 So will technology that removes the need for sleep give every human being an equal gift of time?",
+  "bg": "sky",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "think",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "globe",
+    "x": 0.74,
+    "y": 0.4,
+    "scale": 1.0,
+    "cue": "လူသားတိုင်း"
+   }
+  ],
+  "flash": false,
+  "camera": "pan-left"
+ },
+ {
+  "meaning": "70 Or will they change human biology itself into a tool for dividing people by class? That is a worrying question.",
+  "bg": "night",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "sad",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "scales",
+    "x": 0.74,
+    "y": 0.5,
+    "scale": 1.0,
+    "cue": "ခွဲခြားတဲ့"
+   }
+  ],
+  "flash": false,
+  "camera": "push-in"
+ },
+ {
+  "meaning": "71 Look beyond individual lives to the planet and to the effect on society.",
+  "bg": "sky",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "point",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "globe",
+    "x": 0.74,
+    "y": 0.4,
+    "scale": 1.0,
+    "cue": "ကမ္ဘာမြေကြီး"
+   }
+  ],
+  "flash": false,
+  "camera": "static"
+ },
+ {
+  "meaning": "72 If eight billion people left their lights on at night, and air conditioners, cars, factories and phone screens ran twenty-four hours a day...",
+  "bg": "night",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "stand",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "crowd",
+    "x": 0.78,
+    "y": 0.66,
+    "scale": 1.0
+   },
+   {
+    "kind": "lamp",
+    "x": 0.22,
+    "y": 0.66,
+    "scale": 1.0,
+    "cue": "မီးမပိတ်တော့ဘူး"
+   }
+  ],
+  "flash": false,
+  "camera": "pan-right"
+ },
+ {
+  "meaning": "73 Energy use and carbon emissions would rise sharply, and light pollution would hide the stars, damaging the ecosystems of the wild animals that feed at night.",
+  "bg": "night",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "sad",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "tiger",
+    "x": 0.74,
+    "y": 0.66,
+    "scale": 1.0,
+    "cue": "တောရိုင်းတိရစ္ဆာန်တွေ"
+   }
+  ],
+  "flash": false,
+  "camera": "pull-out"
+ },
+ {
+  "meaning": "74 Looking at the home and the social side, the night holds a special kind of peace.",
+  "bg": "sunset",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "think",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "house",
+    "x": 0.74,
+    "y": 0.66,
+    "scale": 1.0,
+    "cue": "အိမ်တွင်းရေး"
+   }
+  ],
+  "flash": false,
+  "camera": "pan-left"
+ },
+ {
+  "meaning": "75 The traffic sounds on the road fall silent, the phones stop ringing, and the whole town seems to agree to rest together for a while.",
+  "bg": "night",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "stand",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "car",
+    "x": 0.74,
+    "y": 0.66,
+    "scale": 1.0,
+    "cue": "ကားသံတွေ"
+   },
+   {
+    "kind": "phone",
+    "x": 0.22,
+    "y": 0.45,
+    "scale": 1.0,
+    "cue": "ဖုန်းမြည်သံတွေ"
+   }
+  ],
+  "flash": false,
+  "camera": "push-in"
+ },
+ {
+  "meaning": "76 If that calm night disappeared, our lives would become one endless roaring noise that never pauses.",
+  "bg": "street",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "stand",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "crowd",
+    "x": 0.78,
+    "y": 0.66,
+    "scale": 1.0
+   },
+   {
+    "kind": "waves",
+    "x": 0.74,
+    "y": 0.4,
+    "scale": 1.0,
+    "cue": "ဆူညံ"
+   }
+  ],
+  "flash": false,
+  "camera": "static"
+ },
+ {
+  "meaning": "77 Now, looking back at the two sides we have examined, on one side, not needing sleep brings astonishing benefits.",
+  "bg": "sky",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "point",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "scales",
+    "x": 0.74,
+    "y": 0.5,
+    "scale": 1.0,
+    "cue": "နှစ်ဖက်အမြင်"
+   }
+  ],
+  "flash": false,
+  "camera": "pan-right"
+ },
+ {
+  "meaning": "78 Science and medicine would speed up, learning and creative ability would grow, and waking life could become richer.",
+  "bg": "room",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "happy",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "hospital",
+    "x": 0.74,
+    "y": 0.66,
+    "scale": 1.0,
+    "cue": "ဆေးပညာ"
+   },
+   {
+    "kind": "bulb",
+    "x": 0.22,
+    "y": 0.3,
+    "scale": 1.0,
+    "cue": "ဖန်တီးနိုင်စွမ်း"
+   }
+  ],
+  "flash": false,
+  "camera": "pull-out"
+ },
+ {
+  "meaning": "79 But on the other side, there are also dangers: the loss of the ability to heal the mind and body, the loss of the art of rest, and a deeper gap between employers and workers and between classes.",
+  "bg": "night",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "sad",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "chain",
+    "x": 0.74,
+    "y": 0.6,
+    "scale": 1.0,
+    "cue": "အန္တရာယ်တွေ"
+   }
+  ],
+  "flash": false,
+  "camera": "pan-left"
+ },
+ {
+  "meaning": "80 So the answer is both.",
+  "bg": "sunset",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "point",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "scales",
+    "x": 0.74,
+    "y": 0.5,
+    "scale": 1.0,
+    "cue": "နှစ်ခုစလုံး"
+   }
+  ],
+  "flash": false,
+  "camera": "push-in"
+ },
+ {
+  "meaning": "81 This thought experiment does not say that sleep is bad, nor that sleep should be removed...",
+  "bg": "room",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "stand",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "bed",
+    "x": 0.74,
+    "y": 0.66,
+    "scale": 1.0,
+    "cue": "အိပ်စက်ခြင်းဟာ"
+   }
+  ],
+  "flash": false,
+  "camera": "static"
+ },
+ {
+  "meaning": "82 A deeper question is whether lying helpless for eight hours every night is a weakness of human beings...",
+  "bg": "nightroom",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "lie",
+    "facing": 1,
+    "y": 0.765
+   }
+  ],
+  "props": [
+   {
+    "kind": "bed",
+    "x": 0.42,
+    "y": 0.66,
+    "scale": 1.0
+   },
+   {
+    "kind": "zzz",
+    "x": 0.72,
+    "y": 0.3,
+    "scale": 1.0,
+    "cue": "ညတိုင်း"
+   }
+  ],
+  "flash": false,
+  "camera": "pan-right"
+ },
+ {
+  "meaning": "83 Or a human quality that keeps us from becoming machines.",
+  "bg": "street",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "think",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "robot",
+    "x": 0.74,
+    "y": 0.66,
+    "scale": 1.0,
+    "cue": "စက်ရုပ်တွေ"
+   }
+  ],
+  "flash": false,
+  "camera": "pull-out"
+ },
+ {
+  "meaning": "84 It is true that sleep is the time when we are unprotected and at our weakest.",
+  "bg": "room",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "sad",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "cage",
+    "x": 0.74,
+    "y": 0.66,
+    "scale": 1.0,
+    "cue": "အကာအကွယ်မဲ့"
+   }
+  ],
+  "flash": false,
+  "camera": "pan-left"
+ },
+ {
+  "meaning": "85 But at the same time, that is the time when our bodies heal themselves, when we are allowed to dream, and when we can set down the day's exhaustion.",
+  "bg": "sunset",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "happy",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "heart",
+    "x": 0.74,
+    "y": 0.4,
+    "scale": 1.0,
+    "cue": "ပြန်လည် ကုစား"
+   }
+  ],
+  "flash": false,
+  "camera": "push-in"
+ },
+ {
+  "meaning": "86 What we should truly worry about is not the eight hours lost to sleep...",
+  "bg": "street",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "think",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "clock",
+    "x": 0.74,
+    "y": 0.4,
+    "scale": 1.0,
+    "cue": "ရှစ်နာရီ အိပ်"
+   }
+  ],
+  "flash": false,
+  "camera": "static"
+ },
+ {
+  "meaning": "87 But how valuably we spend the sixteen waking hours.",
+  "bg": "sky",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "point",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "clock",
+    "x": 0.74,
+    "y": 0.4,
+    "scale": 1.0,
+    "cue": "ဆယ့်ခြောက်နာရီ"
+   }
+  ],
+  "flash": false,
+  "camera": "pan-right"
+ },
+ {
+  "meaning": "88 Okay...",
+  "bg": "room",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "stand",
+    "facing": 1
+   }
+  ],
+  "props": [],
+  "flash": false,
+  "camera": "pull-out"
+ },
+ {
+  "meaning": "89 Now let us go back to the small bedroom where you sat at the beginning of the story, at eleven at night.",
+  "bg": "nightroom",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "sit",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "bed",
+    "x": 0.3,
+    "y": 0.66,
+    "scale": 1.0
+   },
+   {
+    "kind": "clock",
+    "x": 0.74,
+    "y": 0.4,
+    "scale": 1.0,
+    "cue": "ညဆယ့်တစ်နာရီ"
+   }
+  ],
+  "flash": false,
+  "camera": "pan-left"
+ },
+ {
+  "meaning": "90 Outside, the whole town is still, and under the dim light you are about to go to bed...",
+  "bg": "night",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "stand",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "lamp",
+    "x": 0.74,
+    "y": 0.66,
+    "scale": 1.0,
+    "cue": "မီးရောင်မှိန်မှိန်လေး"
+   }
+  ],
+  "flash": false,
+  "camera": "push-in"
+ },
+ {
+  "meaning": "91 Picture the start of a night when no one asks anything from you.",
+  "bg": "nightroom",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "lie",
+    "facing": 1,
+    "y": 0.765
+   }
+  ],
+  "props": [
+   {
+    "kind": "bed",
+    "x": 0.42,
+    "y": 0.66,
+    "scale": 1.0
+   }
+  ],
+  "flash": false,
+  "camera": "static"
+ },
+ {
+  "meaning": "92 Before the lights go out tonight, I want to leave you one question to answer yourself...",
+  "bg": "nightroom",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "think",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "bulb",
+    "x": 0.74,
+    "y": 0.3,
+    "scale": 1.0,
+    "cue": "မေးခွန်းတစ်ခု"
+   }
+  ],
+  "flash": false,
+  "camera": "pan-right"
+ },
+ {
+  "meaning": "93 If from tomorrow you no longer needed sleep at all, and every day you had eight full extra hours...",
+  "bg": "sunset",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "happy",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "clock",
+    "x": 0.74,
+    "y": 0.4,
+    "scale": 1.0,
+    "cue": "ရှစ်နာရီစာ"
+   }
+  ],
+  "flash": false,
+  "camera": "pull-out"
+ },
+ {
+  "meaning": "94 What would you actually spend those eight hours on?",
+  "bg": "street",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "point",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "bag",
+    "x": 0.74,
+    "y": 0.66,
+    "scale": 1.0,
+    "cue": "သုံးစွဲမလဲ"
+   }
+  ],
+  "flash": false,
+  "camera": "pan-left"
+ },
+ {
+  "meaning": "95 And isn't the answer you give a sign of what you truly value in your life today?",
+  "bg": "sky",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "happy",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "heart",
+    "x": 0.74,
+    "y": 0.4,
+    "scale": 1.0,
+    "cue": "တန်ဖိုးထား"
+   }
+  ],
+  "flash": false,
+  "camera": "push-in"
+ }
+]

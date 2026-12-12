@@ -18,7 +18,7 @@ export const Background: React.FC<{
   // interiors are left alone, a haze there would wash out the room
   const haze = kind === "night" ? "#34405f" : kind === "sunset" ? "#f6c99a" : kind === "snow" ? "#e4eef7" : "#e8f3f9";
   // interiors keep their own colours: a haze there would wash out the room
-  const INTERIOR = new Set(["room", "hall", "studio", "bedroom", "kitchen", "plain"]);
+  const INTERIOR = new Set(["room", "hall", "studio", "bedroom", "kitchen", "plain", "nightroom"]);
   const layer = (factor: number, children: React.ReactNode) => (
     <g transform={`translate(${-pan * factor} 0)`}>
       {children}
@@ -68,6 +68,7 @@ export const Background: React.FC<{
         {kind === "hall" && <Hall W={W} H={H} layer={layer} />}
         {kind === "studio" && <Studio W={W} H={H} />}
         {kind === "bedroom" && <Bedroom W={W} H={H} layer={layer} />}
+        {kind === "nightroom" && <NightRoom W={W} H={H} />}
         {kind === "kitchen" && <Kitchen W={W} H={H} layer={layer} />}
 
       </svg>
@@ -365,6 +366,22 @@ const Studio: React.FC<{ W: number; H: number }> = ({ W, H }) => {
       <text x={W * 0.075} y={H * 0.095} fontSize={H * 0.032} fontWeight={700} fill="#ffffff" fontFamily="sans-serif">LIVE</text>
       <circle cx={W * 0.93} cy={H * 0.08} r={H * 0.04} fill="#ffffff" opacity={0.9} />
       <text x={W * 0.93} y={H * 0.095} textAnchor="middle" fontSize={H * 0.045} fontWeight={700} fill="#1d3360" fontFamily="sans-serif">5</text>
+    </>
+  );
+};
+
+// Bedroom at night (tab01): dark wall, a window onto the moon, a rug and a lamp-lit floor. Interior.
+const NightRoom: React.FC<{ W: number; H: number }> = ({ W, H }) => {
+  const floorY = H * 0.8;
+  return (
+    <>
+      <rect x={-W} y={0} width={3 * W} height={floorY} fill="#263466" />
+      <rect x={W * 0.1} y={H * 0.14} width={W * 0.24} height={H * 0.34} fill="#0e1636" stroke="#5b6fae" strokeWidth={12} />
+      <circle cx={W * 0.22} cy={H * 0.24} r={H * 0.06} fill="#fff4c4" />
+      <circle cx={W * 0.22} cy={H * 0.24} r={H * 0.12} fill="url(#bg-glow)" opacity={0.5} />
+      <line x1={W * 0.22} y1={H * 0.14} x2={W * 0.22} y2={H * 0.48} stroke="#5b6fae" strokeWidth={6} />
+      <rect x={-W} y={floorY} width={3 * W} height={H - floorY} fill="#4a3b5c" />
+      <ellipse cx={W * 0.5} cy={floorY + H * 0.05} rx={W * 0.3} ry={H * 0.03} fill="#6b5a86" opacity={0.6} />
     </>
   );
 };

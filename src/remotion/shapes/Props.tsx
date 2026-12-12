@@ -925,6 +925,104 @@ const SHAPES: Record<string, (accent: string) => React.ReactNode> = {
       <rect x={-24} y={0} width={20} height={60} rx={9} fill="#4f9d69" />
     </>
   ),
+  // ---- tab01 (sleep episode): assets drawn for this script's sentences ----
+  brain: () => (
+    <>
+      <path d="M -58 -4 C -68 -34 -30 -52 -8 -38 C 0 -58 36 -58 42 -30 C 66 -26 68 14 48 22 C 56 46 26 62 6 50 C -6 66 -40 64 -48 44 C -70 40 -70 10 -58 -4 Z" fill="#f2a7b8" stroke="#b5557a" strokeWidth={4} />
+      <path d="M -30 -20 Q -20 -6 -30 8 M 0 -28 Q 10 -12 0 4 M 28 -20 Q 18 -4 30 10 M -20 26 Q -10 36 -20 46" stroke="#b5557a" strokeWidth={4} fill="none" strokeLinecap="round" />
+    </>
+  ),
+  zzz: () => (
+    <>
+      <text x={-44} y={14} fontSize={34} fontWeight={700} fill="#3a3f7a" fontFamily="sans-serif">z</text>
+      <text x={-14} y={-14} fontSize={46} fontWeight={700} fill="#3a3f7a" fontFamily="sans-serif">z</text>
+      <text x={16} y={-50} fontSize={60} fontWeight={700} fill="#3a3f7a" fontFamily="sans-serif">Z</text>
+    </>
+  ),
+  dolphin: () => (
+    <>
+      <path d="M -62 4 Q -52 -30 -6 -28 Q 34 -26 52 -6 L 76 -12 Q 68 6 52 8 Q 30 26 -14 24 Q -48 24 -62 4 Z" fill="#7d9bb8" />
+      <path d="M -62 4 L -88 -12 Q -84 4 -90 16 Z" fill="#6a88a6" />
+      <path d="M -8 -27 Q 6 -50 18 -32 Z" fill="#6a88a6" />
+      <circle cx={24} cy={-4} r={4} fill="#1d2a3a" />
+      <path d="M -54 8 Q -30 22 -14 24" stroke="#e8f0f7" strokeWidth={4} fill="none" />
+    </>
+  ),
+  tiger: () => (
+    <>
+      <ellipse cx={0} cy={-6} rx={58} ry={30} fill="#e98b2b" />
+      <circle cx={-52} cy={-22} r={22} fill="#e98b2b" />
+      {[-30, -12, 6, 24].map((x, i) => (
+        <path key={`tg${i}`} d={`M ${x} -34 L ${x + 8} -10 L ${x - 2} -10 Z`} fill="#2b1d12" />
+      ))}
+      <path d="M -66 -36 L -58 -50 L -50 -36 Z" fill="#2b1d12" />
+      <rect x={-40} y={18} width={12} height={34} fill="#e98b2b" />
+      <rect x={-14} y={18} width={12} height={34} fill="#e98b2b" />
+      <rect x={26} y={18} width={12} height={34} fill="#e98b2b" />
+      <rect x={46} y={18} width={12} height={34} fill="#e98b2b" />
+      <path d="M 56 -6 Q 84 -26 74 -54" stroke="#e98b2b" strokeWidth={9} fill="none" strokeLinecap="round" />
+    </>
+  ),
+  factory: () => (
+    <>
+      <path d="M -66 52 L -66 -14 L -36 -34 L -36 -14 L -6 -34 L -6 -14 L 24 -34 L 24 -14 L 54 -34 L 54 52 Z" fill="#8b97a6" />
+      <rect x={-46} y={-70} width={16} height={58} fill="#6e7986" />
+      <rect x={28} y={-80} width={16} height={68} fill="#6e7986" />
+      <circle cx={-38} cy={-84} r={10} fill="#d9dde3" />
+      <circle cx={-28} cy={-100} r={13} fill="#e6e9ee" />
+      <circle cx={36} cy={-94} r={11} fill="#d9dde3" />
+      <rect x={-12} y={14} width={24} height={38} fill="#4d5866" />
+      <rect x={-56} y={6} width={22} height={18} fill="#f2c14e" />
+      <rect x={30} y={6} width={22} height={18} fill="#f2c14e" />
+    </>
+  ),
+  train: () => (
+    <>
+      <rect x={-70} y={-30} width={116} height={60} rx={8} fill="#2f7d6b" />
+      <rect x={40} y={-10} width={34} height={40} rx={4} fill="#2f7d6b" />
+      <rect x={20} y={-44} width={12} height={16} fill="#3a3f47" />
+      <rect x={-60} y={-22} width={28} height={20} fill="#bfe3f5" />
+      <rect x={-26} y={-22} width={28} height={20} fill="#bfe3f5" />
+      <rect x={6} y={-22} width={28} height={20} fill="#bfe3f5" />
+      <rect x={-70} y={10} width={150} height={10} fill="#3a3f47" />
+      <circle cx={-40} cy={36} r={12} fill="#2b2f36" />
+      <circle cx={0} cy={36} r={12} fill="#2b2f36" />
+      <circle cx={50} cy={36} r={12} fill="#2b2f36" />
+    </>
+  ),
+  curtain: () => (
+    <>
+      <rect x={-70} y={-62} width={140} height={8} rx={4} fill="#8a6a4a" />
+      <path d="M -66 -54 Q -54 0 -66 60 L -28 60 Q -40 0 -28 -54 Z" fill="#d1473a" />
+      <path d="M 66 -54 Q 54 0 66 60 L 28 60 Q 40 0 28 -54 Z" fill="#d1473a" />
+      <path d="M -20 -54 Q -10 0 -20 60 L 20 60 Q 10 0 20 -54 Z" fill="#f2c9cf" opacity={0.6} />
+    </>
+  ),
+  robot: () => (
+    <>
+      <line x1={0} y1={-44} x2={0} y2={-64} stroke="#555" strokeWidth={5} />
+      <circle cx={0} cy={-68} r={7} fill="#f2c14e" />
+      <rect x={-40} y={-44} width={80} height={60} rx={10} fill="#9fb3c8" />
+      <rect x={-28} y={-30} width={22} height={14} rx={3} fill="#2b3a4a" />
+      <rect x={6} y={-30} width={22} height={14} rx={3} fill="#2b3a4a" />
+      <rect x={-22} y={0} width={44} height={6} fill="#2b3a4a" />
+      <rect x={-30} y={16} width={60} height={46} rx={8} fill="#7f94aa" />
+      <rect x={-24} y={62} width={18} height={12} fill="#55657a" />
+      <rect x={6} y={62} width={18} height={12} fill="#55657a" />
+    </>
+  ),
+  mat: () => (
+    <>
+      <rect x={-74} y={-6} width={148} height={16} rx={6} fill="#c9a86a" />
+      <rect x={-74} y={-6} width={148} height={5} fill="#e0c28f" />
+    </>
+  ),
+  pill: () => (
+    <g transform="rotate(-25)">
+      <rect x={-40} y={-20} width={40} height={40} rx={20} fill="#e85d75" />
+      <rect x={0} y={-20} width={40} height={40} rx={20} fill="#ffffff" />
+    </g>
+  ),
 };
 
 export const PROP_KINDS = [...Object.keys(SHAPES), "waves"];
@@ -960,7 +1058,7 @@ export const WaveArcs: React.FC<{ x: number; y: number; scale: number; delay: nu
 
 // Props that stand on the floor. BASE is the distance from the shape's origin down to
 // the floor, so the prop's bottom sits on the ground line instead of hovering.
-export const GROUNDED: Record<string, number> = { house: 80, truck: 50, car: 40, table: 88, lamp: 80, plant: 50, tree: 90, pagoda: 90, chair: 40, dog: 50, cat: 48, cow: 52, pig: 48, chicken: 38, goat: 48, horse: 60, elephant: 56, turtle: 28, bed: 32, cage: 50, tv: 48, wall: 50 };
+export const GROUNDED: Record<string, number> = { house: 80, truck: 50, car: 40, table: 88, lamp: 80, plant: 50, tree: 90, pagoda: 90, chair: 40, dog: 50, cat: 48, cow: 52, pig: 48, chicken: 38, goat: 48, horse: 60, elephant: 56, turtle: 28, bed: 32, cage: 50, tv: 48, wall: 50, tiger: 52, factory: 70, train: 46, robot: 74, mat: 10, hospital: 80, family: 60, stall: 50, bag: 46, desk: 60 };
 
 // Gravity drop with one damped bounce and a squash on impact. Returns a vertical offset
 // (negative = above the floor) and the squash factor for that instant.

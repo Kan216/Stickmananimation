@@ -1,0 +1,290 @@
+# Shot plan for tab01 (sleep and the eight extra hours): one entry per script sentence (96, in order).
+# Sentences come from scripts/queue/tab01.txt, split like align_sentences.py (after ။ ? ! and after "...").
+#
+# Entry: `meaning` (English reading of the sentence), `bg` (setting), `characters` (cast and pose), `props`
+# (drawn assets). A prop with a `cue` appears when that Burmese word is spoken: the cue must be an exact
+# substring of the sentence. New drawn assets for this episode: brain, zzz, dolphin, tiger, factory, train,
+# curtain, robot, mat, pill (src/remotion/shapes/Props.tsx); the night bedroom is the `nightroom` setting.
+#
+# Cast: P viewer (yellow hoodie); F a second person in some scenes (the two classes, the workers).
+#
+# Run from the repo root:  python3 examples/tab01/shots_spec.py
+# It writes examples/tab01/shots.json (read by build_storyboard.py).
+import json
+
+N_SENTENCES = 96
+CAMS = ["push-in", "static", "pan-right", "pull-out", "pan-left"]
+
+
+def C(who, x, pose, facing=1, y=None):
+    c = {"who": who, "x": x, "pose": pose, "facing": facing}
+    if y is not None:
+        c["y"] = y
+    return c
+
+
+def P(kind, x, y=0.5, scale=1.0, cue=None):
+    p = {"kind": kind, "x": x, "y": y, "scale": scale}
+    if cue is not None:
+        p["cue"] = cue
+    return p
+
+
+SHOTS = []
+
+
+def G(meaning, bg, characters, props=()):
+    SHOTS.append({"meaning": meaning, "bg": bg, "characters": list(characters),
+                  "props": list(props), "flash": False})
+
+
+# 0-5: eleven at night, the clock, still wide awake, the sunrise, no need to sleep at all
+G("0 It is about eleven at night, and you glance at the clock beside your bed.", "nightroom",
+  [C("P", 0.42, "lie", 1, 0.765)], [P("bed", 0.42, 0.66), P("clock", 0.76, 0.40, 1.0, "နာရီလေး")])
+G("1 Normally your eyelids would grow heavy and you would sleep until morning.", "nightroom",
+  [C("P", 0.42, "lie", 1, 0.765)], [P("bed", 0.42, 0.66), P("zzz", 0.68, 0.30, 1.0, "မျက်ခွံတွေ")])
+G("2 But tonight that urge to sleep never arrives.", "nightroom",
+  [C("P", 0.42, "sit", 1)], [P("bed", 0.24, 0.66)])
+G("3 Three o'clock strikes, four o'clock strikes, and then the sun comes up.", "sky",
+  [C("P", 0.42, "stand", 1)], [P("clock", 0.22, 0.40, 1.0, "လေးနာရီ"), P("sun", 0.74, 0.30, 1.0, "နေထွက်လာတယ်")])
+G("4 Your brain is still clear, and your body still feels fresh.", "sky",
+  [C("P", 0.42, "happy", 1)], [P("brain", 0.74, 0.36, 1.0, "ဦးနှောက်")])
+G("5 Suppose you never need sleep again, tonight, tomorrow night, and every night after.", "room",
+  [C("P", 0.42, "stand", 1)], [P("calendar", 0.74, 0.40, 1.0, "နောက်နေ့တွေ")])
+
+# 6-9: how much of a human life goes to sleep, eight hours a night
+G("6 Let us work out how much of a human life is spent on sleep.", "room",
+  [C("P", 0.42, "think", 1)], [P("hourglass", 0.74, 0.40, 1.0, "အချိန်ပေးနေရသလဲ")])
+G("7 If a person lives to seventy-five years...", "street",
+  [C("P", 0.42, "stand", 1)], [P("calendar", 0.74, 0.40, 1.0, "ခုနစ်ဆယ့်ငါးနှစ်")])
+G("8 Nearly twenty-five years of it pass with the eyes closed, unaware, lying in bed.", "nightroom",
+  [C("P", 0.42, "lie", 1, 0.765)], [P("bed", 0.42, 0.66), P("zzz", 0.70, 0.30, 1.0, "မျက်လုံးမှိတ်")])
+G("9 The eight hours of each night that were always lost are now, suddenly, all back in your hands.", "sunset",
+  [C("P", 0.42, "happy", 1)], [P("clock", 0.74, 0.40, 1.0, "ရှစ်နာရီစာ")])
+
+# 10-13: wishing for more hours, and what that wish might cost
+G("10 One day, most of us have grumbled that the clock should hold more hours.", "room",
+  [C("P", 0.42, "think", 1)], [P("clock", 0.74, 0.40, 1.0, "နာရီတွေ")])
+G("11 But think a little longer about the wish behind that complaint.", "night",
+  [C("P", 0.42, "think", 1)], [P("bulb", 0.74, 0.30, 1.0, "နောက်ကွယ်")])
+G("12 If humans no longer needed sleep, would those extra eight hours carry us toward a freer life?", "sky",
+  [C("P", 0.42, "think", 1)], [P("globe", 0.74, 0.40, 1.0, "ဘဝဆီ")])
+G("13 Or would they push us into an exhaustion we have never known?", "night",
+  [C("P", 0.42, "sad", 1)], [P("cage", 0.74, 0.66, 1.0, "ပင်ပန်းနွမ်းနယ်မှု")])
+
+# 14-15: walking into the new world without sleep
+G("14 Today, let us walk together into this new world where sleep has disappeared.", "street",
+  [C("P", 0.42, "walk", 1)], [P("globe", 0.74, 0.40, 1.0, "ကမ္ဘာသစ်ကြီး")])
+G("15 The question of whether we need sleep is really a question about what we measure human life by.", "sunset",
+  [C("P", 0.42, "think", 1)], [P("scales", 0.74, 0.50, 1.0, "တိုင်းတာနေကြသလဲ")])
+
+# 16-20: nature, the nights of the first humans, the animals that all sleep
+G("16 First we must understand why sleep exists in nature at all.", "sky",
+  [C("P", 0.42, "point", 1)], [P("tree", 0.74, 0.66, 1.0, "သဘာဝတရား")])
+G("17 Looking back through evolution, lying helpless every night for eight hours was very dangerous for early humans and animals.", "night",
+  [C("P", 0.42, "think", 1)], [P("flame", 0.74, 0.55, 1.0, "အန္တရာယ်များတဲ့")])
+G("18 Even when a predator attacked, they could not defend themselves.", "night",
+  [C("P", 0.42, "sad", 1)], [P("tiger", 0.74, 0.66, 1.0, "သားရဲတိရစ္ဆာန်တွေ")])
+G("19 Nature usually removes useless weaknesses, but...", "sky",
+  [C("P", 0.42, "stand", 1)], [P("leaf", 0.74, 0.40, 1.0, "အသုံးမဝင်တဲ့")])
+G("20 Looking at the creatures on Earth, nearly all of them still sleep, so sleep is something that cannot be avoided.", "sky",
+  [C("P", 0.42, "point", 1)], [P("dog", 0.74, 0.66, 1.0, "သတ္တဝါတိုင်းနီးပါး")])
+
+# 21-24: what sleep does in the brain
+G("21 Modern neuroscience has revealed this secret.", "room",
+  [C("P", 0.42, "point", 1)], [P("brain", 0.74, 0.36, 1.0, "အာရုံကြော")])
+G("22 While we sleep soundly, the brain's cleaning system switches on...", "nightroom",
+  [C("P", 0.42, "lie", 1, 0.765)], [P("bed", 0.42, 0.66), P("brain", 0.74, 0.36, 1.0, "ဦးနှောက်ရဲ့")])
+G("23 It washes away the waste that builds up from a day of work, and the protein fragments linked to diseases such as Alzheimer's.", "night",
+  [C("P", 0.42, "think", 1)], [P("pill", 0.74, 0.40, 1.0, "ရောဂါတွေနဲ့")])
+G("24 At the same time it files memories away in order, repairs the body's cells, and in the dream stage heals wounds of emotion.", "room",
+  [C("P", 0.42, "stand", 1)], [P("book", 0.74, 0.50, 1.0, "မှတ်ဉာဏ်တွေကို")])
+
+# 25-29: the human body needs sleep, the dolphin, the future technology
+G("25 According to current biology, humans cannot survive without sleep.", "room",
+  [C("P", 0.42, "think", 1)], [P("heart", 0.74, 0.30, 1.0, "အသက်မရှင်နိုင်")])
+G("26 In rare genetic diseases where a person cannot sleep at all, the brain can be destroyed within a few months.", "street",
+  [C("P", 0.42, "sad", 1)], [P("hospital", 0.74, 0.66, 1.0, "ရှားပါး ရောဂါ")])
+G("27 Some aquatic creatures, such as dolphins, can sleep one half of the brain at a time.", "sky",
+  [C("P", 0.42, "point", 1)], [P("dolphin", 0.72, 0.42, 1.0, "လင်းပိုင်တွေ")])
+G("28 In our thought experiment, future biotechnology or evolution lets humans repair the brain and body fully while they stay awake.", "sunset",
+  [C("P", 0.42, "think", 1)], [P("robot", 0.74, 0.66, 1.0, "ဇီဝနည်းပညာ")])
+G("29 Let us assume that we can go without sleep and keep our health.", "room",
+  [C("P", 0.42, "stand", 1)], [P("pill", 0.74, 0.40, 1.0, "ကျန်းမာရေး")])
+
+# 30-35: the economy, the hours gained, a year of extra time
+G("30 Once the limits of biology are passed, the real challenge moves into the economy, psychology and social justice.", "street",
+  [C("P", 0.42, "think", 1)], [P("scales", 0.74, 0.50, 1.0, "တရားမျှတမှု")])
+G("31 The first thing to consider is productivity and education.", "street",
+  [C("P", 0.42, "point", 1)], [P("factory", 0.74, 0.66, 1.0, "ကုန်ထုတ်စွမ်းအား")])
+G("32 If a person gained eight more hours each day, that is fifty-six more hours each week.", "room",
+  [C("P", 0.42, "think", 1)], [P("clock", 0.74, 0.40, 1.0, "ရှစ်နာရီ")])
+G("33 Over a whole year, that adds up to nearly two thousand nine hundred and twenty hours more.", "street",
+  [C("P", 0.42, "stand", 1)], [P("calendar", 0.74, 0.40, 1.0, "တစ်နှစ်လုံးစာ")])
+G("34 It is the same as gaining one hundred and twenty-one days.", "sky",
+  [C("P", 0.42, "stand", 1)], [P("hourglass", 0.74, 0.40, 1.0, "အချိန်ပို")])
+G("35 That is like extending a person's waking life by nearly half.", "sunset",
+  [C("P", 0.42, "happy", 1)], [P("heart", 0.74, 0.40, 1.0, "ဘဝသက်တမ်း")])
+
+# 36-38: the extra time for science and for young people
+G("36 Think about how far human civilisation could advance with those extra hours.", "sky",
+  [C("P", 0.42, "think", 1)], [P("globe", 0.74, 0.40, 1.0, "လူသားယဉ်ကျေးမှုကြီး")])
+G("37 Medical scientists, engineers and researchers could spend many more hours each day on diseases not yet cured.", "room",
+  [C("P", 0.42, "think", 1)], [P("crowd", 0.78, 0.66, 1.0)])
+G("38 Students could study new languages, music, art and crafts at ease, and still have many hours left for family.", "sunset",
+  [C("P", 0.42, "happy", 1)], [P("book", 0.74, 0.50, 1.0, "ကျောင်းစာတွေ"), P("family", 0.22, 0.66, 1.0, "မိသားစုနဲ့")])
+
+# 39-43: the history of electric light, smartphones, the rent and the second job
+G("39 But we must not forget one lesson from history.", "room",
+  [C("P", 0.42, "think", 1)], [P("book", 0.74, 0.50, 1.0, "သမိုင်းထဲက")])
+G("40 Centuries ago, when electric light bulbs were invented, factories began running at night...", "night",
+  [C("P", 0.42, "stand", 1)], [P("bulb", 0.74, 0.30, 1.0, "လျှပ်စစ်မီးသီးတွေ"), P("factory", 0.22, 0.66, 1.0, "စက်ရုံတွေ")])
+G("41 When smartphones arrived, we thought work would become faster and we would rest more, but we ended up answering work messages until midnight.", "night",
+  [C("P", 0.42, "sad", 1)], [P("phone", 0.74, 0.50, 1.0, "စမတ်ဖုန်းတွေ")])
+G("42 If workers no longer needed sleep, would employers make them work sixteen hours a day?", "room",
+  [C("P", 0.42, "think", 1)], [P("desk", 0.74, 0.66, 1.0, "အလုပ်ရှင်တွေ")])
+G("43 Rent and prices might rise until everyone has to hold two jobs to earn enough.", "street",
+  [C("P", 0.42, "think", 1)], [P("house", 0.74, 0.66, 1.0, "အိမ်ငှား"), P("coin", 0.22, 0.40, 1.0, "ဝင်ငွေ")])
+
+# 44-46: a sharp question about productivity, and the modern slavery it could bring
+G("44 Here a sharp question appears.", "sky",
+  [C("P", 0.42, "point", 1)], [P("bulb", 0.74, 0.30, 1.0, "ထက်မြက်တဲ့")])
+G("45 Since we no longer need sleep, will doubling our productivity give us a more efficient and free life?", "street",
+  [C("P", 0.42, "think", 1)], [P("chart", 0.74, 0.40, 1.0, "နှစ်ဆ")])
+G("46 Or will it push us toward a modern system of slavery, working twenty-four hours a day without rest?", "night",
+  [C("P", 0.42, "sad", 1)], [P("chain", 0.74, 0.60, 1.0, "ကျွန်စနစ်ကြီး")])
+
+# 47-50: health and rest, and the curtain that divides the day from the night
+G("47 The second area to examine is health and rest.", "sky",
+  [C("P", 0.42, "point", 1)], [P("heart", 0.74, 0.40, 1.0, "အနားယူမှု")])
+G("48 Even if we believe the brain can be cleansed and muscles repaired while the body is awake...", "room",
+  [C("P", 0.42, "stand", 1)], [P("brain", 0.74, 0.36, 1.0, "ဦးနှောက်ကို")])
+G("49 Sleep carries a responsibility deeper than biology, one of the mind.", "nightroom",
+  [C("P", 0.42, "think", 1)], [P("heart", 0.74, 0.40, 1.0, "စိတ်ပိုင်းဆိုင်ရာ")])
+G("50 It is a curtain that separates yesterday from today, with a mercy of its own.", "sunset",
+  [C("P", 0.42, "think", 1)], [P("curtain", 0.60, 0.30, 1.0, "ကန့်လန့်ကာ")])
+
+# 51-54: a day that hurt, the night that resets it, the train with no brake
+G("51 Think back to a day in your life that hurt you deeply...", "night",
+  [C("P", 0.42, "sad", 1)], [P("heart", 0.74, 0.40, 1.0, "စိတ်ထိခိုက်")])
+G("52 A day of a fierce quarrel, a day you parted from someone you loved, or a day you committed a shameful mistake.", "street",
+  [C("P", 0.42, "sad", 1)], [P("flame", 0.74, 0.50, 1.0, "ပြင်းထန်တဲ့")])
+G("53 On such days, sleeping at night cools the brain's heat, settles the edges of the wounds through dreams, and gives you strength to start again at dawn.", "sky",
+  [C("P", 0.42, "happy", 1)], [P("sun", 0.74, 0.30, 1.0, "မနက်မိုးလင်း")])
+G("54 Without sleep, days would run on like a train with no brake, and the chance to begin again emotionally would be lost.", "street",
+  [C("P", 0.42, "sad", 1)], [P("train", 0.74, 0.66, 1.0, "ရထားကြီး")])
+
+# 55-58: is rest only sleep? the veranda, the sky, and the guilt of sitting still
+G("55 This point leads to another question.", "sky",
+  [C("P", 0.42, "point", 1)], [P("map", 0.74, 0.40, 1.0, "ဦးတည်သွား")])
+G("56 Is rest really nothing but being asleep?...", "sunset",
+  [C("P", 0.42, "think", 1)], [P("chair", 0.74, 0.66, 1.0, "အနားယူမှု")])
+G("57 If the body no longer asked for sleep, would we allow ourselves to sit quietly on a veranda, gazing at the sky, thinking freely without doing anything?", "sky",
+  [C("P", 0.42, "sit", 1)], [P("chair", 0.60, 0.66, 1.0, "ထိုင်ပြီး"), P("bird", 0.22, 0.40, 1.0, "ကောင်းကင်")])
+G("58 Or would we become people who never rest, shaming ourselves that sitting awake is just wasting time?", "street",
+  [C("P", 0.42, "sad", 1)], [P("clock", 0.74, 0.40, 1.0, "အချိန်ဖြုန်း")])
+
+# 59-62: the class gap, and who would get the pill first
+G("59 The third important area to consider is the gap between social classes.", "room",
+  [C("P", 0.42, "think", 1)], [P("scales", 0.74, 0.50, 1.0, "လူတန်းစား")])
+G("60 If the ability to go without sleep appeared as a medicine or a brain technology, rather than arriving for everyone at once, who would be the first to buy and use it?", "street",
+  [C("P", 0.42, "point", 1)], [P("pill", 0.74, 0.40, 1.0, "ဆေးဝါးတစ်မျိုး")])
+G("61 It is clear...", "sunset",
+  [C("P", 0.42, "stand", 1)], [P("bulb", 0.74, 0.30, 1.0, "ရှင်းပါတယ်")])
+G("62 The wealthy, the powerful and the top company executives would get it first.", "street",
+  [C("P", 0.42, "stand", 1)], [P("coin", 0.74, 0.40, 1.0, "ငွေကြေး")])
+
+# 63-68: society splits in two: the sleepless rich and the workers who must sleep
+G("63 Then human society would split into two...", "street",
+  [C("P", 0.30, "think", 1), C("F", 0.66, "stand", -1)], [P("curtain", 0.50, 0.30, 1.0, "နှစ်ပိုင်း")])
+G("64 A class that gains over a thousand extra hours a year, studying and earning day and night without needing sleep...", "room",
+  [C("P", 0.30, "happy", 1), C("F", 0.66, "stand", -1)], [P("book", 0.74, 0.50, 1.0, "ပညာသင်")])
+G("65 And a class that still spends a third of each day stuck in bed, forced to need sleep.", "nightroom",
+  [C("P", 0.42, "lie", 1, 0.765)], [P("bed", 0.42, 0.66), P("clock", 0.74, 0.40, 1.0, "တစ်နေ့တာရဲ့")])
+G("66 In history, every technology first reached the rich, and only when it became cheap did it spread to the public...", "street",
+  [C("P", 0.42, "stand", 1)], [P("laptop", 0.74, 0.45, 1.0, "နည်းပညာတိုင်း"), P("stall", 0.22, 0.66, 1.0, "ဈေးပေါလာ")])
+G("67 In the decades in between, the gap between rich and poor could grow too large to close.", "night",
+  [C("P", 0.42, "sad", 1)], [P("chartdown", 0.74, 0.40, 1.0, "ကွာဟမှု")])
+G("68 Even when prices fell, ordinary workers, afraid of losing their jobs, could be pressed to give up sleep they did not want to give up.", "room",
+  [C("P", 0.42, "sad", 1)], [P("mat", 0.42, 0.66, 1.0, "အခြေခံ အလုပ်သမား")])
+
+# 69-70: equal gifts of time, or a tool for dividing people
+G("69 So will technology that removes the need for sleep give every human being an equal gift of time?", "sky",
+  [C("P", 0.42, "think", 1)], [P("globe", 0.74, 0.40, 1.0, "လူသားတိုင်း")])
+G("70 Or will they change human biology itself into a tool for dividing people by class? That is a worrying question.", "night",
+  [C("P", 0.42, "sad", 1)], [P("scales", 0.74, 0.50, 1.0, "ခွဲခြားတဲ့")])
+
+# 71-73: the planet, the city lights that never switch off, the forest animals losing their stars
+G("71 Look beyond individual lives to the planet and to the effect on society.", "sky",
+  [C("P", 0.42, "point", 1)], [P("globe", 0.74, 0.40, 1.0, "ကမ္ဘာမြေကြီး")])
+G("72 If eight billion people left their lights on at night, and air conditioners, cars, factories and phone screens ran twenty-four hours a day...", "night",
+  [C("P", 0.42, "stand", 1)], [P("crowd", 0.78, 0.66, 1.0), P("lamp", 0.22, 0.66, 1.0, "မီးမပိတ်တော့ဘူး")])
+G("73 Energy use and carbon emissions would rise sharply, and light pollution would hide the stars, damaging the ecosystems of the wild animals that feed at night.", "night",
+  [C("P", 0.42, "sad", 1)], [P("tiger", 0.74, 0.66, 1.0, "တောရိုင်းတိရစ္ဆာန်တွေ")])
+
+# 74-76: the quiet of the night, the traffic stops, the roar that never rests
+G("74 Looking at the home and the social side, the night holds a special kind of peace.", "sunset",
+  [C("P", 0.42, "think", 1)], [P("house", 0.74, 0.66, 1.0, "အိမ်တွင်းရေး")])
+G("75 The traffic sounds on the road fall silent, the phones stop ringing, and the whole town seems to agree to rest together for a while.", "night",
+  [C("P", 0.42, "stand", 1)], [P("car", 0.74, 0.66, 1.0, "ကားသံတွေ"), P("phone", 0.22, 0.45, 1.0, "ဖုန်းမြည်သံတွေ")])
+G("76 If that calm night disappeared, our lives would become one endless roaring noise that never pauses.", "street",
+  [C("P", 0.42, "stand", 1)], [P("crowd", 0.78, 0.66, 1.0), P("waves", 0.74, 0.40, 1.0, "ဆူညံ")])
+
+# 77-78: the two sides, the medical advances
+G("77 Now, looking back at the two sides we have examined, on one side, not needing sleep brings astonishing benefits.", "sky",
+  [C("P", 0.42, "point", 1)], [P("scales", 0.74, 0.50, 1.0, "နှစ်ဖက်အမြင်")])
+G("78 Science and medicine would speed up, learning and creative ability would grow, and waking life could become richer.", "room",
+  [C("P", 0.42, "happy", 1)], [P("hospital", 0.74, 0.66, 1.0, "ဆေးပညာ"), P("bulb", 0.22, 0.30, 1.0, "ဖန်တီးနိုင်စွမ်း")])
+
+# 79-80: the other side, the answer is both
+G("79 But on the other side, there are also dangers: the loss of the ability to heal the mind and body, the loss of the art of rest, and a deeper gap between employers and workers and between classes.", "night",
+  [C("P", 0.42, "sad", 1)], [P("chain", 0.74, 0.60, 1.0, "အန္တရာယ်တွေ")])
+G("80 So the answer is both.", "sunset",
+  [C("P", 0.42, "point", 1)], [P("scales", 0.74, 0.50, 1.0, "နှစ်ခုစလုံး")])
+
+# 81-83: not saying sleep is bad, and whether we are weak or human
+G("81 This thought experiment does not say that sleep is bad, nor that sleep should be removed...", "room",
+  [C("P", 0.42, "stand", 1)], [P("bed", 0.74, 0.66, 1.0, "အိပ်စက်ခြင်းဟာ")])
+G("82 A deeper question is whether lying helpless for eight hours every night is a weakness of human beings...", "nightroom",
+  [C("P", 0.42, "lie", 1, 0.765)], [P("bed", 0.42, 0.66), P("zzz", 0.72, 0.30, 1.0, "ညတိုင်း")])
+G("83 Or a human quality that keeps us from becoming machines.", "street",
+  [C("P", 0.42, "think", 1)], [P("robot", 0.74, 0.66, 1.0, "စက်ရုပ်တွေ")])
+
+# 84-87: vulnerable, yet healing; the eight hours are not the worry, the sixteen waking hours are
+G("84 It is true that sleep is the time when we are unprotected and at our weakest.", "room",
+  [C("P", 0.42, "sad", 1)], [P("cage", 0.74, 0.66, 1.0, "အကာအကွယ်မဲ့")])
+G("85 But at the same time, that is the time when our bodies heal themselves, when we are allowed to dream, and when we can set down the day's exhaustion.", "sunset",
+  [C("P", 0.42, "happy", 1)], [P("heart", 0.74, 0.40, 1.0, "ပြန်လည် ကုစား")])
+G("86 What we should truly worry about is not the eight hours lost to sleep...", "street",
+  [C("P", 0.42, "think", 1)], [P("clock", 0.74, 0.40, 1.0, "ရှစ်နာရီ အိပ်")])
+G("87 But how valuably we spend the sixteen waking hours.", "sky",
+  [C("P", 0.42, "point", 1)], [P("clock", 0.74, 0.40, 1.0, "ဆယ့်ခြောက်နာရီ")])
+
+# 88-91: back to the bedroom at eleven at night
+G("88 Okay...", "room",
+  [C("P", 0.42, "stand", 1)])
+G("89 Now let us go back to the small bedroom where you sat at the beginning of the story, at eleven at night.", "nightroom",
+  [C("P", 0.42, "sit", 1)], [P("bed", 0.30, 0.66), P("clock", 0.74, 0.40, 1.0, "ညဆယ့်တစ်နာရီ")])
+G("90 Outside, the whole town is still, and under the dim light you are about to go to bed...", "night",
+  [C("P", 0.42, "stand", 1)], [P("lamp", 0.74, 0.66, 1.0, "မီးရောင်မှိန်မှိန်လေး")])
+G("91 Picture the start of a night when no one asks anything from you.", "nightroom",
+  [C("P", 0.42, "lie", 1, 0.765)], [P("bed", 0.42, 0.66)])
+
+# 92-95: the final question, and what the answer says about your life
+G("92 Before the lights go out tonight, I want to leave you one question to answer yourself...", "nightroom",
+  [C("P", 0.42, "think", 1)], [P("bulb", 0.74, 0.30, 1.0, "မေးခွန်းတစ်ခု")])
+G("93 If from tomorrow you no longer needed sleep at all, and every day you had eight full extra hours...", "sunset",
+  [C("P", 0.42, "happy", 1)], [P("clock", 0.74, 0.40, 1.0, "ရှစ်နာရီစာ")])
+G("94 What would you actually spend those eight hours on?", "street",
+  [C("P", 0.42, "point", 1)], [P("bag", 0.74, 0.66, 1.0, "သုံးစွဲမလဲ")])
+G("95 And isn't the answer you give a sign of what you truly value in your life today?", "sky",
+  [C("P", 0.42, "happy", 1)], [P("heart", 0.74, 0.40, 1.0, "တန်ဖိုးထား")])
+
+
+if __name__ == "__main__":
+    for i, s in enumerate(SHOTS):
+        s["camera"] = CAMS[i % len(CAMS)]
+    assert len(SHOTS) == N_SENTENCES, f"expected {N_SENTENCES} entries, got {len(SHOTS)}"
+    with open("examples/tab01/shots.json", "w", encoding="utf-8") as f:
+        json.dump(SHOTS, f, ensure_ascii=False, indent=1)
+    print(f"wrote {len(SHOTS)} shots to examples/tab01/shots.json")

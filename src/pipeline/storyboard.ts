@@ -23,6 +23,7 @@ const PALETTES: Record<BackgroundKind, { base: string; accent: string }> = {
   hall: { base: "#e9e0cf", accent: "#d1473a" },
   studio: { base: "#1d3360", accent: "#e0523a" },
   bedroom: { base: "#a9c2e0", accent: "#e8a33d" },
+  nightroom: { base: "#263466", accent: "#fff4c4" },
   kitchen: { base: "#e9e3d6", accent: "#3f8f5a" },
 };
 
