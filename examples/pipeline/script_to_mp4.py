@@ -91,7 +91,8 @@ def process(script: Path, args) -> Path:
     # 2. narration
     narration = out_dir / "narration.wav"
     if args.audio:
-        shutil.copyfile(args.audio, narration)
+        if not (narration.exists() and narration.samefile(args.audio)):
+            shutil.copyfile(args.audio, narration)
     elif args.force_tts or not narration.exists():
         if not args.url:
             raise RuntimeError("--url is required unless --audio is given")
