@@ -1,0 +1,2189 @@
+[
+ {
+  "meaning": "0 One morning you get on the bus to go to work.",
+  "bg": "street",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "stand",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "car",
+    "x": 0.72,
+    "y": 0.6,
+    "scale": 1.1,
+    "cue": "ဘတ်စ်ကား"
+   }
+  ],
+  "flash": false,
+  "camera": "push-in"
+ },
+ {
+  "meaning": "1 Or you sit down in a coffee shop.",
+  "bg": "room",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "sit",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "table",
+    "x": 0.7,
+    "y": 0.7,
+    "scale": 1.0,
+    "cue": "ကော်ဖီဆိုင်"
+   }
+  ],
+  "flash": false,
+  "camera": "static"
+ },
+ {
+  "meaning": "2 A friend with a sweet smile sits beside you, a stranger sits across from you, and a colleague is nearby.",
+  "bg": "room",
+  "characters": [
+   {
+    "who": "F",
+    "x": 0.26,
+    "pose": "happy",
+    "facing": 1
+   },
+   {
+    "who": "P",
+    "x": 0.46,
+    "pose": "sit",
+    "facing": 1
+   },
+   {
+    "who": "E",
+    "x": 0.7,
+    "pose": "sit",
+    "facing": -1
+   }
+  ],
+  "props": [
+   {
+    "kind": "label",
+    "x": 0.5,
+    "y": 0.2,
+    "scale": 1,
+    "cue": "လုပ်ဖော်ကိုင်ဖက်",
+    "text": "လုပ်ဖော်ကိုင်ဖက်"
+   }
+  ],
+  "flash": false,
+  "camera": "pan-right"
+ },
+ {
+  "meaning": "3 At that moment, suddenly you can clearly see every thought they are thinking inside their heads.",
+  "bg": "room",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "think",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "bubble",
+    "x": 0.56,
+    "y": 0.24,
+    "scale": 1,
+    "cue": "အတွေးအားလုံး",
+    "text": "အတွေးအားလုံး"
+   }
+  ],
+  "flash": false,
+  "camera": "pull-out"
+ },
+ {
+  "meaning": "4 Not just for a moment.",
+  "bg": "studio",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "sad",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "clock",
+    "x": 0.7,
+    "y": 0.3,
+    "scale": 1.0,
+    "cue": "တစ်ခဏလေး"
+   }
+  ],
+  "flash": false,
+  "camera": "pan-left"
+ },
+ {
+  "meaning": "5 Not just for an hour.",
+  "bg": "studio",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "sad",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "clock",
+    "x": 0.7,
+    "y": 0.3,
+    "scale": 1.0,
+    "cue": "တစ်နာရီတည်း"
+   }
+  ],
+  "flash": false,
+  "camera": "push-in"
+ },
+ {
+  "meaning": "6 What happens if, for all twenty-four hours, you and every person can see and hear one another's thoughts directly?",
+  "bg": "studio",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "stand",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "globe",
+    "x": 0.7,
+    "y": 0.4,
+    "scale": 1.0,
+    "cue": "လူတိုင်း"
+   }
+  ],
+  "flash": false,
+  "camera": "static"
+ },
+ {
+  "meaning": "7 In that situation, you can never shut the door inside your skull again.",
+  "bg": "hall",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "stand",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "wall",
+    "x": 0.7,
+    "y": 0.5,
+    "scale": 1.0,
+    "cue": "တံခါး"
+   }
+  ],
+  "flash": false,
+  "camera": "pan-right"
+ },
+ {
+  "meaning": "8 Brief flashes of irritation, traces of envy, and feelings of unease with yourself...",
+  "bg": "hall",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "sad",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "bubble",
+    "x": 0.56,
+    "y": 0.24,
+    "scale": 1,
+    "cue": "စိတ်တိုမှုတွေ",
+    "text": "စိတ်တိုမှုတွေ"
+   }
+  ],
+  "flash": false,
+  "camera": "pull-out"
+ },
+ {
+  "meaning": "9 And your gentle feelings of love that you never dared to tell anyone, all become openly visible in the air.",
+  "bg": "hall",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "happy",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "lotus",
+    "x": 0.7,
+    "y": 0.5,
+    "scale": 1.0,
+    "cue": "မေတ္တာစိတ်"
+   }
+  ],
+  "flash": false,
+  "camera": "pan-left"
+ },
+ {
+  "meaning": "10 There is no button to hide your thoughts, and no chance to take them back.",
+  "bg": "kitchen",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "sad",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "chain",
+    "x": 0.7,
+    "y": 0.6,
+    "scale": 1.0,
+    "cue": "ခလုတ်"
+   }
+  ],
+  "flash": false,
+  "camera": "push-in"
+ },
+ {
+  "meaning": "11 At a glance, we might think that lies have finally disappeared.",
+  "bg": "sky",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "think",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "scales",
+    "x": 0.7,
+    "y": 0.5,
+    "scale": 1.0,
+    "cue": "လိမ်ညာမှု"
+   }
+  ],
+  "flash": false,
+  "camera": "static"
+ },
+ {
+  "meaning": "12 But underneath that hope there is a rather frightening question...",
+  "bg": "sky",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "think",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "bulb",
+    "x": 0.7,
+    "y": 0.3,
+    "scale": 1.0,
+    "cue": "မေးခွန်းတစ်ခု"
+   }
+  ],
+  "flash": false,
+  "camera": "pan-right"
+ },
+ {
+  "meaning": "13 If everyone could see one another's thoughts for twenty-four hours, would that make human society the most honest in all of history, or would it tear apart the whole social network we have built, from the inside?",
+  "bg": "night",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "sad",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "globe",
+    "x": 0.7,
+    "y": 0.4,
+    "scale": 1.0,
+    "cue": "နှစ်ဆယ့်လေးနာရီလုံး"
+   }
+  ],
+  "flash": false,
+  "camera": "pull-out"
+ },
+ {
+  "meaning": "14 Today we want to explore together this thought experiment.",
+  "bg": "studio",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "point",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "chart",
+    "x": 0.7,
+    "y": 0.4,
+    "scale": 1.0,
+    "cue": "စူးစမ်းကြည့်ချင်တာ"
+   }
+  ],
+  "flash": false,
+  "camera": "pan-left"
+ },
+ {
+  "meaning": "15 This is not about satisfying the simple curiosity of what the people beside you are thinking...",
+  "bg": "studio",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "think",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "bubble",
+    "x": 0.56,
+    "y": 0.24,
+    "scale": 1,
+    "cue": "သိချင်စိတ်",
+    "text": "သိချင်စိတ်"
+   }
+  ],
+  "flash": false,
+  "camera": "push-in"
+ },
+ {
+  "meaning": "16 We are standing up a mirror to see why the thin border between our inner mind and our spoken words matters so much.",
+  "bg": "hall",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "point",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "mirror",
+    "x": 0.7,
+    "y": 0.4,
+    "scale": 1.0,
+    "cue": "ကြည့်မှန်တစ်ချပ်"
+   }
+  ],
+  "flash": false,
+  "camera": "static"
+ },
+ {
+  "meaning": "17 To understand why the human capacity to keep secrets is valuable, we need to look briefly at the evolution of our brains.",
+  "bg": "hall",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "think",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "tree",
+    "x": 0.7,
+    "y": 0.6,
+    "scale": 1.0,
+    "cue": "ဆင့်ကဲဖြစ်စဉ်"
+   }
+  ],
+  "flash": false,
+  "camera": "pan-right"
+ },
+ {
+  "meaning": "18 Millions of years ago, humans gained the ability to guess what others might be thinking, and at the same time they grew up in a system where only they themselves can know their own thoughts.",
+  "bg": "plain",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "stand",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "calendar",
+    "x": 0.7,
+    "y": 0.4,
+    "scale": 1.0,
+    "cue": "နှစ်သန်းပေါင်းများစွာ"
+   }
+  ],
+  "flash": false,
+  "camera": "pull-out"
+ },
+ {
+  "meaning": "19 Having a private world of thought under the skin and skull is not an accident, but a protection that nature gave so humans can live together safely.",
+  "bg": "plain",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "think",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "lamp",
+    "x": 0.7,
+    "y": 0.6,
+    "scale": 1.0,
+    "cue": "အကာအကွယ်"
+   }
+  ],
+  "flash": false,
+  "camera": "pan-left"
+ },
+ {
+  "meaning": "20 From a scientific point of view, today neuroscientists are beginning to roughly pick out simple images people are thinking of, or some words they want to say, in the laboratory, using brain scanners and brain-computer connection technology.",
+  "bg": "studio",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "think",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "tv",
+    "x": 0.7,
+    "y": 0.5,
+    "scale": 1.0,
+    "cue": "ဦးနှောက်စကင်ဖတ်စက်"
+   }
+  ],
+  "flash": false,
+  "camera": "push-in"
+ },
+ {
+  "meaning": "21 But being able to see every person's thoughts automatically, for twenty-four hours, is still only a thought experiment in the field of science fiction.",
+  "bg": "studio",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "think",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "bubble",
+    "x": 0.56,
+    "y": 0.24,
+    "scale": 1,
+    "cue": "စိတ်ကူးယဉ်",
+    "text": "စိတ်ကူးယဉ်"
+   }
+  ],
+  "flash": false,
+  "camera": "static"
+ },
+ {
+  "meaning": "22 Even so, by imagining it, we see clearly the invisible pillars that keep our society from collapsing.",
+  "bg": "hall",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "think",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "house",
+    "x": 0.7,
+    "y": 0.6,
+    "scale": 1.0,
+    "cue": "လူ့အဖွဲ့အစည်း"
+   }
+  ],
+  "flash": false,
+  "camera": "pan-right"
+ },
+ {
+  "meaning": "23 From the viewpoint of psychology, the thoughts that pass through one human brain in a single minute are actually quite complicated and undisciplined.",
+  "bg": "hall",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "sad",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "bubble",
+    "x": 0.56,
+    "y": 0.24,
+    "scale": 1,
+    "cue": "ရှုပ်ထွေး",
+    "text": "ရှုပ်ထွေး"
+   }
+  ],
+  "flash": false,
+  "camera": "pull-out"
+ },
+ {
+  "meaning": "24 In all of our minds, unexpected wild thoughts, impossible daydreams and fears run past by the thousands every day...",
+  "bg": "hall",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "sad",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "cage",
+    "x": 0.7,
+    "y": 0.6,
+    "scale": 1.0,
+    "cue": "ကြောက်ရွံ့မှု"
+   }
+  ],
+  "flash": false,
+  "camera": "pan-left"
+ },
+ {
+  "meaning": "25 But our intellect filters those raw thoughts, rejects what is inappropriate, and shows only what is suitable, in words and actions.",
+  "bg": "kitchen",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "think",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "bulb",
+    "x": 0.7,
+    "y": 0.3,
+    "scale": 1.0,
+    "cue": "အသိဉာဏ်က"
+   }
+  ],
+  "flash": false,
+  "camera": "push-in"
+ },
+ {
+  "meaning": "26 A person's true character is not the first thought that appears...",
+  "bg": "kitchen",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "point",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "mirror",
+    "x": 0.7,
+    "y": 0.4,
+    "scale": 1.0,
+    "cue": "တကယ့် စိတ်နေစိတ်ထား"
+   }
+  ],
+  "flash": false,
+  "camera": "static"
+ },
+ {
+  "meaning": "27 It is what they choose to do from among those thoughts.",
+  "bg": "room",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "think",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "book",
+    "x": 0.7,
+    "y": 0.5,
+    "scale": 1.0,
+    "cue": "ရွေးချယ်"
+   }
+  ],
+  "flash": false,
+  "camera": "pan-right"
+ },
+ {
+  "meaning": "28 If you could see all of the thoughts for twenty-four hours, that filtering system in the mind would disappear.",
+  "bg": "room",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "sad",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "cage",
+    "x": 0.7,
+    "y": 0.6,
+    "scale": 1.0,
+    "cue": "စစ်ထုတ်မှုစနစ်"
+   }
+  ],
+  "flash": false,
+  "camera": "pull-out"
+ },
+ {
+  "meaning": "29 The rough notes in your brain would become like a book published right in the middle of the crowd.",
+  "bg": "hall",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "sit",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "book",
+    "x": 0.7,
+    "y": 0.5,
+    "scale": 1.0,
+    "cue": "စာအုပ်တစ်အုပ်"
+   }
+  ],
+  "flash": false,
+  "camera": "pan-left"
+ },
+ {
+  "meaning": "30 So let us examine one by one how trust, relationships and power would change in such a world.",
+  "bg": "room",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "point",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "chain",
+    "x": 0.7,
+    "y": 0.6,
+    "scale": 1.0,
+    "cue": "ဆက်ဆံရေး"
+   }
+  ],
+  "flash": false,
+  "camera": "push-in"
+ },
+ {
+  "meaning": "31 The first thing to consider is the area of trust and honesty.",
+  "bg": "street",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "think",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "heart",
+    "x": 0.7,
+    "y": 0.4,
+    "scale": 1.0,
+    "cue": "ယုံကြည်မှု"
+   }
+  ],
+  "flash": false,
+  "camera": "static"
+ },
+ {
+  "meaning": "32 Looked at from the good side, since everyone can see one another's thoughts, lies and deception would vanish overnight.",
+  "bg": "street",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "happy",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "bulb",
+    "x": 0.7,
+    "y": 0.3,
+    "scale": 1.0,
+    "cue": "လိမ်ညာလှည့်ဖြားမှု"
+   }
+  ],
+  "flash": false,
+  "camera": "pan-right"
+ },
+ {
+  "meaning": "33 A seller cannot pretend bad goods are good, a con artist cannot pretend to be honest, and when signing contracts, the dishonest motives behind them are seen at once, so many crimes built on deceit could greatly decline.",
+  "bg": "sunset",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "point",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "scales",
+    "x": 0.7,
+    "y": 0.5,
+    "scale": 1.0,
+    "cue": "ရာဇဝတ်မှုတွေ"
+   }
+  ],
+  "flash": false,
+  "camera": "pull-out"
+ },
+ {
+  "meaning": "34 But would a society without lies become kind right away?",
+  "bg": "room",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "think",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "bubble",
+    "x": 0.56,
+    "y": 0.24,
+    "scale": 1,
+    "cue": "ကြင်နာသနားတတ်လာပါ့မလား",
+    "text": "ကြင်နာသနားတတ်လာပါ့မလား"
+   }
+  ],
+  "flash": false,
+  "camera": "pan-left"
+ },
+ {
+  "meaning": "35 Think honestly about the thoughts that pop into your head when you are exhausted, hungry, or under stress...",
+  "bg": "bedroom",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "sad",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "bed",
+    "x": 0.42,
+    "y": 0.66,
+    "scale": 1.4,
+    "cue": "စိတ်ဖိစီးနေတဲ့"
+   }
+  ],
+  "flash": false,
+  "camera": "push-in"
+ },
+ {
+  "meaning": "36 When someone bumps into you rudely on the street, your mouth says it is fine, but in your mind a rude thought of irritation for half a second may flash across.",
+  "bg": "street",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.3,
+    "pose": "stand",
+    "facing": 1
+   },
+   {
+    "who": "F",
+    "x": 0.66,
+    "pose": "stand",
+    "facing": -1
+   }
+  ],
+  "props": [
+   {
+    "kind": "bubble",
+    "x": 0.5,
+    "y": 0.2,
+    "scale": 1,
+    "cue": "စက္ကန့်ဝက်",
+    "text": "စက္ကန့်ဝက်"
+   }
+  ],
+  "flash": false,
+  "camera": "static"
+ },
+ {
+  "meaning": "37 In a world where thoughts can be seen, the other person would fully feel that half-second of cruelty.",
+  "bg": "street",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "sad",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "cross",
+    "x": 0.7,
+    "y": 0.4,
+    "scale": 1.0,
+    "cue": "ရက်စက်မှုလေး"
+   }
+  ],
+  "flash": false,
+  "camera": "pan-right"
+ },
+ {
+  "meaning": "38 Then what would happen is that people would start to fear their own thoughts.",
+  "bg": "hall",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "sad",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "cage",
+    "x": 0.7,
+    "y": 0.6,
+    "scale": 1.0,
+    "cue": "ကိုယ့်အတွေးကို"
+   }
+  ],
+  "flash": false,
+  "camera": "pull-out"
+ },
+ {
+  "meaning": "39 If you knew that your employer, your neighbours and strangers on the street could hear everything you think, honesty would no longer feel like freedom, but become a suffocating control.",
+  "bg": "hall",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "sad",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "chain",
+    "x": 0.7,
+    "y": 0.6,
+    "scale": 1.0,
+    "cue": "ထိန်းချုပ်မှုကြီး"
+   }
+  ],
+  "flash": false,
+  "camera": "pan-left"
+ },
+ {
+  "meaning": "40 People would have to strain all day long to avoid having bad thoughts...",
+  "bg": "hall",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "stand",
+    "facing": 1
+   }
+  ],
+  "props": [],
+  "flash": false,
+  "camera": "push-in"
+ },
+ {
+  "meaning": "41 In psychology, the more something is forbidden not to think, the louder and more echoing that thought tends to become in the head.",
+  "bg": "night",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "think",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "bubble",
+    "x": 0.56,
+    "y": 0.24,
+    "scale": 1,
+    "cue": "တားမြစ်လေလေ",
+    "text": "တားမြစ်လေလေ"
+   }
+  ],
+  "flash": false,
+  "camera": "static"
+ },
+ {
+  "meaning": "42 So the question we must face about trust is clear.",
+  "bg": "studio",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "think",
+    "facing": 1
+   }
+  ],
+  "props": [],
+  "flash": false,
+  "camera": "pan-right"
+ },
+ {
+  "meaning": "43 When all thoughts become open and visible, will human society come to trust and be honest with one another more...",
+  "bg": "studio",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "think",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "bulb",
+    "x": 0.7,
+    "y": 0.3,
+    "scale": 1.0,
+    "cue": "ပွင့်လင်းမြင်သာ"
+   }
+  ],
+  "flash": false,
+  "camera": "pull-out"
+ },
+ {
+  "meaning": "44 Or will the world become more cruel and harsh, because one person can see another's inner wounds in the open?",
+  "bg": "night",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "sad",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "cross",
+    "x": 0.7,
+    "y": 0.4,
+    "scale": 1.0,
+    "cue": "ကြမ်းကြုတ်"
+   }
+  ],
+  "flash": false,
+  "camera": "pan-left"
+ },
+ {
+  "meaning": "45 The second angle is personal freedom and the closest human relationships.",
+  "bg": "plain",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "stand",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "heart",
+    "x": 0.7,
+    "y": 0.4,
+    "scale": 1.0,
+    "cue": "ကိုယ်ရေးကိုယ်တာ"
+   }
+  ],
+  "flash": false,
+  "camera": "push-in"
+ },
+ {
+  "meaning": "46 Why can relationships among families, married couples and close friends last for many years?",
+  "bg": "plain",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "think",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "chain",
+    "x": 0.7,
+    "y": 0.6,
+    "scale": 1.0,
+    "cue": "နှစ်ပေါင်းများစွာ"
+   }
+  ],
+  "flash": false,
+  "camera": "static"
+ },
+ {
+  "meaning": "47 An exhausted parent may briefly feel irritated with a child, but out of love still keeps caring with a smile.",
+  "bg": "bedroom",
+  "characters": [
+   {
+    "who": "D",
+    "x": 0.3,
+    "pose": "stand",
+    "facing": 1
+   },
+   {
+    "who": "C",
+    "x": 0.64,
+    "pose": "happy",
+    "facing": -1
+   }
+  ],
+  "props": [
+   {
+    "kind": "bubble",
+    "x": 0.5,
+    "y": 0.2,
+    "scale": 1,
+    "cue": "ပင်ပန်းနွမ်းနယ်",
+    "text": "ပင်ပန်းနွမ်းနယ်"
+   }
+  ],
+  "flash": false,
+  "camera": "pan-right"
+ },
+ {
+  "meaning": "48 Between spouses too, there are many times when one feels briefly unhappy about the other's bad habit, but swallows it and forgives, to avoid a quarrel.",
+  "bg": "bedroom",
+  "characters": [
+   {
+    "who": "M",
+    "x": 0.42,
+    "pose": "stand",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "cage",
+    "x": 0.7,
+    "y": 0.6,
+    "scale": 1.0,
+    "cue": "မျိုသိပ်"
+   }
+  ],
+  "flash": false,
+  "camera": "pull-out"
+ },
+ {
+  "meaning": "49 Especially in human communities like ours in Myanmar, where we worry about hurting one another's feelings, we value tact and harmony, and the quiet manners we keep without saying them out loud are like oil that makes social life smooth.",
+  "bg": "room",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "think",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "book",
+    "x": 0.7,
+    "y": 0.5,
+    "scale": 1.0,
+    "cue": "ယဉ်ကျေးမှု"
+   }
+  ],
+  "flash": false,
+  "camera": "pan-left"
+ },
+ {
+  "meaning": "50 When a friend asks you to taste the dish they cooked themselves, even if it lacks flavour, answering that it is good out of respect for their goodwill is a kind of compassion more human than a lie.",
+  "bg": "room",
+  "characters": [
+   {
+    "who": "F",
+    "x": 0.3,
+    "pose": "happy",
+    "facing": 1
+   },
+   {
+    "who": "P",
+    "x": 0.6,
+    "pose": "happy",
+    "facing": -1
+   }
+  ],
+  "props": [
+   {
+    "kind": "plant",
+    "x": 0.7,
+    "y": 0.6,
+    "scale": 1.0,
+    "cue": "ဟင်း"
+   }
+  ],
+  "flash": false,
+  "camera": "push-in"
+ },
+ {
+  "meaning": "51 If you could see every thought all the time, all those gentle shields would collapse, and every everyday relationship would become so fragile that it would bleed.",
+  "bg": "night",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "sad",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "cross",
+    "x": 0.7,
+    "y": 0.4,
+    "scale": 1.0,
+    "cue": "နူးညံ့တဲ့ အကာအကွယ်"
+   }
+  ],
+  "flash": false,
+  "camera": "static"
+ },
+ {
+  "meaning": "52 On the other side, being able to see thoughts can also create beautiful moments.",
+  "bg": "sky",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "happy",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "lotus",
+    "x": 0.7,
+    "y": 0.5,
+    "scale": 1.0,
+    "cue": "လှပတဲ့"
+   }
+  ],
+  "flash": false,
+  "camera": "pan-right"
+ },
+ {
+  "meaning": "53 When children directly see the worry in the heart of a father who speaks little and does not show his love...",
+  "bg": "sky",
+  "characters": [
+   {
+    "who": "D",
+    "x": 0.3,
+    "pose": "sad",
+    "facing": 1
+   },
+   {
+    "who": "C",
+    "x": 0.66,
+    "pose": "think",
+    "facing": -1
+   }
+  ],
+  "props": [
+   {
+    "kind": "bubble",
+    "x": 0.5,
+    "y": 0.2,
+    "scale": 1,
+    "cue": "ဖခင်",
+    "text": "ဖခင်"
+   }
+  ],
+  "flash": false,
+  "camera": "pull-out"
+ },
+ {
+  "meaning": "54 Or when you learn the true feelings of a friend who is quietly grateful, understanding can come without any words needed.",
+  "bg": "sky",
+  "characters": [
+   {
+    "who": "F",
+    "x": 0.3,
+    "pose": "happy",
+    "facing": 1
+   },
+   {
+    "who": "P",
+    "x": 0.6,
+    "pose": "happy",
+    "facing": -1
+   }
+  ],
+  "props": [
+   {
+    "kind": "heart",
+    "x": 0.7,
+    "y": 0.4,
+    "scale": 1.0,
+    "cue": "တိတ်တဆိတ် ကျေးဇူးတင်နေတဲ့"
+   }
+  ],
+  "flash": false,
+  "camera": "pan-left"
+ },
+ {
+  "meaning": "55 However, every time such a beautiful truth appears, we cannot close our eyes to the unexpected doubts, comparisons and dissatisfactions that can burst out by the hundreds at the same time.",
+  "bg": "sunset",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "think",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "bubble",
+    "x": 0.56,
+    "y": 0.24,
+    "scale": 1,
+    "cue": "သံသယ",
+    "text": "သံသယ"
+   }
+  ],
+  "flash": false,
+  "camera": "push-in"
+ },
+ {
+  "meaning": "56 This is where an important question about human dignity arises.",
+  "bg": "sunset",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "think",
+    "facing": 1
+   }
+  ],
+  "props": [],
+  "flash": false,
+  "camera": "static"
+ },
+ {
+  "meaning": "57 Is having secrets stored in your own mind nothing but deception...",
+  "bg": "studio",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "think",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "scales",
+    "x": 0.7,
+    "y": 0.5,
+    "scale": 1.0,
+    "cue": "လျှို့ဝှက်ချက်"
+   }
+  ],
+  "flash": false,
+  "camera": "pan-right"
+ },
+ {
+  "meaning": "58 Or is it a necessary part of humanity needed for a person to live with dignity? Please think about it yourself.",
+  "bg": "studio",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "stand",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "bubble",
+    "x": 0.56,
+    "y": 0.24,
+    "scale": 1,
+    "cue": "လူသားဆန်မှု",
+    "text": "လူသားဆန်မှု"
+   }
+  ],
+  "flash": false,
+  "camera": "pull-out"
+ },
+ {
+  "meaning": "59 The third area to examine is politics and power.",
+  "bg": "hall",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "point",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "scales",
+    "x": 0.7,
+    "y": 0.5,
+    "scale": 1.0,
+    "cue": "နိုင်ငံရေး"
+   }
+  ],
+  "flash": false,
+  "camera": "pan-left"
+ },
+ {
+  "meaning": "60 If the leaders of a country are giving speeches on the campaign stage...",
+  "bg": "hall",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "stand",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "tv",
+    "x": 0.7,
+    "y": 0.5,
+    "scale": 1.0,
+    "cue": "မဲဆွယ်စင်မြင့်"
+   }
+  ],
+  "flash": false,
+  "camera": "push-in"
+ },
+ {
+  "meaning": "61 What would happen if the people could directly see the true purpose in those leaders' hearts?",
+  "bg": "hall",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "think",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "globe",
+    "x": 0.7,
+    "y": 0.4,
+    "scale": 1.0,
+    "cue": "ပြည်သူတွေက"
+   }
+  ],
+  "flash": false,
+  "camera": "static"
+ },
+ {
+  "meaning": "62 When they say it is for the country with their mouths, but everyone sees that their minds are thinking about personal gain and corruption, the pretend politicians would no longer be able to stand.",
+  "bg": "kitchen",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "sad",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "chain",
+    "x": 0.7,
+    "y": 0.6,
+    "scale": 1.0,
+    "cue": "အဂတိလိုက်စား"
+   }
+  ],
+  "flash": false,
+  "camera": "pan-right"
+ },
+ {
+  "meaning": "63 Elections may seem to turn from a contest of propaganda into a democratic system that chooses people's true intentions.",
+  "bg": "sunset",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "think",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "bulb",
+    "x": 0.7,
+    "y": 0.3,
+    "scale": 1.0,
+    "cue": "ဒီမိုကရေစီ"
+   }
+  ],
+  "flash": false,
+  "camera": "pull-out"
+ },
+ {
+  "meaning": "64 But when you turn over the other side of the coin, you will see a chilling scene.",
+  "bg": "night",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "sad",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "bubble",
+    "x": 0.56,
+    "y": 0.24,
+    "scale": 1,
+    "cue": "ဒင်္ဂါးပြား",
+    "text": "ဒင်္ဂါးပြား"
+   }
+  ],
+  "flash": false,
+  "camera": "pan-left"
+ },
+ {
+  "meaning": "65 The people can see the leaders' thoughts, as the leaders...",
+  "bg": "night",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "stand",
+    "facing": 1
+   }
+  ],
+  "props": [],
+  "flash": false,
+  "camera": "push-in"
+ },
+ {
+  "meaning": "66 And those who hold weapons, laws and power would also be able to see each individual citizen's thoughts, for twenty-four hours.",
+  "bg": "night",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "sad",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "cross",
+    "x": 0.7,
+    "y": 0.4,
+    "scale": 1.0,
+    "cue": "လက်နက်"
+   }
+  ],
+  "flash": false,
+  "camera": "static"
+ },
+ {
+  "meaning": "67 A prison-like structure where nobody can escape being watched, as the thinker Jeremy Bentham imagined in the eighteenth century...",
+  "bg": "hall",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "sad",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "cage",
+    "x": 0.7,
+    "y": 0.6,
+    "scale": 1.0,
+    "cue": "ဂျရမီ ဘန်သမ်"
+   }
+  ],
+  "flash": false,
+  "camera": "pan-right"
+ },
+ {
+  "meaning": "68 And the idea of thought crime that the writer George Orwell warned about would leap out of the book into real life.",
+  "bg": "hall",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "sad",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "book",
+    "x": 0.7,
+    "y": 0.5,
+    "scale": 1.0,
+    "cue": "ဂျော့ချ် အော်ဝဲလ်"
+   }
+  ],
+  "flash": false,
+  "camera": "pull-out"
+ },
+ {
+  "meaning": "69 Almost every great social reform and demand for justice in history has begun with a single unusual thought, born quietly in one person's brain.",
+  "bg": "hall",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "think",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "tree",
+    "x": 0.7,
+    "y": 0.6,
+    "scale": 1.0,
+    "cue": "ကြီးကျယ်တဲ့ လူမှုရေး"
+   }
+  ],
+  "flash": false,
+  "camera": "pan-left"
+ },
+ {
+  "meaning": "70 Before that small thought is shared with anyone, and before a single word has come out, if those in power can see it in advance and suppress it, social movements and the freedom to think can be cut off at the root.",
+  "bg": "studio",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "sad",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "cage",
+    "x": 0.7,
+    "y": 0.6,
+    "scale": 1.0,
+    "cue": "အာဏာရှိသူတွေ"
+   }
+  ],
+  "flash": false,
+  "camera": "push-in"
+ },
+ {
+  "meaning": "71 Worse still, if those with technology or money find a way to hide their thoughts from everyone else, human society would split in two...",
+  "bg": "night",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "sad",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "chart",
+    "x": 0.7,
+    "y": 0.4,
+    "scale": 1.0,
+    "cue": "နည်းပညာ"
+   }
+  ],
+  "flash": false,
+  "camera": "static"
+ },
+ {
+  "meaning": "72 It could become a ruling class that can hide its thoughts, and ordinary people whose every feeling is checked.",
+  "bg": "night",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "sad",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "chartdown",
+    "x": 0.7,
+    "y": 0.5,
+    "scale": 1.0,
+    "cue": "အာဏာရှင်"
+   }
+  ],
+  "flash": false,
+  "camera": "pan-right"
+ },
+ {
+  "meaning": "73 So whether seeing thoughts increases freedom, or pushes control to its highest point, becomes a very serious question.",
+  "bg": "night",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "think",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "scales",
+    "x": 0.7,
+    "y": 0.5,
+    "scale": 1.0,
+    "cue": "ထိန်းချုပ်မှု"
+   }
+  ],
+  "flash": false,
+  "camera": "pull-out"
+ },
+ {
+  "meaning": "74 If you had to live for months in a state where there is no inner safety at all, watched for twenty-four hours, how would human psychology itself change?",
+  "bg": "plain",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "think",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "lamp",
+    "x": 0.7,
+    "y": 0.6,
+    "scale": 1.0,
+    "cue": "လုံခြုံမှု"
+   }
+  ],
+  "flash": false,
+  "camera": "pan-left"
+ },
+ {
+  "meaning": "75 There are two possibilities.",
+  "bg": "plain",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "stand",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "bubble",
+    "x": 0.56,
+    "y": 0.24,
+    "scale": 1,
+    "cue": "ဖြစ်နိုင်ခြေ နှစ်ခု",
+    "text": "ဖြစ်နိုင်ခြေ နှစ်ခု"
+   }
+  ],
+  "flash": false,
+  "camera": "push-in"
+ },
+ {
+  "meaning": "76 One is that people train themselves to empty their minds as much as possible and stay calm, like robots without feelings, so they never hurt anyone.",
+  "bg": "plain",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "stand",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "plastic",
+    "x": 0.7,
+    "y": 0.6,
+    "scale": 1.0,
+    "cue": "စက်ရုပ်"
+   }
+  ],
+  "flash": false,
+  "camera": "static"
+ },
+ {
+  "meaning": "77 The other is that people cannot bear one another's thoughts, avoid crowds, and fall apart into distant, solitary lives.",
+  "bg": "room",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "sad",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "cage",
+    "x": 0.7,
+    "y": 0.6,
+    "scale": 1.0,
+    "cue": "ဝေးကွာ"
+   }
+  ],
+  "flash": false,
+  "camera": "pan-right"
+ },
+ {
+  "meaning": "78 Summarising the views we have examined so far, we see two consequences pulling against each other.",
+  "bg": "room",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "think",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "scales",
+    "x": 0.7,
+    "y": 0.5,
+    "scale": 1.0,
+    "cue": "အကျိုးဆက် နှစ်ခု"
+   }
+  ],
+  "flash": false,
+  "camera": "pull-out"
+ },
+ {
+  "meaning": "79 On one side, seeing thoughts can create honesty free from pretence, transparent politics, and relationships with few misunderstandings.",
+  "bg": "room",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "happy",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "lotus",
+    "x": 0.7,
+    "y": 0.5,
+    "scale": 1.0,
+    "cue": "ရိုးသားမှု"
+   }
+  ],
+  "flash": false,
+  "camera": "pan-left"
+ },
+ {
+  "meaning": "80 You could say it is a world where there is no need to guess who is treating you with true intentions.",
+  "bg": "hall",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "point",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "globe",
+    "x": 0.7,
+    "y": 0.4,
+    "scale": 1.0,
+    "cue": "မှန်းဆ"
+   }
+  ],
+  "flash": false,
+  "camera": "push-in"
+ },
+ {
+  "meaning": "81 But on the other side, full transparency destroys the human spirit's own private workshop.",
+  "bg": "sky",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "sad",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "mirror",
+    "x": 0.7,
+    "y": 0.4,
+    "scale": 1.0,
+    "cue": "ပွင့်လင်းမြင်သာမှု"
+   }
+  ],
+  "flash": false,
+  "camera": "static"
+ },
+ {
+  "meaning": "82 We could lose the basic freedoms: making mistakes quietly in our own minds, releasing anger safely, protecting loved ones from being hurt, and thinking against power.",
+  "bg": "sky",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "sad",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "chain",
+    "x": 0.7,
+    "y": 0.6,
+    "scale": 1.0,
+    "cue": "အခြေခံ လွတ်လပ်ခွင့်"
+   }
+  ],
+  "flash": false,
+  "camera": "pan-right"
+ },
+ {
+  "meaning": "83 So the answer cannot be said to be simply good or simply bad, because both are present.",
+  "bg": "sky",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "think",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "scales",
+    "x": 0.7,
+    "y": 0.5,
+    "scale": 1.0,
+    "cue": "နှစ်ခုစလုံး"
+   }
+  ],
+  "flash": false,
+  "camera": "pull-out"
+ },
+ {
+  "meaning": "84 The more important lesson is that our human society does not stand firm merely by enduring...",
+  "bg": "kitchen",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "think",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "chart",
+    "x": 0.7,
+    "y": 0.4,
+    "scale": 1.0,
+    "cue": "အရေးကြီးတဲ့ သင်ခန်းစာ"
+   }
+  ],
+  "flash": false,
+  "camera": "pan-left"
+ },
+ {
+  "meaning": "85 It is precisely because of our own inner security of thought that society endures and remains firm.",
+  "bg": "kitchen",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "think",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "bulb",
+    "x": 0.7,
+    "y": 0.3,
+    "scale": 1.0,
+    "cue": "အတွေးလုံခြုံမှု"
+   }
+  ],
+  "flash": false,
+  "camera": "push-in"
+ },
+ {
+  "meaning": "86 Trust truly gains value only in the moment when you could hide your thoughts, yet choose on your own accord to be honest.",
+  "bg": "kitchen",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "happy",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "heart",
+    "x": 0.7,
+    "y": 0.4,
+    "scale": 1.0,
+    "cue": "ယုံကြည်မှု"
+   }
+  ],
+  "flash": false,
+  "camera": "static"
+ },
+ {
+  "meaning": "87 Okay...",
+  "bg": "hall",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "stand",
+    "facing": 1
+   }
+  ],
+  "props": [],
+  "flash": false,
+  "camera": "pan-right"
+ },
+ {
+  "meaning": "88 Now, let us go back for a moment to the morning coffee shop where you sat at the start of the story, or to the bus.",
+  "bg": "street",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "stand",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "car",
+    "x": 0.72,
+    "y": 0.6,
+    "scale": 1.1,
+    "cue": "ကော်ဖီဆိုင်"
+   }
+  ],
+  "flash": false,
+  "camera": "pull-out"
+ },
+ {
+  "meaning": "89 Look at the friend sitting beside you, your husband or wife, or a stranger you do not know.",
+  "bg": "street",
+  "characters": [
+   {
+    "who": "F",
+    "x": 0.3,
+    "pose": "happy",
+    "facing": 1
+   },
+   {
+    "who": "P",
+    "x": 0.55,
+    "pose": "think",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "bubble",
+    "x": 0.5,
+    "y": 0.2,
+    "scale": 1,
+    "cue": "ဘေးနား",
+    "text": "ဘေးနား"
+   }
+  ],
+  "flash": false,
+  "camera": "pan-left"
+ },
+ {
+  "meaning": "90 Imagine the moment when you are sure that for the next twenty-four hours, every thought running through your head will be seen by them from beginning to end.",
+  "bg": "night",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "think",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "clock",
+    "x": 0.7,
+    "y": 0.3,
+    "scale": 1.0,
+    "cue": "နှစ်ဆယ့်လေးနာရီ"
+   }
+  ],
+  "flash": false,
+  "camera": "push-in"
+ },
+ {
+  "meaning": "91 Before you want to know what others are thinking, ask yourself one last question...",
+  "bg": "night",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "think",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "bubble",
+    "x": 0.56,
+    "y": 0.24,
+    "scale": 1,
+    "cue": "ကိုယ့်ကိုယ်ကိုယ်",
+    "text": "ကိုယ့်ကိုယ်ကိုယ်"
+   }
+  ],
+  "flash": false,
+  "camera": "static"
+ },
+ {
+  "meaning": "92 If everyone around you could see every thought you have from sunrise to midnight, how would you face them?",
+  "bg": "night",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "think",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "clock",
+    "x": 0.7,
+    "y": 0.3,
+    "scale": 1.0,
+    "cue": "နေထွက်ချိန်"
+   }
+  ],
+  "flash": false,
+  "camera": "pan-right"
+ },
+ {
+  "meaning": "93 And can you yourself recognise your true image when it has no protection at all?",
+  "bg": "sunset",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "stand",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "mirror",
+    "x": 0.7,
+    "y": 0.4,
+    "scale": 1.0,
+    "cue": "အကာအကွယ်မဲ့"
+   }
+  ],
+  "flash": false,
+  "camera": "pull-out"
+ }
+]

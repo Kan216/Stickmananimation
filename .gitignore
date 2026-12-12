@@ -12,4 +12,8 @@ public/projects/
 !public/sfx/*.mp3
 
 # Python bytecode caches
+
+# Reference voice clip for ttsc-voxcpm2 (AI-generated, approved for commit)
+!examples/voices/
+!examples/voices/**
 __pycache__/

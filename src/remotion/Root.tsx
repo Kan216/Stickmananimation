@@ -3,6 +3,7 @@ import { Explainer, type ExplainerProps } from "./Explainer";
 import { Thumbnail } from "./Thumbnail";
 import { ThumbnailV2 } from "./ThumbnailV2";
 import { ThumbFigure, type ThumbExpression } from "./ThumbFigure";
+import { ThumbnailAnimals } from "./ThumbnailAnimals";
 // The pipeline writes the storyboard being rendered to active-storyboard.json.
 // Remotion does not reliably pass --props into compositions in this version, so
 // the composition reads the file directly.
@@ -50,5 +51,6 @@ export const RemotionRoot = () => (
       defaultProps={{ expression }}
     />
   ))}
+  <Composition id="ThumbnailAnimals" component={ThumbnailAnimals} durationInFrames={1} fps={30} width={1280} height={720} />
   </>
 );
