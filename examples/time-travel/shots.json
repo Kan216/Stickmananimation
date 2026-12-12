@@ -1,0 +1,2169 @@
+[
+ {
+  "meaning": "0 Imagine the living room of the house where you once lived as a child.",
+  "bg": "room",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "stand",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "table",
+    "x": 0.7,
+    "y": 0.7,
+    "scale": 1.0
+   },
+   {
+    "kind": "label",
+    "x": 0.5,
+    "y": 0.2,
+    "scale": 1,
+    "cue": "ဧည့်ခန်း",
+    "text": "ဧည့်ခန်း"
+   }
+  ],
+  "flash": false,
+  "camera": "push-in"
+ },
+ {
+  "meaning": "1 Or you stand at a town corner, decades ago.",
+  "bg": "street",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "stand",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "calendar",
+    "x": 0.72,
+    "y": 0.4,
+    "scale": 1.0,
+    "cue": "ဆယ်စုနှစ်တွေ"
+   }
+  ],
+  "flash": false,
+  "camera": "static"
+ },
+ {
+  "meaning": "2 You breathe the smell of the drizzle that day, and hear the laughter of someone you loved who is gone.",
+  "bg": "street",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "think",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "bubble",
+    "x": 0.56,
+    "y": 0.24,
+    "scale": 1,
+    "cue": "မိုးဖွဲဖွဲလေး",
+    "text": "မိုးဖွဲဖွဲလေး"
+   }
+  ],
+  "flash": false,
+  "camera": "pan-right"
+ },
+ {
+  "meaning": "3 But when you tap their shoulder, your hand passes straight through the air.",
+  "bg": "street",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "point",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "label",
+    "x": 0.6,
+    "y": 0.22,
+    "scale": 1,
+    "cue": "လေထုကိုပဲ",
+    "text": "လေထုကိုပဲ"
+   }
+  ],
+  "flash": false,
+  "camera": "pull-out"
+ },
+ {
+  "meaning": "4 You open your mouth to shout a warning, but not a single sound comes out.",
+  "bg": "night",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "sad",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "bubble",
+    "x": 0.56,
+    "y": 0.24,
+    "scale": 1,
+    "cue": "အသံတစ်စက်မှ",
+    "text": "အသံတစ်စက်မှ"
+   }
+  ],
+  "flash": false,
+  "camera": "pan-left"
+ },
+ {
+  "meaning": "5 Let us picture this kind of situation.",
+  "bg": "studio",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "think",
+    "facing": 1
+   }
+  ],
+  "props": [],
+  "flash": false,
+  "camera": "push-in"
+ },
+ {
+  "meaning": "6 You are allowed to go back to any place inside the loop of time.",
+  "bg": "studio",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "stand",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "clock",
+    "x": 0.7,
+    "y": 0.3,
+    "scale": 1.0,
+    "cue": "အချိန်စက်ဝိုင်း"
+   }
+  ],
+  "flash": false,
+  "camera": "static"
+ },
+ {
+  "meaning": "7 Five years ago, fifty years ago, or two thousand years...",
+  "bg": "studio",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "stand",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "calendar",
+    "x": 0.7,
+    "y": 0.4,
+    "scale": 1.0,
+    "cue": "နှစ်ပေါင်း နှစ်ထောင်"
+   }
+  ],
+  "flash": false,
+  "camera": "pan-right"
+ },
+ {
+  "meaning": "8 You can go back to any era, but you are only a silent watcher.",
+  "bg": "hall",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "think",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "label",
+    "x": 0.5,
+    "y": 0.2,
+    "scale": 1,
+    "cue": "အသံတိတ် စောင့်ကြည့်သူ",
+    "text": "အသံတိတ် စောင့်ကြည့်သူ"
+   }
+  ],
+  "flash": false,
+  "camera": "pull-out"
+ },
+ {
+  "meaning": "9 You cannot move even one speck of dust from the past, you have no right to speak a word, and you cannot stop any heartbreaking event.",
+  "bg": "hall",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "point",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "chain",
+    "x": 0.7,
+    "y": 0.6,
+    "scale": 1.0,
+    "cue": "တားဆီးခွင့်"
+   }
+  ],
+  "flash": false,
+  "camera": "pan-left"
+ },
+ {
+  "meaning": "10 All you can do is keep watching.",
+  "bg": "hall",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "sit",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "tv",
+    "x": 0.7,
+    "y": 0.5,
+    "scale": 1.0,
+    "cue": "ကြည့်နေဖို့ပါပဲ"
+   }
+  ],
+  "flash": false,
+  "camera": "push-in"
+ },
+ {
+  "meaning": "11 Usually, when we imagine time travel, we think of it as a superpower that can fix past mistakes.",
+  "bg": "sky",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "point",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "bulb",
+    "x": 0.7,
+    "y": 0.3,
+    "scale": 1.0,
+    "cue": "စူပါပါဝါ"
+   }
+  ],
+  "flash": false,
+  "camera": "static"
+ },
+ {
+  "meaning": "12 But when you take away the power to change things, a deeper question appears.",
+  "bg": "sky",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "think",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "bubble",
+    "x": 0.56,
+    "y": 0.24,
+    "scale": 1,
+    "cue": "ပြောင်းလဲခွင့်",
+    "text": "ပြောင်းလဲခွင့်"
+   }
+  ],
+  "flash": false,
+  "camera": "pan-right"
+ },
+ {
+  "meaning": "13 If humans were allowed to look back at the past as watchers who cannot interfere...",
+  "bg": "sky",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "stand",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "globe",
+    "x": 0.7,
+    "y": 0.4,
+    "scale": 1.0,
+    "cue": "လူသားတွေ"
+   }
+  ],
+  "flash": false,
+  "camera": "pull-out"
+ },
+ {
+  "meaning": "14 Is that opportunity a good thing that frees us with understanding, or a bad thing that crushes us under the feeling that we can do nothing?",
+  "bg": "sunset",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "think",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "scales",
+    "x": 0.7,
+    "y": 0.5,
+    "scale": 1.0,
+    "cue": "ကောင်းကျိုး"
+   }
+  ],
+  "flash": false,
+  "camera": "pan-left"
+ },
+ {
+  "meaning": "15 Today, let us step together into this strange thought experiment.",
+  "bg": "studio",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "point",
+    "facing": 1
+   }
+  ],
+  "props": [],
+  "flash": false,
+  "camera": "push-in"
+ },
+ {
+  "meaning": "16 Because facing a past that can never be repaired shows us most clearly how we live in the present today.",
+  "bg": "studio",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "think",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "mirror",
+    "x": 0.7,
+    "y": 0.4,
+    "scale": 1.0,
+    "cue": "မျက်နှာချင်းဆိုင်"
+   }
+  ],
+  "flash": false,
+  "camera": "static"
+ },
+ {
+  "meaning": "17 Really, nature itself has already given us the chance to look at the past without interfering.",
+  "bg": "plain",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "stand",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "leaf",
+    "x": 0.7,
+    "y": 0.5,
+    "scale": 1.0,
+    "cue": "သဘာဝတရား"
+   }
+  ],
+  "flash": false,
+  "camera": "pan-right"
+ },
+ {
+  "meaning": "18 Every time you look up at the stars in the sky at night, what you see is not the universe as it is right now.",
+  "bg": "night",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "point",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "label",
+    "x": 0.5,
+    "y": 0.2,
+    "scale": 1,
+    "cue": "ကောင်းကင်ယံ",
+    "text": "ကောင်းကင်ယံ"
+   }
+  ],
+  "flash": false,
+  "camera": "pull-out"
+ },
+ {
+  "meaning": "19 The light from the sun takes about eight minutes to reach the earth, while the light from distant galaxies left millions of years ago.",
+  "bg": "night",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "think",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "clock",
+    "x": 0.7,
+    "y": 0.3,
+    "scale": 1.0,
+    "cue": "ရှစ်မိနစ်ခန့်"
+   }
+  ],
+  "flash": false,
+  "camera": "pan-left"
+ },
+ {
+  "meaning": "20 So looking at the night sky is the same as watching the history of the universe directly, without being able to touch it.",
+  "bg": "night",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "stand",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "label",
+    "x": 0.5,
+    "y": 0.2,
+    "scale": 1,
+    "cue": "တိုက်ရိုက် ကြည့်ရှုနေရတာ",
+    "text": "တိုက်ရိုက် ကြည့်ရှုနေရတာ"
+   }
+  ],
+  "flash": false,
+  "camera": "push-in"
+ },
+ {
+  "meaning": "21 In the field of theoretical physics too, from Albert Einstein's relativity, ideas arose that see time like a reel of film, with past, present and future all existing at once.",
+  "bg": "studio",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "think",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "calendar",
+    "x": 0.72,
+    "y": 0.4,
+    "scale": 1.0,
+    "cue": "ရုပ်ရှင်ဖလင်တစ်လိပ်"
+   }
+  ],
+  "flash": false,
+  "camera": "static"
+ },
+ {
+  "meaning": "22 On the other hand, if you go back to the past and change something, paradoxes can appear that are logically chaotic, like killing your own grandfather, so scientists such as the physicist Igor Novikov have proposed that history is self-consistent and cannot be changed.",
+  "bg": "hall",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "think",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "label",
+    "x": 0.5,
+    "y": 0.2,
+    "scale": 1,
+    "cue": "ယုတ္တိဗေဒ",
+    "text": "ယုတ္တိဗေဒ"
+   }
+  ],
+  "flash": false,
+  "camera": "pan-right"
+ },
+ {
+  "meaning": "23 A person disappearing and travelling back to the past exists only in science fiction...",
+  "bg": "hall",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "stand",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "label",
+    "x": 0.5,
+    "y": 0.2,
+    "scale": 1,
+    "cue": "ကိုယ်ယောင်ဖျောက်",
+    "text": "ကိုယ်ယောင်ဖျောက်"
+   }
+  ],
+  "flash": false,
+  "camera": "pull-out"
+ },
+ {
+  "meaning": "24 But the nature of a past that cannot be changed matches real life.",
+  "bg": "hall",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "think",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "chain",
+    "x": 0.7,
+    "y": 0.6,
+    "scale": 1.0,
+    "cue": "ပြောင်းလဲလို့ မရတဲ့"
+   }
+  ],
+  "flash": false,
+  "camera": "pan-left"
+ },
+ {
+  "meaning": "25 In everyday life, we tend to treat the past like an old, blurry photograph, or a story we retell the way we like.",
+  "bg": "bedroom",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "think",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "label",
+    "x": 0.5,
+    "y": 0.2,
+    "scale": 1,
+    "cue": "ဓာတ်ပုံဟောင်း",
+    "text": "ဓာတ်ပုံဟောင်း"
+   }
+  ],
+  "flash": false,
+  "camera": "push-in"
+ },
+ {
+  "meaning": "26 We hide our weaknesses a little, and we erase the painful details...",
+  "bg": "bedroom",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "sad",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "cage",
+    "x": 0.7,
+    "y": 0.6,
+    "scale": 1.0,
+    "cue": "ဖုံးဖိထားမယ်"
+   },
+   {
+    "kind": "bubble",
+    "x": 0.56,
+    "y": 0.24,
+    "scale": 1,
+    "cue": "မေ့ပျောက်ပစ်လိုက်မယ်",
+    "text": "မေ့ပျောက်ပစ်လိုက်မယ်"
+   }
+  ],
+  "flash": false,
+  "camera": "static"
+ },
+ {
+  "meaning": "27 But time travel that only lets you watch removes the mercy of memory that hides things to make us feel better, and shows the raw truth.",
+  "bg": "studio",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "stand",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "mirror",
+    "x": 0.7,
+    "y": 0.4,
+    "scale": 1.0,
+    "cue": "အမှန်တရား"
+   }
+  ],
+  "flash": false,
+  "camera": "pan-right"
+ },
+ {
+  "meaning": "28 So you are allowed to open the curtain of time, but in a situation where our hands are tied...",
+  "bg": "studio",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "sad",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "chain",
+    "x": 0.7,
+    "y": 0.6,
+    "scale": 1.0,
+    "cue": "ကြိုးတုပ်ထား"
+   }
+  ],
+  "flash": false,
+  "camera": "pull-out"
+ },
+ {
+  "meaning": "29 Let us examine deeply how history's lessons, trauma and responsibility for the future change.",
+  "bg": "room",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "think",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "chart",
+    "x": 0.7,
+    "y": 0.4,
+    "scale": 1.0,
+    "cue": "သင်ခန်းစာ"
+   }
+  ],
+  "flash": false,
+  "camera": "pan-left"
+ },
+ {
+  "meaning": "30 First, the thing to consider is the area of learning from history.",
+  "bg": "room",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "point",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "book",
+    "x": 0.7,
+    "y": 0.5,
+    "scale": 1.0,
+    "cue": "သမိုင်းမှ သင်ယူမှု"
+   }
+  ],
+  "flash": false,
+  "camera": "push-in"
+ },
+ {
+  "meaning": "31 Most of the human history we know today is reconstructed from broken clay pots, worn stone inscriptions, and chronicles written by the victors, which can be biased.",
+  "bg": "hall",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "sit",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "wall",
+    "x": 0.7,
+    "y": 0.5,
+    "scale": 1.0,
+    "cue": "ကျောက်စာတွေ"
+   }
+  ],
+  "flash": false,
+  "camera": "static"
+ },
+ {
+  "meaning": "32 If you could go back as a watcher, historians could see with their own eyes how ancient great cities were built, hear extinct languages in old markets, and confirm the real events of royal closed-door rooms.",
+  "bg": "hall",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "think",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "house",
+    "x": 0.7,
+    "y": 0.6,
+    "scale": 1.0,
+    "cue": "မြို့ပြကြီးတွေ"
+   }
+  ],
+  "flash": false,
+  "camera": "pan-right"
+ },
+ {
+  "meaning": "33 But seeing the true past that has not been checked is not really a comfortable thing...",
+  "bg": "night",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "sad",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "label",
+    "x": 0.5,
+    "y": 0.2,
+    "scale": 1,
+    "cue": "စိတ်ချမ်းသာစရာ",
+    "text": "စိတ်ချမ်းသာစရာ"
+   }
+  ],
+  "flash": false,
+  "camera": "pull-out"
+ },
+ {
+  "meaning": "34 Nations, tribes and families often build their pride on decorated stories of glory.",
+  "bg": "night",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "think",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "flame",
+    "x": 0.7,
+    "y": 0.5,
+    "scale": 1.0,
+    "cue": "မာနကို"
+   }
+  ],
+  "flash": false,
+  "camera": "pan-left"
+ },
+ {
+  "meaning": "35 When you look at the past directly, you will see not only heroism, but also forgotten injustices, the foolish mistakes of leaders and the egos of ordinary people, as they really were...",
+  "bg": "sunset",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "sad",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "scales",
+    "x": 0.7,
+    "y": 0.5,
+    "scale": 1.0,
+    "cue": "မတရားမှုတွေ"
+   }
+  ],
+  "flash": false,
+  "camera": "push-in"
+ },
+ {
+  "meaning": "36 We ourselves will have to face what kind of humans we were, and cannot look away.",
+  "bg": "sunset",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "stand",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "mirror",
+    "x": 0.7,
+    "y": 0.4,
+    "scale": 1.0,
+    "cue": "မျက်နှာလွှဲလို့"
+   }
+  ],
+  "flash": false,
+  "camera": "static"
+ },
+ {
+  "meaning": "37 Even more painful is the moral suffering of watching without being able to prevent anything.",
+  "bg": "studio",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "sad",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "cage",
+    "x": 0.7,
+    "y": 0.6,
+    "scale": 1.0,
+    "cue": "ကြည့်နေရခြင်း"
+   }
+  ],
+  "flash": false,
+  "camera": "pan-right"
+ },
+ {
+  "meaning": "38 In a room where a decision to start a great war is being made...",
+  "bg": "hall",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "think",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "tv",
+    "x": 0.7,
+    "y": 0.5,
+    "scale": 1.0,
+    "cue": "စစ်ပွဲကြီးတစ်ခု"
+   }
+  ],
+  "flash": false,
+  "camera": "pull-out"
+ },
+ {
+  "meaning": "39 Or you stand unseen on the street of a city about to be hit by a natural disaster.",
+  "bg": "street",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "stand",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "label",
+    "x": 0.5,
+    "y": 0.2,
+    "scale": 1,
+    "cue": "သဘာဝဘေးအန္တရာယ်",
+    "text": "သဘာဝဘေးအန္တရာယ်"
+   }
+  ],
+  "flash": false,
+  "camera": "pan-left"
+ },
+ {
+  "meaning": "40 Knowing exactly the death and destruction that will follow for millions of people...",
+  "bg": "street",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "sad",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "cross",
+    "x": 0.7,
+    "y": 0.4,
+    "scale": 1.0,
+    "cue": "သေကြေပျက်စီးမှု"
+   }
+  ],
+  "flash": false,
+  "camera": "push-in"
+ },
+ {
+  "meaning": "41 You cannot grab the pen from the paper, and you cannot shout to people to run...",
+  "bg": "street",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "point",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "bubble",
+    "x": 0.56,
+    "y": 0.24,
+    "scale": 1,
+    "cue": "ပြေးကြတော့",
+    "text": "ပြေးကြတော့"
+   }
+  ],
+  "flash": false,
+  "camera": "static"
+ },
+ {
+  "meaning": "42 Here a sharp question about knowledge arises.",
+  "bg": "room",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "think",
+    "facing": 1
+   }
+  ],
+  "props": [],
+  "flash": false,
+  "camera": "pan-right"
+ },
+ {
+  "meaning": "43 Would fully understanding exactly what we did wrong in the past be enough to stop us repeating those mistakes in the future?",
+  "bg": "room",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "think",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "bulb",
+    "x": 0.7,
+    "y": 0.3,
+    "scale": 1.0,
+    "cue": "အမှန်တရား"
+   }
+  ],
+  "flash": false,
+  "camera": "pull-out"
+ },
+ {
+  "meaning": "44 Are humans wrong because they do not know?",
+  "bg": "room",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "think",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "bubble",
+    "x": 0.56,
+    "y": 0.24,
+    "scale": 1,
+    "cue": "မသိလို့",
+    "text": "မသိလို့"
+   }
+  ],
+  "flash": false,
+  "camera": "pan-left"
+ },
+ {
+  "meaning": "45 Or do they know, and still repeat the same mistakes again and again because of greed, anger and ego?",
+  "bg": "night",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "sad",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "bubble",
+    "x": 0.56,
+    "y": 0.24,
+    "scale": 1,
+    "cue": "လောဘ၊ ဒေါသ",
+    "text": "လောဘ၊ ဒေါသ"
+   }
+  ],
+  "flash": false,
+  "camera": "push-in"
+ },
+ {
+  "meaning": "46 The second angle is personal emotional trauma and our capacity to accept.",
+  "bg": "night",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "hold",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "chain",
+    "x": 0.7,
+    "y": 0.6,
+    "scale": 1.0,
+    "cue": "စိတ်ဒဏ်ရာ"
+   }
+  ],
+  "flash": false,
+  "camera": "static"
+ },
+ {
+  "meaning": "47 Almost every one of us has moments in our heart that come back to mind whenever we cannot sleep at midnight.",
+  "bg": "bedroom",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "lie",
+    "facing": 1,
+    "y": 0.72
+   }
+  ],
+  "props": [
+   {
+    "kind": "bed",
+    "x": 0.42,
+    "y": 0.66,
+    "scale": 1.4
+   },
+   {
+    "kind": "clock",
+    "x": 0.72,
+    "y": 0.3,
+    "scale": 1.0,
+    "cue": "ညသန်းခေါင်"
+   }
+  ],
+  "flash": false,
+  "camera": "pan-right"
+ },
+ {
+  "meaning": "48 A painful word said out of anger, a last goodbye missed by five minutes, or an accident that changed a whole life...",
+  "bg": "bedroom",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "sad",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "bubble",
+    "x": 0.56,
+    "y": 0.24,
+    "scale": 1,
+    "cue": "ဒေါသအလျောက်",
+    "text": "ဒေါသအလျောက်"
+   }
+  ],
+  "flash": false,
+  "camera": "pull-out"
+ },
+ {
+  "meaning": "49 If you could go back yourself to that painful day and look...",
+  "bg": "hall",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "walk",
+    "facing": 1
+   }
+  ],
+  "props": [],
+  "flash": false,
+  "camera": "pan-left"
+ },
+ {
+  "meaning": "50 Watching your own young, foolish self from behind an invisible glass wall...",
+  "bg": "hall",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "think",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "mirror",
+    "x": 0.7,
+    "y": 0.4,
+    "scale": 1.0,
+    "cue": "မှန်နံရံကြီး"
+   }
+  ],
+  "flash": false,
+  "camera": "push-in"
+ },
+ {
+  "meaning": "51 Seeing that event happen again in front of your eyes, while you can do nothing to stop it, can feel like a knife pressing into your heart again.",
+  "bg": "night",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "sad",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "cross",
+    "x": 0.7,
+    "y": 0.4,
+    "scale": 1.0,
+    "cue": "ဓားနဲ့"
+   }
+  ],
+  "flash": false,
+  "camera": "static"
+ },
+ {
+  "meaning": "52 Like digging up old maps again and again...",
+  "bg": "night",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "think",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "book",
+    "x": 0.7,
+    "y": 0.5,
+    "scale": 1.0,
+    "cue": "မြေပုံဟောင်း"
+   }
+  ],
+  "flash": false,
+  "camera": "pan-right"
+ },
+ {
+  "meaning": "53 You can get trapped floating in the pain of the past, and even make the present life meaningless.",
+  "bg": "sunset",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "sad",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "chain",
+    "x": 0.7,
+    "y": 0.6,
+    "scale": 1.0,
+    "cue": "တဝဲလည်လည် ပိတ်မိ"
+   }
+  ],
+  "flash": false,
+  "camera": "pull-out"
+ },
+ {
+  "meaning": "54 But at the same time, an unexpected healing can also come from that experience.",
+  "bg": "sky",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "happy",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "lotus",
+    "x": 0.7,
+    "y": 0.5,
+    "scale": 1.0,
+    "cue": "ကုစားမှု"
+   }
+  ],
+  "flash": false,
+  "camera": "pan-left"
+ },
+ {
+  "meaning": "55 Sometimes human sorrow gets worse because of the uncertain doubt: what if I had done it differently back then?",
+  "bg": "sky",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "think",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "bubble",
+    "x": 0.56,
+    "y": 0.24,
+    "scale": 1,
+    "cue": "သံသယ",
+    "text": "သံသယ"
+   }
+  ],
+  "flash": false,
+  "camera": "push-in"
+ },
+ {
+  "meaning": "56 When you see the past directly...",
+  "bg": "sky",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "think",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "tv",
+    "x": 0.7,
+    "y": 0.5,
+    "scale": 1.0,
+    "cue": "အတိတ်ကို တိုက်ရိုက်"
+   }
+  ],
+  "flash": false,
+  "camera": "static"
+ },
+ {
+  "meaning": "57 Understanding that this bad fate was not caused by your fault alone...",
+  "bg": "studio",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "think",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "scales",
+    "x": 0.7,
+    "y": 0.5,
+    "scale": 1.0,
+    "cue": "ကံကြမ္မာဆိုးဟာ"
+   }
+  ],
+  "flash": false,
+  "camera": "pan-right"
+ },
+ {
+  "meaning": "58 Or seeing once more the quiet smile of someone who has passed away can lift a burden carried for many years.",
+  "bg": "studio",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "sad",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "lotus",
+    "x": 0.7,
+    "y": 0.5,
+    "scale": 1.0,
+    "cue": "တိတ်ဆိတ်တဲ့ အပြုံး"
+   }
+  ],
+  "flash": false,
+  "camera": "pull-out"
+ },
+ {
+  "meaning": "59 Being able to accept that the past is like letters already carved on stone, which can never be changed, can free the mind.",
+  "bg": "hall",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "think",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "wall",
+    "x": 0.7,
+    "y": 0.5,
+    "scale": 1.0,
+    "cue": "ကျောက်သား"
+   }
+  ],
+  "flash": false,
+  "camera": "pan-left"
+ },
+ {
+  "meaning": "60 So, think about it...",
+  "bg": "room",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "stand",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "bubble",
+    "x": 0.56,
+    "y": 0.24,
+    "scale": 1,
+    "cue": "စဉ်းစားကြည့်ပါ",
+    "text": "စဉ်းစားကြည့်ပါ"
+   }
+  ],
+  "flash": false,
+  "camera": "push-in"
+ },
+ {
+  "meaning": "61 Is truly understanding that the past that has already happened cannot be changed a peace that frees us from regret...",
+  "bg": "room",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "think",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "scales",
+    "x": 0.7,
+    "y": 0.5,
+    "scale": 1.0,
+    "cue": "ငြိမ်းချမ်းမှုလား"
+   }
+  ],
+  "flash": false,
+  "camera": "static"
+ },
+ {
+  "meaning": "62 Or is it a trap that sinks us into the despair that nothing can be done?",
+  "bg": "room",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "sad",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "cage",
+    "x": 0.7,
+    "y": 0.6,
+    "scale": 1.0,
+    "cue": "ထောင်ချောက်"
+   }
+  ],
+  "flash": false,
+  "camera": "pan-right"
+ },
+ {
+  "meaning": "63 The third area to examine is responsibility for the future.",
+  "bg": "plain",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "point",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "tree",
+    "x": 0.7,
+    "y": 0.6,
+    "scale": 1.0,
+    "cue": "အနာဂတ်အတွက်"
+   }
+  ],
+  "flash": false,
+  "camera": "pull-out"
+ },
+ {
+  "meaning": "64 At the moment when we fully accept that yesterday cannot be rewritten with any magic...",
+  "bg": "plain",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "think",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "clock",
+    "x": 0.7,
+    "y": 0.3,
+    "scale": 1.0,
+    "cue": "ယမန်နေ့"
+   }
+  ],
+  "flash": false,
+  "camera": "pan-left"
+ },
+ {
+  "meaning": "65 All our attention returns strongly to today, the only time that can still be shaped.",
+  "bg": "sky",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "point",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "lamp",
+    "x": 0.7,
+    "y": 0.6,
+    "scale": 1.0,
+    "cue": "ဒီနေ့ ပစ္စုပ္ပန်"
+   }
+  ],
+  "flash": false,
+  "camera": "push-in"
+ },
+ {
+  "meaning": "66 Imagine standing in a corner of the room, watching how you yourself behaved five years ago...",
+  "bg": "street",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "stand",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "mirror",
+    "x": 0.7,
+    "y": 0.4,
+    "scale": 1.0,
+    "cue": "ငါးနှစ်တုန်းက"
+   }
+  ],
+  "flash": false,
+  "camera": "static"
+ },
+ {
+  "meaning": "67 When you see your excuses, your weaknesses, and the small good deeds you tried to do, through the eyes of an outsider...",
+  "bg": "street",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "think",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "heart",
+    "x": 0.7,
+    "y": 0.4,
+    "scale": 1.0,
+    "cue": "သေးငယ်တဲ့ ကောင်းမှု"
+   }
+  ],
+  "flash": false,
+  "camera": "pan-right"
+ },
+ {
+  "meaning": "68 You will come to understand that the life you exist in today was built from the small choices you made every day.",
+  "bg": "street",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "happy",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "plant",
+    "x": 0.7,
+    "y": 0.6,
+    "scale": 1.0,
+    "cue": "သေးငယ်တဲ့ ဆုံးဖြတ်ချက်"
+   }
+  ],
+  "flash": false,
+  "camera": "pull-out"
+ },
+ {
+  "meaning": "69 That awareness can push you to take more responsibility for every decision you make for tomorrow.",
+  "bg": "room",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "happy",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "bulb",
+    "x": 0.7,
+    "y": 0.3,
+    "scale": 1.0,
+    "cue": "တွန်းအားပေး"
+   }
+  ],
+  "flash": false,
+  "camera": "pan-left"
+ },
+ {
+  "meaning": "70 On the other hand, though, there is a subtle danger.",
+  "bg": "studio",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "sad",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "cage",
+    "x": 0.7,
+    "y": 0.6,
+    "scale": 1.0,
+    "cue": "အန္တရာယ်"
+   }
+  ],
+  "flash": false,
+  "camera": "push-in"
+ },
+ {
+  "meaning": "71 When you sit and watch, unable to stop, the human greed, broken promises and wars that keep happening for centuries...",
+  "bg": "night",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "sad",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "tv",
+    "x": 0.7,
+    "y": 0.5,
+    "scale": 1.0,
+    "cue": "စစ်ပွဲတွေ"
+   }
+  ],
+  "flash": false,
+  "camera": "static"
+ },
+ {
+  "meaning": "72 A discouraging mindset can come in: human nature will never change, and trying to make the future better is pointless.",
+  "bg": "night",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "sad",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "wall",
+    "x": 0.7,
+    "y": 0.5,
+    "scale": 1.0,
+    "cue": "စိတ်ပျက်အားလျော့မှု"
+   }
+  ],
+  "flash": false,
+  "camera": "pan-right"
+ },
+ {
+  "meaning": "73 Instead of more responsibility, it can become a cold attitude of giving up on fate and raising the white flag.",
+  "bg": "night",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "sad",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "cross",
+    "x": 0.7,
+    "y": 0.4,
+    "scale": 1.0,
+    "cue": "လက်မြှောက်အရှုံးပေး"
+   }
+  ],
+  "flash": false,
+  "camera": "pull-out"
+ },
+ {
+  "meaning": "74 So, will the truth that the past cannot be changed make humans feel a stronger sense of responsibility for the future...",
+  "bg": "sunset",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "think",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "scales",
+    "x": 0.7,
+    "y": 0.5,
+    "scale": 1.0,
+    "cue": "အတိတ်ကို မပြောင်းလဲနိုင်ဘူး"
+   }
+  ],
+  "flash": false,
+  "camera": "pan-left"
+ },
+ {
+  "meaning": "75 Or will it make them give up before they even begin? Whether it is one or the other depends on how you take it to heart.",
+  "bg": "sunset",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "think",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "bubble",
+    "x": 0.56,
+    "y": 0.24,
+    "scale": 1,
+    "cue": "နှလုံးသွင်း",
+    "text": "နှလုံးသွင်း"
+   }
+  ],
+  "flash": false,
+  "camera": "push-in"
+ },
+ {
+  "meaning": "76 Really, although there are no scientific time machines yet, all of us already travel in time through our imagination every day...",
+  "bg": "room",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "stand",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "plastic",
+    "x": 0.7,
+    "y": 0.6,
+    "scale": 1.0,
+    "cue": "အချိန်ခရီးသွား"
+   }
+  ],
+  "flash": false,
+  "camera": "static"
+ },
+ {
+  "meaning": "77 Every moment you regret, every time you miss the happy past, or hold a grudge against someone, we mentally go back to a past we cannot change, and sit and watch it.",
+  "bg": "room",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "think",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "clock",
+    "x": 0.7,
+    "y": 0.3,
+    "scale": 1.0,
+    "cue": "အတိတ်က ပျော်စရာ"
+   }
+  ],
+  "flash": false,
+  "camera": "pan-right"
+ },
+ {
+  "meaning": "78 The difference is that memory blurs the event, but the present tends to steal all of your mental energy.",
+  "bg": "studio",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "think",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "chartdown",
+    "x": 0.7,
+    "y": 0.5,
+    "scale": 1.0,
+    "cue": "ခိုးယူသွား"
+   }
+  ],
+  "flash": false,
+  "camera": "pull-out"
+ },
+ {
+  "meaning": "79 Looking back at the perspectives we have reviewed so far, we find truths on both sides that carry equal weight.",
+  "bg": "studio",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "stand",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "scales",
+    "x": 0.7,
+    "y": 0.5,
+    "scale": 1.0,
+    "cue": "အလေးချိန် ညီမျှတဲ့"
+   }
+  ],
+  "flash": false,
+  "camera": "pan-left"
+ },
+ {
+  "meaning": "80 On one side, looking back at the past as watchers can remove the lies of history, honour voices that were ignored, help us accept the past we cannot change, and guide us to take more careful steps for the future.",
+  "bg": "hall",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "point",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "globe",
+    "x": 0.7,
+    "y": 0.4,
+    "scale": 1.0,
+    "cue": "သမိုင်းလိမ်"
+   }
+  ],
+  "flash": false,
+  "camera": "push-in"
+ },
+ {
+  "meaning": "81 On the other hand, watching without being able to intervene can reopen wounds that have not healed...",
+  "bg": "sunset",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "sad",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "bubble",
+    "x": 0.56,
+    "y": 0.24,
+    "scale": 1,
+    "cue": "မကျက်သေးတဲ့",
+    "text": "မကျက်သေးတဲ့"
+   }
+  ],
+  "flash": false,
+  "camera": "static"
+ },
+ {
+  "meaning": "82 Repeatedly facing your weaknesses and your helplessness can push you into despair and pessimism.",
+  "bg": "sunset",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "sad",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "cage",
+    "x": 0.7,
+    "y": 0.6,
+    "scale": 1.0,
+    "cue": "အဆိုးမြင်ဝါဒ"
+   }
+  ],
+  "flash": false,
+  "camera": "pan-right"
+ },
+ {
+  "meaning": "83 So the answer is not only good, and not only bad...",
+  "bg": "sky",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "think",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "scales",
+    "x": 0.7,
+    "y": 0.5,
+    "scale": 1.0,
+    "cue": "ကောင်းကျိုးချည်းပဲ"
+   }
+  ],
+  "flash": false,
+  "camera": "pull-out"
+ },
+ {
+  "meaning": "84 It is both.",
+  "bg": "sky",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "stand",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "bubble",
+    "x": 0.56,
+    "y": 0.24,
+    "scale": 1,
+    "cue": "နှစ်ခုစလုံး",
+    "text": "နှစ်ခုစလုံး"
+   }
+  ],
+  "flash": false,
+  "camera": "pan-left"
+ },
+ {
+  "meaning": "85 The really important lesson is not about trying to fix the past...",
+  "bg": "kitchen",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "think",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "chart",
+    "x": 0.7,
+    "y": 0.4,
+    "scale": 1.0,
+    "cue": "တကယ် အရေးကြီးတဲ့ သင်ခန်းစာ"
+   }
+  ],
+  "flash": false,
+  "camera": "push-in"
+ },
+ {
+  "meaning": "86 But to learn the art of carrying the weight of a past that can no longer change, while bravely shaping a future that is not yet visible.",
+  "bg": "kitchen",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "think",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "bulb",
+    "x": 0.7,
+    "y": 0.3,
+    "scale": 1.0,
+    "cue": "အနုပညာ"
+   }
+  ],
+  "flash": false,
+  "camera": "static"
+ },
+ {
+  "meaning": "87 Okay...",
+  "bg": "hall",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "stand",
+    "facing": 1
+   }
+  ],
+  "props": [],
+  "flash": false,
+  "camera": "pan-right"
+ },
+ {
+  "meaning": "88 Now, let us go back for a moment to the rainy street corner where you stood at the beginning of the story, or the living room of your childhood home.",
+  "bg": "street",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "stand",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "bubble",
+    "x": 0.56,
+    "y": 0.24,
+    "scale": 1,
+    "cue": "မိုးဖွဲဖွဲလေး",
+    "text": "မိုးဖွဲဖွဲလေး"
+   }
+  ],
+  "flash": false,
+  "camera": "pull-out"
+ },
+ {
+  "meaning": "89 Imagine again that quiet moment, when you cannot reach the people you love, cannot speak a word, and can only watch in silence.",
+  "bg": "street",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "sad",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "cage",
+    "x": 0.7,
+    "y": 0.6,
+    "scale": 1.0,
+    "cue": "အသံတိတ်"
+   }
+  ],
+  "flash": false,
+  "camera": "pan-left"
+ },
+ {
+  "meaning": "90 Before you return to the present, I want to leave you a question to answer honestly yourself...",
+  "bg": "night",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "think",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "bubble",
+    "x": 0.56,
+    "y": 0.24,
+    "scale": 1,
+    "cue": "မေးခွန်းတစ်ခု",
+    "text": "မေးခွန်းတစ်ခု"
+   }
+  ],
+  "flash": false,
+  "camera": "push-in"
+ },
+ {
+  "meaning": "91 If you knew you could only ever watch without changing anything, and you were given one chance to go back to the past...",
+  "bg": "night",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "think",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "clock",
+    "x": 0.7,
+    "y": 0.3,
+    "scale": 1.0,
+    "cue": "တစ်ကြိမ်"
+   }
+  ],
+  "flash": false,
+  "camera": "static"
+ },
+ {
+  "meaning": "92 Which moment of your life would you want to see first...",
+  "bg": "night",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "think",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "mirror",
+    "x": 0.7,
+    "y": 0.4,
+    "scale": 1.0,
+    "cue": "ဘယ်အခိုက်အတန့်"
+   }
+  ],
+  "flash": false,
+  "camera": "pan-right"
+ },
+ {
+  "meaning": "93 And what does the scene you chose say about how you should live today?",
+  "bg": "sunset",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "stand",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "lamp",
+    "x": 0.7,
+    "y": 0.6,
+    "scale": 1.0,
+    "cue": "ဒီနေ့ ခင်ဗျား ဘယ်လို ရှင်သန်သင့်သလဲ"
+   }
+  ],
+  "flash": false,
+  "camera": "pull-out"
+ }
+]
