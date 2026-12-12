@@ -1,14 +1,27 @@
-import { useCurrentFrame, useVideoConfig } from "remotion";
+import { useEffect, useState } from "react";
+import { cancelRender, continueRender, delayRender, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
 import type { Segment } from "../../types";
 
 // Captions in the storyboard style: a clean rounded card at the bottom centre,
 // dark text on a soft cream card, with the word being spoken highlighted.
-// Uses Noto Sans Myanmar so Burmese script renders correctly. Times are absolute.
-const FONT = '"Noto Sans Myanmar", "Noto Serif Myanmar", "Inter", Helvetica, Arial, sans-serif';
+// Burmese script uses the bundled Noto Sans Myanmar file (no system font is installed on the
+// render machine). The font is loaded with delayRender so no frame is captured before it is ready.
+const FONT = '"SubtitleMyanmar", "Noto Sans Myanmar", "Noto Serif Myanmar", Helvetica, Arial, sans-serif';
 
 export const Subtitles: React.FC<{ segments: Segment[] }> = ({ segments }) => {
   const frame = useCurrentFrame();
   const { fps, width, height } = useVideoConfig();
+  const [handle] = useState(() => delayRender("load subtitle font"));
+  useEffect(() => {
+    const face = new FontFace("SubtitleMyanmar", `url(${staticFile("fonts/NotoSansMyanmar-Black.ttf")})`);
+    face
+      .load()
+      .then((loaded) => {
+        document.fonts.add(loaded);
+        continueRender(handle);
+      })
+      .catch((err) => cancelRender(err));
+  }, [handle]);
   const t = frame / fps;
   const seg = segments.find((s) => t >= s.start && t < s.end);
   if (!seg) return null;
