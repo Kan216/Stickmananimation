@@ -1388,7 +1388,61 @@
    }
   ],
   "flash": false,
-  "camera": "pan-right"
+  "camera": "pan-right",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "point",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "book",
+      "x": 0.72,
+      "y": 0.52,
+      "scale": 0.9
+     },
+     {
+      "kind": "chart",
+      "x": 0.2,
+      "y": 0.36,
+      "scale": 1.0
+     }
+    ],
+    "bg": "kitchen",
+    "camera": "push-in"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "think",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "globe",
+      "x": 0.2,
+      "y": 0.36,
+      "scale": 1.0
+     },
+     {
+      "kind": "family",
+      "x": 0.74,
+      "y": 0.66,
+      "scale": 1.0
+     }
+    ],
+    "bg": "street",
+    "camera": "pull-out"
+   }
+  ]
  },
  {
   "meaning": "48 If distance itself vanished, the big world languages would dominate.",

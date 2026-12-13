@@ -245,9 +245,30 @@ G("87 Why, when you can be anywhere, do you choose to go back home?", "room",
 
 assert len(SHOTS) == N_SENTENCES, f"expected {N_SENTENCES} entries, got {len(SHOTS)}"
 
+# Beats: a sentence group with its own beats is cut into one scene per beat, each with its own action.
+# Key = the sentence index that starts the group (see build_storyboard.py --plan).
+def B(characters, props, bg=None, camera=None):
+    b = {"characters": list(characters), "props": list(props)}
+    if bg is not None:
+        b["bg"] = bg
+    if camera is not None:
+        b["camera"] = camera
+    return b
+
+
+BEATS = {
+    # UNESCO's count of languages (kitchen, pointing at the chart), then the languages at risk (street, sad).
+    47: [
+        B([C("P", 0.40, "point", 1)], [P("book", 0.72, 0.52, 0.9), P("chart", 0.20, 0.36, 1.0)], "kitchen", "push-in"),
+        B([C("P", 0.40, "think", 1)], [P("globe", 0.20, 0.36, 1.0), P("family", 0.74, 0.66, 1.0)], "street", "pull-out"),
+    ],
+}
+
 if __name__ == "__main__":
     for i, s in enumerate(SHOTS):
         s["camera"] = CAMS[i % len(CAMS)]
+    for i, bl in BEATS.items():
+        SHOTS[i]["beats"] = bl
     with open("examples/tab02/shots.json", "w", encoding="utf-8") as f:
         json.dump(SHOTS, f, ensure_ascii=False, indent=1)
     print(f"wrote {len(SHOTS)} shots to examples/tab02/shots.json")

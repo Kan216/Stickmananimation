@@ -186,6 +186,11 @@ for gi, g in enumerate(groups):
             trans, tdur = "flash", 0.4
         # identical visuals in a row are one shot: extend the previous scene instead of cutting to a copy
         sig = json.dumps({"bg": bg, "props": props, "chars": chars}, sort_keys=True)
+        if scenes and scenes[-1].get("_sig") == sig and (e - scenes[-1]["start"]) > MAX_SCENE:
+            # too long to merge, but an exact copy of the scene before: change the figure's pose so it is not a duplicate
+            for ch in chars:
+                ch["pose"] = "think" if ch["pose"] != "think" else "happy"
+            sig = json.dumps({"bg": bg, "props": props, "chars": chars}, sort_keys=True)
         if scenes and scenes[-1].get("_sig") == sig and (e - scenes[-1]["start"]) <= MAX_SCENE:  # pieces of one long group stay separate, each with its own camera
             scenes[-1]["end"] = round(e, 2)
             scenes[-1]["narration"] += " " + text

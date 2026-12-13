@@ -436,18 +436,13 @@
     },
     {
       "start": 270.1,
-      "end": 274.08,
-      "text": "ယူနက်စကို အဖွဲ့ကြီးရဲ့ ခန့်မှန်းချက်တွေအရ ကမ္ဘာပေါ်မှာ ရှိနေတဲ့ ဘာသာစကား"
+      "end": 276.06,
+      "text": "ယူနက်စကို အဖွဲ့ကြီးရဲ့ ခန့်မှန်းချက်တွေအရ ကမ္ဘာပေါ်မှာ ရှိနေတဲ့ ဘာသာစကား ခုနစ်ထောင်နီးပါးထဲက ထောင်နဲ့ချီတဲ့"
     },
     {
-      "start": 274.08,
-      "end": 278.05,
-      "text": "ခုနစ်ထောင်နီးပါးထဲက ထောင်နဲ့ချီတဲ့ ဘာသာစကားတွေဟာ အင်တာနက်ခေတ်မှာတောင်"
-    },
-    {
-      "start": 278.05,
+      "start": 276.06,
       "end": 282.03,
-      "text": "ပျောက်ကွယ်လုနီးပါး အန္တရာယ်နဲ့ ရင်ဆိုင်နေရပြီးသားပါ...။"
+      "text": "ဘာသာစကားတွေဟာ အင်တာနက်ခေတ်မှာတောင် ပျောက်ကွယ်လုနီးပါး အန္တရာယ်နဲ့ ရင်ဆိုင်နေရပြီးသားပါ...။"
     },
     {
       "start": 282.03,
@@ -1187,7 +1182,7 @@
           "id": "p0",
           "x": 0.4,
           "facing": 1,
-          "pose": "stand",
+          "pose": "think",
           "color": "#f2c14e",
           "backpack": true
         }
@@ -1481,7 +1476,7 @@
           "id": "p0",
           "x": 0.4,
           "facing": 1,
-          "pose": "think",
+          "pose": "happy",
           "color": "#f2c14e",
           "backpack": true
         }
@@ -1650,7 +1645,7 @@
           "id": "p0",
           "x": 0.4,
           "facing": 1,
-          "pose": "wave",
+          "pose": "think",
           "color": "#f2c14e",
           "backpack": true
         }
@@ -2121,7 +2116,7 @@
           "id": "p0",
           "x": 0.4,
           "facing": 1,
-          "pose": "point",
+          "pose": "think",
           "color": "#f2c14e",
           "backpack": true,
           "y": 0.74
@@ -2291,7 +2286,7 @@
           "id": "p0",
           "x": 0.3,
           "facing": 1,
-          "pose": "walk",
+          "pose": "think",
           "color": "#f2c14e",
           "backpack": true,
           "walkTo": 0.52
@@ -2388,7 +2383,7 @@
           "id": "p0",
           "x": 0.4,
           "facing": 1,
-          "pose": "carry",
+          "pose": "think",
           "color": "#f2c14e",
           "backpack": true
         }
@@ -2556,7 +2551,7 @@
           "id": "p0",
           "x": 0.4,
           "facing": 1,
-          "pose": "point",
+          "pose": "think",
           "color": "#f2c14e",
           "backpack": true
         }
@@ -3088,8 +3083,8 @@
       "id": "scene-053",
       "group": 45,
       "start": 270.1,
-      "end": 278.05,
-      "narration": "ယူနက်စကို အဖွဲ့ကြီးရဲ့ ခန့်မှန်းချက်တွေအရ ကမ္ဘာပေါ်မှာ ရှိနေတဲ့ ဘာသာစကား ခုနစ်ထောင်နီးပါးထဲက ထောင်နဲ့ချီတဲ့ ဘာသာစကားတွေဟာ အင်တာနက်ခေတ်မှာတောင်",
+      "end": 276.06,
+      "narration": "ယူနက်စကို အဖွဲ့ကြီးရဲ့ ခန့်မှန်းချက်တွေအရ ကမ္ဘာပေါ်မှာ ရှိနေတဲ့ ဘာသာစကား ခုနစ်ထောင်နီးပါးထဲက ထောင်နဲ့ချီတဲ့",
       "background": "kitchen",
       "palette": {
         "base": "#e9e3d6",
@@ -3120,8 +3115,8 @@
         }
       ],
       "camera": {
-        "move": "pan-right",
-        "amount": 0.06
+        "move": "push-in",
+        "amount": 0.12
       },
       "transitionIn": "cut",
       "transitionDuration": 0.5
@@ -3129,25 +3124,25 @@
     {
       "id": "scene-054",
       "group": 45,
-      "start": 278.05,
+      "start": 276.06,
       "end": 282.03,
-      "narration": "ပျောက်ကွယ်လုနီးပါး အန္တရာယ်နဲ့ ရင်ဆိုင်နေရပြီးသားပါ...။",
-      "background": "kitchen",
+      "narration": "ဘာသာစကားတွေဟာ အင်တာနက်ခေတ်မှာတောင် ပျောက်ကွယ်လုနီးပါး အန္တရာယ်နဲ့ ရင်ဆိုင်နေရပြီးသားပါ...။",
+      "background": "street",
       "palette": {
-        "base": "#e9e3d6",
-        "accent": "#3f8f5a"
+        "base": "#7d8ea0",
+        "accent": "#e0b04a"
       },
       "props": [
         {
-          "kind": "book",
-          "x": 0.72,
-          "y": 0.52,
-          "scale": 0.9
-        },
-        {
-          "kind": "chart",
+          "kind": "globe",
           "x": 0.2,
           "y": 0.36,
+          "scale": 1.0
+        },
+        {
+          "kind": "family",
+          "x": 0.74,
+          "y": 0.66,
           "scale": 1.0
         }
       ],
@@ -3156,14 +3151,14 @@
           "id": "p0",
           "x": 0.4,
           "facing": 1,
-          "pose": "point",
+          "pose": "think",
           "color": "#f2c14e",
           "backpack": true
         }
       ],
       "camera": {
-        "move": "pan-right",
-        "amount": 0.06
+        "move": "pull-out",
+        "amount": 0.12
       },
       "transitionIn": "cut",
       "transitionDuration": 0.5
@@ -3409,7 +3404,7 @@
           "id": "p0",
           "x": 0.3,
           "facing": 1,
-          "pose": "walk",
+          "pose": "think",
           "color": "#f2c14e",
           "backpack": true,
           "walkTo": 0.54
@@ -4432,7 +4427,7 @@
           "id": "p0",
           "x": 0.4,
           "facing": 1,
-          "pose": "think",
+          "pose": "happy",
           "color": "#f2c14e",
           "backpack": true
         }
@@ -4516,7 +4511,7 @@
           "id": "p0",
           "x": 0.4,
           "facing": 1,
-          "pose": "sad",
+          "pose": "think",
           "color": "#f2c14e",
           "backpack": true
         }
@@ -4793,7 +4788,7 @@
           "id": "p0",
           "x": 0.4,
           "facing": 1,
-          "pose": "point",
+          "pose": "think",
           "color": "#f2c14e",
           "backpack": true
         }
