@@ -1030,7 +1030,7 @@
         }
       ],
       "camera": {
-        "move": "pull-out",
+        "move": "push-in",
         "amount": 0.12
       },
       "transitionIn": "cut",
@@ -1055,10 +1055,10 @@
           "scale": 1.0
         },
         {
-          "kind": "moon",
-          "x": 0.82,
-          "y": 0.3,
-          "scale": 0.9
+          "kind": "sun",
+          "x": 0.86,
+          "y": 0.44,
+          "scale": 0.8
         },
         {
           "kind": "zzz",
@@ -1184,16 +1184,17 @@
       },
       "props": [
         {
-          "kind": "sun",
-          "x": 0.76,
-          "y": 0.26,
-          "scale": 1.0
+          "kind": "clock",
+          "x": 0.2,
+          "y": 0.42,
+          "scale": 0.9
         },
         {
           "kind": "passcar",
-          "x": 0.05,
+          "x": 0.98,
           "y": 0.86,
-          "scale": 1.0
+          "scale": 1.0,
+          "tx": 0.7
         }
       ],
       "characters": [
@@ -1201,7 +1202,7 @@
           "id": "p0",
           "x": 0.4,
           "facing": 1,
-          "pose": "point",
+          "pose": "glance",
           "color": "#f2c14e",
           "backpack": true
         }
@@ -1274,10 +1275,10 @@
       },
       "props": [
         {
-          "kind": "sun",
-          "x": 0.16,
-          "y": 0.26,
-          "scale": 0.9
+          "kind": "brain",
+          "x": 0.74,
+          "y": 0.3,
+          "scale": 1.0
         },
         {
           "kind": "passpigeon",
@@ -1322,16 +1323,16 @@
       },
       "props": [
         {
-          "kind": "brain",
-          "x": 0.74,
-          "y": 0.3,
-          "scale": 1.0
-        },
-        {
           "kind": "heart",
           "x": 0.16,
           "y": 0.4,
           "scale": 0.9
+        },
+        {
+          "kind": "calendar",
+          "x": 0.8,
+          "y": 0.34,
+          "scale": 1.0
         }
       ],
       "characters": [
@@ -1371,14 +1372,8 @@
         },
         {
           "kind": "hourglass",
-          "x": 0.36,
+          "x": 0.4,
           "y": 0.44,
-          "scale": 1.0
-        },
-        {
-          "kind": "calendar",
-          "x": 0.66,
-          "y": 0.34,
           "scale": 1.0
         }
       ],
@@ -1403,8 +1398,8 @@
       "id": "scene-013",
       "group": 5,
       "start": 27.23,
-      "end": 30.05,
-      "narration": "ကျွန်တော်တို့ လူသားတွေ တစ်သက်တာမှာ အိပ်စက်ခြင်းအတွက် ဘယ်လောက်အထိ",
+      "end": 32.86,
+      "narration": "ကျွန်တော်တို့ လူသားတွေ တစ်သက်တာမှာ အိပ်စက်ခြင်းအတွက် ဘယ်လောက်အထိ အချိန်ပေးနေရသလဲ ဆိုတာကို ခဏလောက် တွက်ကြည့်ရအောင်။",
       "background": "room",
       "palette": {
         "base": "#c98a52",
@@ -1413,15 +1408,15 @@
       "props": [
         {
           "kind": "bed",
-          "x": 0.16,
+          "x": 0.22,
           "y": 0.66,
-          "scale": 0.9
+          "scale": 1.0
         },
         {
-          "kind": "plant",
-          "x": 0.88,
-          "y": 0.66,
-          "scale": 0.9
+          "kind": "hourglass",
+          "x": 0.66,
+          "y": 0.44,
+          "scale": 1.1
         }
       ],
       "characters": [
@@ -1443,56 +1438,6 @@
     },
     {
       "id": "scene-014",
-      "group": 5,
-      "start": 30.05,
-      "end": 32.86,
-      "narration": "အချိန်ပေးနေရသလဲ ဆိုတာကို ခဏလောက် တွက်ကြည့်ရအောင်။",
-      "background": "room",
-      "palette": {
-        "base": "#c98a52",
-        "accent": "#6b8f4e"
-      },
-      "props": [
-        {
-          "kind": "hourglass",
-          "x": 0.74,
-          "y": 0.4,
-          "scale": 1.0,
-          "at": 0.0,
-          "cue": "အချိန်ပေးနေရသလဲ"
-        },
-        {
-          "kind": "bed",
-          "x": 0.16,
-          "y": 0.66,
-          "scale": 0.9
-        },
-        {
-          "kind": "plant",
-          "x": 0.88,
-          "y": 0.66,
-          "scale": 0.9
-        }
-      ],
-      "characters": [
-        {
-          "id": "p0",
-          "x": 0.42,
-          "facing": 1,
-          "pose": "think",
-          "color": "#f2c14e",
-          "backpack": true
-        }
-      ],
-      "camera": {
-        "move": "static",
-        "amount": 0.06
-      },
-      "transitionIn": "cut",
-      "transitionDuration": 0.5
-    },
-    {
-      "id": "scene-015",
       "group": 6,
       "start": 32.86,
       "end": 37.06,
@@ -1548,7 +1493,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-016",
+      "id": "scene-015",
       "group": 6,
       "start": 37.06,
       "end": 41.27,
@@ -1611,7 +1556,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-017",
+      "id": "scene-016",
       "group": 7,
       "start": 41.27,
       "end": 44.28,
@@ -1661,7 +1606,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-018",
+      "id": "scene-017",
       "group": 7,
       "start": 44.28,
       "end": 47.29,
@@ -1710,7 +1655,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-019",
+      "id": "scene-018",
       "group": 8,
       "start": 47.29,
       "end": 50.46,
@@ -1760,7 +1705,7 @@
       "transitionDuration": 0.4
     },
     {
-      "id": "scene-020",
+      "id": "scene-019",
       "group": 8,
       "start": 50.46,
       "end": 53.63,
@@ -1809,7 +1754,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-021",
+      "id": "scene-020",
       "group": 9,
       "start": 53.63,
       "end": 57.56,
@@ -1859,7 +1804,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-022",
+      "id": "scene-021",
       "group": 10,
       "start": 57.56,
       "end": 61.63,
@@ -1901,7 +1846,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-023",
+      "id": "scene-022",
       "group": 10,
       "start": 61.63,
       "end": 65.7,
@@ -1951,7 +1896,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-024",
+      "id": "scene-023",
       "group": 11,
       "start": 65.7,
       "end": 69.8,
@@ -2001,7 +1946,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-025",
+      "id": "scene-024",
       "group": 12,
       "start": 69.8,
       "end": 72.56,
@@ -2044,7 +1989,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-026",
+      "id": "scene-025",
       "group": 12,
       "start": 72.56,
       "end": 75.33,
@@ -2095,7 +2040,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-027",
+      "id": "scene-026",
       "group": 13,
       "start": 75.33,
       "end": 79.41,
@@ -2137,7 +2082,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-028",
+      "id": "scene-027",
       "group": 13,
       "start": 79.41,
       "end": 83.49,
@@ -2187,7 +2132,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-029",
+      "id": "scene-028",
       "group": 14,
       "start": 83.49,
       "end": 86.22,
@@ -2237,7 +2182,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-030",
+      "id": "scene-029",
       "group": 14,
       "start": 86.22,
       "end": 88.94,
@@ -2286,7 +2231,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-031",
+      "id": "scene-030",
       "group": 15,
       "start": 88.94,
       "end": 93.3,
@@ -2329,7 +2274,7 @@
       "transitionDuration": 0.4
     },
     {
-      "id": "scene-032",
+      "id": "scene-031",
       "group": 15,
       "start": 93.3,
       "end": 97.66,
@@ -2380,7 +2325,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-033",
+      "id": "scene-032",
       "group": 16,
       "start": 97.66,
       "end": 101.01,
@@ -2430,7 +2375,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-034",
+      "id": "scene-033",
       "group": 17,
       "start": 101.01,
       "end": 104.82,
@@ -2480,7 +2425,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-035",
+      "id": "scene-034",
       "group": 18,
       "start": 104.82,
       "end": 108.78,
@@ -2530,7 +2475,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-036",
+      "id": "scene-035",
       "group": 18,
       "start": 108.78,
       "end": 112.75,
@@ -2579,7 +2524,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-037",
+      "id": "scene-036",
       "group": 19,
       "start": 112.75,
       "end": 117.09,
@@ -2629,7 +2574,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-038",
+      "id": "scene-037",
       "group": 20,
       "start": 117.09,
       "end": 119.31,
@@ -2678,7 +2623,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-039",
+      "id": "scene-038",
       "group": 20,
       "start": 119.31,
       "end": 121.52,
@@ -2735,7 +2680,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-040",
+      "id": "scene-039",
       "group": 21,
       "start": 121.52,
       "end": 125.72,
@@ -2777,7 +2722,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-041",
+      "id": "scene-040",
       "group": 21,
       "start": 125.72,
       "end": 129.91,
@@ -2827,7 +2772,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-042",
+      "id": "scene-041",
       "group": 22,
       "start": 129.91,
       "end": 134.64,
@@ -2877,7 +2822,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-043",
+      "id": "scene-042",
       "group": 22,
       "start": 134.64,
       "end": 139.37,
@@ -2926,7 +2871,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-044",
+      "id": "scene-043",
       "group": 23,
       "start": 139.37,
       "end": 143.74,
@@ -2976,7 +2921,7 @@
       "transitionDuration": 0.4
     },
     {
-      "id": "scene-045",
+      "id": "scene-044",
       "group": 24,
       "start": 143.74,
       "end": 147.06,
@@ -3027,7 +2972,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-046",
+      "id": "scene-045",
       "group": 24,
       "start": 147.06,
       "end": 150.38,
@@ -3077,7 +3022,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-047",
+      "id": "scene-046",
       "group": 25,
       "start": 150.38,
       "end": 152.86,
@@ -3127,7 +3072,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-048",
+      "id": "scene-047",
       "group": 25,
       "start": 152.86,
       "end": 155.33,
@@ -3176,7 +3121,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-049",
+      "id": "scene-048",
       "group": 26,
       "start": 155.33,
       "end": 158.23,
@@ -3226,7 +3171,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-050",
+      "id": "scene-049",
       "group": 26,
       "start": 158.23,
       "end": 164.03,
@@ -3275,7 +3220,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-051",
+      "id": "scene-050",
       "group": 27,
       "start": 164.03,
       "end": 167.63,
@@ -3325,7 +3270,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-052",
+      "id": "scene-051",
       "group": 28,
       "start": 167.63,
       "end": 172.06,
@@ -3367,7 +3312,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-053",
+      "id": "scene-052",
       "group": 28,
       "start": 172.06,
       "end": 176.5,
@@ -3417,7 +3362,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-054",
+      "id": "scene-053",
       "group": 29,
       "start": 176.5,
       "end": 180.87,
@@ -3468,7 +3413,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-055",
+      "id": "scene-054",
       "group": 30,
       "start": 180.87,
       "end": 183.61,
@@ -3518,7 +3463,7 @@
       "transitionDuration": 0.4
     },
     {
-      "id": "scene-056",
+      "id": "scene-055",
       "group": 30,
       "start": 183.61,
       "end": 186.35,
@@ -3567,7 +3512,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-057",
+      "id": "scene-056",
       "group": 31,
       "start": 186.35,
       "end": 188.5,
@@ -3617,7 +3562,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-058",
+      "id": "scene-057",
       "group": 31,
       "start": 188.5,
       "end": 190.64,
@@ -3666,7 +3611,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-059",
+      "id": "scene-058",
       "group": 32,
       "start": 190.64,
       "end": 194.25,
@@ -3716,7 +3661,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-060",
+      "id": "scene-059",
       "group": 33,
       "start": 194.25,
       "end": 198.93,
@@ -3766,7 +3711,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-061",
+      "id": "scene-060",
       "group": 34,
       "start": 198.93,
       "end": 201.38,
@@ -3816,7 +3761,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-062",
+      "id": "scene-061",
       "group": 34,
       "start": 201.38,
       "end": 203.82,
@@ -3865,7 +3810,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-063",
+      "id": "scene-062",
       "group": 35,
       "start": 203.82,
       "end": 212.15,
@@ -3914,7 +3859,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-064",
+      "id": "scene-063",
       "group": 36,
       "start": 212.15,
       "end": 215.76,
@@ -3964,7 +3909,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-065",
+      "id": "scene-064",
       "group": 36,
       "start": 215.76,
       "end": 219.36,
@@ -4021,7 +3966,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-066",
+      "id": "scene-065",
       "group": 36,
       "start": 219.36,
       "end": 222.97,
@@ -4077,7 +4022,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-067",
+      "id": "scene-066",
       "group": 37,
       "start": 222.97,
       "end": 226.85,
@@ -4127,7 +4072,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-068",
+      "id": "scene-067",
       "group": 38,
       "start": 226.85,
       "end": 229.93,
@@ -4177,7 +4122,7 @@
       "transitionDuration": 0.4
     },
     {
-      "id": "scene-069",
+      "id": "scene-068",
       "group": 38,
       "start": 229.93,
       "end": 233.0,
@@ -4234,7 +4179,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-070",
+      "id": "scene-069",
       "group": 39,
       "start": 233.0,
       "end": 237.05,
@@ -4284,7 +4229,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-071",
+      "id": "scene-070",
       "group": 39,
       "start": 237.05,
       "end": 241.1,
@@ -4333,7 +4278,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-072",
+      "id": "scene-071",
       "group": 40,
       "start": 241.1,
       "end": 246.7,
@@ -4383,7 +4328,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-073",
+      "id": "scene-072",
       "group": 40,
       "start": 246.7,
       "end": 252.3,
@@ -4432,7 +4377,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-074",
+      "id": "scene-073",
       "group": 41,
       "start": 252.3,
       "end": 255.4,
@@ -4478,7 +4423,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-075",
+      "id": "scene-074",
       "group": 41,
       "start": 255.4,
       "end": 258.49,
@@ -4522,7 +4467,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-076",
+      "id": "scene-075",
       "group": 42,
       "start": 258.49,
       "end": 262.46,
@@ -4584,7 +4529,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-077",
+      "id": "scene-076",
       "group": 42,
       "start": 262.46,
       "end": 266.42,
@@ -4653,7 +4598,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-078",
+      "id": "scene-077",
       "group": 43,
       "start": 266.42,
       "end": 268.54,
@@ -4695,7 +4640,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-079",
+      "id": "scene-078",
       "group": 43,
       "start": 268.54,
       "end": 270.66,
@@ -4745,7 +4690,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-080",
+      "id": "scene-079",
       "group": 44,
       "start": 270.66,
       "end": 274.19,
@@ -4795,7 +4740,7 @@
       "transitionDuration": 0.4
     },
     {
-      "id": "scene-081",
+      "id": "scene-080",
       "group": 45,
       "start": 274.19,
       "end": 277.5,
@@ -4845,7 +4790,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-082",
+      "id": "scene-081",
       "group": 45,
       "start": 277.5,
       "end": 280.8,
@@ -4894,7 +4839,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-083",
+      "id": "scene-082",
       "group": 46,
       "start": 280.8,
       "end": 286.0,
@@ -4944,7 +4889,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-084",
+      "id": "scene-083",
       "group": 47,
       "start": 286.0,
       "end": 287.85,
@@ -4986,7 +4931,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-085",
+      "id": "scene-084",
       "group": 47,
       "start": 287.85,
       "end": 289.69,
@@ -5036,7 +4981,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-086",
+      "id": "scene-085",
       "group": 48,
       "start": 289.69,
       "end": 293.77,
@@ -5087,7 +5032,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-087",
+      "id": "scene-086",
       "group": 49,
       "start": 293.77,
       "end": 297.38,
@@ -5137,7 +5082,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-088",
+      "id": "scene-087",
       "group": 49,
       "start": 297.38,
       "end": 300.98,
@@ -5186,7 +5131,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-089",
+      "id": "scene-088",
       "group": 50,
       "start": 300.98,
       "end": 307.96,
@@ -5228,7 +5173,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-090",
+      "id": "scene-089",
       "group": 50,
       "start": 307.96,
       "end": 311.45,
@@ -5278,7 +5223,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-091",
+      "id": "scene-090",
       "group": 51,
       "start": 311.45,
       "end": 314.39,
@@ -5329,7 +5274,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-092",
+      "id": "scene-091",
       "group": 51,
       "start": 314.39,
       "end": 317.33,
@@ -5379,7 +5324,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-093",
+      "id": "scene-092",
       "group": 52,
       "start": 317.33,
       "end": 320.6,
@@ -5429,7 +5374,7 @@
       "transitionDuration": 0.4
     },
     {
-      "id": "scene-094",
+      "id": "scene-093",
       "group": 53,
       "start": 320.6,
       "end": 324.15,
@@ -5485,7 +5430,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-095",
+      "id": "scene-094",
       "group": 53,
       "start": 324.15,
       "end": 327.69,
@@ -5556,7 +5501,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-096",
+      "id": "scene-095",
       "group": 53,
       "start": 327.69,
       "end": 331.24,
@@ -5625,7 +5570,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-097",
+      "id": "scene-096",
       "group": 54,
       "start": 331.24,
       "end": 334.68,
@@ -5675,7 +5620,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-098",
+      "id": "scene-097",
       "group": 54,
       "start": 334.68,
       "end": 338.11,
@@ -5724,7 +5669,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-099",
+      "id": "scene-098",
       "group": 55,
       "start": 338.11,
       "end": 342.39,
@@ -5775,7 +5720,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-100",
+      "id": "scene-099",
       "group": 56,
       "start": 342.39,
       "end": 345.87,
@@ -5817,7 +5762,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-101",
+      "id": "scene-100",
       "group": 56,
       "start": 345.87,
       "end": 349.36,
@@ -5867,7 +5812,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-102",
+      "id": "scene-101",
       "group": 56,
       "start": 349.36,
       "end": 352.84,
@@ -5916,7 +5861,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-103",
+      "id": "scene-102",
       "group": 57,
       "start": 352.84,
       "end": 355.55,
@@ -5986,7 +5931,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-104",
+      "id": "scene-103",
       "group": 57,
       "start": 355.55,
       "end": 358.27,
@@ -6054,7 +5999,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-105",
+      "id": "scene-104",
       "group": 58,
       "start": 358.27,
       "end": 361.6,
@@ -6113,7 +6058,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-106",
+      "id": "scene-105",
       "group": 59,
       "start": 361.6,
       "end": 364.84,
@@ -6164,7 +6109,7 @@
       "transitionDuration": 0.4
     },
     {
-      "id": "scene-107",
+      "id": "scene-106",
       "group": 59,
       "start": 364.84,
       "end": 368.08,
@@ -6223,7 +6168,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-108",
+      "id": "scene-107",
       "group": 60,
       "start": 368.08,
       "end": 370.78,
@@ -6268,7 +6213,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-109",
+      "id": "scene-108",
       "group": 60,
       "start": 370.78,
       "end": 373.48,
@@ -6312,7 +6257,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-110",
+      "id": "scene-109",
       "group": 61,
       "start": 373.48,
       "end": 376.57,
@@ -6363,7 +6308,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-111",
+      "id": "scene-110",
       "group": 61,
       "start": 376.57,
       "end": 379.66,
@@ -6421,7 +6366,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-112",
+      "id": "scene-111",
       "group": 62,
       "start": 379.66,
       "end": 382.34,
@@ -6471,7 +6416,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-113",
+      "id": "scene-112",
       "group": 62,
       "start": 382.34,
       "end": 385.01,
@@ -6520,7 +6465,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-114",
+      "id": "scene-113",
       "group": 63,
       "start": 385.01,
       "end": 388.61,
@@ -6570,7 +6515,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-115",
+      "id": "scene-114",
       "group": 63,
       "start": 388.61,
       "end": 392.2,
@@ -6619,7 +6564,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-116",
+      "id": "scene-115",
       "group": 64,
       "start": 392.2,
       "end": 394.6,
@@ -6669,7 +6614,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-117",
+      "id": "scene-116",
       "group": 64,
       "start": 394.6,
       "end": 397.0,
@@ -6718,7 +6663,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-118",
+      "id": "scene-117",
       "group": 65,
       "start": 397.0,
       "end": 400.64,
@@ -6768,7 +6713,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-119",
+      "id": "scene-118",
       "group": 65,
       "start": 400.64,
       "end": 404.29,
@@ -6817,7 +6762,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-120",
+      "id": "scene-119",
       "group": 66,
       "start": 404.29,
       "end": 406.99,
@@ -6867,7 +6812,7 @@
       "transitionDuration": 0.4
     },
     {
-      "id": "scene-121",
+      "id": "scene-120",
       "group": 66,
       "start": 406.99,
       "end": 409.69,
@@ -6916,7 +6861,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-122",
+      "id": "scene-121",
       "group": 67,
       "start": 409.69,
       "end": 414.04,
@@ -6961,7 +6906,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-123",
+      "id": "scene-122",
       "group": 67,
       "start": 414.04,
       "end": 418.39,
@@ -7005,7 +6950,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-124",
+      "id": "scene-123",
       "group": 68,
       "start": 418.39,
       "end": 425.44,
@@ -7047,7 +6992,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-125",
+      "id": "scene-124",
       "group": 68,
       "start": 425.44,
       "end": 428.96,
@@ -7097,7 +7042,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-126",
+      "id": "scene-125",
       "group": 69,
       "start": 428.96,
       "end": 431.95,
@@ -7147,7 +7092,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-127",
+      "id": "scene-126",
       "group": 69,
       "start": 431.95,
       "end": 434.95,
@@ -7196,7 +7141,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-128",
+      "id": "scene-127",
       "group": 70,
       "start": 434.95,
       "end": 438.77,
@@ -7242,7 +7187,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-129",
+      "id": "scene-128",
       "group": 70,
       "start": 438.77,
       "end": 442.6,
@@ -7286,7 +7231,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-130",
+      "id": "scene-129",
       "group": 71,
       "start": 442.6,
       "end": 446.59,
@@ -7334,7 +7279,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-131",
+      "id": "scene-130",
       "group": 71,
       "start": 446.59,
       "end": 450.57,
@@ -7390,7 +7335,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-132",
+      "id": "scene-131",
       "group": 72,
       "start": 450.57,
       "end": 455.77,
@@ -7440,7 +7385,7 @@
       "transitionDuration": 0.4
     },
     {
-      "id": "scene-133",
+      "id": "scene-132",
       "group": 72,
       "start": 455.77,
       "end": 460.98,
@@ -7489,7 +7434,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-134",
+      "id": "scene-133",
       "group": 73,
       "start": 460.98,
       "end": 465.83,
@@ -7535,7 +7480,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-135",
+      "id": "scene-134",
       "group": 73,
       "start": 465.83,
       "end": 470.67,
@@ -7579,7 +7524,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-136",
+      "id": "scene-135",
       "group": 74,
       "start": 470.67,
       "end": 479.48,
@@ -7621,7 +7566,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-137",
+      "id": "scene-136",
       "group": 74,
       "start": 479.48,
       "end": 483.89,
@@ -7671,7 +7616,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-138",
+      "id": "scene-137",
       "group": 75,
       "start": 483.89,
       "end": 488.49,
@@ -7741,7 +7686,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-139",
+      "id": "scene-138",
       "group": 75,
       "start": 488.49,
       "end": 493.09,
@@ -7809,7 +7754,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-140",
+      "id": "scene-139",
       "group": 76,
       "start": 493.09,
       "end": 496.49,
@@ -7854,7 +7799,7 @@
       "transitionDuration": 0.4
     },
     {
-      "id": "scene-141",
+      "id": "scene-140",
       "group": 76,
       "start": 496.49,
       "end": 499.88,
@@ -7898,7 +7843,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-142",
+      "id": "scene-141",
       "group": 77,
       "start": 499.88,
       "end": 502.59,
@@ -7949,7 +7894,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-143",
+      "id": "scene-142",
       "group": 77,
       "start": 502.59,
       "end": 505.3,
@@ -7999,7 +7944,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-144",
+      "id": "scene-143",
       "group": 78,
       "start": 505.3,
       "end": 508.21,
@@ -8049,7 +7994,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-145",
+      "id": "scene-144",
       "group": 78,
       "start": 508.21,
       "end": 511.12,
@@ -8098,7 +8043,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-146",
+      "id": "scene-145",
       "group": 79,
       "start": 511.12,
       "end": 514.59,
@@ -8140,7 +8085,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-147",
+      "id": "scene-146",
       "group": 79,
       "start": 514.59,
       "end": 518.07,
@@ -8190,7 +8135,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-148",
+      "id": "scene-147",
       "group": 79,
       "start": 518.07,
       "end": 521.54,
@@ -8239,7 +8184,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-149",
+      "id": "scene-148",
       "group": 80,
       "start": 521.54,
       "end": 525.98,
@@ -8289,7 +8234,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-150",
+      "id": "scene-149",
       "group": 81,
       "start": 525.98,
       "end": 528.65,
@@ -8339,7 +8284,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-151",
+      "id": "scene-150",
       "group": 81,
       "start": 528.65,
       "end": 531.32,
@@ -8388,7 +8333,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-152",
+      "id": "scene-151",
       "group": 82,
       "start": 531.32,
       "end": 534.68,
@@ -8437,7 +8382,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-153",
+      "id": "scene-152",
       "group": 82,
       "start": 534.68,
       "end": 538.05,
@@ -8494,7 +8439,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-154",
+      "id": "scene-153",
       "group": 83,
       "start": 538.05,
       "end": 540.69,
@@ -8545,7 +8490,7 @@
       "transitionDuration": 0.4
     },
     {
-      "id": "scene-155",
+      "id": "scene-154",
       "group": 83,
       "start": 540.69,
       "end": 543.34,
@@ -8595,7 +8540,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-156",
+      "id": "scene-155",
       "group": 84,
       "start": 543.34,
       "end": 548.46,
@@ -8644,7 +8589,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-157",
+      "id": "scene-156",
       "group": 85,
       "start": 548.46,
       "end": 551.16,
@@ -8686,7 +8631,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-158",
+      "id": "scene-157",
       "group": 85,
       "start": 551.16,
       "end": 553.87,
@@ -8736,7 +8681,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-159",
+      "id": "scene-158",
       "group": 86,
       "start": 553.87,
       "end": 557.51,
@@ -8778,7 +8723,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-160",
+      "id": "scene-159",
       "group": 86,
       "start": 557.51,
       "end": 561.15,
@@ -8828,7 +8773,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-161",
+      "id": "scene-160",
       "group": 87,
       "start": 561.15,
       "end": 564.35,
@@ -8878,7 +8823,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-162",
+      "id": "scene-161",
       "group": 88,
       "start": 564.35,
       "end": 567.61,
@@ -8920,7 +8865,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-163",
+      "id": "scene-162",
       "group": 88,
       "start": 567.61,
       "end": 570.87,
