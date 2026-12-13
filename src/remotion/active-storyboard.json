@@ -3200,10 +3200,10 @@
       "start": 114.92,
       "end": 117.09,
       "narration": "ဖော်ထုတ်ပြသထားပါတယ်။",
-      "background": "studio",
+      "background": "hall",
       "palette": {
-        "base": "#1d3360",
-        "accent": "#e0523a"
+        "base": "#e9e0cf",
+        "accent": "#d1473a"
       },
       "props": [
         {
@@ -3370,10 +3370,10 @@
       "start": 124.32,
       "end": 127.11,
       "narration": "အယ်လ်ဇိုင်းမားလို ရောဂါတွေနဲ့ ဆက်စပ်နေတဲ့",
-      "background": "studio",
+      "background": "hall",
       "palette": {
-        "base": "#1d3360",
-        "accent": "#e0523a"
+        "base": "#e9e0cf",
+        "accent": "#d1473a"
       },
       "props": [
         {
@@ -3960,10 +3960,10 @@
       "start": 161.13,
       "end": 164.03,
       "narration": "ဦးနှောက်နဲ့ ခန္ဓာကိုယ်ကို အပြည့်အဝ ပြန်ပြုပြင်နိုင်သွားပြီ...",
-      "background": "studio",
+      "background": "hall",
       "palette": {
-        "base": "#1d3360",
-        "accent": "#e0523a"
+        "base": "#e9e0cf",
+        "accent": "#d1473a"
       },
       "props": [
         {
@@ -5999,10 +5999,10 @@
       "start": 278.6,
       "end": 280.8,
       "narration": "ယူဆကြည့်ရင်တောင်...",
-      "background": "studio",
+      "background": "room",
       "palette": {
-        "base": "#1d3360",
-        "accent": "#e0523a"
+        "base": "#c98a52",
+        "accent": "#6b8f4e"
       },
       "props": [
         {
@@ -9067,10 +9067,10 @@
       "start": 455.77,
       "end": 460.98,
       "narration": "အိပ်စက်ဖို့ မလိုအပ်ခြင်းက မယုံနိုင်စရာ အကျိုးကျေးဇူးတွေကို ပေးစွမ်းနိုင်ပါတယ်။",
-      "background": "studio",
+      "background": "hall",
       "palette": {
-        "base": "#1d3360",
-        "accent": "#e0523a"
+        "base": "#e9e0cf",
+        "accent": "#d1473a"
       },
       "props": [
         {
@@ -9160,10 +9160,10 @@
       "start": 464.21,
       "end": 467.44,
       "narration": "ဖန်တီးနိုင်စွမ်းတွေ တိုးပွားလာမယ်၊ နိုးကြားနေတဲ့",
-      "background": "studio",
+      "background": "hall",
       "palette": {
-        "base": "#1d3360",
-        "accent": "#e0523a"
+        "base": "#e9e0cf",
+        "accent": "#d1473a"
       },
       "props": [
         {
@@ -9413,10 +9413,10 @@
       "start": 483.89,
       "end": 488.49,
       "narration": "ဒါကြောင့် အဖြေဟာ နှစ်ခုစလုံး ဖြစ်နေတာပါ။ ဒီစိတ်ကူးစမ်းသပ်ချက်က အိပ်စက်ခြင်းဟာ မကောင်းဘူးလို့",
-      "background": "studio",
+      "background": "hall",
       "palette": {
-        "base": "#1d3360",
-        "accent": "#e0523a"
+        "base": "#e9e0cf",
+        "accent": "#d1473a"
       },
       "props": [
         {

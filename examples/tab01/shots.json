@@ -2129,7 +2129,7 @@
     "camera": "push-in"
    },
    {
-    "bg": "studio",
+    "bg": "hall",
     "characters": [
      {
       "who": "P",
@@ -2316,7 +2316,7 @@
     "camera": "push-in"
    },
    {
-    "bg": "studio",
+    "bg": "hall",
     "characters": [
      {
       "who": "P",
@@ -2868,7 +2868,7 @@
     "camera": "pan-right"
    },
    {
-    "bg": "studio",
+    "bg": "hall",
     "characters": [
      {
       "who": "P",
@@ -4888,7 +4888,7 @@
     "camera": "pan-left"
    },
    {
-    "bg": "studio",
+    "bg": "room",
     "characters": [
      {
       "who": "P",
@@ -7891,7 +7891,7 @@
     "camera": "push-in"
    },
    {
-    "bg": "studio",
+    "bg": "hall",
     "characters": [
      {
       "who": "P",
@@ -7981,7 +7981,7 @@
     "camera": "push-in"
    },
    {
-    "bg": "studio",
+    "bg": "hall",
     "characters": [
      {
       "who": "P",
@@ -8212,7 +8212,7 @@
   "camera": "push-in",
   "beats": [
    {
-    "bg": "studio",
+    "bg": "hall",
     "characters": [
      {
       "who": "P",
