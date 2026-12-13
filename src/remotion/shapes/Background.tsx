@@ -312,7 +312,7 @@ const Snow: React.FC<{ W: number; H: number; layer: LayerFn }> = ({ W, H, layer 
   );
 };
 
-// Indoor hall: back wall with a red stage band, bleachers in rows, pennants on a line, a scoreboard, a wood floor.
+// Indoor hall: back wall with a red stage band, bleachers in rows, pennants on a line, a wood floor (no scoreboard text).
 const Hall: React.FC<{ W: number; H: number; layer: LayerFn }> = ({ W, H, layer }) => {
   const floorY = H * 0.74;
   return (
@@ -321,8 +321,6 @@ const Hall: React.FC<{ W: number; H: number; layer: LayerFn }> = ({ W, H, layer 
       {layer(0.4, (
         <>
           <rect x={W * 0.2} y={H * 0.36} width={W * 0.6} height={H * 0.28} fill="#d1473a" />
-          <rect x={W * 0.36} y={H * 0.4} width={W * 0.28} height={H * 0.1} fill="#222" />
-          <text x={W * 0.5} y={H * 0.47} textAnchor="middle" fontSize={H * 0.07} fontWeight={700} fill="#f2c14e" fontFamily="sans-serif">12:00</text>
           {Array.from({ length: 26 }, (_, i) => (
             <polygon key={i} points={`${i * 90 - 40},${H * 0.12} ${i * 90 + 8},${H * 0.12} ${i * 90 - 16},${H * 0.2}`} fill={["#2b4c8c", "#d1473a", "#f4f4f4"][i % 3]} />
           ))}
