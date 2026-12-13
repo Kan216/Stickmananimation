@@ -121,6 +121,8 @@ npx tsc --noEmit -p .
    Get the user's approval of the image before setting it on YouTube.
 
 ## Storyboard grid gate (every video, before any render)
+- Before the grid is shown, the creative lead review in `.claude/skills/creative-lead/SKILL.md` must pass:
+  narrative fit per beat, the camera plan across the video, and the sent-back notes with what changed.
 - Every video gets a richer scene plan, not only the one the user named: every scene matches its
   narration sentence, with at least two props tied to its words, plus the characters, and a named
   setting where the sentence names a place. The lint enforces the prop count; the grid shows the rest.
