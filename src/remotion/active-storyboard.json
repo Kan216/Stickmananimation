@@ -1591,8 +1591,8 @@
         "move": "push-in",
         "amount": 0.12
       },
-      "transitionIn": "cut",
-      "transitionDuration": 0.5
+      "transitionIn": "flash",
+      "transitionDuration": 0.4
     },
     {
       "id": "scene-016",
@@ -2148,19 +2148,20 @@
       "characters": [
         {
           "id": "p0",
-          "x": 0.42,
+          "x": 0.3,
           "facing": 1,
-          "pose": "think",
+          "pose": "walk",
           "color": "#f2c14e",
-          "backpack": true
+          "backpack": true,
+          "walkTo": 0.55
         }
       ],
       "camera": {
         "move": "pan-right",
         "amount": 0.06
       },
-      "transitionIn": "cut",
-      "transitionDuration": 0.5
+      "transitionIn": "flash",
+      "transitionDuration": 0.4
     },
     {
       "id": "scene-028",
@@ -2198,11 +2199,12 @@
       "characters": [
         {
           "id": "p0",
-          "x": 0.42,
+          "x": 0.3,
           "facing": 1,
-          "pose": "think",
+          "pose": "walk",
           "color": "#f2c14e",
-          "backpack": true
+          "backpack": true,
+          "walkTo": 0.55
         }
       ],
       "camera": {
@@ -2805,8 +2807,8 @@
         "move": "push-in",
         "amount": 0.12
       },
-      "transitionIn": "cut",
-      "transitionDuration": 0.5
+      "transitionIn": "flash",
+      "transitionDuration": 0.4
     },
     {
       "id": "scene-041",
@@ -2846,9 +2848,10 @@
           "id": "p0",
           "x": 0.42,
           "facing": 1,
-          "pose": "sad",
+          "pose": "walk",
           "color": "#f2c14e",
-          "backpack": true
+          "backpack": true,
+          "walkTo": 0.66
         }
       ],
       "camera": {
@@ -2895,9 +2898,10 @@
           "id": "p0",
           "x": 0.42,
           "facing": 1,
-          "pose": "sad",
+          "pose": "walk",
           "color": "#f2c14e",
-          "backpack": true
+          "backpack": true,
+          "walkTo": 0.66
         }
       ],
       "camera": {
@@ -3332,11 +3336,12 @@
       "characters": [
         {
           "id": "p0",
-          "x": 0.42,
+          "x": 0.22,
           "facing": 1,
-          "pose": "point",
+          "pose": "walk",
           "color": "#f2c14e",
-          "backpack": true
+          "backpack": true,
+          "walkTo": 0.55
         }
       ],
       "camera": {
@@ -3393,8 +3398,8 @@
         "move": "pan-right",
         "amount": 0.06
       },
-      "transitionIn": "cut",
-      "transitionDuration": 0.5
+      "transitionIn": "flash",
+      "transitionDuration": 0.4
     },
     {
       "id": "scene-053",
@@ -3779,9 +3784,10 @@
           "id": "p0",
           "x": 0.42,
           "facing": 1,
-          "pose": "think",
+          "pose": "walk",
           "color": "#f2c14e",
-          "backpack": true
+          "backpack": true,
+          "walkTo": 0.6
         }
       ],
       "camera": {
@@ -3827,9 +3833,10 @@
           "id": "p0",
           "x": 0.42,
           "facing": 1,
-          "pose": "think",
+          "pose": "walk",
           "color": "#f2c14e",
-          "backpack": true
+          "backpack": true,
+          "walkTo": 0.6
         }
       ],
       "camera": {
@@ -4099,8 +4106,8 @@
         "move": "push-in",
         "amount": 0.12
       },
-      "transitionIn": "cut",
-      "transitionDuration": 0.5
+      "transitionIn": "flash",
+      "transitionDuration": 0.4
     },
     {
       "id": "scene-067",
@@ -4717,8 +4724,8 @@
         "move": "pan-right",
         "amount": 0.06
       },
-      "transitionIn": "cut",
-      "transitionDuration": 0.5
+      "transitionIn": "flash",
+      "transitionDuration": 0.4
     },
     {
       "id": "scene-079",
@@ -4999,9 +5006,10 @@
           "id": "p0",
           "x": 0.42,
           "facing": 1,
-          "pose": "sad",
+          "pose": "walk",
           "color": "#f2c14e",
-          "backpack": true
+          "backpack": true,
+          "walkTo": 0.2
         }
       ],
       "camera": {
@@ -5280,11 +5288,12 @@
       "characters": [
         {
           "id": "p0",
-          "x": 0.42,
+          "x": 0.22,
           "facing": 1,
-          "pose": "sad",
+          "pose": "walk",
           "color": "#f2c14e",
-          "backpack": true
+          "backpack": true,
+          "walkTo": 0.7
         }
       ],
       "camera": {
@@ -5329,11 +5338,12 @@
       "characters": [
         {
           "id": "p0",
-          "x": 0.42,
+          "x": 0.22,
           "facing": 1,
-          "pose": "sad",
+          "pose": "walk",
           "color": "#f2c14e",
-          "backpack": true
+          "backpack": true,
+          "walkTo": 0.7
         }
       ],
       "camera": {
@@ -5390,8 +5400,8 @@
         "move": "push-in",
         "amount": 0.12
       },
-      "transitionIn": "cut",
-      "transitionDuration": 0.5
+      "transitionIn": "flash",
+      "transitionDuration": 0.4
     },
     {
       "id": "scene-093",
@@ -5724,11 +5734,12 @@
       "characters": [
         {
           "id": "p0",
-          "x": 0.42,
+          "x": 0.3,
           "facing": 1,
-          "pose": "think",
+          "pose": "walk",
           "color": "#f2c14e",
-          "backpack": true
+          "backpack": true,
+          "walkTo": 0.52
         }
       ],
       "camera": {
@@ -6124,8 +6135,8 @@
         "move": "pan-left",
         "amount": 0.06
       },
-      "transitionIn": "cut",
-      "transitionDuration": 0.5
+      "transitionIn": "flash",
+      "transitionDuration": 0.4
     },
     {
       "id": "scene-106",
@@ -6313,9 +6324,10 @@
           "id": "p0",
           "x": 0.42,
           "facing": 1,
-          "pose": "stand",
+          "pose": "walk",
           "color": "#f2c14e",
-          "backpack": true
+          "backpack": true,
+          "walkTo": 0.66
         }
       ],
       "camera": {
@@ -6370,9 +6382,10 @@
           "id": "p0",
           "x": 0.42,
           "facing": 1,
-          "pose": "stand",
+          "pose": "walk",
           "color": "#f2c14e",
-          "backpack": true
+          "backpack": true,
+          "walkTo": 0.66
         }
       ],
       "camera": {
@@ -6825,8 +6838,8 @@
         "move": "static",
         "amount": 0.06
       },
-      "transitionIn": "cut",
-      "transitionDuration": 0.5
+      "transitionIn": "flash",
+      "transitionDuration": 0.4
     },
     {
       "id": "scene-120",
@@ -6909,9 +6922,10 @@
           "id": "p0",
           "x": 0.42,
           "facing": 1,
-          "pose": "stand",
+          "pose": "walk",
           "color": "#f2c14e",
-          "backpack": true
+          "backpack": true,
+          "walkTo": 0.3
         }
       ],
       "camera": {
@@ -6952,9 +6966,10 @@
           "id": "p0",
           "x": 0.42,
           "facing": 1,
-          "pose": "stand",
+          "pose": "walk",
           "color": "#f2c14e",
-          "backpack": true
+          "backpack": true,
+          "walkTo": 0.3
         }
       ],
       "camera": {
@@ -7438,8 +7453,8 @@
         "move": "pan-right",
         "amount": 0.06
       },
-      "transitionIn": "black",
-      "transitionDuration": 0.5
+      "transitionIn": "flash",
+      "transitionDuration": 0.4
     },
     {
       "id": "scene-133",
@@ -7894,8 +7909,8 @@
         "move": "pan-right",
         "amount": 0.06
       },
-      "transitionIn": "cut",
-      "transitionDuration": 0.5
+      "transitionIn": "flash",
+      "transitionDuration": 0.4
     },
     {
       "id": "scene-142",
@@ -7979,9 +7994,10 @@
           "id": "p0",
           "x": 0.42,
           "facing": 1,
-          "pose": "think",
+          "pose": "walk",
           "color": "#f2c14e",
-          "backpack": true
+          "backpack": true,
+          "walkTo": 0.62
         }
       ],
       "camera": {
@@ -8028,9 +8044,10 @@
           "id": "p0",
           "x": 0.42,
           "facing": 1,
-          "pose": "think",
+          "pose": "walk",
           "color": "#f2c14e",
-          "backpack": true
+          "backpack": true,
+          "walkTo": 0.62
         }
       ],
       "camera": {
@@ -8465,9 +8482,10 @@
           "id": "p0",
           "x": 0.42,
           "facing": 1,
-          "pose": "stand",
+          "pose": "walk",
           "color": "#f2c14e",
-          "backpack": true
+          "backpack": true,
+          "walkTo": 0.6
         }
       ],
       "camera": {
@@ -8521,9 +8539,10 @@
           "id": "p0",
           "x": 0.42,
           "facing": 1,
-          "pose": "stand",
+          "pose": "walk",
           "color": "#f2c14e",
-          "backpack": true
+          "backpack": true,
+          "walkTo": 0.6
         }
       ],
       "camera": {
@@ -8569,19 +8588,20 @@
       "characters": [
         {
           "id": "p0",
-          "x": 0.42,
+          "x": 0.3,
           "facing": 1,
-          "pose": "stand",
+          "pose": "walk",
           "color": "#f2c14e",
-          "backpack": true
+          "backpack": true,
+          "walkTo": 0.55
         }
       ],
       "camera": {
         "move": "push-in",
         "amount": 0.12
       },
-      "transitionIn": "cut",
-      "transitionDuration": 0.5
+      "transitionIn": "flash",
+      "transitionDuration": 0.4
     },
     {
       "id": "scene-156",
@@ -8618,11 +8638,12 @@
       "characters": [
         {
           "id": "p0",
-          "x": 0.42,
+          "x": 0.3,
           "facing": 1,
-          "pose": "stand",
+          "pose": "walk",
           "color": "#f2c14e",
-          "backpack": true
+          "backpack": true,
+          "walkTo": 0.55
         }
       ],
       "camera": {

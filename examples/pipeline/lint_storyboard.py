@@ -72,8 +72,9 @@ blacks = [s['id'] for s in scenes if s['transitionIn'] == 'black']
 flashes = [s['id'] for s in scenes if s['transitionIn'] == 'flash']
 if len(blacks) > 8:
     WARN.append(f"{len(blacks)} fades to black; the reference uses about one every four minutes")
-if len(flashes) > 5:
-    WARN.append(f"{len(flashes)} flashes; keep them for reveals")
+allowed_flashes = int(SB['durationSec'] / 45) + 2  # retention guidance: one pattern interrupt about every 45 s
+if len(flashes) > allowed_flashes:
+    WARN.append(f"{len(flashes)} flashes; about one per 45 s is the guide ({allowed_flashes} for this length)")
 for s in scenes:
     if s['transitionIn'] == 'black' and s is scenes[0]:
         ERRORS.append(f"{s['id']}: the first scene cannot fade in from black on a chapter break")

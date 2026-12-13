@@ -906,8 +906,7 @@ const SHAPES: Record<string, (accent: string) => React.ReactNode> = {
       <rect x={-44} y={-60} width={88} height={10} rx={3} fill="#8a5a33" />
       <rect x={-44} y={50} width={88} height={10} rx={3} fill="#8a5a33" />
       <path d="M -34 -50 L 34 -50 L 6 0 L 34 50 L -34 50 L -6 0 Z" fill="#d9f0ff" opacity={0.8} stroke="#8fb9d0" strokeWidth={3} />
-      <polygon points="-18,-50 18,-50 0,-30" fill="#f2c14e" />
-      <polygon points="-24,50 24,50 0,22" fill="#f2c14e" />
+
     </>
   ),
   // A family: two adults and a child standing together.
@@ -1054,7 +1053,7 @@ export const WaveArcs: React.FC<{ x: number; y: number; scale: number; delay: nu
 
 // Props that stand on the floor. BASE is the distance from the shape's origin down to
 // the floor, so the prop's bottom sits on the ground line instead of hovering.
-export const GROUNDED: Record<string, number> = { house: 80, truck: 50, car: 40, table: 88, lamp: 80, plant: 50, tree: 90, pagoda: 90, chair: 40, dog: 50, cat: 48, cow: 52, pig: 48, chicken: 38, goat: 48, horse: 60, elephant: 56, turtle: 28, bed: 32, cage: 50, tv: 48, wall: 50, tiger: 52, factory: 70, train: 46, robot: 74, mat: 10, hospital: 80, family: 60, stall: 50, bag: 46, desk: 60 };
+export const GROUNDED: Record<string, number> = { house: 80, truck: 50, car: 40, table: 88, lamp: 80, plant: 50, tree: 90, pagoda: 90, chair: 40, dog: 50, cat: 48, cow: 52, pig: 48, chicken: 38, goat: 48, horse: 60, elephant: 56, turtle: 28, bed: 32, cage: 50, tv: 48, wall: 50, tiger: 52, factory: 70, train: 46, robot: 74, mat: 10, hospital: 80, family: 60, stall: 50, bag: 46, desk: 60, briefcase: 40, sofa: 22, whale: 28 };
 
 // Gravity drop with one damped bounce and a squash on impact. Returns a vertical offset
 // (negative = above the floor) and the squash factor for that instant.
@@ -1096,6 +1095,19 @@ const GlobeLand: React.FC<{ t: number }> = ({ t }) => (
     })}
   </>
 );
+
+// hourglass sand drains from the top into the bottom and is turned over, over a 6-second cycle
+const HourglassSand: React.FC<{ t: number }> = ({ t }) => {
+  const p = (t % 6) / 6; // 0 at the start of a cycle, 1 when the top is empty
+  const top = Math.max(0.04, 1 - p);
+  const bottom = Math.max(0.04, p);
+  return (
+    <>
+      <polygon points="-18,-50 18,-50 0,-30" fill="#f2c14e" transform={`translate(0 -50) scale(1 ${top}) translate(0 50)`} />
+      <polygon points="-24,50 24,50 0,22" fill="#f2c14e" transform={`translate(0 50) scale(1 ${bottom}) translate(0 -50)`} />
+    </>
+  );
+};
 
 export const Prop: React.FC<{
   kind: string;
@@ -1163,6 +1175,7 @@ export const Prop: React.FC<{
         {shape(accent)}
         {kind === "clock" && <ClockHands t={tSec} />}
         {kind === "globe" && <GlobeLand t={tSec} />}
+        {kind === "hourglass" && <HourglassSand t={tSec} />}
         <g clipPath={`url(#${clipId})`}>
           <rect x={-170} y={-230} width={340} height={310} fill={`url(#${shadeId})`} />
         </g>

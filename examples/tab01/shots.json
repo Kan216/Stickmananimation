@@ -360,7 +360,7 @@
     "scale": 0.9
    }
   ],
-  "flash": false,
+  "flash": true,
   "camera": "push-in"
  },
  {
@@ -580,9 +580,10 @@
   "characters": [
    {
     "who": "P",
-    "x": 0.42,
-    "pose": "think",
-    "facing": 1
+    "x": 0.3,
+    "pose": "walk",
+    "facing": 1,
+    "walk_to": 0.55
    }
   ],
   "props": [
@@ -606,7 +607,7 @@
     "scale": 0.9
    }
   ],
-  "flash": false,
+  "flash": true,
   "camera": "pan-right"
  },
  {
@@ -893,7 +894,7 @@
     "scale": 0.9
    }
   ],
-  "flash": false,
+  "flash": true,
   "camera": "push-in"
  },
  {
@@ -903,8 +904,9 @@
    {
     "who": "P",
     "x": 0.42,
-    "pose": "sad",
-    "facing": 1
+    "pose": "walk",
+    "facing": 1,
+    "walk_to": 0.66
    }
   ],
   "props": [
@@ -1077,9 +1079,10 @@
   "characters": [
    {
     "who": "P",
-    "x": 0.42,
-    "pose": "point",
-    "facing": 1
+    "x": 0.22,
+    "pose": "walk",
+    "facing": 1,
+    "walk_to": 0.55
    }
   ],
   "props": [
@@ -1138,7 +1141,7 @@
     "scale": 0.9
    }
   ],
-  "flash": false,
+  "flash": true,
   "camera": "pan-right"
  },
  {
@@ -1288,8 +1291,9 @@
    {
     "who": "P",
     "x": 0.42,
-    "pose": "think",
-    "facing": 1
+    "pose": "walk",
+    "facing": 1,
+    "walk_to": 0.6
    }
   ],
   "props": [
@@ -1431,7 +1435,7 @@
     "scale": 0.9
    }
   ],
-  "flash": false,
+  "flash": true,
   "camera": "push-in"
  },
  {
@@ -1575,9 +1579,10 @@
   "characters": [
    {
     "who": "P",
-    "x": 0.42,
-    "pose": "think",
-    "facing": 1
+    "x": 0.3,
+    "pose": "walk",
+    "facing": 1,
+    "walk_to": 0.5
    }
   ],
   "props": [
@@ -1671,7 +1676,7 @@
     "scale": 0.9
    }
   ],
-  "flash": false,
+  "flash": true,
   "camera": "pan-right"
  },
  {
@@ -1786,8 +1791,9 @@
    {
     "who": "P",
     "x": 0.42,
-    "pose": "sad",
-    "facing": 1
+    "pose": "walk",
+    "facing": 1,
+    "walk_to": 0.2
    }
   ],
   "props": [
@@ -1890,9 +1896,10 @@
   "characters": [
    {
     "who": "P",
-    "x": 0.42,
-    "pose": "sad",
-    "facing": 1
+    "x": 0.22,
+    "pose": "walk",
+    "facing": 1,
+    "walk_to": 0.7
    }
   ],
   "props": [
@@ -1951,7 +1958,7 @@
     "scale": 0.9
    }
   ],
-  "flash": false,
+  "flash": true,
   "camera": "push-in"
  },
  {
@@ -2066,9 +2073,10 @@
   "characters": [
    {
     "who": "P",
-    "x": 0.42,
-    "pose": "think",
-    "facing": 1
+    "x": 0.3,
+    "pose": "walk",
+    "facing": 1,
+    "walk_to": 0.52
    }
   ],
   "props": [
@@ -2172,8 +2180,9 @@
    {
     "who": "P",
     "x": 0.42,
-    "pose": "stand",
-    "facing": 1
+    "pose": "walk",
+    "facing": 1,
+    "walk_to": 0.7
    }
   ],
   "props": [
@@ -2279,7 +2288,7 @@
     "scale": 0.9
    }
   ],
-  "flash": false,
+  "flash": true,
   "camera": "pan-left"
  },
  {
@@ -2319,8 +2328,9 @@
    {
     "who": "P",
     "x": 0.42,
-    "pose": "stand",
-    "facing": 1
+    "pose": "walk",
+    "facing": 1,
+    "walk_to": 0.66
    }
   ],
   "props": [
@@ -2526,7 +2536,7 @@
     "scale": 0.9
    }
   ],
-  "flash": false,
+  "flash": true,
   "camera": "static"
  },
  {
@@ -2536,8 +2546,9 @@
    {
     "who": "P",
     "x": 0.42,
-    "pose": "stand",
-    "facing": 1
+    "pose": "walk",
+    "facing": 1,
+    "walk_to": 0.3
    }
   ],
   "props": [
@@ -2731,7 +2742,7 @@
     "scale": 0.9
    }
   ],
-  "flash": false,
+  "flash": true,
   "camera": "pan-right"
  },
  {
@@ -2896,7 +2907,7 @@
     "cue": "ညတိုင်း"
    }
   ],
-  "flash": false,
+  "flash": true,
   "camera": "pan-right"
  },
  {
@@ -2906,8 +2917,9 @@
    {
     "who": "P",
     "x": 0.42,
-    "pose": "think",
-    "facing": 1
+    "pose": "walk",
+    "facing": 1,
+    "walk_to": 0.62
    }
   ],
   "props": [
@@ -3081,8 +3093,9 @@
    {
     "who": "P",
     "x": 0.42,
-    "pose": "stand",
-    "facing": 1
+    "pose": "walk",
+    "facing": 1,
+    "walk_to": 0.6
    }
   ],
   "props": [
@@ -3137,9 +3150,10 @@
   "characters": [
    {
     "who": "P",
-    "x": 0.42,
-    "pose": "stand",
-    "facing": 1
+    "x": 0.3,
+    "pose": "walk",
+    "facing": 1,
+    "walk_to": 0.55
    }
   ],
   "props": [
@@ -3163,7 +3177,7 @@
     "scale": 0.9
    }
   ],
-  "flash": false,
+  "flash": true,
   "camera": "push-in"
  },
  {

@@ -373,7 +373,22 @@ EXTRA = {
 }
 
 
+# Retention pass (see the skill's Retention section): a visual reset about every 45 s, and figures that
+# move with the story. WALK: sentence index -> (x from, x to) for the viewer figure (walks in the scene).
+FLASH_AT = [10, 17, 25, 32, 40, 47, 55, 64, 71, 77, 82, 90]  # pattern interrupts, one per ~45 s
+WALK = {
+    14: (0.22, 0.62), 17: (0.30, 0.55), 26: (0.42, 0.66), 31: (0.22, 0.55), 37: (0.42, 0.60),
+    45: (0.30, 0.50), 51: (0.42, 0.20), 54: (0.22, 0.70), 59: (0.30, 0.52), 62: (0.42, 0.70),
+    66: (0.42, 0.66), 72: (0.42, 0.30), 83: (0.42, 0.62), 88: (0.42, 0.60), 90: (0.30, 0.55),
+}
+
+
 if __name__ == "__main__":
+    for i, (x0, x1) in WALK.items():
+        ch = SHOTS[i]["characters"][0]
+        ch["x"], ch["walk_to"], ch["pose"] = x0, x1, "walk"
+    for i in FLASH_AT:
+        SHOTS[i]["flash"] = True
     for i, extra in EXTRA.items():
         SHOTS[i]["props"] += [P(k, x, y, 0.9) for k, x, y in extra]
     for i, s in enumerate(SHOTS):
