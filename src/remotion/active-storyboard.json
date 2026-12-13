@@ -1042,10 +1042,10 @@
       "start": 9.12,
       "end": 11.45,
       "narration": "နှစ်နှစ်ခြိုက်ခြိုက် အိပ်ပျော်သွားမှာပါ...။",
-      "background": "nightroom",
+      "background": "bedroom",
       "palette": {
-        "base": "#263466",
-        "accent": "#fff4c4"
+        "base": "#a9c2e0",
+        "accent": "#e8a33d"
       },
       "props": [
         {
@@ -1061,9 +1061,9 @@
           "scale": 1.0
         },
         {
-          "kind": "zzz",
-          "x": 0.56,
-          "y": 0.3,
+          "kind": "plant",
+          "x": 0.88,
+          "y": 0.66,
           "scale": 0.9
         }
       ],
@@ -1125,8 +1125,8 @@
         "move": "push-in",
         "amount": 0.12
       },
-      "transitionIn": "cut",
-      "transitionDuration": 0.5
+      "transitionIn": "flash",
+      "transitionDuration": 0.4
     },
     {
       "id": "scene-007",

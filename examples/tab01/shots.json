@@ -224,13 +224,13 @@
       "scale": 1.0
      },
      {
-      "kind": "zzz",
-      "x": 0.56,
-      "y": 0.3,
+      "kind": "plant",
+      "x": 0.88,
+      "y": 0.66,
       "scale": 0.9
      }
     ],
-    "bg": "nightroom",
+    "bg": "bedroom",
     "camera": "pan-left"
    }
   ]
@@ -268,7 +268,7 @@
     "scale": 0.8
    }
   ],
-  "flash": false,
+  "flash": true,
   "camera": "pan-right",
   "beats": [
    {
