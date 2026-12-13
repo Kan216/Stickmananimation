@@ -407,7 +407,7 @@ BEATS = {
     1: [  # 'Normally your eyelids would grow heavy and you would sleep until morning.'
         B([C("P", 0.36, "sleep", 1, 0.765)], [P("bed", 0.36, 0.66), P("zzz", 0.62, 0.28, 1.0)], "nightroom", "static"),
         B([C("P", 0.36, "sleep", 1, 0.765)], [P("bed", 0.36, 0.66), P("zzz", 0.66, 0.22, 1.2), P("plant", 0.88, 0.66, 0.9)], "nightroom", "push-in"),
-        B([C("P", 0.36, "lie", 1, 0.765)], [P("bed", 0.36, 0.66), P("sun", 0.86, 0.44, 0.8), P("zzz", 0.56, 0.30, 0.9)], "nightroom", "pan-left"),
+        B([C("P", 0.36, "lie", 1, 0.765)], [P("bed", 0.36, 0.66), P("sun", 0.23, 0.24, 1.0), P("zzz", 0.56, 0.30, 0.9)], "nightroom", "pan-left"),
     ],
     2: [  # 'But tonight that urge to sleep never arrives.'
         B([C("P", 0.36, "wide", 1, 0.765)], [P("bed", 0.36, 0.66), P("clock", 0.76, 0.40, 0.85)], "nightroom", "push-in"),
