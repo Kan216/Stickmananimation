@@ -3309,7 +3309,7 @@
           "id": "p0",
           "x": 0.36,
           "facing": 1,
-          "pose": "sleep",
+          "pose": "think",
           "color": "#f2c14e",
           "backpack": true,
           "y": 0.765
@@ -6471,7 +6471,7 @@
           "id": "p0",
           "x": 0.36,
           "facing": 1,
-          "pose": "sleep",
+          "pose": "sit",
           "color": "#f2c14e",
           "backpack": true,
           "y": 0.765
@@ -6514,7 +6514,7 @@
           "id": "p0",
           "x": 0.36,
           "facing": 1,
-          "pose": "sleep",
+          "pose": "think",
           "color": "#f2c14e",
           "backpack": true,
           "y": 0.765
@@ -7699,7 +7699,7 @@
           "id": "p0",
           "x": 0.36,
           "facing": 1,
-          "pose": "sleep",
+          "pose": "sit",
           "color": "#f2c14e",
           "backpack": true,
           "y": 0.765
@@ -9564,7 +9564,7 @@
           "id": "p0",
           "x": 0.36,
           "facing": 1,
-          "pose": "lie",
+          "pose": "glance",
           "color": "#f2c14e",
           "backpack": true,
           "y": 0.765
@@ -9752,7 +9752,7 @@
           "id": "p0",
           "x": 0.36,
           "facing": 1,
-          "pose": "sleep",
+          "pose": "sit",
           "color": "#f2c14e",
           "backpack": true,
           "y": 0.765
@@ -9838,7 +9838,7 @@
           "id": "p0",
           "x": 0.36,
           "facing": 1,
-          "pose": "sleep",
+          "pose": "think",
           "color": "#f2c14e",
           "backpack": true,
           "y": 0.765
@@ -9881,7 +9881,7 @@
           "id": "p0",
           "x": 0.36,
           "facing": 1,
-          "pose": "sleep",
+          "pose": "happy",
           "color": "#f2c14e",
           "backpack": true,
           "y": 0.765
@@ -9924,7 +9924,7 @@
           "id": "p0",
           "x": 0.36,
           "facing": 1,
-          "pose": "lie",
+          "pose": "think",
           "color": "#f2c14e",
           "backpack": true,
           "y": 0.765
@@ -10353,7 +10353,7 @@
           "id": "p0",
           "x": 0.36,
           "facing": 1,
-          "pose": "lie",
+          "pose": "sit",
           "color": "#f2c14e",
           "backpack": true,
           "y": 0.765

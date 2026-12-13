@@ -98,7 +98,7 @@ BEATS = {
     ],
     22: [  # While we sleep soundly, the brain's cleaning system switches on...
         B("nightroom", [c("P", 0.36, "sleep", 1, 0.765)], [p("bed", 0.36, 0.66), p("moon", 0.82, 0.26, 1.0)], "static"),
-        B("nightroom", [c("P", 0.36, "sleep", 1, 0.765)], [p("bed", 0.36, 0.66), p("brain", 0.74, 0.30, 1.1)], "push-in"),
+        B("nightroom", [c("P", 0.36, "think", 1, 0.765)], [p("bed", 0.36, 0.66), p("brain", 0.74, 0.30, 1.1)], "push-in"),
     ],
     23: [  # It washes away the waste of a day's work and the protein fragments linked to disease.
         B("studio", [c("P", 0.40, "stand", 1)], [p("soap", 0.70, 0.46, 1.1), p("brain", 0.24, 0.34, 1.0)], "push-in"),
@@ -231,8 +231,8 @@ BEATS = {
         B("room", [c("P", 0.40, "wide", 1, 0.74)], [p("mirror", 0.74, 0.40, 1.0), p("plant", 0.18, 0.66, 0.9)], "pan-right"),
     ],
     53: [  # On such days, sleep cools the brain's heat, settles wounds through dreams, and gives strength to start again at dawn.
-        B("nightroom", [c("P", 0.36, "sleep", 1, 0.765)], [p("bed", 0.36, 0.66), p("dream", 0.60, 0.30, 1.1)], "push-in"),
-        B("nightroom", [c("P", 0.36, "sleep", 1, 0.765)], [p("bed", 0.36, 0.66), p("brain", 0.76, 0.32, 1.0)], "static"),
+        B("nightroom", [c("P", 0.36, "sit", 1, 0.765)], [p("bed", 0.36, 0.66), p("dream", 0.60, 0.30, 1.1)], "push-in"),
+        B("nightroom", [c("P", 0.36, "think", 1, 0.765)], [p("bed", 0.36, 0.66), p("brain", 0.76, 0.32, 1.0)], "static"),
         B("sunset", [c("P", 0.40, "happy", 1)], [p("sun", 0.74, 0.26, 1.1), p("tree", 0.14, 0.66, 1.0)], "pan-right"),
         B("sunset", [c("P", 0.40, "stretch", 1)], [p("sun", 0.66, 0.24, 1.1), p("plant", 0.20, 0.66, 0.9)], "push-in"),
     ],
@@ -278,7 +278,7 @@ BEATS = {
     ],
     65: [  # And a class that spends a third of each day stuck in bed.
         B("nightroom", [c("P", 0.36, "lie", 1, 0.765)], [p("bed", 0.36, 0.66), p("zzz", 0.60, 0.30, 1.0)], "push-in"),
-        B("nightroom", [c("P", 0.36, "sleep", 1, 0.765)], [p("bed", 0.36, 0.66), p("clock", 0.80, 0.40, 1.0)], "pan-left"),
+        B("nightroom", [c("P", 0.36, "sit", 1, 0.765)], [p("bed", 0.36, 0.66), p("clock", 0.80, 0.40, 1.0)], "pan-left"),
     ],
     66: [  # Every technology first reached the rich; only when it became cheap did it spread.
         B("street", [c("F", 0.70, "point", -1)], [p("phone", 0.62, 0.48, 1.0), p("coin", 0.20, 0.36, 0.9)], "push-in"),
@@ -352,7 +352,7 @@ BEATS = {
     ],
     82: [  # Is lying helpless for eight hours every night a weakness?
         B("nightroom", [c("P", 0.36, "sit", 1, 0.765)], [p("bed", 0.36, 0.66), p("chain", 0.78, 0.46, 1.0)], "push-in"),
-        B("nightroom", [c("P", 0.36, "lie", 1, 0.765)], [p("bed", 0.36, 0.66), p("moon", 0.80, 0.26, 1.0)], "pan-left"),
+        B("nightroom", [c("P", 0.36, "glance", 1, 0.765)], [p("bed", 0.36, 0.66), p("moon", 0.80, 0.26, 1.0)], "pan-left"),
         B("nightroom", [c("P", 0.36, "wide", 1, 0.765)], [p("bed", 0.36, 0.66), p("zzz", 0.62, 0.30, 1.0)], "static"),
     ],
     83: [  # Or a human quality that keeps us from becoming machines.
@@ -360,13 +360,13 @@ BEATS = {
         B("studio", [c("P", 0.40, "happy", 1), c("F", 0.72, "stand", -1)], [p("robot", 0.82, 0.66, 1.1), p("plant", 0.20, 0.66, 0.9)], "pan-right"),
     ],
     84: [  # Sleep is the time when we are unprotected and at our weakest.
-        B("nightroom", [c("P", 0.36, "sleep", 1, 0.765)], [p("bed", 0.36, 0.66), p("lamp", 0.82, 0.60, 0.9)], "static"),
+        B("nightroom", [c("P", 0.36, "sit", 1, 0.765)], [p("bed", 0.36, 0.66), p("lamp", 0.82, 0.60, 0.9)], "static"),
         B("nightroom", [c("P", 0.36, "sleep", 1, 0.765)], [p("bed", 0.36, 0.66), p("moon", 0.82, 0.24, 1.0)], "pull-out"),
     ],
     85: [  # But that is also when our bodies heal, when we dream, and set down the day's exhaustion.
-        B("nightroom", [c("P", 0.36, "sleep", 1, 0.765)], [p("bed", 0.36, 0.66), p("dream", 0.60, 0.30, 1.1)], "push-in"),
-        B("nightroom", [c("P", 0.36, "sleep", 1, 0.765)], [p("bed", 0.36, 0.66), p("heart", 0.76, 0.32, 1.0)], "pan-left"),
-        B("nightroom", [c("P", 0.36, "lie", 1, 0.765)], [p("bed", 0.36, 0.66), p("brain", 0.76, 0.30, 1.0)], "static"),
+        B("nightroom", [c("P", 0.36, "think", 1, 0.765)], [p("bed", 0.36, 0.66), p("dream", 0.60, 0.30, 1.1)], "push-in"),
+        B("nightroom", [c("P", 0.36, "happy", 1, 0.765)], [p("bed", 0.36, 0.66), p("heart", 0.76, 0.32, 1.0)], "pan-left"),
+        B("nightroom", [c("P", 0.36, "think", 1, 0.765)], [p("bed", 0.36, 0.66), p("brain", 0.76, 0.30, 1.0)], "static"),
     ],
     86: [  # What we should worry about is not the eight hours lost to sleep...
         B("room", [c("P", 0.40, "point", 1, 0.74)], [p("clock", 0.70, 0.40, 1.0), p("bed", 0.18, 0.66, 1.0)], "push-in"),
@@ -387,7 +387,7 @@ BEATS = {
         B("nightroom", [c("P", 0.36, "sit", 1, 0.765)], [p("bed", 0.36, 0.66), p("lamp", 0.92, 0.60, 0.8)], "push-in"),
     ],
     91: [  # Picture the start of a night when no one asks anything from you.
-        B("nightroom", [c("P", 0.36, "lie", 1, 0.765)], [p("bed", 0.36, 0.66), p("zzz", 0.60, 0.30, 1.0)], "static"),
+        B("nightroom", [c("P", 0.36, "sit", 1, 0.765)], [p("bed", 0.36, 0.66), p("zzz", 0.60, 0.30, 1.0)], "static"),
         B("nightroom", [c("P", 0.36, "sleep", 1, 0.765)], [p("bed", 0.36, 0.66), p("moon", 0.82, 0.24, 1.0)], "pull-out"),
     ],
     92: [  # Before the lights go out tonight, I want to leave you one question to answer yourself.

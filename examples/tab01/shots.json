@@ -2231,7 +2231,7 @@
      {
       "who": "P",
       "x": 0.36,
-      "pose": "sleep",
+      "pose": "think",
       "facing": 1,
       "y": 0.765
      }
@@ -5361,7 +5361,7 @@
      {
       "who": "P",
       "x": 0.36,
-      "pose": "sleep",
+      "pose": "sit",
       "facing": 1,
       "y": 0.765
      }
@@ -5388,7 +5388,7 @@
      {
       "who": "P",
       "x": 0.36,
-      "pose": "sleep",
+      "pose": "think",
       "facing": 1,
       "y": 0.765
      }
@@ -6577,7 +6577,7 @@
      {
       "who": "P",
       "x": 0.36,
-      "pose": "sleep",
+      "pose": "sit",
       "facing": 1,
       "y": 0.765
      }
@@ -8363,7 +8363,7 @@
      {
       "who": "P",
       "x": 0.36,
-      "pose": "lie",
+      "pose": "glance",
       "facing": 1,
       "y": 0.765
      }
@@ -8556,7 +8556,7 @@
      {
       "who": "P",
       "x": 0.36,
-      "pose": "sleep",
+      "pose": "sit",
       "facing": 1,
       "y": 0.765
      }
@@ -8647,7 +8647,7 @@
      {
       "who": "P",
       "x": 0.36,
-      "pose": "sleep",
+      "pose": "think",
       "facing": 1,
       "y": 0.765
      }
@@ -8674,7 +8674,7 @@
      {
       "who": "P",
       "x": 0.36,
-      "pose": "sleep",
+      "pose": "happy",
       "facing": 1,
       "y": 0.765
      }
@@ -8701,7 +8701,7 @@
      {
       "who": "P",
       "x": 0.36,
-      "pose": "lie",
+      "pose": "think",
       "facing": 1,
       "y": 0.765
      }
@@ -9179,7 +9179,7 @@
      {
       "who": "P",
       "x": 0.36,
-      "pose": "lie",
+      "pose": "sit",
       "facing": 1,
       "y": 0.765
      }
