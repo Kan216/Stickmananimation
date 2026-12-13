@@ -84,7 +84,8 @@ groups.sort(key=lambda g: g['start'])
 
 if PLAN_ONLY:
     for gi, g in enumerate(groups):
-        print(gi, 'P%d' % g['para'], round(g['end'] - g['start'], 1), g['text'])
+        first = [i for i, x in enumerate(sents) if abs(x['start'] - g['start']) < 1e-6][0]
+        print(gi, 'P%d' % g['para'], round(g['end'] - g['start'], 1), 'key=%d' % first, g['text'])
     print(len(groups), 'groups')
     sys.exit(0)
 if len(SHOTS) == len(sents) and len(sents) != len(groups):

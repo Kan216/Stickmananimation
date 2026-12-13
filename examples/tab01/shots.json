@@ -607,7 +607,63 @@
    }
   ],
   "flash": false,
-  "camera": "static"
+  "camera": "static",
+  "beats": [
+   {
+    "bg": "room",
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "stand",
+      "facing": 1,
+      "y": 0.74
+     }
+    ],
+    "props": [
+     {
+      "kind": "hourglass",
+      "x": 0.66,
+      "y": 0.46,
+      "scale": 1.2
+     },
+     {
+      "kind": "bed",
+      "x": 0.18,
+      "y": 0.66,
+      "scale": 1.0
+     }
+    ],
+    "camera": "push-in"
+   },
+   {
+    "bg": "room",
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "think",
+      "facing": 1,
+      "y": 0.74
+     }
+    ],
+    "props": [
+     {
+      "kind": "bed",
+      "x": 0.18,
+      "y": 0.66,
+      "scale": 1.0
+     },
+     {
+      "kind": "calendar",
+      "x": 0.7,
+      "y": 0.34,
+      "scale": 1.0
+     }
+    ],
+    "camera": "pan-right"
+   }
+  ]
  },
  {
   "meaning": "7 If a person lives to seventy-five years...",
@@ -642,7 +698,90 @@
    }
   ],
   "flash": false,
-  "camera": "pan-right"
+  "camera": "pan-right",
+  "beats": [
+   {
+    "bg": "room",
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "stand",
+      "facing": 1,
+      "y": 0.74
+     }
+    ],
+    "props": [
+     {
+      "kind": "calendar",
+      "x": 0.66,
+      "y": 0.34,
+      "scale": 1.0
+     },
+     {
+      "kind": "plant",
+      "x": 0.88,
+      "y": 0.66,
+      "scale": 0.9
+     }
+    ],
+    "camera": "static"
+   },
+   {
+    "bg": "room",
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "sleep",
+      "facing": 1,
+      "y": 0.74
+     }
+    ],
+    "props": [
+     {
+      "kind": "bed",
+      "x": 0.4,
+      "y": 0.66,
+      "scale": 1.0
+     },
+     {
+      "kind": "zzz",
+      "x": 0.62,
+      "y": 0.3,
+      "scale": 1.0
+     }
+    ],
+    "camera": "push-in"
+   },
+   {
+    "bg": "room",
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "lie",
+      "facing": 1,
+      "y": 0.74
+     }
+    ],
+    "props": [
+     {
+      "kind": "bed",
+      "x": 0.4,
+      "y": 0.66,
+      "scale": 1.0
+     },
+     {
+      "kind": "hourglass",
+      "x": 0.74,
+      "y": 0.46,
+      "scale": 1.1
+     }
+    ],
+    "camera": "pull-out"
+   }
+  ]
  },
  {
   "meaning": "8 Nearly twenty-five years of it pass with the eyes closed, unaware, lying in bed.",
@@ -707,7 +846,63 @@
    }
   ],
   "flash": false,
-  "camera": "pan-left"
+  "camera": "pan-left",
+  "beats": [
+   {
+    "bg": "room",
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "happy",
+      "facing": 1,
+      "y": 0.74
+     }
+    ],
+    "props": [
+     {
+      "kind": "clock",
+      "x": 0.7,
+      "y": 0.4,
+      "scale": 1.1
+     },
+     {
+      "kind": "sun",
+      "x": 0.86,
+      "y": 0.22,
+      "scale": 0.8
+     }
+    ],
+    "camera": "push-in"
+   },
+   {
+    "bg": "room",
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "wave",
+      "facing": 1,
+      "y": 0.74
+     }
+    ],
+    "props": [
+     {
+      "kind": "clock",
+      "x": 0.7,
+      "y": 0.4,
+      "scale": 1.1
+     },
+     {
+      "kind": "plant",
+      "x": 0.2,
+      "y": 0.66,
+      "scale": 0.9
+     }
+    ],
+    "camera": "pan-left"
+   }
+  ]
  },
  {
   "meaning": "10 One day, most of us have grumbled that the clock should hold more hours.",
@@ -742,7 +937,90 @@
    }
   ],
   "flash": true,
-  "camera": "push-in"
+  "camera": "push-in",
+  "beats": [
+   {
+    "bg": "room",
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "sad",
+      "facing": 1,
+      "y": 0.74
+     }
+    ],
+    "props": [
+     {
+      "kind": "clock",
+      "x": 0.72,
+      "y": 0.4,
+      "scale": 1.1
+     },
+     {
+      "kind": "table",
+      "x": 0.72,
+      "y": 0.66,
+      "scale": 0.9
+     }
+    ],
+    "camera": "static"
+   },
+   {
+    "bg": "room",
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "point",
+      "facing": 1,
+      "y": 0.74
+     }
+    ],
+    "props": [
+     {
+      "kind": "clock",
+      "x": 0.72,
+      "y": 0.4,
+      "scale": 1.1
+     },
+     {
+      "kind": "lamp",
+      "x": 0.14,
+      "y": 0.66,
+      "scale": 0.8
+     }
+    ],
+    "camera": "push-in"
+   },
+   {
+    "bg": "room",
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "sad",
+      "facing": 1,
+      "y": 0.74
+     }
+    ],
+    "props": [
+     {
+      "kind": "hourglass",
+      "x": 0.66,
+      "y": 0.46,
+      "scale": 1.0
+     },
+     {
+      "kind": "calendar",
+      "x": 0.2,
+      "y": 0.34,
+      "scale": 1.0
+     }
+    ],
+    "camera": "pan-right"
+   }
+  ]
  },
  {
   "meaning": "11 But think a little longer about the wish behind that complaint.",
@@ -777,7 +1055,63 @@
    }
   ],
   "flash": false,
-  "camera": "static"
+  "camera": "static",
+  "beats": [
+   {
+    "bg": "room",
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "think",
+      "facing": 1,
+      "y": 0.74
+     }
+    ],
+    "props": [
+     {
+      "kind": "bulb",
+      "x": 0.72,
+      "y": 0.26,
+      "scale": 1.2
+     },
+     {
+      "kind": "table",
+      "x": 0.72,
+      "y": 0.66,
+      "scale": 0.9
+     }
+    ],
+    "camera": "push-in"
+   },
+   {
+    "bg": "room",
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "point",
+      "facing": 1,
+      "y": 0.74
+     }
+    ],
+    "props": [
+     {
+      "kind": "lamp",
+      "x": 0.14,
+      "y": 0.66,
+      "scale": 0.8
+     },
+     {
+      "kind": "chart",
+      "x": 0.74,
+      "y": 0.34,
+      "scale": 0.9
+     }
+    ],
+    "camera": "pan-right"
+   }
+  ]
  },
  {
   "meaning": "12 If humans no longer needed sleep, would those extra eight hours carry us toward a freer life?",
@@ -812,7 +1146,89 @@
    }
   ],
   "flash": false,
-  "camera": "pan-right"
+  "camera": "pan-right",
+  "beats": [
+   {
+    "bg": "street",
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "type",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "laptop",
+      "x": 0.44,
+      "y": 0.6,
+      "scale": 0.9
+     },
+     {
+      "kind": "chartup",
+      "x": 0.8,
+      "y": 0.36,
+      "scale": 0.9
+     }
+    ],
+    "camera": "pan-right"
+   },
+   {
+    "bg": "street",
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "walk",
+      "facing": 1,
+      "walk_to": 0.56
+     }
+    ],
+    "props": [
+     {
+      "kind": "passcar",
+      "x": 0.02,
+      "y": 0.86,
+      "scale": 1.0,
+      "tx": 0.7
+     },
+     {
+      "kind": "tree",
+      "x": 0.9,
+      "y": 0.66,
+      "scale": 0.9
+     }
+    ],
+    "camera": "push-in"
+   },
+   {
+    "bg": "street",
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.56,
+      "pose": "happy",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "chartup",
+      "x": 0.8,
+      "y": 0.36,
+      "scale": 0.9
+     },
+     {
+      "kind": "coin",
+      "x": 0.36,
+      "y": 0.4,
+      "scale": 0.9
+     }
+    ],
+    "camera": "pan-left"
+   }
+  ]
  },
  {
   "meaning": "13 Or would they push us into an exhaustion we have never known?",
@@ -847,7 +1263,63 @@
    }
   ],
   "flash": false,
-  "camera": "pull-out"
+  "camera": "pull-out",
+  "beats": [
+   {
+    "bg": "room",
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "sad",
+      "facing": 1,
+      "y": 0.74
+     }
+    ],
+    "props": [
+     {
+      "kind": "battery",
+      "x": 0.7,
+      "y": 0.46,
+      "scale": 1.1
+     },
+     {
+      "kind": "sofa",
+      "x": 0.26,
+      "y": 0.66,
+      "scale": 1.0
+     }
+    ],
+    "camera": "static"
+   },
+   {
+    "bg": "room",
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "sit",
+      "facing": 1,
+      "y": 0.74
+     }
+    ],
+    "props": [
+     {
+      "kind": "battery",
+      "x": 0.72,
+      "y": 0.46,
+      "scale": 1.1
+     },
+     {
+      "kind": "table",
+      "x": 0.2,
+      "y": 0.66,
+      "scale": 0.9
+     }
+    ],
+    "camera": "push-in"
+   }
+  ]
  },
  {
   "meaning": "14 Today, let us walk together into this new world where sleep has disappeared.",
@@ -883,7 +1355,93 @@
    }
   ],
   "flash": false,
-  "camera": "pan-left"
+  "camera": "pan-left",
+  "beats": [
+   {
+    "bg": "street",
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.2,
+      "pose": "walk",
+      "facing": 1,
+      "walk_to": 0.36
+     }
+    ],
+    "props": [
+     {
+      "kind": "passwalker",
+      "x": 0.88,
+      "y": 0.82,
+      "scale": 1.0,
+      "tx": 0.12
+     },
+     {
+      "kind": "tree",
+      "x": 0.9,
+      "y": 0.66,
+      "scale": 0.9
+     }
+    ],
+    "camera": "pan-right"
+   },
+   {
+    "bg": "street",
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.36,
+      "pose": "walk",
+      "facing": 1,
+      "walk_to": 0.52
+     }
+    ],
+    "props": [
+     {
+      "kind": "passcar",
+      "x": 0.98,
+      "y": 0.86,
+      "scale": 1.0,
+      "tx": 0.6
+     },
+     {
+      "kind": "house",
+      "x": 0.14,
+      "y": 0.66,
+      "scale": 0.9
+     }
+    ],
+    "camera": "push-in"
+   },
+   {
+    "bg": "street",
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.52,
+      "pose": "walk",
+      "facing": 1,
+      "walk_to": 0.66
+     }
+    ],
+    "props": [
+     {
+      "kind": "passbike",
+      "x": 0.02,
+      "y": 0.84,
+      "scale": 1.0,
+      "tx": 0.56
+     },
+     {
+      "kind": "factory",
+      "x": 0.86,
+      "y": 0.66,
+      "scale": 0.9
+     }
+    ],
+    "camera": "pan-right"
+   }
+  ]
  },
  {
   "meaning": "15 The question of whether we need sleep is really a question about what we measure human life by.",
@@ -918,7 +1476,90 @@
    }
   ],
   "flash": false,
-  "camera": "push-in"
+  "camera": "push-in",
+  "beats": [
+   {
+    "bg": "room",
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "think",
+      "facing": 1,
+      "y": 0.74
+     }
+    ],
+    "props": [
+     {
+      "kind": "scales",
+      "x": 0.72,
+      "y": 0.46,
+      "scale": 1.0
+     },
+     {
+      "kind": "hourglass",
+      "x": 0.22,
+      "y": 0.44,
+      "scale": 1.0
+     }
+    ],
+    "camera": "push-in"
+   },
+   {
+    "bg": "room",
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "point",
+      "facing": 1,
+      "y": 0.74
+     }
+    ],
+    "props": [
+     {
+      "kind": "clock",
+      "x": 0.72,
+      "y": 0.4,
+      "scale": 1.0
+     },
+     {
+      "kind": "calendar",
+      "x": 0.22,
+      "y": 0.34,
+      "scale": 1.0
+     }
+    ],
+    "camera": "pan-left"
+   },
+   {
+    "bg": "room",
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "think",
+      "facing": 1,
+      "y": 0.74
+     }
+    ],
+    "props": [
+     {
+      "kind": "scales",
+      "x": 0.72,
+      "y": 0.46,
+      "scale": 1.0
+     },
+     {
+      "kind": "plant",
+      "x": 0.2,
+      "y": 0.66,
+      "scale": 0.9
+     }
+    ],
+    "camera": "static"
+   }
+  ]
  },
  {
   "meaning": "16 First we must understand why sleep exists in nature at all.",
@@ -953,7 +1594,68 @@
    }
   ],
   "flash": false,
-  "camera": "static"
+  "camera": "static",
+  "beats": [
+   {
+    "bg": "sky",
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "think",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "tree",
+      "x": 0.14,
+      "y": 0.66,
+      "scale": 1.0
+     },
+     {
+      "kind": "tree",
+      "x": 0.88,
+      "y": 0.66,
+      "scale": 1.0
+     },
+     {
+      "kind": "leaf",
+      "x": 0.62,
+      "y": 0.3,
+      "scale": 0.8
+     }
+    ],
+    "camera": "pan-right"
+   },
+   {
+    "bg": "sky",
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "point",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "passpigeon",
+      "x": 0.92,
+      "y": 0.36,
+      "scale": 1.0,
+      "tx": 0.1
+     },
+     {
+      "kind": "tree",
+      "x": 0.14,
+      "y": 0.66,
+      "scale": 1.0
+     }
+    ],
+    "camera": "push-in"
+   }
+  ]
  },
  {
   "meaning": "17 Looking back through evolution, lying helpless every night for eight hours was very dangerous for early humans and animals.",
@@ -989,7 +1691,87 @@
    }
   ],
   "flash": true,
-  "camera": "pan-right"
+  "camera": "pan-right",
+  "beats": [
+   {
+    "bg": "night",
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.36,
+      "pose": "sleep",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "mat",
+      "x": 0.36,
+      "y": 0.8,
+      "scale": 1.0
+     },
+     {
+      "kind": "tiger",
+      "x": 0.84,
+      "y": 0.66,
+      "scale": 1.0
+     }
+    ],
+    "camera": "static"
+   },
+   {
+    "bg": "night",
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.36,
+      "pose": "wide",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "mat",
+      "x": 0.36,
+      "y": 0.8,
+      "scale": 1.0
+     },
+     {
+      "kind": "tiger",
+      "x": 0.7,
+      "y": 0.66,
+      "scale": 1.1
+     }
+    ],
+    "camera": "push-in"
+   },
+   {
+    "bg": "night",
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.36,
+      "pose": "sad",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "tiger",
+      "x": 0.56,
+      "y": 0.66,
+      "scale": 1.2
+     },
+     {
+      "kind": "moon",
+      "x": 0.8,
+      "y": 0.22,
+      "scale": 1.0
+     }
+    ],
+    "camera": "pull-out"
+   }
+  ]
  },
  {
   "meaning": "18 Even when a predator attacked, they could not defend themselves.",
@@ -1024,7 +1806,61 @@
    }
   ],
   "flash": false,
-  "camera": "pull-out"
+  "camera": "pull-out",
+  "beats": [
+   {
+    "bg": "night",
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "stand",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "tiger",
+      "x": 0.74,
+      "y": 0.66,
+      "scale": 1.2
+     },
+     {
+      "kind": "tree",
+      "x": 0.14,
+      "y": 0.66,
+      "scale": 1.0
+     }
+    ],
+    "camera": "push-in"
+   },
+   {
+    "bg": "night",
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "sad",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "tiger",
+      "x": 0.66,
+      "y": 0.66,
+      "scale": 1.2
+     },
+     {
+      "kind": "moon",
+      "x": 0.82,
+      "y": 0.22,
+      "scale": 1.0
+     }
+    ],
+    "camera": "pan-left"
+   }
+  ]
  },
  {
   "meaning": "19 Nature usually removes useless weaknesses, but...",
@@ -1059,7 +1895,61 @@
    }
   ],
   "flash": false,
-  "camera": "pan-left"
+  "camera": "pan-left",
+  "beats": [
+   {
+    "bg": "sky",
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "think",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "leaf",
+      "x": 0.2,
+      "y": 0.34,
+      "scale": 0.9
+     },
+     {
+      "kind": "tree",
+      "x": 0.84,
+      "y": 0.66,
+      "scale": 1.0
+     }
+    ],
+    "camera": "pan-right"
+   },
+   {
+    "bg": "sky",
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "point",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "leaf",
+      "x": 0.66,
+      "y": 0.34,
+      "scale": 0.9
+     },
+     {
+      "kind": "plant",
+      "x": 0.2,
+      "y": 0.66,
+      "scale": 0.9
+     }
+    ],
+    "camera": "static"
+   }
+  ]
  },
  {
   "meaning": "20 Looking at the creatures on Earth, nearly all of them still sleep, so sleep is something that cannot be avoided.",
@@ -1094,7 +1984,88 @@
    }
   ],
   "flash": false,
-  "camera": "push-in"
+  "camera": "push-in",
+  "beats": [
+   {
+    "bg": "sky",
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "point",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "dog",
+      "x": 0.72,
+      "y": 0.66,
+      "scale": 1.0
+     },
+     {
+      "kind": "cat",
+      "x": 0.16,
+      "y": 0.66,
+      "scale": 1.0
+     }
+    ],
+    "camera": "pan-left"
+   },
+   {
+    "bg": "sky",
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "stand",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "bird",
+      "x": 0.84,
+      "y": 0.3,
+      "scale": 1.0
+     },
+     {
+      "kind": "passwalker",
+      "x": 0.04,
+      "y": 0.82,
+      "scale": 1.0,
+      "tx": 0.94
+     }
+    ],
+    "camera": "push-in"
+   },
+   {
+    "bg": "sky",
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "think",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "dog",
+      "x": 0.72,
+      "y": 0.66,
+      "scale": 1.0
+     },
+     {
+      "kind": "tree",
+      "x": 0.9,
+      "y": 0.66,
+      "scale": 1.0
+     }
+    ],
+    "camera": "pan-right"
+   }
+  ]
  },
  {
   "meaning": "21 Modern neuroscience has revealed this secret.",
@@ -1129,7 +2100,61 @@
    }
   ],
   "flash": false,
-  "camera": "static"
+  "camera": "static",
+  "beats": [
+   {
+    "bg": "studio",
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "point",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "brain",
+      "x": 0.74,
+      "y": 0.34,
+      "scale": 1.3
+     },
+     {
+      "kind": "bulb",
+      "x": 0.2,
+      "y": 0.3,
+      "scale": 1.0
+     }
+    ],
+    "camera": "push-in"
+   },
+   {
+    "bg": "studio",
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "think",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "brain",
+      "x": 0.7,
+      "y": 0.36,
+      "scale": 1.1
+     },
+     {
+      "kind": "chart",
+      "x": 0.22,
+      "y": 0.36,
+      "scale": 0.9
+     }
+    ],
+    "camera": "pan-right"
+   }
+  ]
  },
  {
   "meaning": "22 While we sleep soundly, the brain's cleaning system switches on...",
@@ -1171,7 +2196,63 @@
    }
   ],
   "flash": false,
-  "camera": "pan-right"
+  "camera": "pan-right",
+  "beats": [
+   {
+    "bg": "nightroom",
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.36,
+      "pose": "sleep",
+      "facing": 1,
+      "y": 0.765
+     }
+    ],
+    "props": [
+     {
+      "kind": "bed",
+      "x": 0.36,
+      "y": 0.66,
+      "scale": 1.0
+     },
+     {
+      "kind": "moon",
+      "x": 0.82,
+      "y": 0.26,
+      "scale": 1.0
+     }
+    ],
+    "camera": "static"
+   },
+   {
+    "bg": "nightroom",
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.36,
+      "pose": "sleep",
+      "facing": 1,
+      "y": 0.765
+     }
+    ],
+    "props": [
+     {
+      "kind": "bed",
+      "x": 0.36,
+      "y": 0.66,
+      "scale": 1.0
+     },
+     {
+      "kind": "brain",
+      "x": 0.74,
+      "y": 0.3,
+      "scale": 1.1
+     }
+    ],
+    "camera": "push-in"
+   }
+  ]
  },
  {
   "meaning": "23 It washes away the waste that builds up from a day of work, and the protein fragments linked to diseases such as Alzheimer's.",
@@ -1206,7 +2287,87 @@
    }
   ],
   "flash": false,
-  "camera": "pull-out"
+  "camera": "pull-out",
+  "beats": [
+   {
+    "bg": "studio",
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "stand",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "soap",
+      "x": 0.7,
+      "y": 0.46,
+      "scale": 1.1
+     },
+     {
+      "kind": "brain",
+      "x": 0.24,
+      "y": 0.34,
+      "scale": 1.0
+     }
+    ],
+    "camera": "push-in"
+   },
+   {
+    "bg": "studio",
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "happy",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "soap",
+      "x": 0.66,
+      "y": 0.46,
+      "scale": 1.0
+     },
+     {
+      "kind": "virus",
+      "x": 0.2,
+      "y": 0.4,
+      "scale": 0.9
+     }
+    ],
+    "camera": "pan-right"
+   },
+   {
+    "bg": "studio",
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "think",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "brain",
+      "x": 0.7,
+      "y": 0.34,
+      "scale": 1.1
+     },
+     {
+      "kind": "plant",
+      "x": 0.18,
+      "y": 0.66,
+      "scale": 0.9
+     }
+    ],
+    "camera": "pan-left"
+   }
+  ]
  },
  {
   "meaning": "24 At the same time it files memories away in order, repairs the body's cells, and in the dream stage heals wounds of emotion.",
@@ -1241,7 +2402,87 @@
    }
   ],
   "flash": false,
-  "camera": "pan-left"
+  "camera": "pan-left",
+  "beats": [
+   {
+    "bg": "hall",
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "read",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "bookshelf",
+      "x": 0.76,
+      "y": 0.46,
+      "scale": 1.0
+     },
+     {
+      "kind": "book",
+      "x": 0.56,
+      "y": 0.6,
+      "scale": 0.8
+     }
+    ],
+    "camera": "push-in"
+   },
+   {
+    "bg": "hall",
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "happy",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "heart",
+      "x": 0.74,
+      "y": 0.3,
+      "scale": 1.0
+     },
+     {
+      "kind": "plant",
+      "x": 0.18,
+      "y": 0.66,
+      "scale": 0.9
+     }
+    ],
+    "camera": "pan-right"
+   },
+   {
+    "bg": "hall",
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "think",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "brain",
+      "x": 0.72,
+      "y": 0.34,
+      "scale": 1.1
+     },
+     {
+      "kind": "heart",
+      "x": 0.2,
+      "y": 0.3,
+      "scale": 0.9
+     }
+    ],
+    "camera": "static"
+   }
+  ]
  },
  {
   "meaning": "25 According to current biology, humans cannot survive without sleep.",
@@ -1276,7 +2517,63 @@
    }
   ],
   "flash": true,
-  "camera": "push-in"
+  "camera": "push-in",
+  "beats": [
+   {
+    "bg": "nightroom",
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.36,
+      "pose": "lie",
+      "facing": 1,
+      "y": 0.765
+     }
+    ],
+    "props": [
+     {
+      "kind": "bed",
+      "x": 0.36,
+      "y": 0.66,
+      "scale": 1.0
+     },
+     {
+      "kind": "battery",
+      "x": 0.74,
+      "y": 0.46,
+      "scale": 1.1
+     }
+    ],
+    "camera": "push-in"
+   },
+   {
+    "bg": "nightroom",
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.36,
+      "pose": "sad",
+      "facing": 1,
+      "y": 0.765
+     }
+    ],
+    "props": [
+     {
+      "kind": "bed",
+      "x": 0.36,
+      "y": 0.66,
+      "scale": 1.0
+     },
+     {
+      "kind": "moon",
+      "x": 0.82,
+      "y": 0.26,
+      "scale": 1.0
+     }
+    ],
+    "camera": "pan-left"
+   }
+  ]
  },
  {
   "meaning": "26 In rare genetic diseases where a person cannot sleep at all, the brain can be destroyed within a few months.",
@@ -1312,7 +2609,87 @@
    }
   ],
   "flash": false,
-  "camera": "static"
+  "camera": "static",
+  "beats": [
+   {
+    "bg": "hall",
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "sad",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "hospital",
+      "x": 0.74,
+      "y": 0.66,
+      "scale": 1.0
+     },
+     {
+      "kind": "calendar",
+      "x": 0.22,
+      "y": 0.34,
+      "scale": 1.0
+     }
+    ],
+    "camera": "push-in"
+   },
+   {
+    "bg": "hall",
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "wide",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "brain",
+      "x": 0.74,
+      "y": 0.34,
+      "scale": 1.1
+     },
+     {
+      "kind": "virus",
+      "x": 0.22,
+      "y": 0.4,
+      "scale": 1.0
+     }
+    ],
+    "camera": "pan-right"
+   },
+   {
+    "bg": "hall",
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "sad",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "hourglass",
+      "x": 0.72,
+      "y": 0.44,
+      "scale": 1.1
+     },
+     {
+      "kind": "bed",
+      "x": 0.2,
+      "y": 0.66,
+      "scale": 1.0
+     }
+    ],
+    "camera": "static"
+   }
+  ]
  },
  {
   "meaning": "27 Some aquatic creatures, such as dolphins, can sleep one half of the brain at a time.",
@@ -1347,7 +2724,61 @@
    }
   ],
   "flash": false,
-  "camera": "pan-right"
+  "camera": "pan-right",
+  "beats": [
+   {
+    "bg": "sky",
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "point",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "dolphin",
+      "x": 0.76,
+      "y": 0.56,
+      "scale": 1.1
+     },
+     {
+      "kind": "tree",
+      "x": 0.12,
+      "y": 0.66,
+      "scale": 1.0
+     }
+    ],
+    "camera": "push-in"
+   },
+   {
+    "bg": "sky",
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "think",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "dolphin",
+      "x": 0.66,
+      "y": 0.6,
+      "scale": 1.1
+     },
+     {
+      "kind": "moon",
+      "x": 0.82,
+      "y": 0.22,
+      "scale": 1.0
+     }
+    ],
+    "camera": "pan-right"
+   }
+  ]
  },
  {
   "meaning": "28 In our thought experiment, future biotechnology or evolution lets humans repair the brain and body fully while they stay awake.",
@@ -1382,7 +2813,87 @@
    }
   ],
   "flash": false,
-  "camera": "pull-out"
+  "camera": "pull-out",
+  "beats": [
+   {
+    "bg": "studio",
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "stand",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "robot",
+      "x": 0.76,
+      "y": 0.66,
+      "scale": 1.1
+     },
+     {
+      "kind": "brain",
+      "x": 0.22,
+      "y": 0.34,
+      "scale": 1.0
+     }
+    ],
+    "camera": "push-in"
+   },
+   {
+    "bg": "studio",
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "happy",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "heart",
+      "x": 0.74,
+      "y": 0.34,
+      "scale": 1.0
+     },
+     {
+      "kind": "robot",
+      "x": 0.2,
+      "y": 0.66,
+      "scale": 1.0
+     }
+    ],
+    "camera": "pan-right"
+   },
+   {
+    "bg": "studio",
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "wave",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "pill",
+      "x": 0.7,
+      "y": 0.46,
+      "scale": 1.1
+     },
+     {
+      "kind": "brain",
+      "x": 0.22,
+      "y": 0.34,
+      "scale": 1.0
+     }
+    ],
+    "camera": "static"
+   }
+  ]
  },
  {
   "meaning": "29 Let us assume that we can go without sleep and keep our health.",
@@ -1417,7 +2928,63 @@
    }
   ],
   "flash": false,
-  "camera": "pan-left"
+  "camera": "pan-left",
+  "beats": [
+   {
+    "bg": "sky",
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "happy",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "heart",
+      "x": 0.74,
+      "y": 0.34,
+      "scale": 1.0
+     },
+     {
+      "kind": "plant",
+      "x": 0.18,
+      "y": 0.66,
+      "scale": 0.9
+     }
+    ],
+    "camera": "push-in"
+   },
+   {
+    "bg": "sky",
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "walk",
+      "facing": 1,
+      "walk_to": 0.52
+     }
+    ],
+    "props": [
+     {
+      "kind": "tree",
+      "x": 0.84,
+      "y": 0.66,
+      "scale": 1.0
+     },
+     {
+      "kind": "passbike",
+      "x": 0.02,
+      "y": 0.84,
+      "scale": 1.0,
+      "tx": 0.6
+     }
+    ],
+    "camera": "pan-right"
+   }
+  ]
  },
  {
   "meaning": "30 Once the limits of biology are passed, the real challenge moves into the economy, psychology and social justice.",
@@ -1452,7 +3019,87 @@
    }
   ],
   "flash": false,
-  "camera": "push-in"
+  "camera": "push-in",
+  "beats": [
+   {
+    "bg": "street",
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "think",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "scales",
+      "x": 0.74,
+      "y": 0.46,
+      "scale": 1.1
+     },
+     {
+      "kind": "chartdown",
+      "x": 0.2,
+      "y": 0.36,
+      "scale": 0.9
+     }
+    ],
+    "camera": "push-in"
+   },
+   {
+    "bg": "street",
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "point",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "factory",
+      "x": 0.74,
+      "y": 0.66,
+      "scale": 1.0
+     },
+     {
+      "kind": "coin",
+      "x": 0.2,
+      "y": 0.36,
+      "scale": 0.9
+     }
+    ],
+    "camera": "pan-left"
+   },
+   {
+    "bg": "street",
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "sad",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "scales",
+      "x": 0.72,
+      "y": 0.46,
+      "scale": 1.0
+     },
+     {
+      "kind": "bag",
+      "x": 0.18,
+      "y": 0.66,
+      "scale": 0.9
+     }
+    ],
+    "camera": "static"
+   }
+  ]
  },
  {
   "meaning": "31 The first thing to consider is productivity and education.",
@@ -1488,7 +3135,63 @@
    }
   ],
   "flash": false,
-  "camera": "static"
+  "camera": "static",
+  "beats": [
+   {
+    "bg": "room",
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "read",
+      "facing": 1,
+      "y": 0.74
+     }
+    ],
+    "props": [
+     {
+      "kind": "book",
+      "x": 0.66,
+      "y": 0.5,
+      "scale": 1.0
+     },
+     {
+      "kind": "desk",
+      "x": 0.66,
+      "y": 0.66,
+      "scale": 1.0
+     }
+    ],
+    "camera": "push-in"
+   },
+   {
+    "bg": "room",
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "point",
+      "facing": 1,
+      "y": 0.74
+     }
+    ],
+    "props": [
+     {
+      "kind": "chart",
+      "x": 0.74,
+      "y": 0.34,
+      "scale": 1.0
+     },
+     {
+      "kind": "bookshelf",
+      "x": 0.18,
+      "y": 0.46,
+      "scale": 1.0
+     }
+    ],
+    "camera": "pan-right"
+   }
+  ]
  },
  {
   "meaning": "32 If a person gained eight more hours each day, that is fifty-six more hours each week.",
@@ -1523,7 +3226,63 @@
    }
   ],
   "flash": true,
-  "camera": "pan-right"
+  "camera": "pan-right",
+  "beats": [
+   {
+    "bg": "room",
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "happy",
+      "facing": 1,
+      "y": 0.74
+     }
+    ],
+    "props": [
+     {
+      "kind": "calendar",
+      "x": 0.7,
+      "y": 0.34,
+      "scale": 1.1
+     },
+     {
+      "kind": "clock",
+      "x": 0.22,
+      "y": 0.4,
+      "scale": 1.0
+     }
+    ],
+    "camera": "push-in"
+   },
+   {
+    "bg": "room",
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "wave",
+      "facing": 1,
+      "y": 0.74
+     }
+    ],
+    "props": [
+     {
+      "kind": "chartup",
+      "x": 0.72,
+      "y": 0.34,
+      "scale": 1.0
+     },
+     {
+      "kind": "clock",
+      "x": 0.2,
+      "y": 0.4,
+      "scale": 1.0
+     }
+    ],
+    "camera": "static"
+   }
+  ]
  },
  {
   "meaning": "33 Over a whole year, that adds up to nearly two thousand nine hundred and twenty hours more.",
@@ -1558,7 +3317,63 @@
    }
   ],
   "flash": false,
-  "camera": "pull-out"
+  "camera": "pull-out",
+  "beats": [
+   {
+    "bg": "room",
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "think",
+      "facing": 1,
+      "y": 0.74
+     }
+    ],
+    "props": [
+     {
+      "kind": "hourglass",
+      "x": 0.7,
+      "y": 0.44,
+      "scale": 1.2
+     },
+     {
+      "kind": "calendar",
+      "x": 0.22,
+      "y": 0.34,
+      "scale": 1.0
+     }
+    ],
+    "camera": "push-in"
+   },
+   {
+    "bg": "room",
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "point",
+      "facing": 1,
+      "y": 0.74
+     }
+    ],
+    "props": [
+     {
+      "kind": "calendar",
+      "x": 0.7,
+      "y": 0.34,
+      "scale": 1.0
+     },
+     {
+      "kind": "plant",
+      "x": 0.18,
+      "y": 0.66,
+      "scale": 0.9
+     }
+    ],
+    "camera": "pan-left"
+   }
+  ]
  },
  {
   "meaning": "34 It is the same as gaining one hundred and twenty-one days.",
@@ -1593,7 +3408,61 @@
    }
   ],
   "flash": false,
-  "camera": "pan-left"
+  "camera": "pan-left",
+  "beats": [
+   {
+    "bg": "sunset",
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "stand",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "calendar",
+      "x": 0.74,
+      "y": 0.34,
+      "scale": 1.1
+     },
+     {
+      "kind": "sun",
+      "x": 0.2,
+      "y": 0.26,
+      "scale": 1.0
+     }
+    ],
+    "camera": "static"
+   },
+   {
+    "bg": "sunset",
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "happy",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "calendar",
+      "x": 0.7,
+      "y": 0.34,
+      "scale": 1.0
+     },
+     {
+      "kind": "pagoda",
+      "x": 0.18,
+      "y": 0.66,
+      "scale": 1.0
+     }
+    ],
+    "camera": "push-in"
+   }
+  ]
  },
  {
   "meaning": "35 That is like extending a person's waking life by nearly half.",
@@ -1628,7 +3497,63 @@
    }
   ],
   "flash": false,
-  "camera": "push-in"
+  "camera": "push-in",
+  "beats": [
+   {
+    "bg": "room",
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "point",
+      "facing": 1,
+      "y": 0.74
+     }
+    ],
+    "props": [
+     {
+      "kind": "gauge",
+      "x": 0.72,
+      "y": 0.4,
+      "scale": 1.1
+     },
+     {
+      "kind": "clock",
+      "x": 0.2,
+      "y": 0.4,
+      "scale": 1.0
+     }
+    ],
+    "camera": "push-in"
+   },
+   {
+    "bg": "room",
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "wave",
+      "facing": 1,
+      "y": 0.74
+     }
+    ],
+    "props": [
+     {
+      "kind": "gauge",
+      "x": 0.72,
+      "y": 0.4,
+      "scale": 1.1
+     },
+     {
+      "kind": "plant",
+      "x": 0.18,
+      "y": 0.66,
+      "scale": 0.9
+     }
+    ],
+    "camera": "pan-right"
+   }
+  ]
  },
  {
   "meaning": "36 Think about how far human civilisation could advance with those extra hours.",
@@ -1663,7 +3588,61 @@
    }
   ],
   "flash": false,
-  "camera": "static"
+  "camera": "static",
+  "beats": [
+   {
+    "bg": "sky",
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "point",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "globe",
+      "x": 0.74,
+      "y": 0.3,
+      "scale": 1.1
+     },
+     {
+      "kind": "satellite",
+      "x": 0.2,
+      "y": 0.36,
+      "scale": 1.0
+     }
+    ],
+    "camera": "push-in"
+   },
+   {
+    "bg": "sky",
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "think",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "globe",
+      "x": 0.7,
+      "y": 0.3,
+      "scale": 1.1
+     },
+     {
+      "kind": "tower",
+      "x": 0.18,
+      "y": 0.8,
+      "scale": 1.0
+     }
+    ],
+    "camera": "pan-right"
+   }
+  ]
  },
  {
   "meaning": "37 Medical scientists, engineers and researchers could spend many more hours each day on diseases not yet cured.",
@@ -1698,7 +3677,99 @@
    }
   ],
   "flash": false,
-  "camera": "pan-right"
+  "camera": "pan-right",
+  "beats": [
+   {
+    "bg": "studio",
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.36,
+      "pose": "type",
+      "facing": 1
+     },
+     {
+      "who": "F",
+      "x": 0.7,
+      "pose": "point",
+      "facing": -1
+     }
+    ],
+    "props": [
+     {
+      "kind": "laptop",
+      "x": 0.44,
+      "y": 0.6,
+      "scale": 0.9
+     },
+     {
+      "kind": "virus",
+      "x": 0.84,
+      "y": 0.4,
+      "scale": 1.0
+     }
+    ],
+    "camera": "push-in"
+   },
+   {
+    "bg": "studio",
+    "characters": [
+     {
+      "who": "F",
+      "x": 0.7,
+      "pose": "type",
+      "facing": -1
+     },
+     {
+      "who": "P",
+      "x": 0.36,
+      "pose": "happy",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "pill",
+      "x": 0.2,
+      "y": 0.46,
+      "scale": 1.0
+     },
+     {
+      "kind": "chart",
+      "x": 0.84,
+      "y": 0.36,
+      "scale": 0.9
+     }
+    ],
+    "camera": "pan-left"
+   },
+   {
+    "bg": "studio",
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "point",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "mic",
+      "x": 0.72,
+      "y": 0.46,
+      "scale": 1.0
+     },
+     {
+      "kind": "robot",
+      "x": 0.18,
+      "y": 0.66,
+      "scale": 1.0
+     }
+    ],
+    "camera": "pan-right"
+   }
+  ]
  },
  {
   "meaning": "38 Students could study new languages, music, art and crafts at ease, and still have many hours left for family.",
@@ -1740,7 +3811,125 @@
    }
   ],
   "flash": false,
-  "camera": "pull-out"
+  "camera": "pull-out",
+  "beats": [
+   {
+    "bg": "hall",
+    "characters": [
+     {
+      "who": "F",
+      "x": 0.4,
+      "pose": "read",
+      "facing": 1
+     },
+     {
+      "who": "P",
+      "x": 0.66,
+      "pose": "happy",
+      "facing": -1
+     }
+    ],
+    "props": [
+     {
+      "kind": "book",
+      "x": 0.56,
+      "y": 0.52,
+      "scale": 0.8
+     },
+     {
+      "kind": "bookshelf",
+      "x": 0.18,
+      "y": 0.46,
+      "scale": 1.0
+     }
+    ],
+    "camera": "push-in"
+   },
+   {
+    "bg": "hall",
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "happy",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "mic",
+      "x": 0.72,
+      "y": 0.46,
+      "scale": 1.0
+     },
+     {
+      "kind": "mirror",
+      "x": 0.2,
+      "y": 0.4,
+      "scale": 1.0
+     }
+    ],
+    "camera": "pan-right"
+   },
+   {
+    "bg": "hall",
+    "characters": [
+     {
+      "who": "F",
+      "x": 0.4,
+      "pose": "point",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "book",
+      "x": 0.66,
+      "y": 0.52,
+      "scale": 0.8
+     },
+     {
+      "kind": "plant",
+      "x": 0.2,
+      "y": 0.66,
+      "scale": 0.9
+     }
+    ],
+    "camera": "static"
+   },
+   {
+    "bg": "hall",
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "wave",
+      "facing": 1
+     },
+     {
+      "who": "F",
+      "x": 0.72,
+      "pose": "happy",
+      "facing": -1
+     }
+    ],
+    "props": [
+     {
+      "kind": "heart",
+      "x": 0.56,
+      "y": 0.3,
+      "scale": 0.9
+     },
+     {
+      "kind": "bookshelf",
+      "x": 0.18,
+      "y": 0.46,
+      "scale": 1.0
+     }
+    ],
+    "camera": "pull-out"
+   }
+  ]
  },
  {
   "meaning": "39 But we must not forget one lesson from history.",
@@ -1775,7 +3964,63 @@
    }
   ],
   "flash": false,
-  "camera": "pan-left"
+  "camera": "pan-left",
+  "beats": [
+   {
+    "bg": "room",
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "think",
+      "facing": 1,
+      "y": 0.74
+     }
+    ],
+    "props": [
+     {
+      "kind": "hourglass",
+      "x": 0.66,
+      "y": 0.44,
+      "scale": 1.1
+     },
+     {
+      "kind": "map",
+      "x": 0.2,
+      "y": 0.36,
+      "scale": 1.0
+     }
+    ],
+    "camera": "push-in"
+   },
+   {
+    "bg": "room",
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "point",
+      "facing": 1,
+      "y": 0.74
+     }
+    ],
+    "props": [
+     {
+      "kind": "map",
+      "x": 0.22,
+      "y": 0.36,
+      "scale": 1.0
+     },
+     {
+      "kind": "calendar",
+      "x": 0.7,
+      "y": 0.34,
+      "scale": 1.0
+     }
+    ],
+    "camera": "pan-right"
+   }
+  ]
  },
  {
   "meaning": "40 Centuries ago, when electric light bulbs were invented, factories began running at night...",
@@ -1817,7 +4062,87 @@
    }
   ],
   "flash": true,
-  "camera": "push-in"
+  "camera": "push-in",
+  "beats": [
+   {
+    "bg": "night",
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "stand",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "bulb",
+      "x": 0.72,
+      "y": 0.28,
+      "scale": 1.4
+     },
+     {
+      "kind": "factory",
+      "x": 0.74,
+      "y": 0.66,
+      "scale": 1.1
+     }
+    ],
+    "camera": "push-in"
+   },
+   {
+    "bg": "night",
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "point",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "factory",
+      "x": 0.78,
+      "y": 0.66,
+      "scale": 1.1
+     },
+     {
+      "kind": "moon",
+      "x": 0.2,
+      "y": 0.22,
+      "scale": 1.0
+     }
+    ],
+    "camera": "pan-right"
+   },
+   {
+    "bg": "night",
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "think",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "bulb",
+      "x": 0.2,
+      "y": 0.3,
+      "scale": 1.3
+     },
+     {
+      "kind": "factory",
+      "x": 0.74,
+      "y": 0.66,
+      "scale": 1.1
+     }
+    ],
+    "camera": "pull-out"
+   }
+  ]
  },
  {
   "meaning": "41 When smartphones arrived, we thought work would become faster and we would rest more, but we ended up answering work messages until midnight.",
@@ -1852,7 +4177,87 @@
    }
   ],
   "flash": false,
-  "camera": "static"
+  "camera": "static",
+  "beats": [
+   {
+    "bg": "night",
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "phone",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "phone",
+      "x": 0.48,
+      "y": 0.52,
+      "scale": 1.0
+     },
+     {
+      "kind": "clock",
+      "x": 0.8,
+      "y": 0.4,
+      "scale": 1.0
+     }
+    ],
+    "camera": "push-in"
+   },
+   {
+    "bg": "night",
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "type",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "laptop",
+      "x": 0.44,
+      "y": 0.6,
+      "scale": 0.9
+     },
+     {
+      "kind": "moon",
+      "x": 0.82,
+      "y": 0.22,
+      "scale": 1.0
+     }
+    ],
+    "camera": "pan-left"
+   },
+   {
+    "bg": "night",
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "phone",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "phone",
+      "x": 0.48,
+      "y": 0.52,
+      "scale": 1.0
+     },
+     {
+      "kind": "clock",
+      "x": 0.8,
+      "y": 0.4,
+      "scale": 1.0
+     }
+    ],
+    "camera": "static"
+   }
+  ]
  },
  {
   "meaning": "42 If workers no longer needed sleep, would employers make them work sixteen hours a day?",
@@ -1887,7 +4292,124 @@
    }
   ],
   "flash": false,
-  "camera": "pan-right"
+  "camera": "pan-right",
+  "beats": [
+   {
+    "bg": "room",
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "sad",
+      "facing": 1,
+      "y": 0.74
+     }
+    ],
+    "props": [
+     {
+      "kind": "desk",
+      "x": 0.66,
+      "y": 0.66,
+      "scale": 1.1
+     },
+     {
+      "kind": "laptop",
+      "x": 0.66,
+      "y": 0.48,
+      "scale": 0.9
+     }
+    ],
+    "camera": "push-in"
+   },
+   {
+    "bg": "room",
+    "characters": [
+     {
+      "who": "F",
+      "x": 0.72,
+      "pose": "point",
+      "facing": -1,
+      "y": 0.74
+     },
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "sad",
+      "facing": 1,
+      "y": 0.74
+     }
+    ],
+    "props": [
+     {
+      "kind": "desk",
+      "x": 0.3,
+      "y": 0.66,
+      "scale": 1.0
+     },
+     {
+      "kind": "clock",
+      "x": 0.86,
+      "y": 0.4,
+      "scale": 1.0
+     }
+    ],
+    "camera": "pan-left"
+   },
+   {
+    "bg": "room",
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "type",
+      "facing": 1,
+      "y": 0.74
+     }
+    ],
+    "props": [
+     {
+      "kind": "desk",
+      "x": 0.66,
+      "y": 0.66,
+      "scale": 1.0
+     },
+     {
+      "kind": "battery",
+      "x": 0.2,
+      "y": 0.46,
+      "scale": 1.0
+     }
+    ],
+    "camera": "pull-out"
+   },
+   {
+    "bg": "room",
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "sad",
+      "facing": 1,
+      "y": 0.74
+     }
+    ],
+    "props": [
+     {
+      "kind": "desk",
+      "x": 0.66,
+      "y": 0.66,
+      "scale": 1.0
+     },
+     {
+      "kind": "hourglass",
+      "x": 0.22,
+      "y": 0.44,
+      "scale": 1.0
+     }
+    ],
+    "camera": "push-in"
+   }
+  ]
  },
  {
   "meaning": "43 Rent and prices might rise until everyone has to hold two jobs to earn enough.",
@@ -1917,7 +4439,62 @@
    }
   ],
   "flash": false,
-  "camera": "pull-out"
+  "camera": "pull-out",
+  "beats": [
+   {
+    "bg": "street",
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "think",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "house",
+      "x": 0.74,
+      "y": 0.66,
+      "scale": 1.0
+     },
+     {
+      "kind": "coin",
+      "x": 0.2,
+      "y": 0.36,
+      "scale": 0.9
+     }
+    ],
+    "camera": "push-in"
+   },
+   {
+    "bg": "street",
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "walk",
+      "facing": 1,
+      "walk_to": 0.54
+     }
+    ],
+    "props": [
+     {
+      "kind": "briefcase",
+      "x": 0.2,
+      "y": 0.64,
+      "scale": 0.9
+     },
+     {
+      "kind": "house",
+      "x": 0.82,
+      "y": 0.66,
+      "scale": 1.0
+     }
+    ],
+    "camera": "pan-right"
+   }
+  ]
  },
  {
   "meaning": "44 Here a sharp question appears.",
@@ -1952,7 +4529,61 @@
    }
   ],
   "flash": false,
-  "camera": "pan-left"
+  "camera": "pan-left",
+  "beats": [
+   {
+    "bg": "studio",
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "think",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "scales",
+      "x": 0.72,
+      "y": 0.46,
+      "scale": 1.1
+     },
+     {
+      "kind": "chartup",
+      "x": 0.22,
+      "y": 0.36,
+      "scale": 0.9
+     }
+    ],
+    "camera": "push-in"
+   },
+   {
+    "bg": "studio",
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "point",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "scales",
+      "x": 0.7,
+      "y": 0.46,
+      "scale": 1.0
+     },
+     {
+      "kind": "coin",
+      "x": 0.2,
+      "y": 0.36,
+      "scale": 0.9
+     }
+    ],
+    "camera": "pan-right"
+   }
+  ]
  },
  {
   "meaning": "45 Since we no longer need sleep, will doubling our productivity give us a more efficient and free life?",
@@ -2023,7 +4654,62 @@
    }
   ],
   "flash": false,
-  "camera": "static"
+  "camera": "static",
+  "beats": [
+   {
+    "bg": "night",
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "sad",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "factory",
+      "x": 0.74,
+      "y": 0.66,
+      "scale": 1.1
+     },
+     {
+      "kind": "chain",
+      "x": 0.2,
+      "y": 0.44,
+      "scale": 1.0
+     }
+    ],
+    "camera": "push-in"
+   },
+   {
+    "bg": "night",
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "walk",
+      "facing": 1,
+      "walk_to": 0.56
+     }
+    ],
+    "props": [
+     {
+      "kind": "factory",
+      "x": 0.8,
+      "y": 0.66,
+      "scale": 1.1
+     },
+     {
+      "kind": "moon",
+      "x": 0.18,
+      "y": 0.22,
+      "scale": 1.0
+     }
+    ],
+    "camera": "pan-right"
+   }
+  ]
  },
  {
   "meaning": "47 The second area to examine is health and rest.",
@@ -2058,7 +4744,61 @@
    }
   ],
   "flash": true,
-  "camera": "pan-right"
+  "camera": "pan-right",
+  "beats": [
+   {
+    "bg": "sky",
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "sit",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "mat",
+      "x": 0.4,
+      "y": 0.8,
+      "scale": 1.0
+     },
+     {
+      "kind": "plant",
+      "x": 0.8,
+      "y": 0.66,
+      "scale": 0.9
+     }
+    ],
+    "camera": "static"
+   },
+   {
+    "bg": "sky",
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "happy",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "heart",
+      "x": 0.74,
+      "y": 0.34,
+      "scale": 1.0
+     },
+     {
+      "kind": "mat",
+      "x": 0.4,
+      "y": 0.8,
+      "scale": 1.0
+     }
+    ],
+    "camera": "push-in"
+   }
+  ]
  },
  {
   "meaning": "48 Even if we believe the brain can be cleansed and muscles repaired while the body is awake...",
@@ -2093,7 +4833,87 @@
    }
   ],
   "flash": false,
-  "camera": "pull-out"
+  "camera": "pull-out",
+  "beats": [
+   {
+    "bg": "studio",
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "think",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "brain",
+      "x": 0.72,
+      "y": 0.34,
+      "scale": 1.1
+     },
+     {
+      "kind": "soap",
+      "x": 0.2,
+      "y": 0.46,
+      "scale": 1.0
+     }
+    ],
+    "camera": "push-in"
+   },
+   {
+    "bg": "studio",
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "point",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "soap",
+      "x": 0.72,
+      "y": 0.46,
+      "scale": 1.0
+     },
+     {
+      "kind": "robot",
+      "x": 0.2,
+      "y": 0.66,
+      "scale": 1.0
+     }
+    ],
+    "camera": "pan-left"
+   },
+   {
+    "bg": "studio",
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "wave",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "brain",
+      "x": 0.72,
+      "y": 0.34,
+      "scale": 1.1
+     },
+     {
+      "kind": "plant",
+      "x": 0.2,
+      "y": 0.66,
+      "scale": 0.9
+     }
+    ],
+    "camera": "static"
+   }
+  ]
  },
  {
   "meaning": "49 Sleep carries a responsibility deeper than biology, one of the mind.",
@@ -2128,7 +4948,63 @@
    }
   ],
   "flash": false,
-  "camera": "pan-left"
+  "camera": "pan-left",
+  "beats": [
+   {
+    "bg": "nightroom",
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.36,
+      "pose": "sit",
+      "facing": 1,
+      "y": 0.765
+     }
+    ],
+    "props": [
+     {
+      "kind": "bed",
+      "x": 0.36,
+      "y": 0.66,
+      "scale": 1.0
+     },
+     {
+      "kind": "brain",
+      "x": 0.74,
+      "y": 0.3,
+      "scale": 1.0
+     }
+    ],
+    "camera": "push-in"
+   },
+   {
+    "bg": "nightroom",
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.36,
+      "pose": "think",
+      "facing": 1,
+      "y": 0.765
+     }
+    ],
+    "props": [
+     {
+      "kind": "bed",
+      "x": 0.36,
+      "y": 0.66,
+      "scale": 1.0
+     },
+     {
+      "kind": "heart",
+      "x": 0.76,
+      "y": 0.34,
+      "scale": 1.0
+     }
+    ],
+    "camera": "pan-left"
+   }
+  ]
  },
  {
   "meaning": "50 It is a curtain that separates yesterday from today, with a mercy of its own.",
@@ -2163,7 +5039,62 @@
    }
   ],
   "flash": false,
-  "camera": "push-in"
+  "camera": "push-in",
+  "beats": [
+   {
+    "bg": "nightroom",
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "sit",
+      "facing": 1,
+      "y": 0.765
+     }
+    ],
+    "props": [
+     {
+      "kind": "curtain",
+      "x": 0.78,
+      "y": 0.46,
+      "scale": 1.1
+     },
+     {
+      "kind": "moon",
+      "x": 0.2,
+      "y": 0.24,
+      "scale": 1.0
+     }
+    ],
+    "camera": "push-in"
+   },
+   {
+    "bg": "sunset",
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "stand",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "curtain",
+      "x": 0.22,
+      "y": 0.46,
+      "scale": 1.1
+     },
+     {
+      "kind": "sun",
+      "x": 0.74,
+      "y": 0.26,
+      "scale": 1.0
+     }
+    ],
+    "camera": "pan-right"
+   }
+  ]
  },
  {
   "meaning": "51 Think back to a day in your life that hurt you deeply...",
@@ -2199,7 +5130,63 @@
    }
   ],
   "flash": false,
-  "camera": "static"
+  "camera": "static",
+  "beats": [
+   {
+    "bg": "room",
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "sad",
+      "facing": 1,
+      "y": 0.74
+     }
+    ],
+    "props": [
+     {
+      "kind": "calendar",
+      "x": 0.7,
+      "y": 0.34,
+      "scale": 1.0
+     },
+     {
+      "kind": "bed",
+      "x": 0.18,
+      "y": 0.66,
+      "scale": 1.0
+     }
+    ],
+    "camera": "push-in"
+   },
+   {
+    "bg": "room",
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "think",
+      "facing": 1,
+      "y": 0.74
+     }
+    ],
+    "props": [
+     {
+      "kind": "calendar",
+      "x": 0.7,
+      "y": 0.34,
+      "scale": 1.0
+     },
+     {
+      "kind": "heart",
+      "x": 0.2,
+      "y": 0.3,
+      "scale": 0.9
+     }
+    ],
+    "camera": "static"
+   }
+  ]
  },
  {
   "meaning": "52 A day of a fierce quarrel, a day you parted from someone you loved, or a day you committed a shameful mistake.",
@@ -2234,7 +5221,104 @@
    }
   ],
   "flash": false,
-  "camera": "pan-right"
+  "camera": "pan-right",
+  "beats": [
+   {
+    "bg": "room",
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.36,
+      "pose": "sad",
+      "facing": 1,
+      "y": 0.74
+     },
+     {
+      "who": "F",
+      "x": 0.66,
+      "pose": "point",
+      "facing": -1,
+      "y": 0.74
+     }
+    ],
+    "props": [
+     {
+      "kind": "heart",
+      "x": 0.52,
+      "y": 0.3,
+      "scale": 0.9
+     },
+     {
+      "kind": "table",
+      "x": 0.8,
+      "y": 0.66,
+      "scale": 0.9
+     }
+    ],
+    "camera": "push-in"
+   },
+   {
+    "bg": "room",
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.36,
+      "pose": "sad",
+      "facing": 1,
+      "y": 0.74
+     },
+     {
+      "who": "F",
+      "x": 0.66,
+      "pose": "sad",
+      "facing": -1,
+      "y": 0.74
+     }
+    ],
+    "props": [
+     {
+      "kind": "heart",
+      "x": 0.52,
+      "y": 0.3,
+      "scale": 0.9
+     },
+     {
+      "kind": "table",
+      "x": 0.52,
+      "y": 0.66,
+      "scale": 0.9
+     }
+    ],
+    "camera": "pull-out"
+   },
+   {
+    "bg": "room",
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "wide",
+      "facing": 1,
+      "y": 0.74
+     }
+    ],
+    "props": [
+     {
+      "kind": "mirror",
+      "x": 0.74,
+      "y": 0.4,
+      "scale": 1.0
+     },
+     {
+      "kind": "plant",
+      "x": 0.18,
+      "y": 0.66,
+      "scale": 0.9
+     }
+    ],
+    "camera": "pan-right"
+   }
+  ]
  },
  {
   "meaning": "53 On such days, sleeping at night cools the brain's heat, settles the edges of the wounds through dreams, and gives you strength to start again at dawn.",
@@ -2269,7 +5353,115 @@
    }
   ],
   "flash": false,
-  "camera": "pull-out"
+  "camera": "pull-out",
+  "beats": [
+   {
+    "bg": "nightroom",
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.36,
+      "pose": "sleep",
+      "facing": 1,
+      "y": 0.765
+     }
+    ],
+    "props": [
+     {
+      "kind": "bed",
+      "x": 0.36,
+      "y": 0.66,
+      "scale": 1.0
+     },
+     {
+      "kind": "dream",
+      "x": 0.6,
+      "y": 0.3,
+      "scale": 1.1
+     }
+    ],
+    "camera": "push-in"
+   },
+   {
+    "bg": "nightroom",
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.36,
+      "pose": "sleep",
+      "facing": 1,
+      "y": 0.765
+     }
+    ],
+    "props": [
+     {
+      "kind": "bed",
+      "x": 0.36,
+      "y": 0.66,
+      "scale": 1.0
+     },
+     {
+      "kind": "brain",
+      "x": 0.76,
+      "y": 0.32,
+      "scale": 1.0
+     }
+    ],
+    "camera": "static"
+   },
+   {
+    "bg": "sunset",
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "happy",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "sun",
+      "x": 0.74,
+      "y": 0.26,
+      "scale": 1.1
+     },
+     {
+      "kind": "tree",
+      "x": 0.14,
+      "y": 0.66,
+      "scale": 1.0
+     }
+    ],
+    "camera": "pan-right"
+   },
+   {
+    "bg": "sunset",
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "stretch",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "sun",
+      "x": 0.66,
+      "y": 0.24,
+      "scale": 1.1
+     },
+     {
+      "kind": "plant",
+      "x": 0.2,
+      "y": 0.66,
+      "scale": 0.9
+     }
+    ],
+    "camera": "push-in"
+   }
+  ]
  },
  {
   "meaning": "54 Without sleep, days would run on like a train with no brake, and the chance to begin again emotionally would be lost.",
@@ -2305,7 +5497,62 @@
    }
   ],
   "flash": false,
-  "camera": "pan-left"
+  "camera": "pan-left",
+  "beats": [
+   {
+    "bg": "street",
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "stand",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "train",
+      "x": 0.74,
+      "y": 0.66,
+      "scale": 1.1
+     },
+     {
+      "kind": "passcar",
+      "x": 0.02,
+      "y": 0.86,
+      "scale": 1.0,
+      "tx": 0.4
+     }
+    ],
+    "camera": "push-in"
+   },
+   {
+    "bg": "street",
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "sad",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "train",
+      "x": 0.76,
+      "y": 0.66,
+      "scale": 1.1
+     },
+     {
+      "kind": "clock",
+      "x": 0.2,
+      "y": 0.4,
+      "scale": 1.0
+     }
+    ],
+    "camera": "pan-right"
+   }
+  ]
  },
  {
   "meaning": "55 This point leads to another question.",
@@ -2340,7 +5587,61 @@
    }
   ],
   "flash": true,
-  "camera": "push-in"
+  "camera": "push-in",
+  "beats": [
+   {
+    "bg": "sky",
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "think",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "moon",
+      "x": 0.82,
+      "y": 0.24,
+      "scale": 1.0
+     },
+     {
+      "kind": "tree",
+      "x": 0.16,
+      "y": 0.66,
+      "scale": 1.0
+     }
+    ],
+    "camera": "push-in"
+   },
+   {
+    "bg": "sky",
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "point",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "sun",
+      "x": 0.82,
+      "y": 0.24,
+      "scale": 1.0
+     },
+     {
+      "kind": "tree",
+      "x": 0.16,
+      "y": 0.66,
+      "scale": 1.0
+     }
+    ],
+    "camera": "static"
+   }
+  ]
  },
  {
   "meaning": "56 Is rest really nothing but being asleep?...",
@@ -2375,7 +5676,113 @@
    }
   ],
   "flash": false,
-  "camera": "static"
+  "camera": "static",
+  "beats": [
+   {
+    "bg": "sunset",
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "sit",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "tree",
+      "x": 0.8,
+      "y": 0.66,
+      "scale": 1.0
+     },
+     {
+      "kind": "sun",
+      "x": 0.2,
+      "y": 0.26,
+      "scale": 1.0
+     }
+    ],
+    "camera": "push-in"
+   },
+   {
+    "bg": "sunset",
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "stretch",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "tree",
+      "x": 0.82,
+      "y": 0.66,
+      "scale": 1.0
+     },
+     {
+      "kind": "bird",
+      "x": 0.6,
+      "y": 0.3,
+      "scale": 1.0
+     }
+    ],
+    "camera": "pan-right"
+   },
+   {
+    "bg": "sunset",
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "think",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "sun",
+      "x": 0.2,
+      "y": 0.26,
+      "scale": 1.0
+     },
+     {
+      "kind": "lotus",
+      "x": 0.76,
+      "y": 0.8,
+      "scale": 0.9
+     }
+    ],
+    "camera": "static"
+   },
+   {
+    "bg": "sunset",
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "happy",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "tree",
+      "x": 0.82,
+      "y": 0.66,
+      "scale": 1.0
+     },
+     {
+      "kind": "lotus",
+      "x": 0.2,
+      "y": 0.8,
+      "scale": 0.9
+     }
+    ],
+    "camera": "pull-out"
+   }
+  ]
  },
  {
   "meaning": "57 If the body no longer asked for sleep, would we allow ourselves to sit quietly on a veranda, gazing at the sky, thinking freely without doing anything?",
@@ -2446,7 +5853,77 @@
    }
   ],
   "flash": false,
-  "camera": "pull-out"
+  "camera": "pull-out",
+  "beats": [
+   {
+    "bg": "room",
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "sad",
+      "facing": 1,
+      "y": 0.74
+     },
+     {
+      "who": "F",
+      "x": 0.7,
+      "pose": "point",
+      "facing": -1,
+      "y": 0.74
+     }
+    ],
+    "props": [
+     {
+      "kind": "clock",
+      "x": 0.84,
+      "y": 0.4,
+      "scale": 1.0
+     },
+     {
+      "kind": "bed",
+      "x": 0.18,
+      "y": 0.66,
+      "scale": 1.0
+     }
+    ],
+    "camera": "push-in"
+   },
+   {
+    "bg": "room",
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "sad",
+      "facing": 1,
+      "y": 0.74
+     },
+     {
+      "who": "F",
+      "x": 0.7,
+      "pose": "point",
+      "facing": -1,
+      "y": 0.74
+     }
+    ],
+    "props": [
+     {
+      "kind": "clock",
+      "x": 0.84,
+      "y": 0.4,
+      "scale": 1.0
+     },
+     {
+      "kind": "sofa",
+      "x": 0.2,
+      "y": 0.66,
+      "scale": 1.0
+     }
+    ],
+    "camera": "static"
+   }
+  ]
  },
  {
   "meaning": "59 The third important area to consider is the gap between social classes.",
@@ -2482,7 +5959,73 @@
    }
   ],
   "flash": false,
-  "camera": "pan-left"
+  "camera": "pan-left",
+  "beats": [
+   {
+    "bg": "street",
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.3,
+      "pose": "stand",
+      "facing": 1
+     },
+     {
+      "who": "F",
+      "x": 0.72,
+      "pose": "stand",
+      "facing": -1
+     }
+    ],
+    "props": [
+     {
+      "kind": "scales",
+      "x": 0.52,
+      "y": 0.46,
+      "scale": 1.1
+     },
+     {
+      "kind": "chartup",
+      "x": 0.84,
+      "y": 0.36,
+      "scale": 0.9
+     }
+    ],
+    "camera": "push-in"
+   },
+   {
+    "bg": "street",
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.3,
+      "pose": "sad",
+      "facing": 1
+     },
+     {
+      "who": "F",
+      "x": 0.72,
+      "pose": "happy",
+      "facing": -1
+     }
+    ],
+    "props": [
+     {
+      "kind": "scales",
+      "x": 0.52,
+      "y": 0.46,
+      "scale": 1.1
+     },
+     {
+      "kind": "car",
+      "x": 0.86,
+      "y": 0.8,
+      "scale": 1.0
+     }
+    ],
+    "camera": "pan-right"
+   }
+  ]
  },
  {
   "meaning": "60 If the ability to go without sleep appeared as a medicine or a brain technology, rather than arriving for everyone at once, who would be the first to buy and use it?",
@@ -2517,7 +6060,105 @@
    }
   ],
   "flash": false,
-  "camera": "push-in"
+  "camera": "push-in",
+  "beats": [
+   {
+    "bg": "hall",
+    "characters": [
+     {
+      "who": "F",
+      "x": 0.72,
+      "pose": "happy",
+      "facing": -1
+     },
+     {
+      "who": "P",
+      "x": 0.3,
+      "pose": "sad",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "pill",
+      "x": 0.52,
+      "y": 0.46,
+      "scale": 1.1
+     },
+     {
+      "kind": "virus",
+      "x": 0.2,
+      "y": 0.4,
+      "scale": 0.9
+     }
+    ],
+    "camera": "push-in"
+   },
+   {
+    "bg": "hall",
+    "characters": [
+     {
+      "who": "F",
+      "x": 0.72,
+      "pose": "point",
+      "facing": -1
+     },
+     {
+      "who": "P",
+      "x": 0.3,
+      "pose": "stand",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "coin",
+      "x": 0.52,
+      "y": 0.36,
+      "scale": 1.0
+     },
+     {
+      "kind": "pill",
+      "x": 0.52,
+      "y": 0.56,
+      "scale": 1.0
+     }
+    ],
+    "camera": "pan-left"
+   },
+   {
+    "bg": "hall",
+    "characters": [
+     {
+      "who": "F",
+      "x": 0.72,
+      "pose": "stand",
+      "facing": -1
+     },
+     {
+      "who": "P",
+      "x": 0.3,
+      "pose": "sad",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "briefcase",
+      "x": 0.56,
+      "y": 0.64,
+      "scale": 1.0
+     },
+     {
+      "kind": "coin",
+      "x": 0.84,
+      "y": 0.36,
+      "scale": 0.9
+     }
+    ],
+    "camera": "static"
+   }
+  ]
  },
  {
   "meaning": "61 It is clear...",
@@ -2552,7 +6193,61 @@
    }
   ],
   "flash": false,
-  "camera": "static"
+  "camera": "static",
+  "beats": [
+   {
+    "bg": "street",
+    "characters": [
+     {
+      "who": "F",
+      "x": 0.7,
+      "pose": "happy",
+      "facing": -1
+     }
+    ],
+    "props": [
+     {
+      "kind": "house",
+      "x": 0.82,
+      "y": 0.66,
+      "scale": 1.0
+     },
+     {
+      "kind": "car",
+      "x": 0.52,
+      "y": 0.82,
+      "scale": 1.0
+     }
+    ],
+    "camera": "push-in"
+   },
+   {
+    "bg": "street",
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.3,
+      "pose": "sad",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "house",
+      "x": 0.82,
+      "y": 0.66,
+      "scale": 1.0
+     },
+     {
+      "kind": "bag",
+      "x": 0.2,
+      "y": 0.64,
+      "scale": 0.9
+     }
+    ],
+    "camera": "pan-right"
+   }
+  ]
  },
  {
   "meaning": "62 The wealthy, the powerful and the top company executives would get it first.",
@@ -2629,7 +6324,73 @@
    }
   ],
   "flash": false,
-  "camera": "pull-out"
+  "camera": "pull-out",
+  "beats": [
+   {
+    "bg": "hall",
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.3,
+      "pose": "stand",
+      "facing": 1
+     },
+     {
+      "who": "F",
+      "x": 0.72,
+      "pose": "stand",
+      "facing": -1
+     }
+    ],
+    "props": [
+     {
+      "kind": "wall",
+      "x": 0.52,
+      "y": 0.56,
+      "scale": 1.2
+     },
+     {
+      "kind": "plant",
+      "x": 0.2,
+      "y": 0.66,
+      "scale": 0.9
+     }
+    ],
+    "camera": "push-in"
+   },
+   {
+    "bg": "hall",
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.3,
+      "pose": "sad",
+      "facing": 1
+     },
+     {
+      "who": "F",
+      "x": 0.72,
+      "pose": "happy",
+      "facing": -1
+     }
+    ],
+    "props": [
+     {
+      "kind": "wall",
+      "x": 0.52,
+      "y": 0.56,
+      "scale": 1.2
+     },
+     {
+      "kind": "lamp",
+      "x": 0.84,
+      "y": 0.4,
+      "scale": 0.9
+     }
+    ],
+    "camera": "pan-left"
+   }
+  ]
  },
  {
   "meaning": "64 A class that gains over a thousand extra hours a year, studying and earning day and night without needing sleep...",
@@ -2670,7 +6431,88 @@
    }
   ],
   "flash": true,
-  "camera": "pan-left"
+  "camera": "pan-left",
+  "beats": [
+   {
+    "bg": "night",
+    "characters": [
+     {
+      "who": "F",
+      "x": 0.7,
+      "pose": "type",
+      "facing": -1
+     }
+    ],
+    "props": [
+     {
+      "kind": "laptop",
+      "x": 0.62,
+      "y": 0.6,
+      "scale": 0.9
+     },
+     {
+      "kind": "moon",
+      "x": 0.82,
+      "y": 0.22,
+      "scale": 1.0
+     }
+    ],
+    "camera": "push-in"
+   },
+   {
+    "bg": "night",
+    "characters": [
+     {
+      "who": "F",
+      "x": 0.7,
+      "pose": "happy",
+      "facing": -1
+     }
+    ],
+    "props": [
+     {
+      "kind": "bulb",
+      "x": 0.8,
+      "y": 0.3,
+      "scale": 1.2
+     },
+     {
+      "kind": "chartup",
+      "x": 0.22,
+      "y": 0.36,
+      "scale": 0.9
+     }
+    ],
+    "camera": "pan-left"
+   },
+   {
+    "bg": "night",
+    "characters": [
+     {
+      "who": "F",
+      "x": 0.7,
+      "pose": "walk",
+      "facing": -1,
+      "walk_to": 0.56
+     }
+    ],
+    "props": [
+     {
+      "kind": "car",
+      "x": 0.86,
+      "y": 0.82,
+      "scale": 1.0
+     },
+     {
+      "kind": "factory",
+      "x": 0.22,
+      "y": 0.66,
+      "scale": 1.0
+     }
+    ],
+    "camera": "pan-right"
+   }
+  ]
  },
  {
   "meaning": "65 And a class that still spends a third of each day stuck in bed, forced to need sleep.",
@@ -2700,7 +6542,63 @@
    }
   ],
   "flash": false,
-  "camera": "push-in"
+  "camera": "push-in",
+  "beats": [
+   {
+    "bg": "nightroom",
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.36,
+      "pose": "lie",
+      "facing": 1,
+      "y": 0.765
+     }
+    ],
+    "props": [
+     {
+      "kind": "bed",
+      "x": 0.36,
+      "y": 0.66,
+      "scale": 1.0
+     },
+     {
+      "kind": "zzz",
+      "x": 0.6,
+      "y": 0.3,
+      "scale": 1.0
+     }
+    ],
+    "camera": "push-in"
+   },
+   {
+    "bg": "nightroom",
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.36,
+      "pose": "sleep",
+      "facing": 1,
+      "y": 0.765
+     }
+    ],
+    "props": [
+     {
+      "kind": "bed",
+      "x": 0.36,
+      "y": 0.66,
+      "scale": 1.0
+     },
+     {
+      "kind": "clock",
+      "x": 0.8,
+      "y": 0.4,
+      "scale": 1.0
+     }
+    ],
+    "camera": "pan-left"
+   }
+  ]
  },
  {
   "meaning": "66 In history, every technology first reached the rich, and only when it became cheap did it spread to the public...",
@@ -2743,7 +6641,62 @@
    }
   ],
   "flash": false,
-  "camera": "static"
+  "camera": "static",
+  "beats": [
+   {
+    "bg": "street",
+    "characters": [
+     {
+      "who": "F",
+      "x": 0.7,
+      "pose": "point",
+      "facing": -1
+     }
+    ],
+    "props": [
+     {
+      "kind": "phone",
+      "x": 0.62,
+      "y": 0.48,
+      "scale": 1.0
+     },
+     {
+      "kind": "coin",
+      "x": 0.2,
+      "y": 0.36,
+      "scale": 0.9
+     }
+    ],
+    "camera": "push-in"
+   },
+   {
+    "bg": "street",
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.3,
+      "pose": "happy",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "phone",
+      "x": 0.66,
+      "y": 0.48,
+      "scale": 1.0
+     },
+     {
+      "kind": "passcar",
+      "x": 0.02,
+      "y": 0.86,
+      "scale": 1.0,
+      "tx": 0.52
+     }
+    ],
+    "camera": "pan-right"
+   }
+  ]
  },
  {
   "meaning": "67 In the decades in between, the gap between rich and poor could grow too large to close.",
@@ -2778,7 +6731,73 @@
    }
   ],
   "flash": false,
-  "camera": "pan-right"
+  "camera": "pan-right",
+  "beats": [
+   {
+    "bg": "hall",
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.3,
+      "pose": "sad",
+      "facing": 1
+     },
+     {
+      "who": "F",
+      "x": 0.74,
+      "pose": "stand",
+      "facing": -1
+     }
+    ],
+    "props": [
+     {
+      "kind": "chartdown",
+      "x": 0.52,
+      "y": 0.36,
+      "scale": 1.1
+     },
+     {
+      "kind": "coin",
+      "x": 0.84,
+      "y": 0.36,
+      "scale": 0.9
+     }
+    ],
+    "camera": "push-in"
+   },
+   {
+    "bg": "hall",
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.3,
+      "pose": "stand",
+      "facing": 1
+     },
+     {
+      "who": "F",
+      "x": 0.74,
+      "pose": "happy",
+      "facing": -1
+     }
+    ],
+    "props": [
+     {
+      "kind": "chartup",
+      "x": 0.52,
+      "y": 0.36,
+      "scale": 1.1
+     },
+     {
+      "kind": "wall",
+      "x": 0.52,
+      "y": 0.66,
+      "scale": 1.1
+     }
+    ],
+    "camera": "pull-out"
+   }
+  ]
  },
  {
   "meaning": "68 Even when prices fell, ordinary workers, afraid of losing their jobs, could be pressed to give up sleep they did not want to give up.",
@@ -2813,7 +6832,87 @@
    }
   ],
   "flash": false,
-  "camera": "pull-out"
+  "camera": "pull-out",
+  "beats": [
+   {
+    "bg": "night",
+    "characters": [
+     {
+      "who": "F",
+      "x": 0.7,
+      "pose": "sad",
+      "facing": -1
+     }
+    ],
+    "props": [
+     {
+      "kind": "desk",
+      "x": 0.66,
+      "y": 0.66,
+      "scale": 1.0
+     },
+     {
+      "kind": "battery",
+      "x": 0.36,
+      "y": 0.44,
+      "scale": 1.0
+     }
+    ],
+    "camera": "push-in"
+   },
+   {
+    "bg": "night",
+    "characters": [
+     {
+      "who": "F",
+      "x": 0.7,
+      "pose": "type",
+      "facing": -1
+     }
+    ],
+    "props": [
+     {
+      "kind": "desk",
+      "x": 0.66,
+      "y": 0.66,
+      "scale": 1.0
+     },
+     {
+      "kind": "clock",
+      "x": 0.84,
+      "y": 0.4,
+      "scale": 1.0
+     }
+    ],
+    "camera": "pan-left"
+   },
+   {
+    "bg": "night",
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.36,
+      "pose": "sad",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "desk",
+      "x": 0.66,
+      "y": 0.66,
+      "scale": 1.0
+     },
+     {
+      "kind": "moon",
+      "x": 0.82,
+      "y": 0.22,
+      "scale": 1.0
+     }
+    ],
+    "camera": "static"
+   }
+  ]
  },
  {
   "meaning": "69 So will technology that removes the need for sleep give every human being an equal gift of time?",
@@ -2848,7 +6947,77 @@
    }
   ],
   "flash": false,
-  "camera": "pan-left"
+  "camera": "pan-left",
+  "beats": [
+   {
+    "bg": "room",
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.3,
+      "pose": "stand",
+      "facing": 1,
+      "y": 0.74
+     },
+     {
+      "who": "F",
+      "x": 0.7,
+      "pose": "stand",
+      "facing": -1,
+      "y": 0.74
+     }
+    ],
+    "props": [
+     {
+      "kind": "hourglass",
+      "x": 0.52,
+      "y": 0.44,
+      "scale": 1.2
+     },
+     {
+      "kind": "bed",
+      "x": 0.18,
+      "y": 0.66,
+      "scale": 1.0
+     }
+    ],
+    "camera": "push-in"
+   },
+   {
+    "bg": "room",
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.3,
+      "pose": "happy",
+      "facing": 1,
+      "y": 0.74
+     },
+     {
+      "who": "F",
+      "x": 0.7,
+      "pose": "happy",
+      "facing": -1,
+      "y": 0.74
+     }
+    ],
+    "props": [
+     {
+      "kind": "hourglass",
+      "x": 0.52,
+      "y": 0.44,
+      "scale": 1.2
+     },
+     {
+      "kind": "plant",
+      "x": 0.86,
+      "y": 0.66,
+      "scale": 0.9
+     }
+    ],
+    "camera": "pull-out"
+   }
+  ]
  },
  {
   "meaning": "70 Or will they change human biology itself into a tool for dividing people by class? That is a worrying question.",
@@ -2883,7 +7052,73 @@
    }
   ],
   "flash": false,
-  "camera": "push-in"
+  "camera": "push-in",
+  "beats": [
+   {
+    "bg": "hall",
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.3,
+      "pose": "think",
+      "facing": 1
+     },
+     {
+      "who": "F",
+      "x": 0.72,
+      "pose": "point",
+      "facing": -1
+     }
+    ],
+    "props": [
+     {
+      "kind": "scales",
+      "x": 0.52,
+      "y": 0.46,
+      "scale": 1.1
+     },
+     {
+      "kind": "brain",
+      "x": 0.52,
+      "y": 0.22,
+      "scale": 1.0
+     }
+    ],
+    "camera": "push-in"
+   },
+   {
+    "bg": "hall",
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.3,
+      "pose": "sad",
+      "facing": 1
+     },
+     {
+      "who": "F",
+      "x": 0.72,
+      "pose": "happy",
+      "facing": -1
+     }
+    ],
+    "props": [
+     {
+      "kind": "scales",
+      "x": 0.52,
+      "y": 0.46,
+      "scale": 1.1
+     },
+     {
+      "kind": "wall",
+      "x": 0.52,
+      "y": 0.66,
+      "scale": 1.1
+     }
+    ],
+    "camera": "pan-right"
+   }
+  ]
  },
  {
   "meaning": "71 Look beyond individual lives to the planet and to the effect on society.",
@@ -2918,7 +7153,87 @@
    }
   ],
   "flash": true,
-  "camera": "static"
+  "camera": "static",
+  "beats": [
+   {
+    "bg": "sky",
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "point",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "globe",
+      "x": 0.76,
+      "y": 0.3,
+      "scale": 1.2
+     },
+     {
+      "kind": "leaf",
+      "x": 0.2,
+      "y": 0.34,
+      "scale": 0.9
+     }
+    ],
+    "camera": "push-in"
+   },
+   {
+    "bg": "sky",
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "think",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "globe",
+      "x": 0.72,
+      "y": 0.3,
+      "scale": 1.2
+     },
+     {
+      "kind": "tree",
+      "x": 0.14,
+      "y": 0.66,
+      "scale": 1.0
+     }
+    ],
+    "camera": "pull-out"
+   },
+   {
+    "bg": "sky",
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "stand",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "globe",
+      "x": 0.2,
+      "y": 0.3,
+      "scale": 1.2
+     },
+     {
+      "kind": "plant",
+      "x": 0.8,
+      "y": 0.66,
+      "scale": 0.9
+     }
+    ],
+    "camera": "pan-right"
+   }
+  ]
  },
  {
   "meaning": "72 If eight billion people left their lights on at night, and air conditioners, cars, factories and phone screens ran twenty-four hours a day...",
@@ -2948,7 +7263,99 @@
    }
   ],
   "flash": false,
-  "camera": "pan-right"
+  "camera": "pan-right",
+  "beats": [
+   {
+    "bg": "night",
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "stand",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "bulb",
+      "x": 0.2,
+      "y": 0.28,
+      "scale": 1.2
+     },
+     {
+      "kind": "bulb",
+      "x": 0.6,
+      "y": 0.26,
+      "scale": 1.2
+     },
+     {
+      "kind": "factory",
+      "x": 0.82,
+      "y": 0.66,
+      "scale": 1.1
+     }
+    ],
+    "camera": "push-in"
+   },
+   {
+    "bg": "night",
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "point",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "bulb",
+      "x": 0.36,
+      "y": 0.3,
+      "scale": 1.2
+     },
+     {
+      "kind": "house",
+      "x": 0.82,
+      "y": 0.66,
+      "scale": 1.0
+     }
+    ],
+    "camera": "pan-right"
+   },
+   {
+    "bg": "night",
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "sad",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "bulb",
+      "x": 0.2,
+      "y": 0.28,
+      "scale": 1.2
+     },
+     {
+      "kind": "bulb",
+      "x": 0.7,
+      "y": 0.26,
+      "scale": 1.2
+     },
+     {
+      "kind": "car",
+      "x": 0.84,
+      "y": 0.82,
+      "scale": 1.0
+     }
+    ],
+    "camera": "pull-out"
+   }
+  ]
  },
  {
   "meaning": "73 Energy use and carbon emissions would rise sharply, and light pollution would hide the stars, damaging the ecosystems of the wild animals that feed at night.",
@@ -2983,7 +7390,113 @@
    }
   ],
   "flash": false,
-  "camera": "pull-out"
+  "camera": "pull-out",
+  "beats": [
+   {
+    "bg": "night",
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "sad",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "chartup",
+      "x": 0.72,
+      "y": 0.36,
+      "scale": 1.0
+     },
+     {
+      "kind": "lamp",
+      "x": 0.2,
+      "y": 0.56,
+      "scale": 1.0
+     }
+    ],
+    "camera": "push-in"
+   },
+   {
+    "bg": "night",
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "point",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "chartup",
+      "x": 0.74,
+      "y": 0.36,
+      "scale": 1.1
+     },
+     {
+      "kind": "factory",
+      "x": 0.2,
+      "y": 0.66,
+      "scale": 1.0
+     }
+    ],
+    "camera": "pan-left"
+   },
+   {
+    "bg": "night",
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "wide",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "moon",
+      "x": 0.82,
+      "y": 0.22,
+      "scale": 1.0
+     },
+     {
+      "kind": "lamp",
+      "x": 0.2,
+      "y": 0.56,
+      "scale": 1.0
+     }
+    ],
+    "camera": "push-in"
+   },
+   {
+    "bg": "night",
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "sad",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "tree",
+      "x": 0.8,
+      "y": 0.66,
+      "scale": 1.0
+     },
+     {
+      "kind": "chartup",
+      "x": 0.22,
+      "y": 0.36,
+      "scale": 1.0
+     }
+    ],
+    "camera": "pan-right"
+   }
+  ]
  },
  {
   "meaning": "74 Looking at the home and the social side, the night holds a special kind of peace.",
@@ -3018,7 +7531,61 @@
    }
   ],
   "flash": false,
-  "camera": "pan-left"
+  "camera": "pan-left",
+  "beats": [
+   {
+    "bg": "sunset",
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "sit",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "moon",
+      "x": 0.8,
+      "y": 0.22,
+      "scale": 1.0
+     },
+     {
+      "kind": "lamp",
+      "x": 0.2,
+      "y": 0.6,
+      "scale": 1.0
+     }
+    ],
+    "camera": "static"
+   },
+   {
+    "bg": "sunset",
+    "characters": [
+     {
+      "who": "F",
+      "x": 0.72,
+      "pose": "sit",
+      "facing": -1
+     }
+    ],
+    "props": [
+     {
+      "kind": "moon",
+      "x": 0.8,
+      "y": 0.22,
+      "scale": 1.0
+     },
+     {
+      "kind": "tree",
+      "x": 0.14,
+      "y": 0.66,
+      "scale": 1.0
+     }
+    ],
+    "camera": "push-in"
+   }
+  ]
  },
  {
   "meaning": "75 The traffic sounds on the road fall silent, the phones stop ringing, and the whole town seems to agree to rest together for a while.",
@@ -3048,7 +7615,88 @@
    }
   ],
   "flash": false,
-  "camera": "push-in"
+  "camera": "push-in",
+  "beats": [
+   {
+    "bg": "night",
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "sleep",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "car",
+      "x": 0.84,
+      "y": 0.82,
+      "scale": 1.0
+     },
+     {
+      "kind": "phone",
+      "x": 0.2,
+      "y": 0.52,
+      "scale": 1.0
+     }
+    ],
+    "camera": "push-in"
+   },
+   {
+    "bg": "night",
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "sleep",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "passcar",
+      "x": 0.98,
+      "y": 0.86,
+      "scale": 1.0,
+      "tx": 0.94
+     },
+     {
+      "kind": "moon",
+      "x": 0.82,
+      "y": 0.22,
+      "scale": 1.0
+     }
+    ],
+    "camera": "pan-left"
+   },
+   {
+    "bg": "night",
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "lie",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "house",
+      "x": 0.2,
+      "y": 0.66,
+      "scale": 1.0
+     },
+     {
+      "kind": "moon",
+      "x": 0.8,
+      "y": 0.22,
+      "scale": 1.0
+     }
+    ],
+    "camera": "static"
+   }
+  ]
  },
  {
   "meaning": "76 If that calm night disappeared, our lives would become one endless roaring noise that never pauses.",
@@ -3089,7 +7737,91 @@
    }
   ],
   "flash": false,
-  "camera": "static"
+  "camera": "static",
+  "beats": [
+   {
+    "bg": "street",
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "wide",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "passcar",
+      "x": 0.98,
+      "y": 0.86,
+      "scale": 1.0,
+      "tx": 0.02
+     },
+     {
+      "kind": "passbike",
+      "x": 0.02,
+      "y": 0.84,
+      "scale": 1.0,
+      "tx": 0.92
+     }
+    ],
+    "camera": "push-in"
+   },
+   {
+    "bg": "street",
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "sad",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "passcar",
+      "x": 0.02,
+      "y": 0.86,
+      "scale": 1.0,
+      "tx": 0.98
+     },
+     {
+      "kind": "factory",
+      "x": 0.84,
+      "y": 0.66,
+      "scale": 1.0
+     }
+    ],
+    "camera": "pan-right"
+   },
+   {
+    "bg": "street",
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "stretch",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "passbike",
+      "x": 0.92,
+      "y": 0.84,
+      "scale": 1.0,
+      "tx": 0.04
+     },
+     {
+      "kind": "bulb",
+      "x": 0.2,
+      "y": 0.28,
+      "scale": 1.1
+     }
+    ],
+    "camera": "pan-left"
+   }
+  ]
  },
  {
   "meaning": "77 Now, looking back at the two sides we have examined, on one side, not needing sleep brings astonishing benefits.",
@@ -3124,7 +7856,73 @@
    }
   ],
   "flash": true,
-  "camera": "pan-right"
+  "camera": "pan-right",
+  "beats": [
+   {
+    "bg": "studio",
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.3,
+      "pose": "stand",
+      "facing": 1
+     },
+     {
+      "who": "F",
+      "x": 0.72,
+      "pose": "happy",
+      "facing": -1
+     }
+    ],
+    "props": [
+     {
+      "kind": "scales",
+      "x": 0.52,
+      "y": 0.46,
+      "scale": 1.1
+     },
+     {
+      "kind": "brain",
+      "x": 0.2,
+      "y": 0.34,
+      "scale": 1.0
+     }
+    ],
+    "camera": "push-in"
+   },
+   {
+    "bg": "studio",
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.3,
+      "pose": "point",
+      "facing": 1
+     },
+     {
+      "who": "F",
+      "x": 0.72,
+      "pose": "stand",
+      "facing": -1
+     }
+    ],
+    "props": [
+     {
+      "kind": "sun",
+      "x": 0.18,
+      "y": 0.26,
+      "scale": 1.0
+     },
+     {
+      "kind": "virus",
+      "x": 0.84,
+      "y": 0.4,
+      "scale": 1.0
+     }
+    ],
+    "camera": "pan-right"
+   }
+  ]
  },
  {
   "meaning": "78 Science and medicine would speed up, learning and creative ability would grow, and waking life could become richer.",
@@ -3154,7 +7952,87 @@
    }
   ],
   "flash": false,
-  "camera": "pull-out"
+  "camera": "pull-out",
+  "beats": [
+   {
+    "bg": "studio",
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "happy",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "chartup",
+      "x": 0.74,
+      "y": 0.36,
+      "scale": 1.1
+     },
+     {
+      "kind": "robot",
+      "x": 0.2,
+      "y": 0.66,
+      "scale": 1.0
+     }
+    ],
+    "camera": "push-in"
+   },
+   {
+    "bg": "studio",
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "point",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "brain",
+      "x": 0.74,
+      "y": 0.34,
+      "scale": 1.1
+     },
+     {
+      "kind": "bulb",
+      "x": 0.2,
+      "y": 0.3,
+      "scale": 1.1
+     }
+    ],
+    "camera": "pan-left"
+   },
+   {
+    "bg": "studio",
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "wave",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "chartup",
+      "x": 0.74,
+      "y": 0.36,
+      "scale": 1.1
+     },
+     {
+      "kind": "plant",
+      "x": 0.2,
+      "y": 0.66,
+      "scale": 0.9
+     }
+    ],
+    "camera": "static"
+   }
+  ]
  },
  {
   "meaning": "79 But on the other side, there are also dangers: the loss of the ability to heal the mind and body, the loss of the art of rest, and a deeper gap between employers and workers and between classes.",
@@ -3189,7 +8067,114 @@
    }
   ],
   "flash": false,
-  "camera": "pan-left"
+  "camera": "pan-left",
+  "beats": [
+   {
+    "bg": "night",
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "sad",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "chartdown",
+      "x": 0.74,
+      "y": 0.36,
+      "scale": 1.1
+     },
+     {
+      "kind": "virus",
+      "x": 0.2,
+      "y": 0.4,
+      "scale": 1.0
+     }
+    ],
+    "camera": "push-in"
+   },
+   {
+    "bg": "night",
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "wide",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "brain",
+      "x": 0.74,
+      "y": 0.34,
+      "scale": 1.1
+     },
+     {
+      "kind": "virus",
+      "x": 0.2,
+      "y": 0.4,
+      "scale": 1.0
+     }
+    ],
+    "camera": "pan-right"
+   },
+   {
+    "bg": "night",
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "sad",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "scales",
+      "x": 0.74,
+      "y": 0.46,
+      "scale": 1.0
+     },
+     {
+      "kind": "bed",
+      "x": 0.2,
+      "y": 0.66,
+      "scale": 1.0
+     }
+    ],
+    "camera": "pull-out"
+   },
+   {
+    "bg": "night",
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "lie",
+      "facing": 1,
+      "y": 0.8
+     }
+    ],
+    "props": [
+     {
+      "kind": "bed",
+      "x": 0.4,
+      "y": 0.66,
+      "scale": 1.0
+     },
+     {
+      "kind": "moon",
+      "x": 0.82,
+      "y": 0.22,
+      "scale": 1.0
+     }
+    ],
+    "camera": "push-in"
+   }
+  ]
  },
  {
   "meaning": "80 So the answer is both.",
@@ -3224,7 +8209,61 @@
    }
   ],
   "flash": false,
-  "camera": "push-in"
+  "camera": "push-in",
+  "beats": [
+   {
+    "bg": "studio",
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "think",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "scales",
+      "x": 0.72,
+      "y": 0.46,
+      "scale": 1.1
+     },
+     {
+      "kind": "lamp",
+      "x": 0.2,
+      "y": 0.56,
+      "scale": 1.0
+     }
+    ],
+    "camera": "static"
+   },
+   {
+    "bg": "studio",
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "point",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "scales",
+      "x": 0.72,
+      "y": 0.46,
+      "scale": 1.1
+     },
+     {
+      "kind": "chartup",
+      "x": 0.2,
+      "y": 0.36,
+      "scale": 1.0
+     }
+    ],
+    "camera": "push-in"
+   }
+  ]
  },
  {
   "meaning": "81 This thought experiment does not say that sleep is bad, nor that sleep should be removed...",
@@ -3289,7 +8328,90 @@
    }
   ],
   "flash": true,
-  "camera": "pan-right"
+  "camera": "pan-right",
+  "beats": [
+   {
+    "bg": "nightroom",
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.36,
+      "pose": "sit",
+      "facing": 1,
+      "y": 0.765
+     }
+    ],
+    "props": [
+     {
+      "kind": "bed",
+      "x": 0.36,
+      "y": 0.66,
+      "scale": 1.0
+     },
+     {
+      "kind": "chain",
+      "x": 0.78,
+      "y": 0.46,
+      "scale": 1.0
+     }
+    ],
+    "camera": "push-in"
+   },
+   {
+    "bg": "nightroom",
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.36,
+      "pose": "lie",
+      "facing": 1,
+      "y": 0.765
+     }
+    ],
+    "props": [
+     {
+      "kind": "bed",
+      "x": 0.36,
+      "y": 0.66,
+      "scale": 1.0
+     },
+     {
+      "kind": "moon",
+      "x": 0.8,
+      "y": 0.26,
+      "scale": 1.0
+     }
+    ],
+    "camera": "pan-left"
+   },
+   {
+    "bg": "nightroom",
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.36,
+      "pose": "wide",
+      "facing": 1,
+      "y": 0.765
+     }
+    ],
+    "props": [
+     {
+      "kind": "bed",
+      "x": 0.36,
+      "y": 0.66,
+      "scale": 1.0
+     },
+     {
+      "kind": "zzz",
+      "x": 0.62,
+      "y": 0.3,
+      "scale": 1.0
+     }
+    ],
+    "camera": "static"
+   }
+  ]
  },
  {
   "meaning": "83 Or a human quality that keeps us from becoming machines.",
@@ -3325,7 +8447,73 @@
    }
   ],
   "flash": false,
-  "camera": "pull-out"
+  "camera": "pull-out",
+  "beats": [
+   {
+    "bg": "studio",
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "stand",
+      "facing": 1
+     },
+     {
+      "who": "F",
+      "x": 0.72,
+      "pose": "stand",
+      "facing": -1
+     }
+    ],
+    "props": [
+     {
+      "kind": "robot",
+      "x": 0.82,
+      "y": 0.66,
+      "scale": 1.1
+     },
+     {
+      "kind": "heart",
+      "x": 0.22,
+      "y": 0.34,
+      "scale": 1.0
+     }
+    ],
+    "camera": "push-in"
+   },
+   {
+    "bg": "studio",
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "happy",
+      "facing": 1
+     },
+     {
+      "who": "F",
+      "x": 0.72,
+      "pose": "stand",
+      "facing": -1
+     }
+    ],
+    "props": [
+     {
+      "kind": "robot",
+      "x": 0.82,
+      "y": 0.66,
+      "scale": 1.1
+     },
+     {
+      "kind": "plant",
+      "x": 0.2,
+      "y": 0.66,
+      "scale": 0.9
+     }
+    ],
+    "camera": "pan-right"
+   }
+  ]
  },
  {
   "meaning": "84 It is true that sleep is the time when we are unprotected and at our weakest.",
@@ -3360,7 +8548,63 @@
    }
   ],
   "flash": false,
-  "camera": "pan-left"
+  "camera": "pan-left",
+  "beats": [
+   {
+    "bg": "nightroom",
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.36,
+      "pose": "sleep",
+      "facing": 1,
+      "y": 0.765
+     }
+    ],
+    "props": [
+     {
+      "kind": "bed",
+      "x": 0.36,
+      "y": 0.66,
+      "scale": 1.0
+     },
+     {
+      "kind": "lamp",
+      "x": 0.82,
+      "y": 0.6,
+      "scale": 0.9
+     }
+    ],
+    "camera": "static"
+   },
+   {
+    "bg": "nightroom",
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.36,
+      "pose": "sleep",
+      "facing": 1,
+      "y": 0.765
+     }
+    ],
+    "props": [
+     {
+      "kind": "bed",
+      "x": 0.36,
+      "y": 0.66,
+      "scale": 1.0
+     },
+     {
+      "kind": "moon",
+      "x": 0.82,
+      "y": 0.24,
+      "scale": 1.0
+     }
+    ],
+    "camera": "pull-out"
+   }
+  ]
  },
  {
   "meaning": "85 But at the same time, that is the time when our bodies heal themselves, when we are allowed to dream, and when we can set down the day's exhaustion.",
@@ -3395,7 +8639,90 @@
    }
   ],
   "flash": false,
-  "camera": "push-in"
+  "camera": "push-in",
+  "beats": [
+   {
+    "bg": "nightroom",
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.36,
+      "pose": "sleep",
+      "facing": 1,
+      "y": 0.765
+     }
+    ],
+    "props": [
+     {
+      "kind": "bed",
+      "x": 0.36,
+      "y": 0.66,
+      "scale": 1.0
+     },
+     {
+      "kind": "dream",
+      "x": 0.6,
+      "y": 0.3,
+      "scale": 1.1
+     }
+    ],
+    "camera": "push-in"
+   },
+   {
+    "bg": "nightroom",
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.36,
+      "pose": "sleep",
+      "facing": 1,
+      "y": 0.765
+     }
+    ],
+    "props": [
+     {
+      "kind": "bed",
+      "x": 0.36,
+      "y": 0.66,
+      "scale": 1.0
+     },
+     {
+      "kind": "heart",
+      "x": 0.76,
+      "y": 0.32,
+      "scale": 1.0
+     }
+    ],
+    "camera": "pan-left"
+   },
+   {
+    "bg": "nightroom",
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.36,
+      "pose": "lie",
+      "facing": 1,
+      "y": 0.765
+     }
+    ],
+    "props": [
+     {
+      "kind": "bed",
+      "x": 0.36,
+      "y": 0.66,
+      "scale": 1.0
+     },
+     {
+      "kind": "brain",
+      "x": 0.76,
+      "y": 0.3,
+      "scale": 1.0
+     }
+    ],
+    "camera": "static"
+   }
+  ]
  },
  {
   "meaning": "86 What we should truly worry about is not the eight hours lost to sleep...",
@@ -3430,7 +8757,63 @@
    }
   ],
   "flash": false,
-  "camera": "static"
+  "camera": "static",
+  "beats": [
+   {
+    "bg": "room",
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "point",
+      "facing": 1,
+      "y": 0.74
+     }
+    ],
+    "props": [
+     {
+      "kind": "clock",
+      "x": 0.7,
+      "y": 0.4,
+      "scale": 1.0
+     },
+     {
+      "kind": "bed",
+      "x": 0.18,
+      "y": 0.66,
+      "scale": 1.0
+     }
+    ],
+    "camera": "push-in"
+   },
+   {
+    "bg": "room",
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "sad",
+      "facing": 1,
+      "y": 0.74
+     }
+    ],
+    "props": [
+     {
+      "kind": "clock",
+      "x": 0.7,
+      "y": 0.4,
+      "scale": 1.0
+     },
+     {
+      "kind": "sofa",
+      "x": 0.18,
+      "y": 0.66,
+      "scale": 1.0
+     }
+    ],
+    "camera": "pan-right"
+   }
+  ]
  },
  {
   "meaning": "87 But how valuably we spend the sixteen waking hours.",
@@ -3465,7 +8848,61 @@
    }
   ],
   "flash": false,
-  "camera": "pan-right"
+  "camera": "pan-right",
+  "beats": [
+   {
+    "bg": "sunset",
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "happy",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "sun",
+      "x": 0.74,
+      "y": 0.26,
+      "scale": 1.0
+     },
+     {
+      "kind": "tree",
+      "x": 0.16,
+      "y": 0.66,
+      "scale": 1.0
+     }
+    ],
+    "camera": "push-in"
+   },
+   {
+    "bg": "sunset",
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "stretch",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "sun",
+      "x": 0.2,
+      "y": 0.26,
+      "scale": 1.0
+     },
+     {
+      "kind": "house",
+      "x": 0.8,
+      "y": 0.66,
+      "scale": 1.0
+     }
+    ],
+    "camera": "pan-left"
+   }
+  ]
  },
  {
   "meaning": "88 Okay...",
@@ -3494,7 +8931,91 @@
    }
   ],
   "flash": false,
-  "camera": "pull-out"
+  "camera": "pull-out",
+  "beats": [
+   {
+    "bg": "nightroom",
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.36,
+      "pose": "sit",
+      "facing": 1,
+      "y": 0.765
+     }
+    ],
+    "props": [
+     {
+      "kind": "bed",
+      "x": 0.36,
+      "y": 0.66,
+      "scale": 1.0
+     },
+     {
+      "kind": "clock",
+      "x": 0.76,
+      "y": 0.4,
+      "scale": 1.0
+     }
+    ],
+    "camera": "push-in"
+   },
+   {
+    "bg": "nightroom",
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.36,
+      "pose": "glance",
+      "facing": 1,
+      "y": 0.765
+     }
+    ],
+    "props": [
+     {
+      "kind": "bed",
+      "x": 0.36,
+      "y": 0.66,
+      "scale": 1.0
+     },
+     {
+      "kind": "lamp",
+      "x": 0.92,
+      "y": 0.6,
+      "scale": 0.8
+     }
+    ],
+    "camera": "static"
+   },
+   {
+    "bg": "nightroom",
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.36,
+      "pose": "walk",
+      "facing": 1,
+      "y": 0.765,
+      "walk_to": 0.52
+     }
+    ],
+    "props": [
+     {
+      "kind": "bed",
+      "x": 0.36,
+      "y": 0.66,
+      "scale": 1.0
+     },
+     {
+      "kind": "moon",
+      "x": 0.82,
+      "y": 0.24,
+      "scale": 1.0
+     }
+    ],
+    "camera": "pan-right"
+   }
+  ]
  },
  {
   "meaning": "89 Now let us go back to the small bedroom where you sat at the beginning of the story, at eleven at night.",
@@ -3559,7 +9080,63 @@
    }
   ],
   "flash": true,
-  "camera": "push-in"
+  "camera": "push-in",
+  "beats": [
+   {
+    "bg": "nightroom",
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "stand",
+      "facing": 1,
+      "y": 0.765
+     }
+    ],
+    "props": [
+     {
+      "kind": "moon",
+      "x": 0.82,
+      "y": 0.22,
+      "scale": 1.0
+     },
+     {
+      "kind": "bed",
+      "x": 0.36,
+      "y": 0.66,
+      "scale": 1.0
+     }
+    ],
+    "camera": "pan-left"
+   },
+   {
+    "bg": "nightroom",
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.36,
+      "pose": "sit",
+      "facing": 1,
+      "y": 0.765
+     }
+    ],
+    "props": [
+     {
+      "kind": "bed",
+      "x": 0.36,
+      "y": 0.66,
+      "scale": 1.0
+     },
+     {
+      "kind": "lamp",
+      "x": 0.92,
+      "y": 0.6,
+      "scale": 0.8
+     }
+    ],
+    "camera": "push-in"
+   }
+  ]
  },
  {
   "meaning": "91 Picture the start of a night when no one asks anything from you.",
@@ -3594,7 +9171,63 @@
    }
   ],
   "flash": false,
-  "camera": "static"
+  "camera": "static",
+  "beats": [
+   {
+    "bg": "nightroom",
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.36,
+      "pose": "lie",
+      "facing": 1,
+      "y": 0.765
+     }
+    ],
+    "props": [
+     {
+      "kind": "bed",
+      "x": 0.36,
+      "y": 0.66,
+      "scale": 1.0
+     },
+     {
+      "kind": "zzz",
+      "x": 0.6,
+      "y": 0.3,
+      "scale": 1.0
+     }
+    ],
+    "camera": "static"
+   },
+   {
+    "bg": "nightroom",
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.36,
+      "pose": "sleep",
+      "facing": 1,
+      "y": 0.765
+     }
+    ],
+    "props": [
+     {
+      "kind": "bed",
+      "x": 0.36,
+      "y": 0.66,
+      "scale": 1.0
+     },
+     {
+      "kind": "moon",
+      "x": 0.82,
+      "y": 0.24,
+      "scale": 1.0
+     }
+    ],
+    "camera": "pull-out"
+   }
+  ]
  },
  {
   "meaning": "92 Before the lights go out tonight, I want to leave you one question to answer yourself...",
@@ -3629,7 +9262,63 @@
    }
   ],
   "flash": false,
-  "camera": "pan-right"
+  "camera": "pan-right",
+  "beats": [
+   {
+    "bg": "nightroom",
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "think",
+      "facing": 1,
+      "y": 0.765
+     }
+    ],
+    "props": [
+     {
+      "kind": "lamp",
+      "x": 0.84,
+      "y": 0.6,
+      "scale": 0.9
+     },
+     {
+      "kind": "bed",
+      "x": 0.2,
+      "y": 0.66,
+      "scale": 1.0
+     }
+    ],
+    "camera": "push-in"
+   },
+   {
+    "bg": "nightroom",
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "point",
+      "facing": 1,
+      "y": 0.765
+     }
+    ],
+    "props": [
+     {
+      "kind": "lamp",
+      "x": 0.84,
+      "y": 0.6,
+      "scale": 0.9
+     },
+     {
+      "kind": "calendar",
+      "x": 0.62,
+      "y": 0.3,
+      "scale": 1.0
+     }
+    ],
+    "camera": "pan-right"
+   }
+  ]
  },
  {
   "meaning": "93 If from tomorrow you no longer needed sleep at all, and every day you had eight full extra hours...",
@@ -3664,7 +9353,63 @@
    }
   ],
   "flash": false,
-  "camera": "pull-out"
+  "camera": "pull-out",
+  "beats": [
+   {
+    "bg": "street",
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "happy",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "clock",
+      "x": 0.2,
+      "y": 0.4,
+      "scale": 1.0
+     },
+     {
+      "kind": "passcar",
+      "x": 0.02,
+      "y": 0.86,
+      "scale": 1.0,
+      "tx": 0.56
+     }
+    ],
+    "camera": "push-in"
+   },
+   {
+    "bg": "street",
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "stretch",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "passbike",
+      "x": 0.98,
+      "y": 0.84,
+      "scale": 1.0,
+      "tx": 0.56
+     },
+     {
+      "kind": "sun",
+      "x": 0.76,
+      "y": 0.26,
+      "scale": 1.0
+     }
+    ],
+    "camera": "pan-left"
+   }
+  ]
  },
  {
   "meaning": "94 What would you actually spend those eight hours on?",
@@ -3699,7 +9444,36 @@
    }
   ],
   "flash": false,
-  "camera": "pan-left"
+  "camera": "pan-left",
+  "beats": [
+   {
+    "bg": "room",
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "think",
+      "facing": 1,
+      "y": 0.74
+     }
+    ],
+    "props": [
+     {
+      "kind": "book",
+      "x": 0.66,
+      "y": 0.5,
+      "scale": 0.9
+     },
+     {
+      "kind": "laptop",
+      "x": 0.22,
+      "y": 0.6,
+      "scale": 0.9
+     }
+    ],
+    "camera": "push-in"
+   }
+  ]
  },
  {
   "meaning": "95 And isn't the answer you give a sign of what you truly value in your life today?",
@@ -3734,6 +9508,60 @@
    }
   ],
   "flash": false,
-  "camera": "push-in"
+  "camera": "push-in",
+  "beats": [
+   {
+    "bg": "sunset",
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "stand",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "heart",
+      "x": 0.72,
+      "y": 0.34,
+      "scale": 1.0
+     },
+     {
+      "kind": "tree",
+      "x": 0.16,
+      "y": 0.66,
+      "scale": 1.0
+     }
+    ],
+    "camera": "push-in"
+   },
+   {
+    "bg": "sunset",
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "happy",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "sun",
+      "x": 0.74,
+      "y": 0.26,
+      "scale": 1.0
+     },
+     {
+      "kind": "plant",
+      "x": 0.2,
+      "y": 0.66,
+      "scale": 0.9
+     }
+    ],
+    "camera": "pull-out"
+   }
+  ]
  }
 ]

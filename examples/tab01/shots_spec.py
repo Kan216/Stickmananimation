@@ -424,6 +424,12 @@ BEATS = {
     ],
 }
 
+# Creative-lead rewrite of groups 5-88 (the first paragraph above is kept).
+import os as _os, sys as _sys
+_sys.path.insert(0, _os.path.dirname(_os.path.abspath(__file__)))
+from beats_all import BEATS as _BEATS_ALL  # noqa: E402
+BEATS.update(_BEATS_ALL)
+
 
 if __name__ == "__main__":
     for i, (x0, x1) in WALK.items():
