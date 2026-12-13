@@ -17,7 +17,7 @@ CAMS = {'static', 'push-in', 'pull-out', 'pan-left', 'pan-right'}
 BGS = {'street', 'room', 'sky', 'sunset', 'night', 'plain', 'snow', 'hall', 'studio', 'bedroom', 'kitchen', 'nightroom'}
 
 scenes = SB['scenes']
-prev_end = 0.0
+prev_end = scenes[0]['start'] if scenes else 0.0  # narration may start a few hundredths in
 for i, s in enumerate(scenes):
     d = s['end'] - s['start']
     if abs(s['start'] - prev_end) > 0.02:

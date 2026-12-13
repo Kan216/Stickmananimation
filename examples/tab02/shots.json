@@ -1,0 +1,2514 @@
+[
+ {
+  "meaning": "0 You take one step out of your bedroom doorway.",
+  "bg": "room",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.3,
+    "pose": "walk",
+    "facing": 1,
+    "y": 0.74,
+    "walk_to": 0.6
+   }
+  ],
+  "props": [
+   {
+    "kind": "plant",
+    "x": 0.88,
+    "y": 0.66,
+    "scale": 0.9
+   },
+   {
+    "kind": "lamp",
+    "x": 0.2,
+    "y": 0.66,
+    "scale": 0.9
+   },
+   {
+    "kind": "calendar",
+    "x": 0.22,
+    "y": 0.34,
+    "scale": 1.0
+   }
+  ],
+  "flash": false,
+  "camera": "push-in"
+ },
+ {
+  "meaning": "1 In a moment you are on a street in Tokyo with cherry blossoms.",
+  "bg": "sky",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "wide",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "tree",
+    "x": 0.14,
+    "y": 0.66,
+    "scale": 1.0
+   },
+   {
+    "kind": "tree",
+    "x": 0.86,
+    "y": 0.66,
+    "scale": 1.0
+   },
+   {
+    "kind": "pagoda",
+    "x": 0.66,
+    "y": 0.66,
+    "scale": 0.7
+   }
+  ],
+  "flash": false,
+  "camera": "static"
+ },
+ {
+  "meaning": "2 Or in the blink of an eye, you stand under the Eiffel Tower in Paris.",
+  "bg": "street",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "glance",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "tower",
+    "x": 0.8,
+    "y": 0.66,
+    "scale": 1.0
+   },
+   {
+    "kind": "passcar",
+    "x": 0.02,
+    "y": 0.86,
+    "scale": 1.0,
+    "tx": 0.94
+   }
+  ],
+  "flash": false,
+  "camera": "pan-right"
+ },
+ {
+  "meaning": "3 New York's Times Square lights surround you right away.",
+  "bg": "night",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "point",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "board",
+    "x": 0.76,
+    "y": 0.44,
+    "scale": 1.0
+   },
+   {
+    "kind": "passcar",
+    "x": 0.98,
+    "y": 0.86,
+    "scale": 1.0,
+    "tx": 0.3
+   }
+  ],
+  "flash": false,
+  "camera": "pull-out"
+ },
+ {
+  "meaning": "4 No plane ticket, no airport queue, no visa application.",
+  "bg": "room",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "wave",
+    "facing": 1,
+    "y": 0.74
+   }
+  ],
+  "props": [
+   {
+    "kind": "airplane",
+    "x": 0.72,
+    "y": 0.26,
+    "scale": 1.0
+   },
+   {
+    "kind": "suitcase",
+    "x": 0.22,
+    "y": 0.66,
+    "scale": 0.9
+   }
+  ],
+  "flash": false,
+  "camera": "pan-left"
+ },
+ {
+  "meaning": "5 Just a single click of a finger.",
+  "bg": "street",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "point",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "bulb",
+    "x": 0.2,
+    "y": 0.3,
+    "scale": 1.0
+   }
+  ],
+  "flash": false,
+  "camera": "push-in"
+ },
+ {
+  "meaning": "6 Or a wish in your mind takes you to any place on Earth.",
+  "bg": "room",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "think",
+    "facing": 1,
+    "y": 0.74
+   }
+  ],
+  "props": [
+   {
+    "kind": "brain",
+    "x": 0.74,
+    "y": 0.34,
+    "scale": 1.1
+   },
+   {
+    "kind": "globe",
+    "x": 0.22,
+    "y": 0.4,
+    "scale": 0.9
+   }
+  ],
+  "flash": false,
+  "camera": "static"
+ },
+ {
+  "meaning": "7 Not only the rich, with their private jets.",
+  "bg": "street",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "stand",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "airplane",
+    "x": 0.78,
+    "y": 0.28,
+    "scale": 0.9
+   },
+   {
+    "kind": "car",
+    "x": 0.2,
+    "y": 0.86,
+    "scale": 1.0
+   }
+  ],
+  "flash": false,
+  "camera": "pan-right"
+ },
+ {
+  "meaning": "8 All eight billion people on Earth, anytime, anywhere, at a distance that means nothing.",
+  "bg": "sky",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.36,
+    "pose": "stand",
+    "facing": 1
+   },
+   {
+    "who": "F",
+    "x": 0.7,
+    "pose": "stand",
+    "facing": -1
+   }
+  ],
+  "props": [
+   {
+    "kind": "globe",
+    "x": 0.82,
+    "y": 0.4,
+    "scale": 1.2
+   },
+   {
+    "kind": "tree",
+    "x": 0.2,
+    "y": 0.66,
+    "scale": 1.0
+   }
+  ],
+  "flash": false,
+  "camera": "pull-out"
+ },
+ {
+  "meaning": "9 Looking at it this way, this is the boundless freedom people have always imagined.",
+  "bg": "sunset",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "happy",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "globe",
+    "x": 0.74,
+    "y": 0.4,
+    "scale": 1.1
+   },
+   {
+    "kind": "bird",
+    "x": 0.4,
+    "y": 0.3,
+    "scale": 0.9
+   }
+  ],
+  "flash": false,
+  "camera": "pan-left"
+ },
+ {
+  "meaning": "10 But take a pause, and look again at a world where distance is gone for all eight billion.",
+  "bg": "street",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "think",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "family",
+    "x": 0.3,
+    "y": 0.66,
+    "scale": 1.0
+   },
+   {
+    "kind": "phone",
+    "x": 0.7,
+    "y": 0.52,
+    "scale": 0.9
+   }
+  ],
+  "flash": false,
+  "camera": "push-in"
+ },
+ {
+  "meaning": "11 If everyone could reach any corner of the world at once, that would change everything.",
+  "bg": "sunset",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "happy",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "airplane",
+    "x": 0.7,
+    "y": 0.26,
+    "scale": 0.9
+   },
+   {
+    "kind": "globe",
+    "x": 0.82,
+    "y": 0.4,
+    "scale": 1.0
+   }
+  ],
+  "flash": false,
+  "camera": "static"
+ },
+ {
+  "meaning": "12 Or borders, cultures and everyday social rules would all collapse into chaos.",
+  "bg": "street",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "sad",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "wall",
+    "x": 0.66,
+    "y": 0.56,
+    "scale": 1.1
+   },
+   {
+    "kind": "virus",
+    "x": 0.2,
+    "y": 0.4,
+    "scale": 0.9
+   }
+  ],
+  "flash": false,
+  "camera": "pan-right"
+ },
+ {
+  "meaning": "13 Today, let us walk together into a new world where distance has disappeared.",
+  "bg": "sky",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "wave",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "globe",
+    "x": 0.18,
+    "y": 0.4,
+    "scale": 0.9
+   },
+   {
+    "kind": "tree",
+    "x": 0.82,
+    "y": 0.66,
+    "scale": 1.0
+   }
+  ],
+  "flash": false,
+  "camera": "pull-out"
+ },
+ {
+  "meaning": "14 Why ask what happens when distance is gone?",
+  "bg": "hall",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "think",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "chartdown",
+    "x": 0.72,
+    "y": 0.36,
+    "scale": 1.0
+   },
+   {
+    "kind": "mic",
+    "x": 0.2,
+    "y": 0.46,
+    "scale": 0.9
+   }
+  ],
+  "flash": false,
+  "camera": "pan-left"
+ },
+ {
+  "meaning": "15 Through almost all of human history, distance has shaped how we live.",
+  "bg": "sunset",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "stand",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "horse",
+    "x": 0.74,
+    "y": 0.66,
+    "scale": 1.0
+   },
+   {
+    "kind": "stall",
+    "x": 0.22,
+    "y": 0.66,
+    "scale": 0.9
+   }
+  ],
+  "flash": false,
+  "camera": "push-in"
+ },
+ {
+  "meaning": "16 For thousands of years people walked, or travelled on horseback.",
+  "bg": "sky",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.3,
+    "pose": "walk",
+    "facing": 1,
+    "walk_to": 0.52
+   }
+  ],
+  "props": [
+   {
+    "kind": "horse",
+    "x": 0.76,
+    "y": 0.66,
+    "scale": 1.0
+   },
+   {
+    "kind": "tree",
+    "x": 0.9,
+    "y": 0.66,
+    "scale": 0.8
+   }
+  ],
+  "flash": false,
+  "camera": "static"
+ },
+ {
+  "meaning": "17 Later came sailing ships across the seas, then steam engines in the nineteenth century.",
+  "bg": "plain",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "wave",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "ship",
+    "x": 0.74,
+    "y": 0.66,
+    "scale": 1.0
+   },
+   {
+    "kind": "airplane",
+    "x": 0.82,
+    "y": 0.24,
+    "scale": 0.9
+   }
+  ],
+  "flash": false,
+  "camera": "pan-right"
+ },
+ {
+  "meaning": "18 Yet even today, travel time has never fallen to zero.",
+  "bg": "room",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "sad",
+    "facing": 1,
+    "y": 0.74
+   }
+  ],
+  "props": [
+   {
+    "kind": "hourglass",
+    "x": 0.72,
+    "y": 0.44,
+    "scale": 1.1
+   },
+   {
+    "kind": "clock",
+    "x": 0.22,
+    "y": 0.4,
+    "scale": 0.9
+   }
+  ],
+  "flash": false,
+  "camera": "pull-out"
+ },
+ {
+  "meaning": "19 In modern quantum physics there is a process called quantum teleportation.",
+  "bg": "studio",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "point",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "chart",
+    "x": 0.2,
+    "y": 0.36,
+    "scale": 1.0
+   },
+   {
+    "kind": "bulb",
+    "x": 0.74,
+    "y": 0.3,
+    "scale": 1.0
+   }
+  ],
+  "flash": false,
+  "camera": "pan-left"
+ },
+ {
+  "meaning": "20 It transfers quantum information between tiny particles, without the particles moving.",
+  "bg": "studio",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "think",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "brain",
+    "x": 0.74,
+    "y": 0.34,
+    "scale": 1.0
+   },
+   {
+    "kind": "scales",
+    "x": 0.22,
+    "y": 0.46,
+    "scale": 0.9
+   }
+  ],
+  "flash": false,
+  "camera": "push-in"
+ },
+ {
+  "meaning": "21 A person arriving in another continent in a blink of an eye would be a huge change in how we think.",
+  "bg": "plain",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "wide",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "suitcase",
+    "x": 0.7,
+    "y": 0.66,
+    "scale": 1.0
+   },
+   {
+    "kind": "globe",
+    "x": 0.2,
+    "y": 0.36,
+    "scale": 1.0
+   }
+  ],
+  "flash": false,
+  "camera": "static"
+ },
+ {
+  "meaning": "22 If we remove distance entirely, what does our society look like?",
+  "bg": "street",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "happy",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "family",
+    "x": 0.22,
+    "y": 0.66,
+    "scale": 1.0
+   },
+   {
+    "kind": "house",
+    "x": 0.76,
+    "y": 0.66,
+    "scale": 1.0
+   }
+  ],
+  "flash": false,
+  "camera": "pan-right"
+ },
+ {
+  "meaning": "23 When we are far from loved ones, or stuck in a traffic jam, distance feels heavy.",
+  "bg": "street",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "sad",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "phone",
+    "x": 0.7,
+    "y": 0.52,
+    "scale": 1.0
+   },
+   {
+    "kind": "passcar",
+    "x": 0.98,
+    "y": 0.86,
+    "scale": 1.0,
+    "tx": 0.6
+   }
+  ],
+  "flash": false,
+  "camera": "pull-out"
+ },
+ {
+  "meaning": "24 Distance quietly protects things we rarely notice.",
+  "bg": "sky",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "stretch",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "tree",
+    "x": 0.8,
+    "y": 0.66,
+    "scale": 1.0
+   },
+   {
+    "kind": "leaf",
+    "x": 0.3,
+    "y": 0.3,
+    "scale": 0.9
+   }
+  ],
+  "flash": false,
+  "camera": "pan-left"
+ },
+ {
+  "meaning": "25 Distance spreads people across the land and protects local cultures from being swept away.",
+  "bg": "sky",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "stand",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "house",
+    "x": 0.3,
+    "y": 0.66,
+    "scale": 1.0
+   },
+   {
+    "kind": "house",
+    "x": 0.66,
+    "y": 0.66,
+    "scale": 0.9
+   },
+   {
+    "kind": "tree",
+    "x": 0.88,
+    "y": 0.66,
+    "scale": 0.9
+   }
+  ],
+  "flash": false,
+  "camera": "push-in"
+ },
+ {
+  "meaning": "26 It also gives us the meaning of leaving home and coming back to it.",
+  "bg": "street",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "wave",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "suitcase",
+    "x": 0.74,
+    "y": 0.66,
+    "scale": 1.0
+   },
+   {
+    "kind": "airplane",
+    "x": 0.24,
+    "y": 0.26,
+    "scale": 0.9
+   }
+  ],
+  "flash": false,
+  "camera": "static"
+ },
+ {
+  "meaning": "27 If that gap were removed in one day, what would happen to everyday life?",
+  "bg": "room",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "point",
+    "facing": 1,
+    "y": 0.74
+   }
+  ],
+  "props": [
+   {
+    "kind": "globe",
+    "x": 0.74,
+    "y": 0.4,
+    "scale": 1.0
+   },
+   {
+    "kind": "clock",
+    "x": 0.22,
+    "y": 0.4,
+    "scale": 0.9
+   }
+  ],
+  "flash": false,
+  "camera": "pan-right"
+ },
+ {
+  "meaning": "28 The first thing to consider is freedom and opportunity.",
+  "bg": "hall",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "stand",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "board",
+    "x": 0.74,
+    "y": 0.4,
+    "scale": 1.0
+   },
+   {
+    "kind": "pin",
+    "x": 0.22,
+    "y": 0.4,
+    "scale": 0.9
+   }
+  ],
+  "flash": false,
+  "camera": "pull-out"
+ },
+ {
+  "meaning": "29 Where you are born will no longer limit the life chances you have.",
+  "bg": "night",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "glance",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "house",
+    "x": 0.7,
+    "y": 0.66,
+    "scale": 1.0
+   },
+   {
+    "kind": "lamp",
+    "x": 0.22,
+    "y": 0.56,
+    "scale": 0.9
+   }
+  ],
+  "flash": false,
+  "camera": "pan-left"
+ },
+ {
+  "meaning": "30 A student in a village in Myanmar gets up at nine in the morning and studies online abroad.",
+  "bg": "sky",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.3,
+    "pose": "walk",
+    "facing": 1,
+    "walk_to": 0.52
+   }
+  ],
+  "props": [
+   {
+    "kind": "pagoda",
+    "x": 0.8,
+    "y": 0.66,
+    "scale": 1.0
+   },
+   {
+    "kind": "bag",
+    "x": 0.56,
+    "y": 0.66,
+    "scale": 0.9
+   }
+  ],
+  "flash": false,
+  "camera": "push-in"
+ },
+ {
+  "meaning": "31 Work in Thailand, Singapore or Malaysia becomes as easy as commuting.",
+  "bg": "street",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "carry",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "airplane",
+    "x": 0.76,
+    "y": 0.26,
+    "scale": 0.9
+   },
+   {
+    "kind": "bag",
+    "x": 0.66,
+    "y": 0.66,
+    "scale": 0.9
+   },
+   {
+    "kind": "tower",
+    "x": 0.86,
+    "y": 0.66,
+    "scale": 1.0
+   }
+  ],
+  "flash": false,
+  "camera": "static"
+ },
+ {
+  "meaning": "32 There are many other practical benefits too.",
+  "bg": "plain",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "happy",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "chartup",
+    "x": 0.74,
+    "y": 0.36,
+    "scale": 1.1
+   },
+   {
+    "kind": "heart",
+    "x": 0.2,
+    "y": 0.3,
+    "scale": 1.0
+   }
+  ],
+  "flash": false,
+  "camera": "pan-right"
+ },
+ {
+  "meaning": "33 A patient in the hills with a sudden heart attack can reach a hospital at once.",
+  "bg": "sky",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "sad",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "hospital",
+    "x": 0.74,
+    "y": 0.66,
+    "scale": 1.0
+   },
+   {
+    "kind": "car",
+    "x": 0.2,
+    "y": 0.86,
+    "scale": 1.0
+   }
+  ],
+  "flash": false,
+  "camera": "pull-out"
+ },
+ {
+  "meaning": "34 Airplanes, long highways, and fuel use all drop sharply.",
+  "bg": "sunset",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "point",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "chartdown",
+    "x": 0.24,
+    "y": 0.36,
+    "scale": 1.0
+   },
+   {
+    "kind": "factory",
+    "x": 0.72,
+    "y": 0.66,
+    "scale": 1.0
+   }
+  ],
+  "flash": false,
+  "camera": "pan-left"
+ },
+ {
+  "meaning": "35 But when everyone can reach any place instantly, new problems appear.",
+  "bg": "street",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "think",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "virus",
+    "x": 0.2,
+    "y": 0.4,
+    "scale": 1.0
+   },
+   {
+    "kind": "mask",
+    "x": 0.74,
+    "y": 0.4,
+    "scale": 0.9
+   }
+  ],
+  "flash": false,
+  "camera": "push-in"
+ },
+ {
+  "meaning": "36 On one sunny Saturday morning, millions around the world flock to one temple in Bagan.",
+  "bg": "sunset",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "wave",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "pagoda",
+    "x": 0.8,
+    "y": 0.66,
+    "scale": 1.0
+   },
+   {
+    "kind": "pagoda",
+    "x": 0.22,
+    "y": 0.66,
+    "scale": 0.9
+   },
+   {
+    "kind": "family",
+    "x": 0.5,
+    "y": 0.66,
+    "scale": 0.8
+   }
+  ],
+  "flash": false,
+  "camera": "static"
+ },
+ {
+  "meaning": "37 Crowds take over, nature and ancient heritage are damaged in a short time.",
+  "bg": "street",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "sad",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "factory",
+    "x": 0.74,
+    "y": 0.66,
+    "scale": 1.0
+   },
+   {
+    "kind": "virus",
+    "x": 0.28,
+    "y": 0.4,
+    "scale": 0.9
+   }
+  ],
+  "flash": false,
+  "camera": "pan-right"
+ },
+ {
+  "meaning": "38 Mentally too, when you can reach anywhere in seconds, your mind is pulled in many directions.",
+  "bg": "hall",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "think",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "brain",
+    "x": 0.72,
+    "y": 0.34,
+    "scale": 1.1
+   },
+   {
+    "kind": "phone",
+    "x": 0.22,
+    "y": 0.52,
+    "scale": 0.9
+   }
+  ],
+  "flash": false,
+  "camera": "pull-out"
+ },
+ {
+  "meaning": "39 Here a question about freedom arises.",
+  "bg": "plain",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "point",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "scales",
+    "x": 0.72,
+    "y": 0.46,
+    "scale": 1.1
+   },
+   {
+    "kind": "mat",
+    "x": 0.3,
+    "y": 0.66,
+    "scale": 0.9
+   }
+  ],
+  "flash": false,
+  "camera": "pan-left"
+ },
+ {
+  "meaning": "40 When there are no regional limits, are people truly becoming free?",
+  "bg": "sky",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "think",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "scales",
+    "x": 0.66,
+    "y": 0.46,
+    "scale": 1.0
+   },
+   {
+    "kind": "globe",
+    "x": 0.24,
+    "y": 0.4,
+    "scale": 0.9
+   }
+  ],
+  "flash": false,
+  "camera": "push-in"
+ },
+ {
+  "meaning": "41 Or in a world where you can be anywhere, does freedom disappear for everyone?",
+  "bg": "night",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "sad",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "bed",
+    "x": 0.3,
+    "y": 0.66,
+    "scale": 1.0
+   },
+   {
+    "kind": "globe",
+    "x": 0.76,
+    "y": 0.4,
+    "scale": 1.0
+   }
+  ],
+  "flash": false,
+  "camera": "static"
+ },
+ {
+  "meaning": "42 The second area to think about is the loss of culture and language.",
+  "bg": "kitchen",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "read",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "bookshelf",
+    "x": 0.2,
+    "y": 0.46,
+    "scale": 1.0
+   },
+   {
+    "kind": "book",
+    "x": 0.66,
+    "y": 0.52,
+    "scale": 0.9
+   }
+  ],
+  "flash": false,
+  "camera": "pan-right"
+ },
+ {
+  "meaning": "43 In earlier times, culture exchange flourished and gave us so much.",
+  "bg": "street",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "happy",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "flag",
+    "x": 0.2,
+    "y": 0.4,
+    "scale": 1.0
+   },
+   {
+    "kind": "tree",
+    "x": 0.84,
+    "y": 0.66,
+    "scale": 1.0
+   }
+  ],
+  "flash": false,
+  "camera": "pull-out"
+ },
+ {
+  "meaning": "44 You eat breakfast in Yangon and lunch in a village in Italy.",
+  "bg": "kitchen",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "happy",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "cup",
+    "x": 0.74,
+    "y": 0.56,
+    "scale": 0.9
+   },
+   {
+    "kind": "globe",
+    "x": 0.22,
+    "y": 0.36,
+    "scale": 1.0
+   },
+   {
+    "kind": "table",
+    "x": 0.4,
+    "y": 0.66,
+    "scale": 1.0
+   }
+  ],
+  "flash": false,
+  "camera": "pan-left"
+ },
+ {
+  "meaning": "45 Suspicion between people of different races could fade.",
+  "bg": "sky",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "wave",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "family",
+    "x": 0.24,
+    "y": 0.66,
+    "scale": 1.0
+   },
+   {
+    "kind": "family",
+    "x": 0.72,
+    "y": 0.66,
+    "scale": 0.9
+   }
+  ],
+  "flash": false,
+  "camera": "push-in"
+ },
+ {
+  "meaning": "46 Yet distance also protects small cultures and local languages.",
+  "bg": "sunset",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "point",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "book",
+    "x": 0.7,
+    "y": 0.52,
+    "scale": 0.9
+   },
+   {
+    "kind": "tree",
+    "x": 0.24,
+    "y": 0.66,
+    "scale": 1.0
+   }
+  ],
+  "flash": false,
+  "camera": "static"
+ },
+ {
+  "meaning": "47 UNESCO estimates that there are around seven thousand languages in the world today.",
+  "bg": "hall",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "point",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "book",
+    "x": 0.72,
+    "y": 0.52,
+    "scale": 0.9
+   },
+   {
+    "kind": "chart",
+    "x": 0.2,
+    "y": 0.36,
+    "scale": 1.0
+   }
+  ],
+  "flash": false,
+  "camera": "pan-right"
+ },
+ {
+  "meaning": "48 If distance itself vanished, the big world languages would dominate.",
+  "bg": "street",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "sad",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "tower",
+    "x": 0.74,
+    "y": 0.66,
+    "scale": 1.0
+   },
+   {
+    "kind": "chartdown",
+    "x": 0.22,
+    "y": 0.36,
+    "scale": 1.0
+   }
+  ],
+  "flash": false,
+  "camera": "pull-out"
+ },
+ {
+  "meaning": "49 Small minority languages and old traditions would fade quickly.",
+  "bg": "sunset",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "sad",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "pagoda",
+    "x": 0.8,
+    "y": 0.66,
+    "scale": 1.0
+   },
+   {
+    "kind": "book",
+    "x": 0.24,
+    "y": 0.52,
+    "scale": 0.9
+   }
+  ],
+  "flash": false,
+  "camera": "pan-left"
+ },
+ {
+  "meaning": "50 What makes a town or village unique?",
+  "bg": "sky",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "think",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "house",
+    "x": 0.22,
+    "y": 0.66,
+    "scale": 1.0
+   },
+   {
+    "kind": "tree",
+    "x": 0.8,
+    "y": 0.66,
+    "scale": 1.0
+   }
+  ],
+  "flash": false,
+  "camera": "push-in"
+ },
+ {
+  "meaning": "51 The smell of a morning market, local people's way of speaking, and food made for the season.",
+  "bg": "street",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "glance",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "stall",
+    "x": 0.74,
+    "y": 0.66,
+    "scale": 1.0
+   },
+   {
+    "kind": "bag",
+    "x": 0.56,
+    "y": 0.66,
+    "scale": 0.9
+   }
+  ],
+  "flash": false,
+  "camera": "static"
+ },
+ {
+  "meaning": "52 Every day millions move through places, and nobody ever settles down for good.",
+  "bg": "street",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.3,
+    "pose": "walk",
+    "facing": 1,
+    "walk_to": 0.54
+   }
+  ],
+  "props": [
+   {
+    "kind": "suitcase",
+    "x": 0.7,
+    "y": 0.66,
+    "scale": 1.0
+   },
+   {
+    "kind": "tower",
+    "x": 0.88,
+    "y": 0.66,
+    "scale": 0.9
+   }
+  ],
+  "flash": false,
+  "camera": "pan-right"
+ },
+ {
+  "meaning": "53 So instant reach can mix different cultures together.",
+  "bg": "plain",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "point",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "family",
+    "x": 0.74,
+    "y": 0.66,
+    "scale": 1.0
+   },
+   {
+    "kind": "globe",
+    "x": 0.26,
+    "y": 0.36,
+    "scale": 1.0
+   }
+  ],
+  "flash": false,
+  "camera": "pull-out"
+ },
+ {
+  "meaning": "54 Or it can make a colourful world turn into one single colour.",
+  "bg": "plain",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "wave",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "heart",
+    "x": 0.24,
+    "y": 0.3,
+    "scale": 1.0
+   },
+   {
+    "kind": "globe",
+    "x": 0.76,
+    "y": 0.36,
+    "scale": 1.0
+   }
+  ],
+  "flash": false,
+  "camera": "pan-left"
+ },
+ {
+  "meaning": "55 The third area to examine is security and governance.",
+  "bg": "hall",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "point",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "briefcase",
+    "x": 0.72,
+    "y": 0.66,
+    "scale": 1.0
+   },
+   {
+    "kind": "wall",
+    "x": 0.22,
+    "y": 0.56,
+    "scale": 1.0
+   }
+  ],
+  "flash": false,
+  "camera": "push-in"
+ },
+ {
+  "meaning": "56 We use national borders to stop people from entering, as a political tool.",
+  "bg": "sunset",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "point",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "wall",
+    "x": 0.66,
+    "y": 0.56,
+    "scale": 1.1
+   },
+   {
+    "kind": "shutter",
+    "x": 0.2,
+    "y": 0.66,
+    "scale": 1.0
+   }
+  ],
+  "flash": false,
+  "camera": "static"
+ },
+ {
+  "meaning": "57 In reality, a border is the rule of law, national lines, the tax system, and public health.",
+  "bg": "hall",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "think",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "board",
+    "x": 0.72,
+    "y": 0.4,
+    "scale": 1.0
+   },
+   {
+    "kind": "scales",
+    "x": 0.22,
+    "y": 0.46,
+    "scale": 1.0
+   }
+  ],
+  "flash": false,
+  "camera": "pan-right"
+ },
+ {
+  "meaning": "58 When travel checkpoints and security gates are fully gone, security systems face new risk.",
+  "bg": "night",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "sad",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "nosignal",
+    "x": 0.72,
+    "y": 0.4,
+    "scale": 1.0
+   },
+   {
+    "kind": "shutter",
+    "x": 0.24,
+    "y": 0.66,
+    "scale": 1.0
+   }
+  ],
+  "flash": false,
+  "camera": "pull-out"
+ },
+ {
+  "meaning": "59 A thief who breaks into a bank can reach a faraway building within two seconds.",
+  "bg": "night",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "stand",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "bag",
+    "x": 0.3,
+    "y": 0.66,
+    "scale": 1.0
+   },
+   {
+    "kind": "camera",
+    "x": 0.72,
+    "y": 0.42,
+    "scale": 1.0
+   }
+  ],
+  "flash": false,
+  "camera": "pan-left"
+ },
+ {
+  "meaning": "60 A stranger should not be able to walk suddenly into your locked bedroom.",
+  "bg": "hall",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "sad",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "shutter",
+    "x": 0.72,
+    "y": 0.66,
+    "scale": 1.0
+   },
+   {
+    "kind": "lamp",
+    "x": 0.2,
+    "y": 0.66,
+    "scale": 0.9
+   }
+  ],
+  "flash": false,
+  "camera": "push-in"
+ },
+ {
+  "meaning": "61 Even more worrying, if a new infectious disease appeared, it would spread quickly.",
+  "bg": "street",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "point",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "virus",
+    "x": 0.72,
+    "y": 0.4,
+    "scale": 1.0
+   },
+   {
+    "kind": "hospital",
+    "x": 0.26,
+    "y": 0.66,
+    "scale": 1.0
+   }
+  ],
+  "flash": false,
+  "camera": "static"
+ },
+ {
+  "meaning": "62 But on the other side, we see the cruel face of borders.",
+  "bg": "street",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "think",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "wall",
+    "x": 0.64,
+    "y": 0.56,
+    "scale": 1.0
+   },
+   {
+    "kind": "family",
+    "x": 0.24,
+    "y": 0.66,
+    "scale": 1.0
+   }
+  ],
+  "flash": false,
+  "camera": "pan-right"
+ },
+ {
+  "meaning": "63 For millions of people in the world, a border is not protection at all.",
+  "bg": "sunset",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "sad",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "shutter",
+    "x": 0.7,
+    "y": 0.66,
+    "scale": 1.0
+   },
+   {
+    "kind": "family",
+    "x": 0.24,
+    "y": 0.66,
+    "scale": 1.0
+   }
+  ],
+  "flash": false,
+  "camera": "pull-out"
+ },
+ {
+  "meaning": "64 Where you were born decides your poverty or your struggle, by luck alone.",
+  "bg": "sky",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "wide",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "tag",
+    "x": 0.7,
+    "y": 0.44,
+    "scale": 1.0
+   },
+   {
+    "kind": "family",
+    "x": 0.24,
+    "y": 0.66,
+    "scale": 1.0
+   }
+  ],
+  "flash": false,
+  "camera": "pan-left"
+ },
+ {
+  "meaning": "65 Some passport holders can travel the world freely, while others cannot.",
+  "bg": "street",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "point",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "tag",
+    "x": 0.7,
+    "y": 0.44,
+    "scale": 1.0
+   },
+   {
+    "kind": "briefcase",
+    "x": 0.26,
+    "y": 0.66,
+    "scale": 1.0
+   }
+  ],
+  "flash": false,
+  "camera": "push-in"
+ },
+ {
+  "meaning": "66 Here a weighty question arises.",
+  "bg": "hall",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "think",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "chartdown",
+    "x": 0.74,
+    "y": 0.36,
+    "scale": 1.0
+   },
+   {
+    "kind": "brain",
+    "x": 0.22,
+    "y": 0.34,
+    "scale": 1.0
+   }
+  ],
+  "flash": false,
+  "camera": "static"
+ },
+ {
+  "meaning": "67 A border protects our security and our sovereignty.",
+  "bg": "street",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "stand",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "pole",
+    "x": 0.76,
+    "y": 0.66,
+    "scale": 1.0
+   },
+   {
+    "kind": "wall",
+    "x": 0.22,
+    "y": 0.56,
+    "scale": 1.0
+   }
+  ],
+  "flash": false,
+  "camera": "pan-right"
+ },
+ {
+  "meaning": "68 Or it divides one human family into separate groups by force.",
+  "bg": "street",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "sad",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "family",
+    "x": 0.74,
+    "y": 0.66,
+    "scale": 1.0
+   },
+   {
+    "kind": "wall",
+    "x": 0.2,
+    "y": 0.56,
+    "scale": 1.0
+   }
+  ],
+  "flash": false,
+  "camera": "pull-out"
+ },
+ {
+  "meaning": "69 This question leads us to the deeper subject of personal identity.",
+  "bg": "night",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "think",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "brain",
+    "x": 0.74,
+    "y": 0.34,
+    "scale": 1.0
+   },
+   {
+    "kind": "book",
+    "x": 0.22,
+    "y": 0.52,
+    "scale": 0.9
+   }
+  ],
+  "flash": false,
+  "camera": "pan-left"
+ },
+ {
+  "meaning": "70 What makes a Myanmar person a Myanmar person?",
+  "bg": "sky",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "point",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "pagoda",
+    "x": 0.78,
+    "y": 0.66,
+    "scale": 1.0
+   },
+   {
+    "kind": "flag",
+    "x": 0.22,
+    "y": 0.4,
+    "scale": 1.0
+   }
+  ],
+  "flash": false,
+  "camera": "push-in"
+ },
+ {
+  "meaning": "71 And what makes a person Japanese or French?",
+  "bg": "street",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "glance",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "tower",
+    "x": 0.8,
+    "y": 0.66,
+    "scale": 1.0
+   },
+   {
+    "kind": "flag",
+    "x": 0.22,
+    "y": 0.4,
+    "scale": 0.9
+   }
+  ],
+  "flash": false,
+  "camera": "static"
+ },
+ {
+  "meaning": "72 Is it simply living inside a line on a map?",
+  "bg": "plain",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "sad",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "map",
+    "x": 0.74,
+    "y": 0.4,
+    "scale": 1.0
+   },
+   {
+    "kind": "pin",
+    "x": 0.3,
+    "y": 0.4,
+    "scale": 0.9
+   }
+  ],
+  "flash": false,
+  "camera": "pan-right"
+ },
+ {
+  "meaning": "73 Some people spend years living in a far-away country, thousands of miles away.",
+  "bg": "sunset",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.3,
+    "pose": "walk",
+    "facing": 1,
+    "walk_to": 0.52
+   }
+  ],
+  "props": [
+   {
+    "kind": "airplane",
+    "x": 0.72,
+    "y": 0.28,
+    "scale": 0.9
+   },
+   {
+    "kind": "globe",
+    "x": 0.26,
+    "y": 0.36,
+    "scale": 1.0
+   }
+  ],
+  "flash": false,
+  "camera": "pull-out"
+ },
+ {
+  "meaning": "74 Identity is not a single spot on the ground, but the way we carry the places we come from.",
+  "bg": "room",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "stand",
+    "facing": 1,
+    "y": 0.74
+   }
+  ],
+  "props": [
+   {
+    "kind": "plant",
+    "x": 0.2,
+    "y": 0.66,
+    "scale": 1.0
+   },
+   {
+    "kind": "family",
+    "x": 0.78,
+    "y": 0.66,
+    "scale": 1.0
+   }
+  ],
+  "flash": false,
+  "camera": "pan-left"
+ },
+ {
+  "meaning": "75 The place where you were born is the soil that keeps those roots alive.",
+  "bg": "sky",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "happy",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "plant",
+    "x": 0.22,
+    "y": 0.66,
+    "scale": 1.0
+   },
+   {
+    "kind": "tree",
+    "x": 0.78,
+    "y": 0.66,
+    "scale": 1.0
+   }
+  ],
+  "flash": false,
+  "camera": "push-in"
+ },
+ {
+  "meaning": "76 Looking back at both views we have examined so far.",
+  "bg": "hall",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "think",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "scales",
+    "x": 0.3,
+    "y": 0.46,
+    "scale": 1.0
+   },
+   {
+    "kind": "globe",
+    "x": 0.72,
+    "y": 0.4,
+    "scale": 1.0
+   }
+  ],
+  "flash": false,
+  "camera": "static"
+ },
+ {
+  "meaning": "77 In every place, crowding, small cultures, and the people who live there all pull in different ways.",
+  "bg": "street",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "sad",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "family",
+    "x": 0.24,
+    "y": 0.66,
+    "scale": 1.0
+   },
+   {
+    "kind": "globe",
+    "x": 0.8,
+    "y": 0.4,
+    "scale": 1.0
+   }
+  ],
+  "flash": false,
+  "camera": "pan-right"
+ },
+ {
+  "meaning": "78 So the answer is that both are true.",
+  "bg": "hall",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "stand",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "scales",
+    "x": 0.3,
+    "y": 0.46,
+    "scale": 1.0
+   }
+  ],
+  "flash": false,
+  "camera": "pull-out"
+ },
+ {
+  "meaning": "79 This thought experiment does not say borders are bad, nor that travel is bad.",
+  "bg": "studio",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "point",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "board",
+    "x": 0.72,
+    "y": 0.4,
+    "scale": 1.0
+   },
+   {
+    "kind": "chart",
+    "x": 0.2,
+    "y": 0.36,
+    "scale": 1.0
+   }
+  ],
+  "flash": false,
+  "camera": "pan-left"
+ },
+ {
+  "meaning": "80 What it really reminds us is that a full human life needs both.",
+  "bg": "plain",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "wave",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "heart",
+    "x": 0.74,
+    "y": 0.34,
+    "scale": 1.0
+   },
+   {
+    "kind": "globe",
+    "x": 0.22,
+    "y": 0.4,
+    "scale": 1.0
+   }
+  ],
+  "flash": false,
+  "camera": "push-in"
+ },
+ {
+  "meaning": "81 The freedom to explore a wide world, and the freedom to love the place we call our own.",
+  "bg": "sky",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "stretch",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "globe",
+    "x": 0.7,
+    "y": 0.4,
+    "scale": 1.0
+   },
+   {
+    "kind": "heart",
+    "x": 0.22,
+    "y": 0.3,
+    "scale": 1.0
+   }
+  ],
+  "flash": false,
+  "camera": "static"
+ },
+ {
+  "meaning": "82 Well...",
+  "bg": "room",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "wide",
+    "facing": 1,
+    "y": 0.74
+   }
+  ],
+  "props": [
+   {
+    "kind": "lamp",
+    "x": 0.2,
+    "y": 0.66,
+    "scale": 0.9
+   },
+   {
+    "kind": "calendar",
+    "x": 0.76,
+    "y": 0.34,
+    "scale": 1.0
+   }
+  ],
+  "flash": false,
+  "camera": "pan-right"
+ },
+ {
+  "meaning": "83 Now let us go back to the bedroom doorway where the story started.",
+  "bg": "room",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.6,
+    "pose": "walk",
+    "facing": -1,
+    "y": 0.74,
+    "walk_to": 0.4
+   }
+  ],
+  "props": [
+   {
+    "kind": "plant",
+    "x": 0.88,
+    "y": 0.66,
+    "scale": 0.9
+   }
+  ],
+  "flash": false,
+  "camera": "pull-out"
+ },
+ {
+  "meaning": "84 No plane, no visa, just one step, and you reach Tokyo, Paris and New York.",
+  "bg": "street",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "point",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "tower",
+    "x": 0.24,
+    "y": 0.66,
+    "scale": 1.0
+   },
+   {
+    "kind": "pagoda",
+    "x": 0.76,
+    "y": 0.66,
+    "scale": 0.9
+   },
+   {
+    "kind": "airplane",
+    "x": 0.52,
+    "y": 0.24,
+    "scale": 0.8
+   }
+  ],
+  "flash": false,
+  "camera": "pan-left"
+ },
+ {
+  "meaning": "85 If you could really reach any place on the planet in an instant, every corner would be close.",
+  "bg": "sunset",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "happy",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "globe",
+    "x": 0.74,
+    "y": 0.4,
+    "scale": 1.0
+   },
+   {
+    "kind": "family",
+    "x": 0.22,
+    "y": 0.66,
+    "scale": 1.0
+   }
+  ],
+  "flash": false,
+  "camera": "push-in"
+ },
+ {
+  "meaning": "86 Where would you really like to settle down?",
+  "bg": "night",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "think",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "house",
+    "x": 0.72,
+    "y": 0.66,
+    "scale": 1.0
+   },
+   {
+    "kind": "globe",
+    "x": 0.24,
+    "y": 0.4,
+    "scale": 1.0
+   }
+  ],
+  "flash": false,
+  "camera": "static"
+ },
+ {
+  "meaning": "87 Why, when you can be anywhere, do you choose to go back home?",
+  "bg": "room",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "happy",
+    "facing": 1,
+    "y": 0.74
+   }
+  ],
+  "props": [
+   {
+    "kind": "bed",
+    "x": 0.26,
+    "y": 0.66,
+    "scale": 1.0
+   },
+   {
+    "kind": "heart",
+    "x": 0.76,
+    "y": 0.34,
+    "scale": 1.0
+   }
+  ],
+  "flash": false,
+  "camera": "pan-right"
+ }
+]
