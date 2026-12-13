@@ -1278,9 +1278,9 @@
     ],
     "props": [
      {
-      "kind": "battery",
+      "kind": "briefcase",
       "x": 0.7,
-      "y": 0.46,
+      "y": 0.66,
       "scale": 1.1
      },
      {
@@ -1305,9 +1305,9 @@
     ],
     "props": [
      {
-      "kind": "battery",
+      "kind": "briefcase",
       "x": 0.72,
-      "y": 0.46,
+      "y": 0.66,
       "scale": 1.1
      },
      {
@@ -2103,7 +2103,7 @@
   "camera": "static",
   "beats": [
    {
-    "bg": "studio",
+    "bg": "room",
     "characters": [
      {
       "who": "P",
@@ -2129,7 +2129,7 @@
     "camera": "push-in"
    },
    {
-    "bg": "hall",
+    "bg": "room",
     "characters": [
      {
       "who": "P",
@@ -2290,7 +2290,7 @@
   "camera": "pull-out",
   "beats": [
    {
-    "bg": "studio",
+    "bg": "kitchen",
     "characters": [
      {
       "who": "P",
@@ -2316,7 +2316,7 @@
     "camera": "push-in"
    },
    {
-    "bg": "hall",
+    "bg": "kitchen",
     "characters": [
      {
       "who": "P",
@@ -2342,7 +2342,7 @@
     "camera": "pan-right"
    },
    {
-    "bg": "studio",
+    "bg": "room",
     "characters": [
      {
       "who": "P",
@@ -2431,7 +2431,7 @@
     "camera": "push-in"
    },
    {
-    "bg": "hall",
+    "bg": "room",
     "characters": [
      {
       "who": "P",
@@ -2457,7 +2457,7 @@
     "camera": "pan-right"
    },
    {
-    "bg": "hall",
+    "bg": "kitchen",
     "characters": [
      {
       "who": "P",
@@ -2525,7 +2525,7 @@
      {
       "who": "P",
       "x": 0.36,
-      "pose": "lie",
+      "pose": "sit",
       "facing": 1,
       "y": 0.765
      }
@@ -2538,9 +2538,9 @@
       "scale": 1.0
      },
      {
-      "kind": "battery",
+      "kind": "briefcase",
       "x": 0.74,
-      "y": 0.46,
+      "y": 0.66,
       "scale": 1.1
      }
     ],
@@ -2638,7 +2638,7 @@
     "camera": "push-in"
    },
    {
-    "bg": "hall",
+    "bg": "room",
     "characters": [
      {
       "who": "P",
@@ -2664,7 +2664,7 @@
     "camera": "pan-right"
    },
    {
-    "bg": "hall",
+    "bg": "kitchen",
     "characters": [
      {
       "who": "P",
@@ -2816,7 +2816,7 @@
   "camera": "pull-out",
   "beats": [
    {
-    "bg": "studio",
+    "bg": "kitchen",
     "characters": [
      {
       "who": "P",
@@ -2842,7 +2842,7 @@
     "camera": "push-in"
    },
    {
-    "bg": "studio",
+    "bg": "room",
     "characters": [
      {
       "who": "P",
@@ -3814,7 +3814,7 @@
   "camera": "pull-out",
   "beats": [
    {
-    "bg": "hall",
+    "bg": "room",
     "characters": [
      {
       "who": "F",
@@ -3846,7 +3846,7 @@
     "camera": "push-in"
    },
    {
-    "bg": "hall",
+    "bg": "kitchen",
     "characters": [
      {
       "who": "P",
@@ -3898,7 +3898,7 @@
     "camera": "static"
    },
    {
-    "bg": "hall",
+    "bg": "room",
     "characters": [
      {
       "who": "P",
@@ -4374,9 +4374,9 @@
       "scale": 1.0
      },
      {
-      "kind": "battery",
+      "kind": "briefcase",
       "x": 0.2,
-      "y": 0.46,
+      "y": 0.66,
       "scale": 1.0
      }
     ],
@@ -4836,7 +4836,7 @@
   "camera": "pull-out",
   "beats": [
    {
-    "bg": "studio",
+    "bg": "kitchen",
     "characters": [
      {
       "who": "P",
@@ -4862,7 +4862,7 @@
     "camera": "push-in"
    },
    {
-    "bg": "studio",
+    "bg": "room",
     "characters": [
      {
       "who": "P",
@@ -6063,7 +6063,7 @@
   "camera": "push-in",
   "beats": [
    {
-    "bg": "hall",
+    "bg": "kitchen",
     "characters": [
      {
       "who": "F",
@@ -6127,7 +6127,7 @@
     "camera": "pan-left"
    },
    {
-    "bg": "hall",
+    "bg": "room",
     "characters": [
      {
       "who": "F",
@@ -6327,7 +6327,7 @@
   "camera": "pull-out",
   "beats": [
    {
-    "bg": "hall",
+    "bg": "kitchen",
     "characters": [
      {
       "who": "P",
@@ -6734,7 +6734,7 @@
   "camera": "pan-right",
   "beats": [
    {
-    "bg": "hall",
+    "bg": "room",
     "characters": [
      {
       "who": "P",
@@ -6766,7 +6766,7 @@
     "camera": "push-in"
    },
    {
-    "bg": "hall",
+    "bg": "kitchen",
     "characters": [
      {
       "who": "P",
@@ -6852,9 +6852,9 @@
       "scale": 1.0
      },
      {
-      "kind": "battery",
+      "kind": "briefcase",
       "x": 0.36,
-      "y": 0.44,
+      "y": 0.66,
       "scale": 1.0
      }
     ],
@@ -7087,7 +7087,7 @@
     "camera": "push-in"
    },
    {
-    "bg": "hall",
+    "bg": "room",
     "characters": [
      {
       "who": "P",
@@ -7859,7 +7859,7 @@
   "camera": "pan-right",
   "beats": [
    {
-    "bg": "studio",
+    "bg": "kitchen",
     "characters": [
      {
       "who": "P",
@@ -7891,7 +7891,7 @@
     "camera": "push-in"
    },
    {
-    "bg": "hall",
+    "bg": "kitchen",
     "characters": [
      {
       "who": "P",
@@ -7955,7 +7955,7 @@
   "camera": "pull-out",
   "beats": [
    {
-    "bg": "studio",
+    "bg": "room",
     "characters": [
      {
       "who": "P",
@@ -8007,7 +8007,7 @@
     "camera": "pan-left"
    },
    {
-    "bg": "studio",
+    "bg": "kitchen",
     "characters": [
      {
       "who": "P",
@@ -8212,7 +8212,7 @@
   "camera": "push-in",
   "beats": [
    {
-    "bg": "hall",
+    "bg": "room",
     "characters": [
      {
       "who": "P",
@@ -8238,7 +8238,7 @@
     "camera": "static"
    },
    {
-    "bg": "studio",
+    "bg": "room",
     "characters": [
      {
       "who": "P",

@@ -57,8 +57,8 @@ BEATS = {
         B("street", [c("P", 0.56, "happy", 1)], [p("chartup", 0.80, 0.36, 0.9), p("coin", 0.36, 0.40, 0.9)], "pan-left"),
     ],
     13: [  # Or would they push us into an exhaustion we have never known?
-        B("room", [c("P", 0.40, "sad", 1, 0.74)], [p("battery", 0.70, 0.46, 1.1), p("sofa", 0.26, 0.66, 1.0)], "static"),
-        B("room", [c("P", 0.40, "sit", 1, 0.74)], [p("battery", 0.72, 0.46, 1.1), p("table", 0.20, 0.66, 0.9)], "push-in"),
+        B("room", [c("P", 0.40, "sad", 1, 0.74)], [p("briefcase", 0.70, 0.66, 1.1), p("sofa", 0.26, 0.66, 1.0)], "static"),
+        B("room", [c("P", 0.40, "sit", 1, 0.74)], [p("briefcase", 0.72, 0.66, 1.1), p("table", 0.20, 0.66, 0.9)], "push-in"),
     ],
     14: [  # Let us walk together into this new world where sleep has disappeared.
         B("street", [c("P", 0.20, "walk", 1, None, 0.36)], [p("passwalker", 0.88, 0.82, 1.0, 0.12), p("tree", 0.90, 0.66, 0.9)], "pan-right"),
@@ -93,39 +93,39 @@ BEATS = {
         B("sky", [c("P", 0.40, "think", 1)], [p("dog", 0.72, 0.66, 1.0), p("tree", 0.90, 0.66, 1.0)], "pan-right"),
     ],
     21: [  # Modern neuroscience has revealed this secret.
-        B("studio", [c("P", 0.40, "point", 1)], [p("brain", 0.74, 0.34, 1.3), p("bulb", 0.20, 0.30, 1.0)], "push-in"),
-        B("hall", [c("P", 0.40, "think", 1)], [p("brain", 0.70, 0.36, 1.1), p("chart", 0.22, 0.36, 0.9)], "pan-right"),
+        B("room", [c("P", 0.40, "point", 1)], [p("brain", 0.74, 0.34, 1.3), p("bulb", 0.20, 0.30, 1.0)], "push-in"),
+        B("room", [c("P", 0.40, "think", 1)], [p("brain", 0.70, 0.36, 1.1), p("chart", 0.22, 0.36, 0.9)], "pan-right"),
     ],
     22: [  # While we sleep soundly, the brain's cleaning system switches on...
         B("nightroom", [c("P", 0.36, "sleep", 1, 0.765)], [p("bed", 0.36, 0.66), p("moon", 0.82, 0.26, 1.0)], "static"),
         B("nightroom", [c("P", 0.36, "think", 1, 0.765)], [p("bed", 0.36, 0.66), p("brain", 0.74, 0.30, 1.1)], "push-in"),
     ],
     23: [  # It washes away the waste of a day's work and the protein fragments linked to disease.
-        B("studio", [c("P", 0.40, "stand", 1)], [p("soap", 0.70, 0.46, 1.1), p("brain", 0.24, 0.34, 1.0)], "push-in"),
-        B("hall", [c("P", 0.40, "happy", 1)], [p("soap", 0.66, 0.46, 1.0), p("virus", 0.20, 0.40, 0.9)], "pan-right"),
-        B("studio", [c("P", 0.40, "think", 1)], [p("brain", 0.70, 0.34, 1.1), p("plant", 0.18, 0.66, 0.9)], "pan-left"),
+        B("kitchen", [c("P", 0.40, "stand", 1)], [p("soap", 0.70, 0.46, 1.1), p("brain", 0.24, 0.34, 1.0)], "push-in"),
+        B("kitchen", [c("P", 0.40, "happy", 1)], [p("soap", 0.66, 0.46, 1.0), p("virus", 0.20, 0.40, 0.9)], "pan-right"),
+        B("room", [c("P", 0.40, "think", 1)], [p("brain", 0.70, 0.34, 1.1), p("plant", 0.18, 0.66, 0.9)], "pan-left"),
     ],
     24: [  # At the same time it files memories in order, repairs cells, and heals emotional wounds.
         B("hall", [c("P", 0.40, "read", 1)], [p("bookshelf", 0.76, 0.46, 1.0), p("book", 0.56, 0.60, 0.8)], "push-in"),
-        B("hall", [c("P", 0.40, "happy", 1)], [p("heart", 0.74, 0.30, 1.0), p("plant", 0.18, 0.66, 0.9)], "pan-right"),
-        B("hall", [c("P", 0.40, "think", 1)], [p("brain", 0.72, 0.34, 1.1), p("heart", 0.20, 0.30, 0.9)], "static"),
+        B("room", [c("P", 0.40, "happy", 1)], [p("heart", 0.74, 0.30, 1.0), p("plant", 0.18, 0.66, 0.9)], "pan-right"),
+        B("kitchen", [c("P", 0.40, "think", 1)], [p("brain", 0.72, 0.34, 1.1), p("heart", 0.20, 0.30, 0.9)], "static"),
     ],
     25: [  # According to current biology, humans cannot survive without sleep.
-        B("nightroom", [c("P", 0.36, "lie", 1, 0.765)], [p("bed", 0.36, 0.66), p("battery", 0.74, 0.46, 1.1)], "push-in"),
+        B("nightroom", [c("P", 0.36, "sit", 1, 0.765)], [p("bed", 0.36, 0.66), p("briefcase", 0.74, 0.66, 1.1)], "push-in"),
         B("nightroom", [c("P", 0.36, "sad", 1, 0.765)], [p("bed", 0.36, 0.66), p("moon", 0.82, 0.26, 1.0)], "pan-left"),
     ],
     26: [  # Rare genetic disease: a person who cannot sleep, and the brain is destroyed within months.
         B("hall", [c("P", 0.40, "sad", 1)], [p("hospital", 0.74, 0.66, 1.0), p("calendar", 0.22, 0.34, 1.0)], "push-in"),
-        B("hall", [c("P", 0.40, "wide", 1)], [p("brain", 0.74, 0.34, 1.1), p("virus", 0.22, 0.40, 1.0)], "pan-right"),
-        B("hall", [c("P", 0.40, "sad", 1)], [p("hourglass", 0.72, 0.44, 1.1), p("bed", 0.20, 0.66, 1.0)], "static"),
+        B("room", [c("P", 0.40, "wide", 1)], [p("brain", 0.74, 0.34, 1.1), p("virus", 0.22, 0.40, 1.0)], "pan-right"),
+        B("kitchen", [c("P", 0.40, "sad", 1)], [p("hourglass", 0.72, 0.44, 1.1), p("bed", 0.20, 0.66, 1.0)], "static"),
     ],
     27: [  # Dolphins sleep one half of the brain at a time.
         B("sky", [c("P", 0.40, "point", 1)], [p("dolphin", 0.76, 0.56, 1.1), p("tree", 0.12, 0.66, 1.0)], "push-in"),
         B("sky", [c("P", 0.40, "think", 1)], [p("dolphin", 0.66, 0.60, 1.1), p("moon", 0.82, 0.22, 1.0)], "pan-right"),
     ],
     28: [  # Biotechnology repairs the brain and body while we stay awake.
-        B("studio", [c("P", 0.40, "stand", 1)], [p("robot", 0.76, 0.66, 1.1), p("brain", 0.22, 0.34, 1.0)], "push-in"),
-        B("studio", [c("P", 0.40, "happy", 1)], [p("heart", 0.74, 0.34, 1.0), p("robot", 0.20, 0.66, 1.0)], "pan-right"),
+        B("kitchen", [c("P", 0.40, "stand", 1)], [p("robot", 0.76, 0.66, 1.1), p("brain", 0.22, 0.34, 1.0)], "push-in"),
+        B("room", [c("P", 0.40, "happy", 1)], [p("heart", 0.74, 0.34, 1.0), p("robot", 0.20, 0.66, 1.0)], "pan-right"),
         B("hall", [c("P", 0.40, "wave", 1)], [p("pill", 0.70, 0.46, 1.1), p("brain", 0.22, 0.34, 1.0)], "static"),
     ],
     29: [  # Let us assume we can go without sleep and keep our health.
@@ -167,10 +167,10 @@ BEATS = {
         B("studio", [c("P", 0.40, "point", 1)], [p("mic", 0.72, 0.46, 1.0), p("robot", 0.18, 0.66, 1.0)], "pan-right"),
     ],
     38: [  # Students could study new languages, music, art and crafts at ease.
-        B("hall", [c("F", 0.40, "read", 1), c("P", 0.66, "happy", -1)], [p("book", 0.56, 0.52, 0.8), p("bookshelf", 0.18, 0.46, 1.0)], "push-in"),
-        B("hall", [c("P", 0.40, "happy", 1)], [p("mic", 0.72, 0.46, 1.0), p("mirror", 0.20, 0.40, 1.0)], "pan-right"),
+        B("room", [c("F", 0.40, "read", 1), c("P", 0.66, "happy", -1)], [p("book", 0.56, 0.52, 0.8), p("bookshelf", 0.18, 0.46, 1.0)], "push-in"),
+        B("kitchen", [c("P", 0.40, "happy", 1)], [p("mic", 0.72, 0.46, 1.0), p("mirror", 0.20, 0.40, 1.0)], "pan-right"),
         B("hall", [c("F", 0.40, "point", 1)], [p("book", 0.66, 0.52, 0.8), p("plant", 0.20, 0.66, 0.9)], "static"),
-        B("hall", [c("P", 0.40, "wave", 1), c("F", 0.72, "happy", -1)], [p("heart", 0.56, 0.30, 0.9), p("bookshelf", 0.18, 0.46, 1.0)], "pull-out"),
+        B("room", [c("P", 0.40, "wave", 1), c("F", 0.72, "happy", -1)], [p("heart", 0.56, 0.30, 0.9), p("bookshelf", 0.18, 0.46, 1.0)], "pull-out"),
     ],
     39: [  # But we must not forget one lesson from history.
         B("room", [c("P", 0.40, "think", 1, 0.74)], [p("hourglass", 0.66, 0.44, 1.1), p("map", 0.20, 0.36, 1.0)], "push-in"),
@@ -189,7 +189,7 @@ BEATS = {
     42: [  # If workers no longer needed sleep, would employers make them work sixteen hours a day?
         B("room", [c("P", 0.40, "sad", 1, 0.74)], [p("desk", 0.66, 0.66, 1.1), p("laptop", 0.66, 0.48, 0.9)], "push-in"),
         B("room", [c("F", 0.72, "point", -1, 0.74), c("P", 0.40, "sad", 1, 0.74)], [p("desk", 0.30, 0.66, 1.0), p("clock", 0.86, 0.40, 1.0)], "pan-left"),
-        B("room", [c("P", 0.40, "type", 1, 0.74)], [p("desk", 0.66, 0.66, 1.0), p("battery", 0.20, 0.46, 1.0)], "pull-out"),
+        B("room", [c("P", 0.40, "type", 1, 0.74)], [p("desk", 0.66, 0.66, 1.0), p("briefcase", 0.20, 0.66, 1.0)], "pull-out"),
         B("room", [c("P", 0.40, "sad", 1, 0.74)], [p("desk", 0.66, 0.66, 1.0), p("hourglass", 0.22, 0.44, 1.0)], "push-in"),
     ],
     43: [  # Rent and prices might rise until everyone holds two jobs.
@@ -209,8 +209,8 @@ BEATS = {
         B("sky", [c("P", 0.40, "happy", 1)], [p("heart", 0.74, 0.34, 1.0), p("mat", 0.40, 0.80, 1.0)], "push-in"),
     ],
     48: [  # Even if the brain can be cleansed and muscles repaired while we are awake...
-        B("studio", [c("P", 0.40, "think", 1)], [p("brain", 0.72, 0.34, 1.1), p("soap", 0.20, 0.46, 1.0)], "push-in"),
-        B("studio", [c("P", 0.40, "point", 1)], [p("soap", 0.72, 0.46, 1.0), p("robot", 0.20, 0.66, 1.0)], "pan-left"),
+        B("kitchen", [c("P", 0.40, "think", 1)], [p("brain", 0.72, 0.34, 1.1), p("soap", 0.20, 0.46, 1.0)], "push-in"),
+        B("room", [c("P", 0.40, "point", 1)], [p("soap", 0.72, 0.46, 1.0), p("robot", 0.20, 0.66, 1.0)], "pan-left"),
         B("room", [c("P", 0.40, "wave", 1)], [p("brain", 0.72, 0.34, 1.1), p("plant", 0.20, 0.66, 0.9)], "static"),
     ],
     49: [  # Sleep carries a responsibility deeper than biology: one of the mind.
@@ -259,16 +259,16 @@ BEATS = {
         B("street", [c("P", 0.30, "sad", 1), c("F", 0.72, "happy", -1)], [p("scales", 0.52, 0.46, 1.1), p("car", 0.86, 0.80, 1.0)], "pan-right"),
     ],
     60: [  # Who would be first to buy and use a sleep-free medicine?
-        B("hall", [c("F", 0.72, "happy", -1), c("P", 0.30, "sad", 1)], [p("pill", 0.52, 0.46, 1.1), p("virus", 0.20, 0.40, 0.9)], "push-in"),
+        B("kitchen", [c("F", 0.72, "happy", -1), c("P", 0.30, "sad", 1)], [p("pill", 0.52, 0.46, 1.1), p("virus", 0.20, 0.40, 0.9)], "push-in"),
         B("hall", [c("F", 0.72, "point", -1), c("P", 0.30, "stand", 1)], [p("coin", 0.52, 0.36, 1.0), p("pill", 0.52, 0.56, 1.0)], "pan-left"),
-        B("hall", [c("F", 0.72, "stand", -1), c("P", 0.30, "sad", 1)], [p("briefcase", 0.56, 0.64, 1.0), p("coin", 0.84, 0.36, 0.9)], "static"),
+        B("room", [c("F", 0.72, "stand", -1), c("P", 0.30, "sad", 1)], [p("briefcase", 0.56, 0.64, 1.0), p("coin", 0.84, 0.36, 0.9)], "static"),
     ],
     61: [  # The wealthy and the powerful would get it first.
         B("street", [c("F", 0.70, "happy", -1)], [p("house", 0.82, 0.66, 1.0), p("car", 0.52, 0.82, 1.0)], "push-in"),
         B("street", [c("P", 0.30, "sad", 1)], [p("house", 0.82, 0.66, 1.0), p("bag", 0.20, 0.64, 0.9)], "pan-right"),
     ],
     63: [  # Human society would split into two.
-        B("hall", [c("P", 0.30, "stand", 1), c("F", 0.72, "stand", -1)], [p("wall", 0.52, 0.56, 1.2), p("plant", 0.20, 0.66, 0.9)], "push-in"),
+        B("kitchen", [c("P", 0.30, "stand", 1), c("F", 0.72, "stand", -1)], [p("wall", 0.52, 0.56, 1.2), p("plant", 0.20, 0.66, 0.9)], "push-in"),
         B("hall", [c("P", 0.30, "sad", 1), c("F", 0.72, "happy", -1)], [p("wall", 0.52, 0.56, 1.2), p("lamp", 0.84, 0.40, 0.9)], "pan-left"),
     ],
     64: [  # A class that gains a thousand extra hours a year, studying and earning by night...
@@ -285,11 +285,11 @@ BEATS = {
         B("street", [c("P", 0.30, "happy", 1)], [p("phone", 0.66, 0.48, 1.0), p("passcar", 0.02, 0.86, 1.0, 0.52)], "pan-right"),
     ],
     67: [  # In the decades between, the gap between rich and poor could grow too large to close.
-        B("hall", [c("P", 0.30, "sad", 1), c("F", 0.74, "stand", -1)], [p("chartdown", 0.52, 0.36, 1.1), p("coin", 0.84, 0.36, 0.9)], "push-in"),
-        B("hall", [c("P", 0.30, "stand", 1), c("F", 0.74, "happy", -1)], [p("chartup", 0.52, 0.36, 1.1), p("wall", 0.52, 0.66, 1.1)], "pull-out"),
+        B("room", [c("P", 0.30, "sad", 1), c("F", 0.74, "stand", -1)], [p("chartdown", 0.52, 0.36, 1.1), p("coin", 0.84, 0.36, 0.9)], "push-in"),
+        B("kitchen", [c("P", 0.30, "stand", 1), c("F", 0.74, "happy", -1)], [p("chartup", 0.52, 0.36, 1.1), p("wall", 0.52, 0.66, 1.1)], "pull-out"),
     ],
     68: [  # Workers afraid of losing their jobs could be pressed to give up sleep they did not want to give up.
-        B("night", [c("F", 0.70, "sad", -1)], [p("desk", 0.66, 0.66, 1.0), p("battery", 0.36, 0.44, 1.0)], "push-in"),
+        B("night", [c("F", 0.70, "sad", -1)], [p("desk", 0.66, 0.66, 1.0), p("briefcase", 0.36, 0.66, 1.0)], "push-in"),
         B("night", [c("F", 0.70, "type", -1)], [p("desk", 0.66, 0.66, 1.0), p("clock", 0.84, 0.40, 1.0)], "pan-left"),
         B("night", [c("P", 0.36, "sad", 1)], [p("desk", 0.66, 0.66, 1.0), p("moon", 0.82, 0.22, 1.0)], "static"),
     ],
@@ -299,7 +299,7 @@ BEATS = {
     ],
     70: [  # Or will human biology itself become a tool for dividing people by class?
         B("hall", [c("P", 0.30, "think", 1), c("F", 0.72, "point", -1)], [p("scales", 0.52, 0.46, 1.1), p("brain", 0.52, 0.22, 1.0)], "push-in"),
-        B("hall", [c("P", 0.30, "sad", 1), c("F", 0.72, "happy", -1)], [p("scales", 0.52, 0.46, 1.1), p("wall", 0.52, 0.66, 1.1)], "pan-right"),
+        B("room", [c("P", 0.30, "sad", 1), c("F", 0.72, "happy", -1)], [p("scales", 0.52, 0.46, 1.1), p("wall", 0.52, 0.66, 1.1)], "pan-right"),
     ],
     71: [  # Look beyond individual lives to the planet and society.
         B("sky", [c("P", 0.40, "point", 1)], [p("globe", 0.76, 0.30, 1.2), p("leaf", 0.20, 0.34, 0.9)], "push-in"),
@@ -332,13 +332,13 @@ BEATS = {
         B("street", [c("P", 0.40, "stretch", 1)], [p("passbike", 0.92, 0.84, 1.0, 0.04), p("bulb", 0.20, 0.28, 1.1)], "pan-left"),
     ],
     77: [  # Looking at the two sides: on one side, sleep-free life brings astonishing benefits.
-        B("studio", [c("P", 0.30, "stand", 1), c("F", 0.72, "happy", -1)], [p("scales", 0.52, 0.46, 1.1), p("brain", 0.20, 0.34, 1.0)], "push-in"),
-        B("hall", [c("P", 0.30, "point", 1), c("F", 0.72, "stand", -1)], [p("sun", 0.18, 0.26, 1.0), p("virus", 0.84, 0.40, 1.0)], "pan-right"),
+        B("kitchen", [c("P", 0.30, "stand", 1), c("F", 0.72, "happy", -1)], [p("scales", 0.52, 0.46, 1.1), p("brain", 0.20, 0.34, 1.0)], "push-in"),
+        B("kitchen", [c("P", 0.30, "point", 1), c("F", 0.72, "stand", -1)], [p("sun", 0.18, 0.26, 1.0), p("virus", 0.84, 0.40, 1.0)], "pan-right"),
     ],
     78: [  # Science and medicine would speed up, and creative ability would grow.
-        B("studio", [c("P", 0.40, "happy", 1)], [p("chartup", 0.74, 0.36, 1.1), p("robot", 0.20, 0.66, 1.0)], "push-in"),
+        B("room", [c("P", 0.40, "happy", 1)], [p("chartup", 0.74, 0.36, 1.1), p("robot", 0.20, 0.66, 1.0)], "push-in"),
         B("hall", [c("P", 0.40, "point", 1)], [p("brain", 0.74, 0.34, 1.1), p("bulb", 0.20, 0.30, 1.1)], "pan-left"),
-        B("studio", [c("P", 0.40, "wave", 1)], [p("chartup", 0.74, 0.36, 1.1), p("plant", 0.20, 0.66, 0.9)], "static"),
+        B("kitchen", [c("P", 0.40, "wave", 1)], [p("chartup", 0.74, 0.36, 1.1), p("plant", 0.20, 0.66, 0.9)], "static"),
     ],
     79: [  # The dangers: the loss of healing for mind and body, the art of rest, a deeper gap.
         B("night", [c("P", 0.40, "sad", 1)], [p("chartdown", 0.74, 0.36, 1.1), p("virus", 0.20, 0.40, 1.0)], "push-in"),
@@ -347,8 +347,8 @@ BEATS = {
         B("night", [c("P", 0.40, "lie", 1, 0.80)], [p("bed", 0.40, 0.66, 1.0), p("moon", 0.82, 0.22, 1.0)], "push-in"),
     ],
     80: [  # So the answer is both. This thought experiment does not say sleep is bad.
-        B("hall", [c("P", 0.40, "think", 1)], [p("scales", 0.72, 0.46, 1.1), p("lamp", 0.20, 0.56, 1.0)], "static"),
-        B("studio", [c("P", 0.40, "point", 1)], [p("scales", 0.72, 0.46, 1.1), p("chartup", 0.20, 0.36, 1.0)], "push-in"),
+        B("room", [c("P", 0.40, "think", 1)], [p("scales", 0.72, 0.46, 1.1), p("lamp", 0.20, 0.56, 1.0)], "static"),
+        B("room", [c("P", 0.40, "point", 1)], [p("scales", 0.72, 0.46, 1.1), p("chartup", 0.20, 0.36, 1.0)], "push-in"),
     ],
     82: [  # Is lying helpless for eight hours every night a weakness?
         B("nightroom", [c("P", 0.36, "sit", 1, 0.765)], [p("bed", 0.36, 0.66), p("chain", 0.78, 0.46, 1.0)], "push-in"),

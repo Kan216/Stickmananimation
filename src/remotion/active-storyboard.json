@@ -2306,9 +2306,9 @@
       },
       "props": [
         {
-          "kind": "battery",
+          "kind": "briefcase",
           "x": 0.7,
-          "y": 0.46,
+          "y": 0.66,
           "scale": 1.1
         },
         {
@@ -2349,9 +2349,9 @@
       },
       "props": [
         {
-          "kind": "battery",
+          "kind": "briefcase",
           "x": 0.72,
-          "y": 0.46,
+          "y": 0.66,
           "scale": 1.1
         },
         {
@@ -3158,10 +3158,10 @@
       "start": 112.75,
       "end": 114.92,
       "narration": "ခေတ်မီ အာရုံကြော သိပ္ပံပညာက အဲဒီ လျှို့ဝှက်ချက်ကို",
-      "background": "studio",
+      "background": "room",
       "palette": {
-        "base": "#1d3360",
-        "accent": "#e0523a"
+        "base": "#c98a52",
+        "accent": "#6b8f4e"
       },
       "props": [
         {
@@ -3200,10 +3200,10 @@
       "start": 114.92,
       "end": 117.09,
       "narration": "ဖော်ထုတ်ပြသထားပါတယ်။",
-      "background": "hall",
+      "background": "room",
       "palette": {
-        "base": "#e9e0cf",
-        "accent": "#d1473a"
+        "base": "#c98a52",
+        "accent": "#6b8f4e"
       },
       "props": [
         {
@@ -3328,10 +3328,10 @@
       "start": 121.52,
       "end": 124.32,
       "narration": "တစ်နေကုန် အလုပ်လုပ်ထားလို့ စုပုံနေတဲ့ ဇီဝအညစ်အကြေးတွေနဲ့",
-      "background": "studio",
+      "background": "kitchen",
       "palette": {
-        "base": "#1d3360",
-        "accent": "#e0523a"
+        "base": "#e9e3d6",
+        "accent": "#3f8f5a"
       },
       "props": [
         {
@@ -3370,10 +3370,10 @@
       "start": 124.32,
       "end": 127.11,
       "narration": "အယ်လ်ဇိုင်းမားလို ရောဂါတွေနဲ့ ဆက်စပ်နေတဲ့",
-      "background": "hall",
+      "background": "kitchen",
       "palette": {
-        "base": "#e9e0cf",
-        "accent": "#d1473a"
+        "base": "#e9e3d6",
+        "accent": "#3f8f5a"
       },
       "props": [
         {
@@ -3412,10 +3412,10 @@
       "start": 127.11,
       "end": 129.91,
       "narration": "ပရိုတင်း အပိုင်းအစတွေကို ဆေးကြော သန့်စင်ပေးပါတယ်။",
-      "background": "studio",
+      "background": "room",
       "palette": {
-        "base": "#1d3360",
-        "accent": "#e0523a"
+        "base": "#c98a52",
+        "accent": "#6b8f4e"
       },
       "props": [
         {
@@ -3496,10 +3496,10 @@
       "start": 133.06,
       "end": 136.22,
       "narration": "ဆဲလ်တွေကို ပြန်လည် ပြုပြင်ပေးတယ်၊ အိပ်မက်မက်တဲ့ အဆင့်မှာတော့",
-      "background": "hall",
+      "background": "room",
       "palette": {
-        "base": "#e9e0cf",
-        "accent": "#d1473a"
+        "base": "#c98a52",
+        "accent": "#6b8f4e"
       },
       "props": [
         {
@@ -3538,10 +3538,10 @@
       "start": 136.22,
       "end": 139.37,
       "narration": "စိတ်ခံစားမှု ဒဏ်ရာတွေကို ချေဖျက် ကုစားပေးပါတယ်။",
-      "background": "hall",
+      "background": "kitchen",
       "palette": {
-        "base": "#e9e0cf",
-        "accent": "#d1473a"
+        "base": "#e9e3d6",
+        "accent": "#3f8f5a"
       },
       "props": [
         {
@@ -3593,9 +3593,9 @@
           "scale": 1.0
         },
         {
-          "kind": "battery",
+          "kind": "briefcase",
           "x": 0.74,
-          "y": 0.46,
+          "y": 0.66,
           "scale": 1.1
         }
       ],
@@ -3604,7 +3604,7 @@
           "id": "p0",
           "x": 0.36,
           "facing": 1,
-          "pose": "lie",
+          "pose": "sit",
           "color": "#f2c14e",
           "backpack": true,
           "y": 0.765
@@ -3708,10 +3708,10 @@
       "start": 145.95,
       "end": 148.17,
       "narration": "ရောဂါတချို့မှာဆိုရင် လူနာတွေရဲ့ ဦးနှောက်ဟာ",
-      "background": "hall",
+      "background": "room",
       "palette": {
-        "base": "#e9e0cf",
-        "accent": "#d1473a"
+        "base": "#c98a52",
+        "accent": "#6b8f4e"
       },
       "props": [
         {
@@ -3750,10 +3750,10 @@
       "start": 148.17,
       "end": 150.38,
       "narration": "လအနည်းငယ်အတွင်း ပျက်စီးသွားတတ်ပါတယ်။",
-      "background": "hall",
+      "background": "kitchen",
       "palette": {
-        "base": "#e9e0cf",
-        "accent": "#d1473a"
+        "base": "#e9e3d6",
+        "accent": "#3f8f5a"
       },
       "props": [
         {
@@ -3876,10 +3876,10 @@
       "start": 155.33,
       "end": 158.23,
       "narration": "ဒီနေ့ ကျွန်တော်တို့ရဲ့ စိတ်ကူးစမ်းသပ်ချက်မှာတော့ အနာဂတ် ဇီဝနည်းပညာ",
-      "background": "studio",
+      "background": "kitchen",
       "palette": {
-        "base": "#1d3360",
-        "accent": "#e0523a"
+        "base": "#e9e3d6",
+        "accent": "#3f8f5a"
       },
       "props": [
         {
@@ -3918,10 +3918,10 @@
       "start": 158.23,
       "end": 161.13,
       "narration": "ဒါမှမဟုတ် ဆင့်ကဲပြောင်းလဲမှု တစ်ခုကြောင့် လူသားတွေ နိုးနေရင်းနဲ့တင်",
-      "background": "studio",
+      "background": "room",
       "palette": {
-        "base": "#1d3360",
-        "accent": "#e0523a"
+        "base": "#c98a52",
+        "accent": "#6b8f4e"
       },
       "props": [
         {
@@ -4870,10 +4870,10 @@
       "start": 212.15,
       "end": 214.86,
       "narration": "ကျောင်းသား လူငယ်တွေကလည်း ကျောင်းစာတွေအပြင် ဘာသာစကား",
-      "background": "hall",
+      "background": "room",
       "palette": {
-        "base": "#e9e0cf",
-        "accent": "#d1473a"
+        "base": "#c98a52",
+        "accent": "#6b8f4e"
       },
       "props": [
         {
@@ -4921,10 +4921,10 @@
       "start": 214.86,
       "end": 217.56,
       "narration": "အသစ်တွေ၊ ဂီတ၊ အနုပညာနဲ့ လက်မှုပညာတွေကို စိတ်အေးလက်အေး",
-      "background": "hall",
+      "background": "kitchen",
       "palette": {
-        "base": "#e9e0cf",
-        "accent": "#d1473a"
+        "base": "#e9e3d6",
+        "accent": "#3f8f5a"
       },
       "props": [
         {
@@ -5006,10 +5006,10 @@
       "start": 220.26,
       "end": 222.97,
       "narration": "အချိန်တွေ အများကြီး ကျန်နေဦးမှာပါ။",
-      "background": "hall",
+      "background": "room",
       "palette": {
-        "base": "#e9e0cf",
-        "accent": "#d1473a"
+        "base": "#c98a52",
+        "accent": "#6b8f4e"
       },
       "props": [
         {
@@ -5504,9 +5504,9 @@
           "scale": 1.0
         },
         {
-          "kind": "battery",
+          "kind": "briefcase",
           "x": 0.2,
-          "y": 0.46,
+          "y": 0.66,
           "scale": 1.0
         }
       ],
@@ -5915,10 +5915,10 @@
       "start": 274.19,
       "end": 276.39,
       "narration": "ခင်ဗျားရဲ့ ခန္ဓာကိုယ်က နိုးနေတုန်းမှာပဲ ဦးနှောက်ကို",
-      "background": "studio",
+      "background": "kitchen",
       "palette": {
-        "base": "#1d3360",
-        "accent": "#e0523a"
+        "base": "#e9e3d6",
+        "accent": "#3f8f5a"
       },
       "props": [
         {
@@ -5957,10 +5957,10 @@
       "start": 276.39,
       "end": 278.6,
       "narration": "သန့်စင်ပေးနိုင်ပြီး ကြွက်သားတွေကို ပြန်ပြုပြင်နိုင်ပြီလို့",
-      "background": "studio",
+      "background": "room",
       "palette": {
-        "base": "#1d3360",
-        "accent": "#e0523a"
+        "base": "#c98a52",
+        "accent": "#6b8f4e"
       },
       "props": [
         {
@@ -7162,10 +7162,10 @@
       "start": 342.39,
       "end": 345.87,
       "narration": "အိပ်စက်ဖို့ မလိုအပ်တဲ့ စွမ်းရည်ဟာ သဘာဝအလျောက် လူတိုင်းဆီ တစ်ပြိုင်တည်း",
-      "background": "hall",
+      "background": "kitchen",
       "palette": {
-        "base": "#e9e0cf",
-        "accent": "#d1473a"
+        "base": "#e9e3d6",
+        "accent": "#3f8f5a"
       },
       "props": [
         {
@@ -7264,10 +7264,10 @@
       "start": 349.36,
       "end": 352.84,
       "narration": "ပေါ်ထွက်လာခဲ့မယ်ဆိုရင် ဘယ်သူတွေ အရင်ဆုံး ဝယ်ယူ သုံးစွဲနိုင်ကြမလဲ။",
-      "background": "hall",
+      "background": "room",
       "palette": {
-        "base": "#e9e0cf",
-        "accent": "#d1473a"
+        "base": "#c98a52",
+        "accent": "#6b8f4e"
       },
       "props": [
         {
@@ -7400,10 +7400,10 @@
       "start": 358.27,
       "end": 359.94,
       "narration": "အဲဒီအခါ လူ့အဖွဲ့အစည်းဟာ နှစ်ပိုင်း",
-      "background": "hall",
+      "background": "kitchen",
       "palette": {
-        "base": "#e9e0cf",
-        "accent": "#d1473a"
+        "base": "#e9e3d6",
+        "accent": "#3f8f5a"
       },
       "props": [
         {
@@ -7804,10 +7804,10 @@
       "start": 379.66,
       "end": 382.34,
       "narration": "အဲဒီ ကြားကာလ ဆယ်စုနှစ်တွေ အတွင်းမှာ ဆင်းရဲချမ်းသာ ကွာဟမှုဟာ",
-      "background": "hall",
+      "background": "room",
       "palette": {
-        "base": "#e9e0cf",
-        "accent": "#d1473a"
+        "base": "#c98a52",
+        "accent": "#6b8f4e"
       },
       "props": [
         {
@@ -7855,10 +7855,10 @@
       "start": 382.34,
       "end": 385.01,
       "narration": "ပြန်လိုက်မမီနိုင်လောက်အောင် ကြီးမားသွားနိုင်သလို...",
-      "background": "hall",
+      "background": "kitchen",
       "palette": {
-        "base": "#e9e0cf",
-        "accent": "#d1473a"
+        "base": "#e9e3d6",
+        "accent": "#3f8f5a"
       },
       "props": [
         {
@@ -7919,9 +7919,9 @@
           "scale": 1.0
         },
         {
-          "kind": "battery",
+          "kind": "briefcase",
           "x": 0.36,
-          "y": 0.44,
+          "y": 0.66,
           "scale": 1.0
         }
       ],
@@ -8191,10 +8191,10 @@
       "start": 400.64,
       "end": 404.29,
       "narration": "ဆိုတာ စိုးရိမ်စရာ မေးခွန်းတစ်ခု ဖြစ်လာပါတယ်။",
-      "background": "hall",
+      "background": "room",
       "palette": {
-        "base": "#e9e0cf",
-        "accent": "#d1473a"
+        "base": "#c98a52",
+        "accent": "#6b8f4e"
       },
       "props": [
         {
@@ -9016,10 +9016,10 @@
       "start": 450.57,
       "end": 455.77,
       "narration": "အခုထိ ကျွန်တော်တို့ သုံးသပ်လာခဲ့တဲ့ နှစ်ဖက်အမြင်တွေကို ပြန်ချုပ်ကြည့်လိုက်တဲ့အခါ တစ်ဖက်မှာတော့",
-      "background": "studio",
+      "background": "kitchen",
       "palette": {
-        "base": "#1d3360",
-        "accent": "#e0523a"
+        "base": "#e9e3d6",
+        "accent": "#3f8f5a"
       },
       "props": [
         {
@@ -9067,10 +9067,10 @@
       "start": 455.77,
       "end": 460.98,
       "narration": "အိပ်စက်ဖို့ မလိုအပ်ခြင်းက မယုံနိုင်စရာ အကျိုးကျေးဇူးတွေကို ပေးစွမ်းနိုင်ပါတယ်။",
-      "background": "hall",
+      "background": "kitchen",
       "palette": {
-        "base": "#e9e0cf",
-        "accent": "#d1473a"
+        "base": "#e9e3d6",
+        "accent": "#3f8f5a"
       },
       "props": [
         {
@@ -9118,10 +9118,10 @@
       "start": 460.98,
       "end": 464.21,
       "narration": "သိပ္ပံနဲ့ ဆေးပညာ တိုးတက်မှု အရှိန်မြင့်လာမယ်၊ ပညာသင်ယူမှုနဲ့",
-      "background": "studio",
+      "background": "room",
       "palette": {
-        "base": "#1d3360",
-        "accent": "#e0523a"
+        "base": "#c98a52",
+        "accent": "#6b8f4e"
       },
       "props": [
         {
@@ -9202,10 +9202,10 @@
       "start": 467.44,
       "end": 470.67,
       "narration": "ဘဝအချိန်တွေ ပိုမို ကြွယ်ဝလာနိုင်ပါတယ်။",
-      "background": "studio",
+      "background": "kitchen",
       "palette": {
-        "base": "#1d3360",
-        "accent": "#e0523a"
+        "base": "#e9e3d6",
+        "accent": "#3f8f5a"
       },
       "props": [
         {
@@ -9413,10 +9413,10 @@
       "start": 483.89,
       "end": 488.49,
       "narration": "ဒါကြောင့် အဖြေဟာ နှစ်ခုစလုံး ဖြစ်နေတာပါ။ ဒီစိတ်ကူးစမ်းသပ်ချက်က အိပ်စက်ခြင်းဟာ မကောင်းဘူးလို့",
-      "background": "hall",
+      "background": "room",
       "palette": {
-        "base": "#e9e0cf",
-        "accent": "#d1473a"
+        "base": "#c98a52",
+        "accent": "#6b8f4e"
       },
       "props": [
         {
@@ -9455,10 +9455,10 @@
       "start": 488.49,
       "end": 493.09,
       "narration": "ပြောနေတာ မဟုတ်သလို အိပ်စက်ခြင်းကို ဖယ်ရှားသင့်တယ်လို့ ပြောနေတာလည်း မဟုတ်ပါဘူး...။",
-      "background": "studio",
+      "background": "room",
       "palette": {
-        "base": "#1d3360",
-        "accent": "#e0523a"
+        "base": "#c98a52",
+        "accent": "#6b8f4e"
       },
       "props": [
         {
