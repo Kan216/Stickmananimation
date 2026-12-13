@@ -30,6 +30,8 @@ generator for these videos: it only reused the existing props and put text on sc
   Assets are made for this episode's sentences only; do not reuse an earlier episode's scene.
 - Variety: vary settings, cameras and poses. No more than three scenes in a row on one setting, no
   more than two in a row with one camera move, and the same pose not in consecutive scenes.
+- Scene craft (every video): before writing any shot or beat, read `.claude/skills/scene-artist/SKILL.md`
+  (beats of 2-3 s, layered settings, passers-by, action over props, camera rhythm) and check its list.
 - Richness (every video, not only one episode): each scene must look like the narration, not like
   an empty set. Every shot entry has at least two props that relate to the sentence's words (for
   example a clock and a bed for sleep, a factory and a worker for labour, a book and a lamp for

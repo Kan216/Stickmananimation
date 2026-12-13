@@ -68,6 +68,17 @@ settle and linear or symmetric easing.
 - A camera move has a start and an end ease, so it does not look like a slide.
 - Vary the move per scene (push-in, pull-out, pan) so the eye has a reason to follow.
 
+### 8. Real-world physics for movers (passers-by, vehicles, animals)
+- Wheels turn at the speed the vehicle travels: angular speed = travel speed / wheel radius. A car that
+  crosses the frame with still wheels, or spinning faster than it moves, looks fake.
+- Feet stay on the ground line while the body moves; a walker's legs swing about the hip and the feet
+  do not slide. A dog on a lead follows the walker, a little behind and lower, not pinned to the frame.
+- Depth sets the size and speed: a mover on the far layer is smaller and slower than one on the near
+  layer; the camera pan moves the far layer less than the near layer (parallax).
+- Light falls on movers the same way as on the set: lit from the upper left, shade on the right.
+- A flying bird or pigeon flaps with a rhythm and holds its height; it does not drop or rise without a reason.
+- A mover that appears or leaves does so at the edge of the frame or behind another object, never in the middle.
+
 ## Checks before commit
 1. Every grounded prop sits on the floor line in a still (scene at its middle frame).
 2. Every airborne prop is above the ground line in the storyboard and the render.
