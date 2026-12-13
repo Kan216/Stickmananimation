@@ -1095,8 +1095,8 @@
       "id": "scene-007",
       "group": 6,
       "start": 31.45,
-      "end": 41.05,
-      "narration": "ကိုယ်ပိုင် ဂျက်လေယာဉ် စီးနိုင်တဲ့ သူဌေးကြီးတွေတင် မဟုတ်ပါဘူး... ကမ္ဘာပေါ်မှာ ရှိသမျှ လူသား သန်းရှစ်ထောင်လုံးဟာ အချိန်မရွေး၊ နေရာမရွေး အကွာအဝေး ဆိုတာကို ကျော်လွှားပြီး ချက်ချင်း ရွှေ့ပြောင်းနိုင်သွားကြပြီ ဆိုပါစို့။",
+      "end": 37.85,
+      "narration": "ကိုယ်ပိုင် ဂျက်လေယာဉ် စီးနိုင်တဲ့ သူဌေးကြီးတွေတင် မဟုတ်ပါဘူး... ကမ္ဘာပေါ်မှာ ရှိသမျှ လူသား သန်းရှစ်ထောင်လုံးဟာ အချိန်မရွေး၊ နေရာမရွေး အကွာအဝေး ဆိုတာကို",
       "background": "street",
       "palette": {
         "base": "#7d8ea0",
@@ -1147,6 +1147,60 @@
     },
     {
       "id": "scene-008",
+      "group": 6,
+      "start": 37.85,
+      "end": 41.05,
+      "narration": "ကျော်လွှားပြီး ချက်ချင်း ရွှေ့ပြောင်းနိုင်သွားကြပြီ ဆိုပါစို့။",
+      "background": "street",
+      "palette": {
+        "base": "#7d8ea0",
+        "accent": "#e0b04a"
+      },
+      "props": [
+        {
+          "kind": "airplane",
+          "x": 0.78,
+          "y": 0.28,
+          "scale": 0.9
+        },
+        {
+          "kind": "car",
+          "x": 0.2,
+          "y": 0.86,
+          "scale": 1.0
+        },
+        {
+          "kind": "globe",
+          "x": 0.82,
+          "y": 0.4,
+          "scale": 1.2
+        },
+        {
+          "kind": "tree",
+          "x": 0.2,
+          "y": 0.66,
+          "scale": 1.0
+        }
+      ],
+      "characters": [
+        {
+          "id": "p0",
+          "x": 0.4,
+          "facing": 1,
+          "pose": "stand",
+          "color": "#f2c14e",
+          "backpack": true
+        }
+      ],
+      "camera": {
+        "move": "pan-right",
+        "amount": 0.06
+      },
+      "transitionIn": "cut",
+      "transitionDuration": 0.5
+    },
+    {
+      "id": "scene-009",
       "group": 7,
       "start": 41.05,
       "end": 46.62,
@@ -1188,7 +1242,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-009",
+      "id": "scene-010",
       "group": 8,
       "start": 46.62,
       "end": 51.73,
@@ -1230,7 +1284,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-010",
+      "id": "scene-011",
       "group": 9,
       "start": 51.73,
       "end": 59.25,
@@ -1272,7 +1326,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-011",
+      "id": "scene-012",
       "group": 10,
       "start": 59.25,
       "end": 63.79,
@@ -1314,7 +1368,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-012",
+      "id": "scene-013",
       "group": 11,
       "start": 63.79,
       "end": 68.45,
@@ -1356,15 +1410,15 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-013",
+      "id": "scene-014",
       "group": 12,
       "start": 68.45,
-      "end": 78.14,
-      "narration": "ဘာကြောင့်လဲဆိုတော့ အကွာအဝေး ဆိုတာ ပျောက်သွားရင် ဘာဖြစ်မလဲ ဆိုတဲ့ မေးခွန်းဟာ တကယ်တမ်းမှာ လူသားတစ်ယောက်ကို အိမ်လို့ ခေါ်တဲ့ နေရာဒေသတစ်ခုနဲ့ ဘာကများ ချည်နှောင်ထားသလဲ ဆိုတာကို ရှာဖွေကြည့်တဲ့ မေးခွန်း ဖြစ်နေလို့ပါပဲ။",
-      "background": "hall",
+      "end": 74.91,
+      "narration": "ဘာကြောင့်လဲဆိုတော့ အကွာအဝေး ဆိုတာ ပျောက်သွားရင် ဘာဖြစ်မလဲ ဆိုတဲ့ မေးခွန်းဟာ တကယ်တမ်းမှာ လူသားတစ်ယောက်ကို အိမ်လို့ ခေါ်တဲ့ နေရာဒေသတစ်ခုနဲ့ ဘာကများ",
+      "background": "room",
       "palette": {
-        "base": "#e9e0cf",
-        "accent": "#d1473a"
+        "base": "#c98a52",
+        "accent": "#6b8f4e"
       },
       "props": [
         {
@@ -1398,7 +1452,49 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-014",
+      "id": "scene-015",
+      "group": 12,
+      "start": 74.91,
+      "end": 78.14,
+      "narration": "ချည်နှောင်ထားသလဲ ဆိုတာကို ရှာဖွေကြည့်တဲ့ မေးခွန်း ဖြစ်နေလို့ပါပဲ။",
+      "background": "room",
+      "palette": {
+        "base": "#c98a52",
+        "accent": "#6b8f4e"
+      },
+      "props": [
+        {
+          "kind": "chartdown",
+          "x": 0.72,
+          "y": 0.36,
+          "scale": 1.0
+        },
+        {
+          "kind": "mic",
+          "x": 0.2,
+          "y": 0.46,
+          "scale": 0.9
+        }
+      ],
+      "characters": [
+        {
+          "id": "p0",
+          "x": 0.4,
+          "facing": 1,
+          "pose": "think",
+          "color": "#f2c14e",
+          "backpack": true
+        }
+      ],
+      "camera": {
+        "move": "pan-left",
+        "amount": 0.06
+      },
+      "transitionIn": "cut",
+      "transitionDuration": 0.5
+    },
+    {
+      "id": "scene-016",
       "group": 13,
       "start": 78.14,
       "end": 83.87,
@@ -1440,7 +1536,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-015",
+      "id": "scene-017",
       "group": 14,
       "start": 83.87,
       "end": 88.94,
@@ -1483,11 +1579,11 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-016",
+      "id": "scene-018",
       "group": 15,
       "start": 88.94,
-      "end": 99.9,
-      "narration": "နောက်ပိုင်းမှာ သမုဒ္ဒရာဖြတ် ရွက်သင်္ဘောတွေ ပေါ်လာတယ်၊ ဆယ့်ကိုးရာစုမှာ ရေနွေးငွေ့ မီးရထားတွေနဲ့ ကြေးနန်းကြိုးတွေ ပေါ်လာတယ်၊ နှစ်ဆယ်ရာစုမှာတော့ ဂျက်လေယာဉ်တွေ ပေါ်လာပြီး လနဲ့ချီ ကြာခဲ့တဲ့ ခရီးတွေကို နာရီပိုင်းအထိ ချုံ့ပစ်နိုင်ခဲ့ကြပါတယ်။",
+      "end": 96.25,
+      "narration": "နောက်ပိုင်းမှာ သမုဒ္ဒရာဖြတ် ရွက်သင်္ဘောတွေ ပေါ်လာတယ်၊ ဆယ့်ကိုးရာစုမှာ ရေနွေးငွေ့ မီးရထားတွေနဲ့ ကြေးနန်းကြိုးတွေ ပေါ်လာတယ်၊ နှစ်ဆယ်ရာစုမှာတော့ ဂျက်လေယာဉ်တွေ ပေါ်လာပြီး",
       "background": "plain",
       "palette": {
         "base": "#d9d4c7",
@@ -1525,7 +1621,49 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-017",
+      "id": "scene-019",
+      "group": 15,
+      "start": 96.25,
+      "end": 99.9,
+      "narration": "လနဲ့ချီ ကြာခဲ့တဲ့ ခရီးတွေကို နာရီပိုင်းအထိ ချုံ့ပစ်နိုင်ခဲ့ကြပါတယ်။",
+      "background": "plain",
+      "palette": {
+        "base": "#d9d4c7",
+        "accent": "#8a8a8a"
+      },
+      "props": [
+        {
+          "kind": "ship",
+          "x": 0.74,
+          "y": 0.66,
+          "scale": 1.0
+        },
+        {
+          "kind": "airplane",
+          "x": 0.82,
+          "y": 0.24,
+          "scale": 0.9
+        }
+      ],
+      "characters": [
+        {
+          "id": "p0",
+          "x": 0.4,
+          "facing": 1,
+          "pose": "wave",
+          "color": "#f2c14e",
+          "backpack": true
+        }
+      ],
+      "camera": {
+        "move": "pan-right",
+        "amount": 0.06
+      },
+      "transitionIn": "cut",
+      "transitionDuration": 0.5
+    },
+    {
+      "id": "scene-020",
       "group": 16,
       "start": 99.9,
       "end": 104.04,
@@ -1568,7 +1706,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-018",
+      "id": "scene-021",
       "group": 17,
       "start": 104.04,
       "end": 108.74,
@@ -1610,7 +1748,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-019",
+      "id": "scene-022",
       "group": 18,
       "start": 108.74,
       "end": 116.09,
@@ -1652,7 +1790,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-020",
+      "id": "scene-023",
       "group": 19,
       "start": 116.09,
       "end": 122.38,
@@ -1694,7 +1832,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-021",
+      "id": "scene-024",
       "group": 20,
       "start": 122.38,
       "end": 128.71,
@@ -1736,7 +1874,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-022",
+      "id": "scene-025",
       "group": 21,
       "start": 128.71,
       "end": 134.92,
@@ -1779,7 +1917,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-023",
+      "id": "scene-026",
       "group": 22,
       "start": 134.92,
       "end": 138.87,
@@ -1821,7 +1959,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-024",
+      "id": "scene-027",
       "group": 23,
       "start": 138.87,
       "end": 146.89,
@@ -1869,7 +2007,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-025",
+      "id": "scene-028",
       "group": 24,
       "start": 146.89,
       "end": 150.5,
@@ -1911,11 +2049,11 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-026",
+      "id": "scene-029",
       "group": 25,
       "start": 150.5,
-      "end": 160.17,
-      "narration": "ဒီတော့ အဲဒီ ကြားခံ အကွာအဝေးကြီးကိုသာ နေ့ချင်းညချင်း ဖယ်ရှားပစ်လိုက်မယ်ဆိုရင် လူသားတွေရဲ့ လွတ်လပ်ခွင့်၊ ယဉ်ကျေးမှုနဲ့ လုံခြုံရေးတို့အပေါ် ဘယ်လို ရိုက်ခတ်မှုတွေ ဖြစ်လာမလဲ ဆိုတာ တစ်ခုချင်း ဆန်းစစ်ကြည့်ကြရအောင်။",
+      "end": 156.95,
+      "narration": "ဒီတော့ အဲဒီ ကြားခံ အကွာအဝေးကြီးကိုသာ နေ့ချင်းညချင်း ဖယ်ရှားပစ်လိုက်မယ်ဆိုရင် လူသားတွေရဲ့ လွတ်လပ်ခွင့်၊ ယဉ်ကျေးမှုနဲ့ လုံခြုံရေးတို့အပေါ် ဘယ်လို",
       "background": "room",
       "palette": {
         "base": "#c98a52",
@@ -1954,15 +2092,58 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-027",
+      "id": "scene-030",
+      "group": 25,
+      "start": 156.95,
+      "end": 160.17,
+      "narration": "ရိုက်ခတ်မှုတွေ ဖြစ်လာမလဲ ဆိုတာ တစ်ခုချင်း ဆန်းစစ်ကြည့်ကြရအောင်။",
+      "background": "room",
+      "palette": {
+        "base": "#c98a52",
+        "accent": "#6b8f4e"
+      },
+      "props": [
+        {
+          "kind": "globe",
+          "x": 0.74,
+          "y": 0.4,
+          "scale": 1.0
+        },
+        {
+          "kind": "clock",
+          "x": 0.22,
+          "y": 0.4,
+          "scale": 0.9
+        }
+      ],
+      "characters": [
+        {
+          "id": "p0",
+          "x": 0.4,
+          "facing": 1,
+          "pose": "point",
+          "color": "#f2c14e",
+          "backpack": true,
+          "y": 0.74
+        }
+      ],
+      "camera": {
+        "move": "pan-right",
+        "amount": 0.06
+      },
+      "transitionIn": "cut",
+      "transitionDuration": 0.5
+    },
+    {
+      "id": "scene-031",
       "group": 26,
       "start": 160.17,
       "end": 163.75,
       "narration": "ပထမဆုံး စဉ်းစားကြည့်ရမှာက လွတ်လပ်မှုနဲ့ အခွင့်အရေး ကဏ္ဍ ဖြစ်ပါတယ်။",
-      "background": "hall",
+      "background": "kitchen",
       "palette": {
-        "base": "#e9e0cf",
-        "accent": "#d1473a"
+        "base": "#e9e3d6",
+        "accent": "#3f8f5a"
       },
       "props": [
         {
@@ -1996,7 +2177,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-028",
+      "id": "scene-032",
       "group": 27,
       "start": 163.75,
       "end": 168.25,
@@ -2038,11 +2219,11 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-029",
+      "id": "scene-033",
       "group": 28,
       "start": 168.25,
-      "end": 178.11,
-      "narration": "မြန်မာနိုင်ငံက ကျေးလက်ဒေသလေးတစ်ခုမှာ နေထိုင်တဲ့ ကျောင်းသားတစ်ယောက်ဟာ မနက်ကိုးနာရီမှာ အောက်စဖို့ဒ် ဒါမှမဟုတ် တိုကျို တက္ကသိုလ် စာသင်ခန်းထဲ သွားတက်နိုင်မယ်၊ ညနေခြောက်နာရီမှာ အိမ်ပြန်ပြီး မိဘတွေနဲ့ ထမင်းလက်ဆုံ စားနိုင်ပါလိမ့်မယ်။",
+      "end": 174.82,
+      "narration": "မြန်မာနိုင်ငံက ကျေးလက်ဒေသလေးတစ်ခုမှာ နေထိုင်တဲ့ ကျောင်းသားတစ်ယောက်ဟာ မနက်ကိုးနာရီမှာ အောက်စဖို့ဒ် ဒါမှမဟုတ် တိုကျို တက္ကသိုလ် စာသင်ခန်းထဲ သွားတက်နိုင်မယ်၊",
       "background": "sky",
       "palette": {
         "base": "#8ecbe8",
@@ -2081,11 +2262,54 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-030",
+      "id": "scene-034",
+      "group": 28,
+      "start": 174.82,
+      "end": 178.11,
+      "narration": "ညနေခြောက်နာရီမှာ အိမ်ပြန်ပြီး မိဘတွေနဲ့ ထမင်းလက်ဆုံ စားနိုင်ပါလိမ့်မယ်။",
+      "background": "sky",
+      "palette": {
+        "base": "#8ecbe8",
+        "accent": "#8fc08e"
+      },
+      "props": [
+        {
+          "kind": "pagoda",
+          "x": 0.8,
+          "y": 0.66,
+          "scale": 1.0
+        },
+        {
+          "kind": "bag",
+          "x": 0.56,
+          "y": 0.66,
+          "scale": 0.9
+        }
+      ],
+      "characters": [
+        {
+          "id": "p0",
+          "x": 0.3,
+          "facing": 1,
+          "pose": "walk",
+          "color": "#f2c14e",
+          "backpack": true,
+          "walkTo": 0.52
+        }
+      ],
+      "camera": {
+        "move": "push-in",
+        "amount": 0.12
+      },
+      "transitionIn": "cut",
+      "transitionDuration": 0.5
+    },
+    {
+      "id": "scene-035",
       "group": 29,
       "start": 178.11,
-      "end": 187.96,
-      "narration": "နိုင်ငံရပ်ခြား ထိုင်း၊ စင်ကာပူ၊ မလေးရှား စတဲ့ နိုင်ငံတွေမှာ သွားရောက် အလုပ်လုပ်နေရတဲ့ မိသားစုဝင်တွေဟာလည်း နှစ်နဲ့ချီ ခွဲနေစရာ မလိုတော့ဘဲ နေ့တိုင်း ညနေတိုင်း အိမ်ပြန်ပြီး သားသမီးတွေကို ဖက်ထားနိုင်ကြတော့မှာ ဖြစ်ပါတယ်။",
+      "end": 184.68,
+      "narration": "နိုင်ငံရပ်ခြား ထိုင်း၊ စင်ကာပူ၊ မလေးရှား စတဲ့ နိုင်ငံတွေမှာ သွားရောက် အလုပ်လုပ်နေရတဲ့ မိသားစုဝင်တွေဟာလည်း နှစ်နဲ့ချီ ခွဲနေစရာ မလိုတော့ဘဲ နေ့တိုင်း",
       "background": "street",
       "palette": {
         "base": "#7d8ea0",
@@ -2129,7 +2353,55 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-031",
+      "id": "scene-036",
+      "group": 29,
+      "start": 184.68,
+      "end": 187.96,
+      "narration": "ညနေတိုင်း အိမ်ပြန်ပြီး သားသမီးတွေကို ဖက်ထားနိုင်ကြတော့မှာ ဖြစ်ပါတယ်။",
+      "background": "street",
+      "palette": {
+        "base": "#7d8ea0",
+        "accent": "#e0b04a"
+      },
+      "props": [
+        {
+          "kind": "airplane",
+          "x": 0.76,
+          "y": 0.26,
+          "scale": 0.9
+        },
+        {
+          "kind": "bag",
+          "x": 0.66,
+          "y": 0.66,
+          "scale": 0.9
+        },
+        {
+          "kind": "tower",
+          "x": 0.86,
+          "y": 0.66,
+          "scale": 1.0
+        }
+      ],
+      "characters": [
+        {
+          "id": "p0",
+          "x": 0.4,
+          "facing": 1,
+          "pose": "carry",
+          "color": "#f2c14e",
+          "backpack": true
+        }
+      ],
+      "camera": {
+        "move": "static",
+        "amount": 0.06
+      },
+      "transitionIn": "cut",
+      "transitionDuration": 0.5
+    },
+    {
+      "id": "scene-037",
       "group": 30,
       "start": 187.96,
       "end": 191.44,
@@ -2171,7 +2443,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-032",
+      "id": "scene-038",
       "group": 31,
       "start": 191.44,
       "end": 199.34,
@@ -2213,11 +2485,11 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-033",
+      "id": "scene-039",
       "group": 32,
       "start": 199.34,
-      "end": 208.73,
-      "narration": "လေယာဉ်ပျံတွေ၊ ခရီးဝေး ကားလမ်းမကြီးတွေနဲ့ ရေနံလောင်စာ သုံးစွဲမှုတွေ အဆမတန် လျော့ကျသွားနိုင်တာမို့ ကမ္ဘာ့ရာသီဥတု ပြောင်းလဲမှုအတွက်ပါ ကြီးမားတဲ့ သက်သာရာရမှု ဖြစ်လာနိုင်ပါတယ်။",
+      "end": 204.03,
+      "narration": "လေယာဉ်ပျံတွေ၊ ခရီးဝေး ကားလမ်းမကြီးတွေနဲ့ ရေနံလောင်စာ သုံးစွဲမှုတွေ အဆမတန် လျော့ကျသွားနိုင်တာမို့",
       "background": "sunset",
       "palette": {
         "base": "#e9825e",
@@ -2255,7 +2527,49 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-034",
+      "id": "scene-040",
+      "group": 32,
+      "start": 204.03,
+      "end": 208.73,
+      "narration": "ကမ္ဘာ့ရာသီဥတု ပြောင်းလဲမှုအတွက်ပါ ကြီးမားတဲ့ သက်သာရာရမှု ဖြစ်လာနိုင်ပါတယ်။",
+      "background": "sunset",
+      "palette": {
+        "base": "#e9825e",
+        "accent": "#ffd27a"
+      },
+      "props": [
+        {
+          "kind": "chartdown",
+          "x": 0.24,
+          "y": 0.36,
+          "scale": 1.0
+        },
+        {
+          "kind": "factory",
+          "x": 0.72,
+          "y": 0.66,
+          "scale": 1.0
+        }
+      ],
+      "characters": [
+        {
+          "id": "p0",
+          "x": 0.4,
+          "facing": 1,
+          "pose": "point",
+          "color": "#f2c14e",
+          "backpack": true
+        }
+      ],
+      "camera": {
+        "move": "pan-left",
+        "amount": 0.06
+      },
+      "transitionIn": "cut",
+      "transitionDuration": 0.5
+    },
+    {
+      "id": "scene-041",
       "group": 33,
       "start": 208.73,
       "end": 213.86,
@@ -2297,7 +2611,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-035",
+      "id": "scene-042",
       "group": 34,
       "start": 213.86,
       "end": 222.07,
@@ -2345,7 +2659,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-036",
+      "id": "scene-043",
       "group": 35,
       "start": 222.07,
       "end": 227.21,
@@ -2387,15 +2701,15 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-037",
+      "id": "scene-044",
       "group": 36,
       "start": 227.21,
       "end": 235.41,
       "narration": "စိတ်ပိုင်းဆိုင်ရာမှာလည်း ဘယ်နေရာမဆို စက္ကန့်ပိုင်းနဲ့ ရောက်နိုင်နေတဲ့အခါ ခင်ဗျားဟာ ဘယ်နေရာမှာမှ အခြေချ နေထိုင်စိတ် မရှိတော့ဘဲ တစ်သက်လုံး ခရီးသွား ဧည့်သည်တစ်ယောက်လို ခံစားနေရနိုင်ပါတယ်။",
-      "background": "hall",
+      "background": "room",
       "palette": {
-        "base": "#e9e0cf",
-        "accent": "#d1473a"
+        "base": "#c98a52",
+        "accent": "#6b8f4e"
       },
       "props": [
         {
@@ -2429,7 +2743,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-038",
+      "id": "scene-045",
       "group": 37,
       "start": 235.41,
       "end": 238.41,
@@ -2471,7 +2785,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-039",
+      "id": "scene-046",
       "group": 38,
       "start": 238.41,
       "end": 242.62,
@@ -2513,7 +2827,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-040",
+      "id": "scene-047",
       "group": 39,
       "start": 242.62,
       "end": 246.01,
@@ -2555,7 +2869,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-041",
+      "id": "scene-048",
       "group": 40,
       "start": 246.01,
       "end": 251.32,
@@ -2597,7 +2911,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-042",
+      "id": "scene-049",
       "group": 41,
       "start": 251.32,
       "end": 255.51,
@@ -2639,7 +2953,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-043",
+      "id": "scene-050",
       "group": 42,
       "start": 255.51,
       "end": 260.79,
@@ -2687,7 +3001,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-044",
+      "id": "scene-051",
       "group": 43,
       "start": 260.79,
       "end": 263.8,
@@ -2729,7 +3043,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-045",
+      "id": "scene-052",
       "group": 44,
       "start": 263.8,
       "end": 270.1,
@@ -2771,15 +3085,15 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-046",
+      "id": "scene-053",
       "group": 45,
       "start": 270.1,
-      "end": 282.03,
-      "narration": "ယူနက်စကို အဖွဲ့ကြီးရဲ့ ခန့်မှန်းချက်တွေအရ ကမ္ဘာပေါ်မှာ ရှိနေတဲ့ ဘာသာစကား ခုနစ်ထောင်နီးပါးထဲက ထောင်နဲ့ချီတဲ့ ဘာသာစကားတွေဟာ အင်တာနက်ခေတ်မှာတောင် ပျောက်ကွယ်လုနီးပါး အန္တရာယ်နဲ့ ရင်ဆိုင်နေရပြီးသားပါ...။",
-      "background": "hall",
+      "end": 278.05,
+      "narration": "ယူနက်စကို အဖွဲ့ကြီးရဲ့ ခန့်မှန်းချက်တွေအရ ကမ္ဘာပေါ်မှာ ရှိနေတဲ့ ဘာသာစကား ခုနစ်ထောင်နီးပါးထဲက ထောင်နဲ့ချီတဲ့ ဘာသာစကားတွေဟာ အင်တာနက်ခေတ်မှာတောင်",
+      "background": "kitchen",
       "palette": {
-        "base": "#e9e0cf",
-        "accent": "#d1473a"
+        "base": "#e9e3d6",
+        "accent": "#3f8f5a"
       },
       "props": [
         {
@@ -2813,7 +3127,49 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-047",
+      "id": "scene-054",
+      "group": 45,
+      "start": 278.05,
+      "end": 282.03,
+      "narration": "ပျောက်ကွယ်လုနီးပါး အန္တရာယ်နဲ့ ရင်ဆိုင်နေရပြီးသားပါ...။",
+      "background": "kitchen",
+      "palette": {
+        "base": "#e9e3d6",
+        "accent": "#3f8f5a"
+      },
+      "props": [
+        {
+          "kind": "book",
+          "x": 0.72,
+          "y": 0.52,
+          "scale": 0.9
+        },
+        {
+          "kind": "chart",
+          "x": 0.2,
+          "y": 0.36,
+          "scale": 1.0
+        }
+      ],
+      "characters": [
+        {
+          "id": "p0",
+          "x": 0.4,
+          "facing": 1,
+          "pose": "point",
+          "color": "#f2c14e",
+          "backpack": true
+        }
+      ],
+      "camera": {
+        "move": "pan-right",
+        "amount": 0.06
+      },
+      "transitionIn": "cut",
+      "transitionDuration": 0.5
+    },
+    {
+      "id": "scene-055",
       "group": 46,
       "start": 282.03,
       "end": 290.48,
@@ -2855,7 +3211,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-048",
+      "id": "scene-056",
       "group": 47,
       "start": 290.48,
       "end": 295.63,
@@ -2897,7 +3253,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-049",
+      "id": "scene-057",
       "group": 48,
       "start": 295.63,
       "end": 299.03,
@@ -2939,7 +3295,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-050",
+      "id": "scene-058",
       "group": 49,
       "start": 299.03,
       "end": 303.04,
@@ -2981,11 +3337,11 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-051",
+      "id": "scene-059",
       "group": 50,
       "start": 303.04,
-      "end": 312.27,
-      "narration": "နေ့စဉ် လူသန်းပေါင်းများစွာက ဖြတ်သန်း ဝင်ထွက်နေပြီး ဘယ်သူမှ အမြဲတမ်း အခြေမချတော့ဘူးဆိုရင် ကမ္ဘာ့မြို့ကြီးတိုင်းဟာ လေဆိပ် ခန်းမကြီးတွေလို တစ်ပုံစံတည်း ဖြစ်သွားပြီး ဒေသခံ ဆိုတဲ့ အယူအဆတောင် ဆက်လက် ရှင်သန်နိုင်ပါဦးမလား ဆိုတာ စဉ်းစားစရာ ဖြစ်လာပါတယ်။",
+      "end": 309.19,
+      "narration": "နေ့စဉ် လူသန်းပေါင်းများစွာက ဖြတ်သန်း ဝင်ထွက်နေပြီး ဘယ်သူမှ အမြဲတမ်း အခြေမချတော့ဘူးဆိုရင် ကမ္ဘာ့မြို့ကြီးတိုင်းဟာ လေဆိပ် ခန်းမကြီးတွေလို တစ်ပုံစံတည်း ဖြစ်သွားပြီး",
       "background": "street",
       "palette": {
         "base": "#7d8ea0",
@@ -3024,7 +3380,50 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-052",
+      "id": "scene-060",
+      "group": 50,
+      "start": 309.19,
+      "end": 312.27,
+      "narration": "ဒေသခံ ဆိုတဲ့ အယူအဆတောင် ဆက်လက် ရှင်သန်နိုင်ပါဦးမလား ဆိုတာ စဉ်းစားစရာ ဖြစ်လာပါတယ်။",
+      "background": "street",
+      "palette": {
+        "base": "#7d8ea0",
+        "accent": "#e0b04a"
+      },
+      "props": [
+        {
+          "kind": "suitcase",
+          "x": 0.7,
+          "y": 0.66,
+          "scale": 1.0
+        },
+        {
+          "kind": "tower",
+          "x": 0.88,
+          "y": 0.66,
+          "scale": 0.9
+        }
+      ],
+      "characters": [
+        {
+          "id": "p0",
+          "x": 0.3,
+          "facing": 1,
+          "pose": "walk",
+          "color": "#f2c14e",
+          "backpack": true,
+          "walkTo": 0.54
+        }
+      ],
+      "camera": {
+        "move": "pan-right",
+        "amount": 0.06
+      },
+      "transitionIn": "cut",
+      "transitionDuration": 0.5
+    },
+    {
+      "id": "scene-061",
       "group": 51,
       "start": 312.27,
       "end": 317.25,
@@ -3066,7 +3465,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-053",
+      "id": "scene-062",
       "group": 52,
       "start": 317.25,
       "end": 322.4,
@@ -3108,7 +3507,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-054",
+      "id": "scene-063",
       "group": 53,
       "start": 322.4,
       "end": 326.2,
@@ -3150,7 +3549,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-055",
+      "id": "scene-064",
       "group": 54,
       "start": 326.2,
       "end": 331.22,
@@ -3192,15 +3591,15 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-056",
+      "id": "scene-065",
       "group": 55,
       "start": 331.22,
       "end": 336.65,
       "narration": "တကယ်တမ်းမှာ နယ်စပ်ဆိုတာ ဥပဒေ စိုးမိုးရေး နယ်နိမိတ်၊ အခွန်စနစ်နဲ့ ပြည်သူ့ ကျန်းမာရေး ကာကွယ်ရေး နယ်မြေတွေလည်း ဖြစ်ပါတယ်။",
-      "background": "hall",
+      "background": "room",
       "palette": {
-        "base": "#e9e0cf",
-        "accent": "#d1473a"
+        "base": "#c98a52",
+        "accent": "#6b8f4e"
       },
       "props": [
         {
@@ -3234,7 +3633,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-057",
+      "id": "scene-066",
       "group": 56,
       "start": 336.65,
       "end": 343.26,
@@ -3276,7 +3675,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-058",
+      "id": "scene-067",
       "group": 57,
       "start": 343.26,
       "end": 347.96,
@@ -3318,15 +3717,15 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-059",
+      "id": "scene-068",
       "group": 58,
       "start": 347.96,
       "end": 352.32,
       "narration": "လူတစ်ယောက်က ခင်ဗျားရဲ့ သော့ခတ်ထားတဲ့ အိပ်ခန်းထဲကို ရုတ်တရက် ရောက်မလာနိုင်အောင် ဘယ်လို တားဆီးမလဲ။",
-      "background": "hall",
+      "background": "room",
       "palette": {
-        "base": "#e9e0cf",
-        "accent": "#d1473a"
+        "base": "#c98a52",
+        "accent": "#6b8f4e"
       },
       "props": [
         {
@@ -3360,7 +3759,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-060",
+      "id": "scene-069",
       "group": 59,
       "start": 352.32,
       "end": 361.25,
@@ -3402,7 +3801,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-061",
+      "id": "scene-070",
       "group": 60,
       "start": 361.25,
       "end": 366.27,
@@ -3444,7 +3843,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-062",
+      "id": "scene-071",
       "group": 61,
       "start": 366.27,
       "end": 370.34,
@@ -3486,7 +3885,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-063",
+      "id": "scene-072",
       "group": 62,
       "start": 370.34,
       "end": 377.43,
@@ -3528,7 +3927,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-064",
+      "id": "scene-073",
       "group": 63,
       "start": 377.43,
       "end": 384.79,
@@ -3570,7 +3969,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-065",
+      "id": "scene-074",
       "group": 64,
       "start": 384.79,
       "end": 391.6,
@@ -3624,7 +4023,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-066",
+      "id": "scene-075",
       "group": 65,
       "start": 391.6,
       "end": 396.4,
@@ -3666,7 +4065,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-067",
+      "id": "scene-076",
       "group": 66,
       "start": 396.4,
       "end": 400.3,
@@ -3708,7 +4107,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-068",
+      "id": "scene-077",
       "group": 67,
       "start": 400.3,
       "end": 405.49,
@@ -3750,7 +4149,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-069",
+      "id": "scene-078",
       "group": 68,
       "start": 405.49,
       "end": 408.66,
@@ -3792,7 +4191,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-070",
+      "id": "scene-079",
       "group": 69,
       "start": 408.66,
       "end": 412.6,
@@ -3834,7 +4233,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-071",
+      "id": "scene-080",
       "group": 70,
       "start": 412.6,
       "end": 421.2,
@@ -3877,7 +4276,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-072",
+      "id": "scene-081",
       "group": 71,
       "start": 421.2,
       "end": 429.13,
@@ -3920,7 +4319,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-073",
+      "id": "scene-082",
       "group": 72,
       "start": 429.13,
       "end": 433.0,
@@ -3962,15 +4361,15 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-074",
+      "id": "scene-083",
       "group": 73,
       "start": 433.0,
-      "end": 444.52,
-      "narration": "အခုထိ ကျွန်တော်တို့ ကြည့်ရှုလာခဲ့တဲ့ နှစ်ဖက်အမြင်တွေကို ပြန်ချုပ်ကြည့်လိုက်တဲ့အခါ တစ်ဖက်မှာတော့ ကမ္ဘာ့ဘယ်နေရာမဆို ချက်ချင်း ရောက်နိုင်ခြင်းဟာ မယုံနိုင်စရာ လွတ်လပ်မှု၊ တန်းတူညီမျှတဲ့ ပညာရေးနဲ့ ကျန်းမာရေး အခွင့်အလမ်းတွေ၊ မိသားစု ပြန်လည်ဆုံဆည်းမှုတွေနဲ့ ယဉ်ကျေးမှု ဖလှယ်မှုတွေကို ယူဆောင်လာပေးနိုင်ပါတယ်။",
-      "background": "hall",
+      "end": 441.64,
+      "narration": "အခုထိ ကျွန်တော်တို့ ကြည့်ရှုလာခဲ့တဲ့ နှစ်ဖက်အမြင်တွေကို ပြန်ချုပ်ကြည့်လိုက်တဲ့အခါ တစ်ဖက်မှာတော့ ကမ္ဘာ့ဘယ်နေရာမဆို ချက်ချင်း ရောက်နိုင်ခြင်းဟာ မယုံနိုင်စရာ လွတ်လပ်မှု၊ တန်းတူညီမျှတဲ့ ပညာရေးနဲ့ ကျန်းမာရေး အခွင့်အလမ်းတွေ၊ မိသားစု",
+      "background": "kitchen",
       "palette": {
-        "base": "#e9e0cf",
-        "accent": "#d1473a"
+        "base": "#e9e3d6",
+        "accent": "#3f8f5a"
       },
       "props": [
         {
@@ -4004,11 +4403,53 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-075",
+      "id": "scene-084",
+      "group": 73,
+      "start": 441.64,
+      "end": 444.52,
+      "narration": "ပြန်လည်ဆုံဆည်းမှုတွေနဲ့ ယဉ်ကျေးမှု ဖလှယ်မှုတွေကို ယူဆောင်လာပေးနိုင်ပါတယ်။",
+      "background": "kitchen",
+      "palette": {
+        "base": "#e9e3d6",
+        "accent": "#3f8f5a"
+      },
+      "props": [
+        {
+          "kind": "scales",
+          "x": 0.3,
+          "y": 0.46,
+          "scale": 1.0
+        },
+        {
+          "kind": "globe",
+          "x": 0.72,
+          "y": 0.4,
+          "scale": 1.0
+        }
+      ],
+      "characters": [
+        {
+          "id": "p0",
+          "x": 0.4,
+          "facing": 1,
+          "pose": "think",
+          "color": "#f2c14e",
+          "backpack": true
+        }
+      ],
+      "camera": {
+        "move": "static",
+        "amount": 0.06
+      },
+      "transitionIn": "cut",
+      "transitionDuration": 0.5
+    },
+    {
+      "id": "scene-085",
       "group": 74,
       "start": 444.52,
-      "end": 456.83,
-      "narration": "ဒါပေမယ့် အခြားတစ်ဖက်မှာတော့ နေရာတိုင်းမှာ လူပြည့်ကျပ်မှု၊ သေးငယ်တဲ့ ယဉ်ကျေးမှုနဲ့ ဘာသာစကားတွေ ပျောက်ကွယ်မှု၊ ဥပဒေနဲ့ လုံခြုံရေး စနစ် ပြိုလဲမှု၊ ပြီးတော့ ကူးစက်ရောဂါ ထိန်းချုပ်ရ ခက်ခဲမှု စတဲ့ ကြီးမားတဲ့ ရှုပ်ထွေးမှုတွေကိုလည်း ဖြစ်ပေါ်စေနိုင်ပါတယ်။",
+      "end": 452.73,
+      "narration": "ဒါပေမယ့် အခြားတစ်ဖက်မှာတော့ နေရာတိုင်းမှာ လူပြည့်ကျပ်မှု၊ သေးငယ်တဲ့ ယဉ်ကျေးမှုနဲ့ ဘာသာစကားတွေ ပျောက်ကွယ်မှု၊ ဥပဒေနဲ့ လုံခြုံရေး စနစ် ပြိုလဲမှု၊ ပြီးတော့ ကူးစက်ရောဂါ ထိန်းချုပ်ရ",
       "background": "street",
       "palette": {
         "base": "#7d8ea0",
@@ -4046,15 +4487,57 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-076",
+      "id": "scene-086",
+      "group": 74,
+      "start": 452.73,
+      "end": 456.83,
+      "narration": "ခက်ခဲမှု စတဲ့ ကြီးမားတဲ့ ရှုပ်ထွေးမှုတွေကိုလည်း ဖြစ်ပေါ်စေနိုင်ပါတယ်။",
+      "background": "street",
+      "palette": {
+        "base": "#7d8ea0",
+        "accent": "#e0b04a"
+      },
+      "props": [
+        {
+          "kind": "family",
+          "x": 0.24,
+          "y": 0.66,
+          "scale": 1.0
+        },
+        {
+          "kind": "globe",
+          "x": 0.8,
+          "y": 0.4,
+          "scale": 1.0
+        }
+      ],
+      "characters": [
+        {
+          "id": "p0",
+          "x": 0.4,
+          "facing": 1,
+          "pose": "sad",
+          "color": "#f2c14e",
+          "backpack": true
+        }
+      ],
+      "camera": {
+        "move": "pan-right",
+        "amount": 0.06
+      },
+      "transitionIn": "cut",
+      "transitionDuration": 0.5
+    },
+    {
+      "id": "scene-087",
       "group": 75,
       "start": 456.83,
       "end": 464.75,
       "narration": "ဒါကြောင့် အဖြေဟာ နှစ်ခုစလုံး ဖြစ်နေတာပါ။ ဒီစိတ်ကူးစမ်းသပ်ချက်က နယ်စပ်တွေ မကောင်းဘူးလို့ ပြောနေတာ မဟုတ်သလို ခရီးသွားခြင်းကို ကန့်သတ်သင့်တယ်လို့ ပြောနေတာလည်း မဟုတ်ပါဘူး...။",
-      "background": "hall",
+      "background": "plain",
       "palette": {
-        "base": "#e9e0cf",
-        "accent": "#d1473a"
+        "base": "#d9d4c7",
+        "accent": "#8a8a8a"
       },
       "props": [
         {
@@ -4094,7 +4577,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-077",
+      "id": "scene-088",
       "group": 76,
       "start": 464.75,
       "end": 469.8,
@@ -4136,7 +4619,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-078",
+      "id": "scene-089",
       "group": 77,
       "start": 469.8,
       "end": 475.97,
@@ -4178,7 +4661,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-079",
+      "id": "scene-090",
       "group": 78,
       "start": 475.97,
       "end": 481.58,
@@ -4227,11 +4710,11 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-080",
+      "id": "scene-091",
       "group": 79,
       "start": 481.58,
-      "end": 491.25,
-      "narration": "လေယာဉ် မလိုဘဲ၊ ဗီဇာ မလိုဘဲ ခြေတစ်လှမ်း လှမ်းလိုက်ရုံနဲ့ တိုကျို၊ ပါရီ၊ နယူးယောက် ဒါမှမဟုတ် ကမ္ဘာပေါ်က ဘယ်မြို့ကိုမဆို ခင်ဗျား စက္ကန့်ပိုင်းအတွင်း ရောက်သွားနိုင်တယ်လို့ စိတ်ကူးကြည့်ပါ။",
+      "end": 488.03,
+      "narration": "လေယာဉ် မလိုဘဲ၊ ဗီဇာ မလိုဘဲ ခြေတစ်လှမ်း လှမ်းလိုက်ရုံနဲ့ တိုကျို၊ ပါရီ၊ နယူးယောက် ဒါမှမဟုတ် ကမ္ဘာပေါ်က ဘယ်မြို့ကိုမဆို ခင်ဗျား",
       "background": "street",
       "palette": {
         "base": "#7d8ea0",
@@ -4275,7 +4758,55 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-081",
+      "id": "scene-092",
+      "group": 79,
+      "start": 488.03,
+      "end": 491.25,
+      "narration": "စက္ကန့်ပိုင်းအတွင်း ရောက်သွားနိုင်တယ်လို့ စိတ်ကူးကြည့်ပါ။",
+      "background": "street",
+      "palette": {
+        "base": "#7d8ea0",
+        "accent": "#e0b04a"
+      },
+      "props": [
+        {
+          "kind": "tower",
+          "x": 0.24,
+          "y": 0.66,
+          "scale": 1.0
+        },
+        {
+          "kind": "pagoda",
+          "x": 0.76,
+          "y": 0.66,
+          "scale": 0.9
+        },
+        {
+          "kind": "airplane",
+          "x": 0.52,
+          "y": 0.24,
+          "scale": 0.8
+        }
+      ],
+      "characters": [
+        {
+          "id": "p0",
+          "x": 0.4,
+          "facing": 1,
+          "pose": "point",
+          "color": "#f2c14e",
+          "backpack": true
+        }
+      ],
+      "camera": {
+        "move": "pan-left",
+        "amount": 0.06
+      },
+      "transitionIn": "cut",
+      "transitionDuration": 0.5
+    },
+    {
+      "id": "scene-093",
       "group": 80,
       "start": 491.25,
       "end": 496.66,
@@ -4317,7 +4848,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-082",
+      "id": "scene-094",
       "group": 81,
       "start": 496.66,
       "end": 500.2,
@@ -4359,7 +4890,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-083",
+      "id": "scene-095",
       "group": 82,
       "start": 500.2,
       "end": 508.21,

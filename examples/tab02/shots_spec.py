@@ -68,7 +68,7 @@ G("13 Today, let us walk together into a new world where distance has disappeare
   [C("P", 0.40, "wave", 1)], [P("globe", 0.18, 0.40, 0.9), P("tree", 0.82, 0.66, 1.0)])
 
 # 14-18: the question of what happens when distance disappears, and how travel has changed.
-G("14 Why ask what happens when distance is gone?", "hall",
+G("14 Why ask what happens when distance is gone?", "room",
   [C("P", 0.40, "think", 1)], [P("chartdown", 0.72, 0.36, 1.0), P("mic", 0.20, 0.46, 0.9)])
 G("15 Through almost all of human history, distance has shaped how we live.", "sunset",
   [C("P", 0.40, "stand", 1)], [P("horse", 0.74, 0.66, 1.0), P("stall", 0.22, 0.66, 0.9)])
@@ -102,7 +102,7 @@ G("27 If that gap were removed in one day, what would happen to everyday life?",
   [C("P", 0.40, "point", 1, 0.74)], [P("globe", 0.74, 0.40, 1.0), P("clock", 0.22, 0.40, 0.9)])
 
 # 28-34: freedom and rights, birthplace, the Myanmar student, work abroad, patients, fuel and roads.
-G("28 The first thing to consider is freedom and opportunity.", "hall",
+G("28 The first thing to consider is freedom and opportunity.", "kitchen",
   [C("P", 0.40, "stand", 1)], [P("board", 0.74, 0.40, 1.0), P("pin", 0.22, 0.40, 0.9)])
 G("29 Where you are born will no longer limit the life chances you have.", "night",
   [C("P", 0.40, "glance", 1)], [P("house", 0.70, 0.66, 1.0), P("lamp", 0.22, 0.56, 0.9)])
@@ -124,7 +124,7 @@ G("36 On one sunny Saturday morning, millions around the world flock to one temp
   [C("P", 0.40, "wave", 1)], [P("pagoda", 0.80, 0.66, 1.0), P("pagoda", 0.22, 0.66, 0.9), P("family", 0.50, 0.66, 0.8)])
 G("37 Crowds take over, nature and ancient heritage are damaged in a short time.", "street",
   [C("P", 0.40, "sad", 1)], [P("factory", 0.74, 0.66, 1.0), P("virus", 0.28, 0.40, 0.9)])
-G("38 Mentally too, when you can reach anywhere in seconds, your mind is pulled in many directions.", "hall",
+G("38 Mentally too, when you can reach anywhere in seconds, your mind is pulled in many directions.", "room",
   [C("P", 0.40, "think", 1)], [P("brain", 0.72, 0.34, 1.1), P("phone", 0.22, 0.52, 0.9)])
 G("39 Here a question about freedom arises.", "plain",
   [C("P", 0.40, "point", 1)], [P("scales", 0.72, 0.46, 1.1), P("mat", 0.30, 0.66, 0.9)])
@@ -146,7 +146,7 @@ G("45 Suspicion between people of different races could fade.", "sky",
   [C("P", 0.40, "wave", 1)], [P("family", 0.24, 0.66, 1.0), P("family", 0.72, 0.66, 0.9)])
 G("46 Yet distance also protects small cultures and local languages.", "sunset",
   [C("P", 0.40, "point", 1)], [P("book", 0.70, 0.52, 0.9), P("tree", 0.24, 0.66, 1.0)])
-G("47 UNESCO estimates that there are around seven thousand languages in the world today.", "hall",
+G("47 UNESCO estimates that there are around seven thousand languages in the world today.", "kitchen",
   [C("P", 0.40, "point", 1)], [P("book", 0.72, 0.52, 0.9), P("chart", 0.20, 0.36, 1.0)])
 G("48 If distance itself vanished, the big world languages would dominate.", "street",
   [C("P", 0.40, "sad", 1)], [P("tower", 0.74, 0.66, 1.0), P("chartdown", 0.22, 0.36, 1.0)])
@@ -170,13 +170,13 @@ G("55 The third area to examine is security and governance.", "hall",
   [C("P", 0.40, "point", 1)], [P("briefcase", 0.72, 0.66, 1.0), P("wall", 0.22, 0.56, 1.0)])
 G("56 We use national borders to stop people from entering, as a political tool.", "sunset",
   [C("P", 0.40, "point", 1)], [P("wall", 0.66, 0.56, 1.1), P("shutter", 0.20, 0.66, 1.0)])
-G("57 In reality, a border is the rule of law, national lines, the tax system, and public health.", "hall",
+G("57 In reality, a border is the rule of law, national lines, the tax system, and public health.", "room",
   [C("P", 0.40, "think", 1)], [P("board", 0.72, 0.40, 1.0), P("scales", 0.22, 0.46, 1.0)])
 G("58 When travel checkpoints and security gates are fully gone, security systems face new risk.", "night",
   [C("P", 0.40, "sad", 1)], [P("nosignal", 0.72, 0.40, 1.0), P("shutter", 0.24, 0.66, 1.0)])
 G("59 A thief who breaks into a bank can reach a faraway building within two seconds.", "night",
   [C("P", 0.40, "stand", 1)], [P("bag", 0.30, 0.66, 1.0), P("camera", 0.72, 0.42, 1.0)])
-G("60 A stranger should not be able to walk suddenly into your locked bedroom.", "hall",
+G("60 A stranger should not be able to walk suddenly into your locked bedroom.", "room",
   [C("P", 0.40, "sad", 1)], [P("shutter", 0.72, 0.66, 1.0), P("lamp", 0.20, 0.66, 0.9)])
 G("61 Even more worrying, if a new infectious disease appeared, it would spread quickly.", "street",
   [C("P", 0.40, "point", 1)], [P("virus", 0.72, 0.40, 1.0), P("hospital", 0.26, 0.66, 1.0)])
@@ -214,13 +214,13 @@ G("74 Identity is not a single spot on the ground, but the way we carry the plac
   [C("P", 0.40, "stand", 1, 0.74)], [P("plant", 0.20, 0.66, 1.0), P("family", 0.78, 0.66, 1.0)])
 G("75 The place where you were born is the soil that keeps those roots alive.", "sky",
   [C("P", 0.40, "happy", 1)], [P("plant", 0.22, 0.66, 1.0), P("tree", 0.78, 0.66, 1.0)])
-G("76 Looking back at both views we have examined so far.", "hall",
+G("76 Looking back at both views we have examined so far.", "kitchen",
   [C("P", 0.40, "think", 1)], [P("scales", 0.30, 0.46, 1.0), P("globe", 0.72, 0.40, 1.0)])
 G("77 In every place, crowding, small cultures, and the people who live there all pull in different ways.", "street",
   [C("P", 0.40, "sad", 1)], [P("family", 0.24, 0.66, 1.0), P("globe", 0.80, 0.40, 1.0)])
 
 # 78-82: the answer is both; the thought experiment; a pause; the pull of the wide world.
-G("78 So the answer is that both are true.", "hall",
+G("78 So the answer is that both are true.", "plain",
   [C("P", 0.40, "stand", 1)], [P("scales", 0.30, 0.46, 1.0)])
 G("79 This thought experiment does not say borders are bad, nor that travel is bad.", "studio",
   [C("P", 0.40, "point", 1)], [P("board", 0.72, 0.40, 1.0), P("chart", 0.20, 0.36, 1.0)])

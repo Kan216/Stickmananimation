@@ -186,7 +186,7 @@ for gi, g in enumerate(groups):
             trans, tdur = "flash", 0.4
         # identical visuals in a row are one shot: extend the previous scene instead of cutting to a copy
         sig = json.dumps({"bg": bg, "props": props, "chars": chars}, sort_keys=True)
-        if scenes and scenes[-1].get("_sig") == sig:
+        if scenes and scenes[-1].get("_sig") == sig and (e - scenes[-1]["start"]) <= MAX_SCENE:  # pieces of one long group stay separate, each with its own camera
             scenes[-1]["end"] = round(e, 2)
             scenes[-1]["narration"] += " " + text
             segments.append({"start": round(s, 2), "end": round(e, 2), "text": text})
