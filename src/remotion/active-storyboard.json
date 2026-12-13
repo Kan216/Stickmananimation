@@ -3110,8 +3110,8 @@
       "id": "scene-046",
       "group": 26,
       "start": 158.23,
-      "end": 161.13,
-      "narration": "ဒါမှမဟုတ် ဆင့်ကဲပြောင်းလဲမှု တစ်ခုကြောင့် လူသားတွေ နိုးနေရင်းနဲ့တင်",
+      "end": 164.03,
+      "narration": "ဒါမှမဟုတ် ဆင့်ကဲပြောင်းလဲမှု တစ်ခုကြောင့် လူသားတွေ နိုးနေရင်းနဲ့တင် ဦးနှောက်နဲ့ ခန္ဓာကိုယ်ကို အပြည့်အဝ ပြန်ပြုပြင်နိုင်သွားပြီ...",
       "background": "sunset",
       "palette": {
         "base": "#e9825e",
@@ -3157,55 +3157,6 @@
     },
     {
       "id": "scene-047",
-      "group": 26,
-      "start": 161.13,
-      "end": 164.03,
-      "narration": "ဦးနှောက်နဲ့ ခန္ဓာကိုယ်ကို အပြည့်အဝ ပြန်ပြုပြင်နိုင်သွားပြီ...",
-      "background": "sunset",
-      "palette": {
-        "base": "#e9825e",
-        "accent": "#ffd27a"
-      },
-      "props": [
-        {
-          "kind": "robot",
-          "x": 0.74,
-          "y": 0.66,
-          "scale": 1.0,
-          "at": 0.0
-        },
-        {
-          "kind": "laptop",
-          "x": 0.14,
-          "y": 0.5,
-          "scale": 0.9
-        },
-        {
-          "kind": "pill",
-          "x": 0.86,
-          "y": 0.4,
-          "scale": 0.9
-        }
-      ],
-      "characters": [
-        {
-          "id": "p0",
-          "x": 0.42,
-          "facing": 1,
-          "pose": "think",
-          "color": "#f2c14e",
-          "backpack": true
-        }
-      ],
-      "camera": {
-        "move": "push-in",
-        "amount": 0.12
-      },
-      "transitionIn": "cut",
-      "transitionDuration": 0.5
-    },
-    {
-      "id": "scene-048",
       "group": 27,
       "start": 164.03,
       "end": 167.63,
@@ -3255,7 +3206,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-049",
+      "id": "scene-048",
       "group": 28,
       "start": 167.63,
       "end": 172.06,
@@ -3297,7 +3248,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-050",
+      "id": "scene-049",
       "group": 28,
       "start": 172.06,
       "end": 176.5,
@@ -3347,7 +3298,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-051",
+      "id": "scene-050",
       "group": 29,
       "start": 176.5,
       "end": 180.87,
@@ -3398,7 +3349,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-052",
+      "id": "scene-051",
       "group": 30,
       "start": 180.87,
       "end": 183.61,
@@ -3448,7 +3399,7 @@
       "transitionDuration": 0.4
     },
     {
-      "id": "scene-053",
+      "id": "scene-052",
       "group": 30,
       "start": 183.61,
       "end": 186.35,
@@ -3497,7 +3448,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-054",
+      "id": "scene-053",
       "group": 31,
       "start": 186.35,
       "end": 188.5,
@@ -3547,7 +3498,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-055",
+      "id": "scene-054",
       "group": 31,
       "start": 188.5,
       "end": 190.64,
@@ -3596,7 +3547,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-056",
+      "id": "scene-055",
       "group": 32,
       "start": 190.64,
       "end": 194.25,
@@ -3646,7 +3597,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-057",
+      "id": "scene-056",
       "group": 33,
       "start": 194.25,
       "end": 198.93,
@@ -3696,7 +3647,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-058",
+      "id": "scene-057",
       "group": 34,
       "start": 198.93,
       "end": 201.38,
@@ -3746,7 +3697,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-059",
+      "id": "scene-058",
       "group": 34,
       "start": 201.38,
       "end": 203.82,
@@ -3795,60 +3746,11 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-060",
+      "id": "scene-059",
       "group": 35,
       "start": 203.82,
-      "end": 207.99,
-      "narration": "ဆေးသိပ္ပံ ပညာရှင်တွေ၊ အင်ဂျင်နီယာတွေနဲ့ သုတေသီတွေဟာ ကုသမရသေးတဲ့ ရောဂါတွေကို",
-      "background": "room",
-      "palette": {
-        "base": "#c98a52",
-        "accent": "#6b8f4e"
-      },
-      "props": [
-        {
-          "kind": "crowd",
-          "x": 0.78,
-          "y": 0.66,
-          "scale": 1.0
-        },
-        {
-          "kind": "hospital",
-          "x": 0.14,
-          "y": 0.66,
-          "scale": 0.9
-        },
-        {
-          "kind": "virus",
-          "x": 0.86,
-          "y": 0.4,
-          "scale": 0.9
-        }
-      ],
-      "characters": [
-        {
-          "id": "p0",
-          "x": 0.42,
-          "facing": 1,
-          "pose": "walk",
-          "color": "#f2c14e",
-          "backpack": true,
-          "walkTo": 0.6
-        }
-      ],
-      "camera": {
-        "move": "pan-right",
-        "amount": 0.06
-      },
-      "transitionIn": "cut",
-      "transitionDuration": 0.5
-    },
-    {
-      "id": "scene-061",
-      "group": 35,
-      "start": 207.99,
       "end": 212.15,
-      "narration": "အဖြေရှာဖို့ တစ်ရက်ကို နာရီပေါင်းများစွာ ပိုအသုံးချနိုင်လာမယ်...။",
+      "narration": "ဆေးသိပ္ပံ ပညာရှင်တွေ၊ အင်ဂျင်နီယာတွေနဲ့ သုတေသီတွေဟာ ကုသမရသေးတဲ့ ရောဂါတွေကို အဖြေရှာဖို့ တစ်ရက်ကို နာရီပေါင်းများစွာ ပိုအသုံးချနိုင်လာမယ်...။",
       "background": "room",
       "palette": {
         "base": "#c98a52",
@@ -3893,7 +3795,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-062",
+      "id": "scene-060",
       "group": 36,
       "start": 212.15,
       "end": 215.76,
@@ -3943,7 +3845,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-063",
+      "id": "scene-061",
       "group": 36,
       "start": 215.76,
       "end": 219.36,
@@ -4000,7 +3902,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-064",
+      "id": "scene-062",
       "group": 36,
       "start": 219.36,
       "end": 222.97,
@@ -4056,7 +3958,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-065",
+      "id": "scene-063",
       "group": 37,
       "start": 222.97,
       "end": 226.85,
@@ -4106,7 +4008,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-066",
+      "id": "scene-064",
       "group": 38,
       "start": 226.85,
       "end": 229.93,
@@ -4156,7 +4058,7 @@
       "transitionDuration": 0.4
     },
     {
-      "id": "scene-067",
+      "id": "scene-065",
       "group": 38,
       "start": 229.93,
       "end": 233.0,
@@ -4213,7 +4115,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-068",
+      "id": "scene-066",
       "group": 39,
       "start": 233.0,
       "end": 237.05,
@@ -4263,7 +4165,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-069",
+      "id": "scene-067",
       "group": 39,
       "start": 237.05,
       "end": 241.1,
@@ -4312,7 +4214,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-070",
+      "id": "scene-068",
       "group": 40,
       "start": 241.1,
       "end": 246.7,
@@ -4362,7 +4264,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-071",
+      "id": "scene-069",
       "group": 40,
       "start": 246.7,
       "end": 252.3,
@@ -4411,7 +4313,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-072",
+      "id": "scene-070",
       "group": 41,
       "start": 252.3,
       "end": 255.4,
@@ -4457,7 +4359,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-073",
+      "id": "scene-071",
       "group": 41,
       "start": 255.4,
       "end": 258.49,
@@ -4501,7 +4403,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-074",
+      "id": "scene-072",
       "group": 42,
       "start": 258.49,
       "end": 262.46,
@@ -4563,7 +4465,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-075",
+      "id": "scene-073",
       "group": 42,
       "start": 262.46,
       "end": 266.42,
@@ -4632,7 +4534,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-076",
+      "id": "scene-074",
       "group": 43,
       "start": 266.42,
       "end": 268.54,
@@ -4674,7 +4576,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-077",
+      "id": "scene-075",
       "group": 43,
       "start": 268.54,
       "end": 270.66,
@@ -4724,7 +4626,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-078",
+      "id": "scene-076",
       "group": 44,
       "start": 270.66,
       "end": 274.19,
@@ -4774,7 +4676,7 @@
       "transitionDuration": 0.4
     },
     {
-      "id": "scene-079",
+      "id": "scene-077",
       "group": 45,
       "start": 274.19,
       "end": 277.5,
@@ -4824,7 +4726,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-080",
+      "id": "scene-078",
       "group": 45,
       "start": 277.5,
       "end": 280.8,
@@ -4873,7 +4775,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-081",
+      "id": "scene-079",
       "group": 46,
       "start": 280.8,
       "end": 286.0,
@@ -4923,7 +4825,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-082",
+      "id": "scene-080",
       "group": 47,
       "start": 286.0,
       "end": 287.85,
@@ -4965,7 +4867,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-083",
+      "id": "scene-081",
       "group": 47,
       "start": 287.85,
       "end": 289.69,
@@ -5015,7 +4917,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-084",
+      "id": "scene-082",
       "group": 48,
       "start": 289.69,
       "end": 293.77,
@@ -5066,7 +4968,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-085",
+      "id": "scene-083",
       "group": 49,
       "start": 293.77,
       "end": 297.38,
@@ -5116,7 +5018,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-086",
+      "id": "scene-084",
       "group": 49,
       "start": 297.38,
       "end": 300.98,
@@ -5165,53 +5067,11 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-087",
+      "id": "scene-085",
       "group": 50,
       "start": 300.98,
-      "end": 304.47,
-      "narration": "အဲဒီလို နေ့ရက်တွေမှာ ညဘက် အိပ်စက်လိုက်ရခြင်းက ဦးနှောက်ရဲ့ အပူချိန်ကို",
-      "background": "sky",
-      "palette": {
-        "base": "#8ecbe8",
-        "accent": "#8fc08e"
-      },
-      "props": [
-        {
-          "kind": "bed",
-          "x": 0.14,
-          "y": 0.66,
-          "scale": 0.9
-        },
-        {
-          "kind": "heart",
-          "x": 0.86,
-          "y": 0.4,
-          "scale": 0.9
-        }
-      ],
-      "characters": [
-        {
-          "id": "p0",
-          "x": 0.42,
-          "facing": 1,
-          "pose": "happy",
-          "color": "#f2c14e",
-          "backpack": true
-        }
-      ],
-      "camera": {
-        "move": "pull-out",
-        "amount": 0.12
-      },
-      "transitionIn": "cut",
-      "transitionDuration": 0.5
-    },
-    {
-      "id": "scene-088",
-      "group": 50,
-      "start": 304.47,
       "end": 307.96,
-      "narration": "လျှော့ချပေးတယ်၊ အိပ်မက်တွေကတစ်ဆင့် စိတ်ဒဏ်ရာ အစွန်းအထင်းတွေကို ညှိယူပေးပြီး",
+      "narration": "အဲဒီလို နေ့ရက်တွေမှာ ညဘက် အိပ်စက်လိုက်ရခြင်းက ဦးနှောက်ရဲ့ အပူချိန်ကို လျှော့ချပေးတယ်၊ အိပ်မက်တွေကတစ်ဆင့် စိတ်ဒဏ်ရာ အစွန်းအထင်းတွေကို ညှိယူပေးပြီး",
       "background": "sky",
       "palette": {
         "base": "#8ecbe8",
@@ -5249,7 +5109,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-089",
+      "id": "scene-086",
       "group": 50,
       "start": 307.96,
       "end": 311.45,
@@ -5292,14 +5152,14 @@
         }
       ],
       "camera": {
-        "move": "push-in",
+        "move": "pull-out",
         "amount": 0.12
       },
       "transitionIn": "cut",
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-090",
+      "id": "scene-087",
       "group": 51,
       "start": 311.45,
       "end": 314.39,
@@ -5350,7 +5210,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-091",
+      "id": "scene-088",
       "group": 51,
       "start": 314.39,
       "end": 317.33,
@@ -5400,7 +5260,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-092",
+      "id": "scene-089",
       "group": 52,
       "start": 317.33,
       "end": 320.6,
@@ -5450,7 +5310,7 @@
       "transitionDuration": 0.4
     },
     {
-      "id": "scene-093",
+      "id": "scene-090",
       "group": 53,
       "start": 320.6,
       "end": 324.15,
@@ -5506,7 +5366,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-094",
+      "id": "scene-091",
       "group": 53,
       "start": 324.15,
       "end": 327.69,
@@ -5577,7 +5437,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-095",
+      "id": "scene-092",
       "group": 53,
       "start": 327.69,
       "end": 331.24,
@@ -5646,7 +5506,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-096",
+      "id": "scene-093",
       "group": 54,
       "start": 331.24,
       "end": 334.68,
@@ -5696,7 +5556,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-097",
+      "id": "scene-094",
       "group": 54,
       "start": 334.68,
       "end": 338.11,
@@ -5745,7 +5605,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-098",
+      "id": "scene-095",
       "group": 55,
       "start": 338.11,
       "end": 342.39,
@@ -5796,7 +5656,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-099",
+      "id": "scene-096",
       "group": 56,
       "start": 342.39,
       "end": 345.87,
@@ -5838,7 +5698,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-100",
+      "id": "scene-097",
       "group": 56,
       "start": 345.87,
       "end": 349.36,
@@ -5888,7 +5748,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-101",
+      "id": "scene-098",
       "group": 56,
       "start": 349.36,
       "end": 352.84,
@@ -5937,7 +5797,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-102",
+      "id": "scene-099",
       "group": 57,
       "start": 352.84,
       "end": 355.55,
@@ -6007,7 +5867,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-103",
+      "id": "scene-100",
       "group": 57,
       "start": 355.55,
       "end": 358.27,
@@ -6075,7 +5935,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-104",
+      "id": "scene-101",
       "group": 58,
       "start": 358.27,
       "end": 361.6,
@@ -6134,7 +5994,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-105",
+      "id": "scene-102",
       "group": 59,
       "start": 361.6,
       "end": 364.84,
@@ -6185,7 +6045,7 @@
       "transitionDuration": 0.4
     },
     {
-      "id": "scene-106",
+      "id": "scene-103",
       "group": 59,
       "start": 364.84,
       "end": 368.08,
@@ -6244,7 +6104,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-107",
+      "id": "scene-104",
       "group": 60,
       "start": 368.08,
       "end": 370.78,
@@ -6289,7 +6149,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-108",
+      "id": "scene-105",
       "group": 60,
       "start": 370.78,
       "end": 373.48,
@@ -6333,7 +6193,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-109",
+      "id": "scene-106",
       "group": 61,
       "start": 373.48,
       "end": 376.57,
@@ -6384,7 +6244,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-110",
+      "id": "scene-107",
       "group": 61,
       "start": 376.57,
       "end": 379.66,
@@ -6442,7 +6302,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-111",
+      "id": "scene-108",
       "group": 62,
       "start": 379.66,
       "end": 382.34,
@@ -6492,7 +6352,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-112",
+      "id": "scene-109",
       "group": 62,
       "start": 382.34,
       "end": 385.01,
@@ -6541,7 +6401,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-113",
+      "id": "scene-110",
       "group": 63,
       "start": 385.01,
       "end": 388.61,
@@ -6591,7 +6451,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-114",
+      "id": "scene-111",
       "group": 63,
       "start": 388.61,
       "end": 392.2,
@@ -6640,7 +6500,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-115",
+      "id": "scene-112",
       "group": 64,
       "start": 392.2,
       "end": 394.6,
@@ -6690,7 +6550,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-116",
+      "id": "scene-113",
       "group": 64,
       "start": 394.6,
       "end": 397.0,
@@ -6739,7 +6599,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-117",
+      "id": "scene-114",
       "group": 65,
       "start": 397.0,
       "end": 400.64,
@@ -6789,7 +6649,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-118",
+      "id": "scene-115",
       "group": 65,
       "start": 400.64,
       "end": 404.29,
@@ -6838,7 +6698,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-119",
+      "id": "scene-116",
       "group": 66,
       "start": 404.29,
       "end": 406.99,
@@ -6888,7 +6748,7 @@
       "transitionDuration": 0.4
     },
     {
-      "id": "scene-120",
+      "id": "scene-117",
       "group": 66,
       "start": 406.99,
       "end": 409.69,
@@ -6937,7 +6797,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-121",
+      "id": "scene-118",
       "group": 67,
       "start": 409.69,
       "end": 414.04,
@@ -6982,7 +6842,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-122",
+      "id": "scene-119",
       "group": 67,
       "start": 414.04,
       "end": 418.39,
@@ -7026,53 +6886,11 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-123",
+      "id": "scene-120",
       "group": 68,
       "start": 418.39,
-      "end": 421.91,
-      "narration": "စွမ်းအင် သုံးစွဲမှုနဲ့ ကာဗွန်ထုတ်လွှတ်မှုတွေ အဆမတန် မြင့်တက်လာမယ့်အပြင်",
-      "background": "night",
-      "palette": {
-        "base": "#1f2a44",
-        "accent": "#f2c14e"
-      },
-      "props": [
-        {
-          "kind": "lamp",
-          "x": 0.14,
-          "y": 0.66,
-          "scale": 0.9
-        },
-        {
-          "kind": "moon",
-          "x": 0.86,
-          "y": 0.3,
-          "scale": 0.9
-        }
-      ],
-      "characters": [
-        {
-          "id": "p0",
-          "x": 0.42,
-          "facing": 1,
-          "pose": "sad",
-          "color": "#f2c14e",
-          "backpack": true
-        }
-      ],
-      "camera": {
-        "move": "pull-out",
-        "amount": 0.12
-      },
-      "transitionIn": "cut",
-      "transitionDuration": 0.5
-    },
-    {
-      "id": "scene-124",
-      "group": 68,
-      "start": 421.91,
       "end": 425.44,
-      "narration": "ညဘက် အလင်းရောင် ညစ်ညမ်းမှုကြောင့် ကြယ်တွေ ပျောက်ကွယ်သွားပြီး ညကျက်စားတဲ့",
+      "narration": "စွမ်းအင် သုံးစွဲမှုနဲ့ ကာဗွန်ထုတ်လွှတ်မှုတွေ အဆမတန် မြင့်တက်လာမယ့်အပြင် ညဘက် အလင်းရောင် ညစ်ညမ်းမှုကြောင့် ကြယ်တွေ ပျောက်ကွယ်သွားပြီး ညကျက်စားတဲ့",
       "background": "night",
       "palette": {
         "base": "#1f2a44",
@@ -7110,7 +6928,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-125",
+      "id": "scene-121",
       "group": 68,
       "start": 425.44,
       "end": 428.96,
@@ -7153,14 +6971,14 @@
         }
       ],
       "camera": {
-        "move": "push-in",
+        "move": "pull-out",
         "amount": 0.12
       },
       "transitionIn": "cut",
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-126",
+      "id": "scene-122",
       "group": 69,
       "start": 428.96,
       "end": 431.95,
@@ -7210,7 +7028,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-127",
+      "id": "scene-123",
       "group": 69,
       "start": 431.95,
       "end": 434.95,
@@ -7259,7 +7077,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-128",
+      "id": "scene-124",
       "group": 70,
       "start": 434.95,
       "end": 438.77,
@@ -7305,7 +7123,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-129",
+      "id": "scene-125",
       "group": 70,
       "start": 438.77,
       "end": 442.6,
@@ -7349,7 +7167,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-130",
+      "id": "scene-126",
       "group": 71,
       "start": 442.6,
       "end": 446.59,
@@ -7397,7 +7215,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-131",
+      "id": "scene-127",
       "group": 71,
       "start": 446.59,
       "end": 450.57,
@@ -7453,7 +7271,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-132",
+      "id": "scene-128",
       "group": 72,
       "start": 450.57,
       "end": 455.77,
@@ -7503,7 +7321,7 @@
       "transitionDuration": 0.4
     },
     {
-      "id": "scene-133",
+      "id": "scene-129",
       "group": 72,
       "start": 455.77,
       "end": 460.98,
@@ -7552,7 +7370,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-134",
+      "id": "scene-130",
       "group": 73,
       "start": 460.98,
       "end": 465.83,
@@ -7598,7 +7416,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-135",
+      "id": "scene-131",
       "group": 73,
       "start": 465.83,
       "end": 470.67,
@@ -7642,53 +7460,11 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-136",
+      "id": "scene-132",
       "group": 74,
       "start": 470.67,
-      "end": 475.08,
-      "narration": "ဒါပေမယ့် အခြားတစ်ဖက်မှာတော့ ကျန်းမာရေးနဲ့ စိတ်ပိုင်းဆိုင်ရာ ပြန်လည်ကုစားခွင့် ဆုံးရှုံးမှု၊",
-      "background": "night",
-      "palette": {
-        "base": "#1f2a44",
-        "accent": "#f2c14e"
-      },
-      "props": [
-        {
-          "kind": "scales",
-          "x": 0.14,
-          "y": 0.5,
-          "scale": 0.9
-        },
-        {
-          "kind": "factory",
-          "x": 0.86,
-          "y": 0.66,
-          "scale": 0.9
-        }
-      ],
-      "characters": [
-        {
-          "id": "p0",
-          "x": 0.42,
-          "facing": 1,
-          "pose": "sad",
-          "color": "#f2c14e",
-          "backpack": true
-        }
-      ],
-      "camera": {
-        "move": "pan-left",
-        "amount": 0.06
-      },
-      "transitionIn": "cut",
-      "transitionDuration": 0.5
-    },
-    {
-      "id": "scene-137",
-      "group": 74,
-      "start": 475.08,
       "end": 479.48,
-      "narration": "အနားယူခြင်း အနုပညာ ပျောက်ကွယ်မှု၊ အလုပ်ရှင် အလုပ်သမား မညီမျှမှုနဲ့ လူတန်းစား",
+      "narration": "ဒါပေမယ့် အခြားတစ်ဖက်မှာတော့ ကျန်းမာရေးနဲ့ စိတ်ပိုင်းဆိုင်ရာ ပြန်လည်ကုစားခွင့် ဆုံးရှုံးမှု၊ အနားယူခြင်း အနုပညာ ပျောက်ကွယ်မှု၊ အလုပ်ရှင် အလုပ်သမား မညီမျှမှုနဲ့ လူတန်းစား",
       "background": "night",
       "palette": {
         "base": "#1f2a44",
@@ -7726,7 +7502,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-138",
+      "id": "scene-133",
       "group": 74,
       "start": 479.48,
       "end": 483.89,
@@ -7769,14 +7545,14 @@
         }
       ],
       "camera": {
-        "move": "push-in",
-        "amount": 0.12
+        "move": "pan-left",
+        "amount": 0.06
       },
       "transitionIn": "cut",
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-139",
+      "id": "scene-134",
       "group": 75,
       "start": 483.89,
       "end": 488.49,
@@ -7846,7 +7622,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-140",
+      "id": "scene-135",
       "group": 75,
       "start": 488.49,
       "end": 493.09,
@@ -7907,14 +7683,14 @@
         }
       ],
       "camera": {
-        "move": "pan-left",
-        "amount": 0.06
+        "move": "push-in",
+        "amount": 0.12
       },
       "transitionIn": "cut",
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-141",
+      "id": "scene-136",
       "group": 76,
       "start": 493.09,
       "end": 496.49,
@@ -7959,7 +7735,7 @@
       "transitionDuration": 0.4
     },
     {
-      "id": "scene-142",
+      "id": "scene-137",
       "group": 76,
       "start": 496.49,
       "end": 499.88,
@@ -8003,7 +7779,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-143",
+      "id": "scene-138",
       "group": 77,
       "start": 499.88,
       "end": 502.59,
@@ -8054,7 +7830,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-144",
+      "id": "scene-139",
       "group": 77,
       "start": 502.59,
       "end": 505.3,
@@ -8104,7 +7880,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-145",
+      "id": "scene-140",
       "group": 78,
       "start": 505.3,
       "end": 508.21,
@@ -8154,7 +7930,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-146",
+      "id": "scene-141",
       "group": 78,
       "start": 508.21,
       "end": 511.12,
@@ -8203,7 +7979,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-147",
+      "id": "scene-142",
       "group": 79,
       "start": 511.12,
       "end": 514.59,
@@ -8245,7 +8021,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-148",
+      "id": "scene-143",
       "group": 79,
       "start": 514.59,
       "end": 518.07,
@@ -8295,7 +8071,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-149",
+      "id": "scene-144",
       "group": 79,
       "start": 518.07,
       "end": 521.54,
@@ -8344,7 +8120,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-150",
+      "id": "scene-145",
       "group": 80,
       "start": 521.54,
       "end": 525.98,
@@ -8394,7 +8170,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-151",
+      "id": "scene-146",
       "group": 81,
       "start": 525.98,
       "end": 528.65,
@@ -8444,7 +8220,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-152",
+      "id": "scene-147",
       "group": 81,
       "start": 528.65,
       "end": 531.32,
@@ -8493,7 +8269,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-153",
+      "id": "scene-148",
       "group": 82,
       "start": 531.32,
       "end": 534.68,
@@ -8542,7 +8318,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-154",
+      "id": "scene-149",
       "group": 82,
       "start": 534.68,
       "end": 538.05,
@@ -8599,7 +8375,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-155",
+      "id": "scene-150",
       "group": 83,
       "start": 538.05,
       "end": 540.69,
@@ -8650,7 +8426,7 @@
       "transitionDuration": 0.4
     },
     {
-      "id": "scene-156",
+      "id": "scene-151",
       "group": 83,
       "start": 540.69,
       "end": 543.34,
@@ -8700,7 +8476,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-157",
+      "id": "scene-152",
       "group": 84,
       "start": 543.34,
       "end": 548.46,
@@ -8749,7 +8525,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-158",
+      "id": "scene-153",
       "group": 85,
       "start": 548.46,
       "end": 551.16,
@@ -8791,7 +8567,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-159",
+      "id": "scene-154",
       "group": 85,
       "start": 551.16,
       "end": 553.87,
@@ -8841,7 +8617,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-160",
+      "id": "scene-155",
       "group": 86,
       "start": 553.87,
       "end": 557.51,
@@ -8883,7 +8659,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-161",
+      "id": "scene-156",
       "group": 86,
       "start": 557.51,
       "end": 561.15,
@@ -8933,7 +8709,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-162",
+      "id": "scene-157",
       "group": 87,
       "start": 561.15,
       "end": 564.35,
@@ -8983,7 +8759,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-163",
+      "id": "scene-158",
       "group": 88,
       "start": 564.35,
       "end": 567.61,
@@ -9025,7 +8801,7 @@
       "transitionDuration": 0.5
     },
     {
-      "id": "scene-164",
+      "id": "scene-159",
       "group": 88,
       "start": 567.61,
       "end": 570.87,

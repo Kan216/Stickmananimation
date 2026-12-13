@@ -79,9 +79,10 @@ for s in scenes:
     if s['transitionIn'] == 'black' and s is scenes[0]:
         ERRORS.append(f"{s['id']}: the first scene cannot fade in from black on a chapter break")
 
-# captions match scenes
-if len(SB['segments']) != len(scenes):
-    ERRORS.append(f"{len(SB['segments'])} captions for {len(scenes)} scenes")
+# captions are matched to the picture by time (Subtitles.tsx), not by scene index: scenes may merge,
+# so check that the captions cover the whole duration instead
+if SB['segments'] and abs(SB['segments'][-1]['end'] - SB['durationSec']) > 0.5:
+    ERRORS.append(f"captions end at {SB['segments'][-1]['end']}s but the video is {SB['durationSec']}s")
 
 # duration matches the audio
 audio = float(subprocess.run(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0',

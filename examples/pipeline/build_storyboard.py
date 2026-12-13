@@ -178,8 +178,17 @@ for gi, g in enumerate(groups):
             trans = "black"
         if k == 0 and shot.get('flash'):
             trans, tdur = "flash", 0.4
+        # identical visuals in a row are one shot: extend the previous scene instead of cutting to a copy
+        sig = json.dumps({"bg": bg, "props": props, "chars": characters_for(shot, pose)}, sort_keys=True)
+        if scenes and scenes[-1].get("_sig") == sig:
+            scenes[-1]["end"] = round(e, 2)
+            scenes[-1]["narration"] += " " + text
+            segments.append({"start": round(s, 2), "end": round(e, 2), "text": text})
+            t = e
+            continue
         sid = f"scene-{len(scenes)+1:03d}"
         scenes.append({
+            "_sig": sig,
             "id": sid, "group": gi, "start": round(s, 2), "end": round(e, 2), "narration": text,
             "background": bg, "palette": PALETTE[bg], "props": props,
             "characters": characters_for(shot, pose),
@@ -199,6 +208,8 @@ for gi, shot in enumerate(SHOTS):
 if bad:
     raise SystemExit('four or more groups in a row on one background; change bg in shots_spec.py:\n  ' + '\n  '.join(bad))
 
+for sc in scenes:
+    sc.pop("_sig", None)
 total = sents[-1]['end']
 sb = {"title": TITLE, "fps": 30, "width": 1920, "height": 1080,
       "durationSec": round(total, 2), f"audioSrc": f"projects/{PROJECT}/audio.mp3",
