@@ -5,8 +5,8 @@
   "characters": [
    {
     "who": "P",
-    "x": 0.42,
-    "pose": "lie",
+    "x": 0.4,
+    "pose": "sit",
     "facing": 1,
     "y": 0.765
    }
@@ -14,16 +14,28 @@
   "props": [
    {
     "kind": "bed",
-    "x": 0.42,
+    "x": 0.4,
     "y": 0.66,
     "scale": 1.0
    },
    {
+    "kind": "table",
+    "x": 0.72,
+    "y": 0.66,
+    "scale": 0.9
+   },
+   {
     "kind": "clock",
-    "x": 0.76,
-    "y": 0.4,
-    "scale": 1.0,
+    "x": 0.72,
+    "y": 0.43,
+    "scale": 0.9,
     "cue": "နာရီလေး"
+   },
+   {
+    "kind": "lamp",
+    "x": 0.88,
+    "y": 0.62,
+    "scale": 0.9
    }
   ],
   "flash": false,
@@ -35,7 +47,7 @@
   "characters": [
    {
     "who": "P",
-    "x": 0.42,
+    "x": 0.4,
     "pose": "lie",
     "facing": 1,
     "y": 0.765
@@ -44,16 +56,28 @@
   "props": [
    {
     "kind": "bed",
-    "x": 0.42,
+    "x": 0.4,
     "y": 0.66,
     "scale": 1.0
    },
    {
+    "kind": "moon",
+    "x": 0.15,
+    "y": 0.22,
+    "scale": 0.8
+   },
+   {
     "kind": "zzz",
-    "x": 0.68,
+    "x": 0.66,
     "y": 0.3,
     "scale": 1.0,
     "cue": "မျက်ခွံတွေ"
+   },
+   {
+    "kind": "candles",
+    "x": 0.86,
+    "y": 0.62,
+    "scale": 0.8
    }
   ],
   "flash": false,
@@ -65,17 +89,30 @@
   "characters": [
    {
     "who": "P",
-    "x": 0.42,
-    "pose": "sit",
+    "x": 0.4,
+    "pose": "sad",
     "facing": 1
    }
   ],
   "props": [
    {
     "kind": "bed",
-    "x": 0.24,
+    "x": 0.22,
     "y": 0.66,
     "scale": 1.0
+   },
+   {
+    "kind": "clock",
+    "x": 0.74,
+    "y": 0.4,
+    "scale": 0.9,
+    "cue": "ဒီည"
+   },
+   {
+    "kind": "lamp",
+    "x": 0.86,
+    "y": 0.62,
+    "scale": 0.9
    },
    {
     "kind": "clock",
@@ -95,29 +132,41 @@
  },
  {
   "meaning": "3 Three o'clock strikes, four o'clock strikes, and then the sun comes up.",
-  "bg": "sky",
+  "bg": "sunset",
   "characters": [
    {
     "who": "P",
-    "x": 0.42,
-    "pose": "stand",
+    "x": 0.4,
+    "pose": "point",
     "facing": 1
    }
   ],
   "props": [
    {
     "kind": "clock",
-    "x": 0.22,
+    "x": 0.16,
     "y": 0.4,
-    "scale": 1.0,
+    "scale": 0.9,
     "cue": "လေးနာရီ"
    },
    {
     "kind": "sun",
-    "x": 0.74,
-    "y": 0.3,
+    "x": 0.76,
+    "y": 0.28,
     "scale": 1.0,
     "cue": "နေထွက်လာတယ်"
+   },
+   {
+    "kind": "tree",
+    "x": 0.9,
+    "y": 0.66,
+    "scale": 0.9
+   },
+   {
+    "kind": "house",
+    "x": 0.6,
+    "y": 0.66,
+    "scale": 0.9
    }
   ],
   "flash": false,
@@ -129,7 +178,7 @@
   "characters": [
    {
     "who": "P",
-    "x": 0.42,
+    "x": 0.4,
     "pose": "happy",
     "facing": 1
    }
@@ -137,10 +186,22 @@
   "props": [
    {
     "kind": "brain",
-    "x": 0.74,
-    "y": 0.36,
+    "x": 0.72,
+    "y": 0.3,
     "scale": 1.0,
     "cue": "ဦးနှောက်"
+   },
+   {
+    "kind": "sun",
+    "x": 0.18,
+    "y": 0.28,
+    "scale": 0.9
+   },
+   {
+    "kind": "plant",
+    "x": 0.86,
+    "y": 0.66,
+    "scale": 0.9
    },
    {
     "kind": "heart",
@@ -164,8 +225,8 @@
   "characters": [
    {
     "who": "P",
-    "x": 0.42,
-    "pose": "stand",
+    "x": 0.4,
+    "pose": "think",
     "facing": 1
    }
   ],
@@ -173,9 +234,21 @@
    {
     "kind": "calendar",
     "x": 0.74,
-    "y": 0.4,
+    "y": 0.36,
     "scale": 1.0,
     "cue": "နောက်နေ့တွေ"
+   },
+   {
+    "kind": "bed",
+    "x": 0.18,
+    "y": 0.66,
+    "scale": 1.0
+   },
+   {
+    "kind": "clock",
+    "x": 0.6,
+    "y": 0.4,
+    "scale": 0.8
    },
    {
     "kind": "clock",

@@ -40,19 +40,25 @@ def G(meaning, bg, characters, props=()):
                   "props": list(props), "flash": False})
 
 
-# 0-5: eleven at night, the clock, still wide awake, the sunrise, no need to sleep at all
+# 0-5 (paragraph 1, sample): the bedroom at night, the body awake, the sun coming up through the window
 G("0 It is about eleven at night, and you glance at the clock beside your bed.", "nightroom",
-  [C("P", 0.42, "lie", 1, 0.765)], [P("bed", 0.42, 0.66), P("clock", 0.76, 0.40, 1.0, "နာရီလေး")])
+  [C("P", 0.40, "sit", 1, 0.765)],
+  [P("bed", 0.40, 0.66), P("table", 0.72, 0.66, 0.9), P("clock", 0.72, 0.43, 0.9, "နာရီလေး"), P("lamp", 0.88, 0.62, 0.9)])
 G("1 Normally your eyelids would grow heavy and you would sleep until morning.", "nightroom",
-  [C("P", 0.42, "lie", 1, 0.765)], [P("bed", 0.42, 0.66), P("zzz", 0.68, 0.30, 1.0, "မျက်ခွံတွေ")])
+  [C("P", 0.40, "lie", 1, 0.765)],
+  [P("bed", 0.40, 0.66), P("moon", 0.15, 0.22, 0.8), P("zzz", 0.66, 0.30, 1.0, "မျက်ခွံတွေ"), P("candles", 0.86, 0.62, 0.8)])
 G("2 But tonight that urge to sleep never arrives.", "nightroom",
-  [C("P", 0.42, "sit", 1)], [P("bed", 0.24, 0.66)])
-G("3 Three o'clock strikes, four o'clock strikes, and then the sun comes up.", "sky",
-  [C("P", 0.42, "stand", 1)], [P("clock", 0.22, 0.40, 1.0, "လေးနာရီ"), P("sun", 0.74, 0.30, 1.0, "နေထွက်လာတယ်")])
+  [C("P", 0.40, "sad", 1)],
+  [P("bed", 0.22, 0.66), P("clock", 0.74, 0.40, 0.9, "ဒီည"), P("lamp", 0.86, 0.62, 0.9)])
+G("3 Three o'clock strikes, four o'clock strikes, and then the sun comes up.", "sunset",
+  [C("P", 0.40, "point", 1)],
+  [P("clock", 0.16, 0.40, 0.9, "လေးနာရီ"), P("sun", 0.76, 0.28, 1.0, "နေထွက်လာတယ်"), P("tree", 0.90, 0.66, 0.9), P("house", 0.60, 0.66, 0.9)])
 G("4 Your brain is still clear, and your body still feels fresh.", "sky",
-  [C("P", 0.42, "happy", 1)], [P("brain", 0.74, 0.36, 1.0, "ဦးနှောက်")])
+  [C("P", 0.40, "happy", 1)],
+  [P("brain", 0.72, 0.30, 1.0, "ဦးနှောက်"), P("sun", 0.18, 0.28, 0.9), P("plant", 0.86, 0.66, 0.9)])
 G("5 Suppose you never need sleep again, tonight, tomorrow night, and every night after.", "room",
-  [C("P", 0.42, "stand", 1)], [P("calendar", 0.74, 0.40, 1.0, "နောက်နေ့တွေ")])
+  [C("P", 0.40, "think", 1)],
+  [P("calendar", 0.74, 0.36, 1.0, "နောက်နေ့တွေ"), P("bed", 0.18, 0.66), P("clock", 0.60, 0.40, 0.8)])
 
 # 6-9: how much of a human life goes to sleep, eight hours a night
 G("6 Let us work out how much of a human life is spent on sleep.", "room",
