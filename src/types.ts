@@ -17,7 +17,7 @@ export interface Segment {
 
 // phone = holds a phone to the ear; type = hands on a laptop; carry = holds a box at the waist;
 // read = holds a book or paper at the chest; hold = holds a phone out at the chest; lie = lying flat (on a bed)
-export type Pose = "stand" | "walk" | "point" | "think" | "wave" | "sad" | "happy" | "sit" | "phone" | "type" | "carry" | "read" | "hold" | "lie";
+export type Pose = "stand" | "walk" | "point" | "think" | "wave" | "sad" | "happy" | "sit" | "phone" | "type" | "carry" | "read" | "hold" | "lie" | "sleep" | "wide" | "glance" | "stretch";
 
 export type CameraMove = "static" | "push-in" | "pull-out" | "pan-left" | "pan-right";
 

@@ -6,7 +6,7 @@
    {
     "who": "P",
     "x": 0.36,
-    "pose": "sit",
+    "pose": "glance",
     "facing": 1,
     "y": 0.765
    }
@@ -48,7 +48,7 @@
    {
     "who": "P",
     "x": 0.36,
-    "pose": "lie",
+    "pose": "sleep",
     "facing": 1,
     "y": 0.765
    }
@@ -84,14 +84,15 @@
    {
     "who": "P",
     "x": 0.36,
-    "pose": "sad",
-    "facing": 1
+    "pose": "wide",
+    "facing": 1,
+    "y": 0.765
    }
   ],
   "props": [
    {
     "kind": "bed",
-    "x": 0.2,
+    "x": 0.36,
     "y": 0.66,
     "scale": 1.0
    },
@@ -101,6 +102,12 @@
     "y": 0.4,
     "scale": 0.85,
     "cue": "ဒီည"
+   },
+   {
+    "kind": "lamp",
+    "x": 0.92,
+    "y": 0.62,
+    "scale": 0.8
    }
   ],
   "flash": false,
@@ -113,8 +120,9 @@
    {
     "who": "P",
     "x": 0.4,
-    "pose": "point",
-    "facing": 1
+    "pose": "walk",
+    "facing": 1,
+    "walk_to": 0.58
    }
   ],
   "props": [
@@ -149,7 +157,7 @@
    {
     "who": "P",
     "x": 0.4,
-    "pose": "happy",
+    "pose": "stretch",
     "facing": 1
    }
   ],

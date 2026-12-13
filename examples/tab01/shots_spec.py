@@ -40,22 +40,23 @@ def G(meaning, bg, characters, props=()):
                   "props": list(props), "flash": False})
 
 
-# 0-5 (paragraph 1, sample): the bedroom at night, the body awake, the sun coming up through the window.
-# One clear focus per scene; props are spaced apart so none covers another.
+# 0-5 (paragraph 1): the bedroom at night, the body awake, the sun coming up through the window.
+# Each scene is an action: sitting up and looking at the clock, lying down with heavy eyelids, sitting up
+# wide awake, walking to the window at dawn, stretching, then standing still in front of the calendar.
 G("0 It is about eleven at night, and you glance at the clock beside your bed.", "nightroom",
-  [C("P", 0.36, "sit", 1, 0.765)],
+  [C("P", 0.36, "glance", 1, 0.765)],
   [P("bed", 0.36, 0.66), P("table", 0.76, 0.66, 0.9), P("clock", 0.76, 0.44, 0.85, "နာရီလေး"), P("lamp", 0.92, 0.62, 0.8)])
 G("1 Normally your eyelids would grow heavy and you would sleep until morning.", "nightroom",
-  [C("P", 0.36, "lie", 1, 0.765)],
+  [C("P", 0.36, "sleep", 1, 0.765)],
   [P("bed", 0.36, 0.66), P("zzz", 0.62, 0.28, 1.0, "မျက်ခွံတွေ"), P("plant", 0.88, 0.66, 0.9)])
 G("2 But tonight that urge to sleep never arrives.", "nightroom",
-  [C("P", 0.36, "sad", 1)],
-  [P("bed", 0.20, 0.66), P("clock", 0.76, 0.40, 0.85, "ဒီည")])
+  [C("P", 0.36, "wide", 1, 0.765)],
+  [P("bed", 0.36, 0.66), P("clock", 0.76, 0.40, 0.85, "ဒီည"), P("lamp", 0.92, 0.62, 0.8)])
 G("3 Three o'clock strikes, four o'clock strikes, and then the sun comes up.", "sunset",
   [C("P", 0.40, "point", 1)],
   [P("clock", 0.14, 0.42, 0.85, "လေးနာရီ"), P("sun", 0.76, 0.26, 1.0, "နေထွက်လာတယ်"), P("tree", 0.91, 0.66, 0.9)])
 G("4 Your brain is still clear, and your body still feels fresh.", "sky",
-  [C("P", 0.40, "happy", 1)],
+  [C("P", 0.40, "stretch", 1)],
   [P("brain", 0.74, 0.30, 1.0, "ဦးနှောက်"), P("sun", 0.16, 0.26, 0.9), P("plant", 0.88, 0.66, 0.9)])
 G("5 Suppose you never need sleep again, tonight, tomorrow night, and every night after.", "room",
   [C("P", 0.40, "think", 1)],
@@ -381,7 +382,7 @@ EXTRA = {
 # move with the story. WALK: sentence index -> (x from, x to) for the viewer figure (walks in the scene).
 FLASH_AT = [10, 17, 25, 32, 40, 47, 55, 64, 71, 77, 82, 90]  # pattern interrupts, one per ~45 s
 WALK = {
-    14: (0.22, 0.62), 17: (0.30, 0.55), 26: (0.42, 0.66), 31: (0.22, 0.55), 37: (0.42, 0.60),
+    3: (0.40, 0.58), 14: (0.22, 0.62), 17: (0.30, 0.55), 26: (0.42, 0.66), 31: (0.22, 0.55), 37: (0.42, 0.60),
     45: (0.30, 0.50), 51: (0.42, 0.20), 54: (0.22, 0.70), 59: (0.30, 0.52), 62: (0.42, 0.70),
     66: (0.42, 0.66), 72: (0.42, 0.30), 83: (0.42, 0.62), 88: (0.42, 0.60), 90: (0.30, 0.55),
 }

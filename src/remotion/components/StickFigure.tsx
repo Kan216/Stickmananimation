@@ -23,7 +23,7 @@ const PLAID_LINE = "#8fc08e";
 const BACKPACK = "#8a6240";
 
 // Pose-driven expressions (the video) plus close-up faces for thumbnails.
-type Expression = "smile" | "happy" | "sad" | "think" | "neutral" | "shock" | "smug" | "angry" | "worried";
+type Expression = "smile" | "happy" | "sad" | "think" | "neutral" | "shock" | "smug" | "angry" | "worried" | "sleepy";
 
 interface Rig {
   armF: number; foreF: number; armB: number; foreB: number; // absolute angles of each segment
@@ -125,6 +125,34 @@ function rigFor(pose: Pose, f: number, fps: number): Rig {
         thighF: 6, shinF: 4, thighB: -6, shinB: -4,
         bob: sin(f, fps, 0.4, 1), headTilt: 10, expression: "neutral",
       };
+    case "sleep":
+      // lying with heavy eyelids: the same body as lie, with a sleepy face
+      return {
+        armF: 8, foreF: 12, armB: -8, foreB: -12,
+        thighF: 2, shinF: 0, thighB: -2, shinB: 0,
+        bob: 0, headTilt: 0, expression: "sleepy",
+      };
+    case "wide":
+      // sitting up, wide awake: upright on the bed edge, eyes open
+      return {
+        armF: 40, foreF: 60, armB: 40, foreB: 60,
+        thighF: 90, shinF: 0, thighB: 88, shinB: 2,
+        bob: 0, headTilt: -4, expression: "shock",
+      };
+    case "glance":
+      // sitting, head turned toward something at the side
+      return {
+        armF: 40, foreF: 60, armB: 40, foreB: 60,
+        thighF: 90, shinF: 0, thighB: 88, shinB: 2,
+        bob: 0, headTilt: 26, expression: "neutral",
+      };
+    case "stretch":
+      // both arms raised slowly, body rising with a long breath
+      return {
+        armF: 168 + sin(f, fps, 0.5, 6), foreF: 178, armB: -168 - sin(f, fps, 0.5, 6), foreB: -178,
+        thighF: 4, shinF: 2, thighB: -4, shinB: -2,
+        bob: Math.abs(sin(f, fps, 0.5, 3)), headTilt: -8, expression: "happy",
+      };
     case "lie":
       // lying flat: the body is drawn standing and rotated down onto the ground by the caller
       return {
@@ -179,6 +207,7 @@ function Face({ expression }: { expression: Expression }) {
     smug: ["M -3 -12 L 7 -12", "M 9 -17 Q 14 -19 19 -15"],
     angry: ["M -3 -16 L 7 -10", "M 9 -10 L 19 -16"],
     worried: ["M -3 -11 L 7 -16", "M 9 -16 L 19 -11"],
+    sleepy: ["M -3 -11 L 7 -12", "M 9 -12 L 19 -11"],
   };
   const mouth: Record<Expression, string> = {
     neutral: "M 5 9 L 11 9",
@@ -190,6 +219,7 @@ function Face({ expression }: { expression: Expression }) {
     smug: "M 4 9 Q 9 12 13 7",
     angry: "M 4 11 Q 8 8 12 11",
     worried: "M 4 11 Q 6 8 8 10.5 T 12 10",
+    sleepy: "M 6 10 Q 8 9 10 10",
   };
   const [bl, br] = brows[expression];
   const stroke = { stroke: "#ffffff", strokeWidth: 2.2, strokeLinecap: "round" as const, fill: "none" };
@@ -261,7 +291,7 @@ export const StickFigure: React.FC<{
   const footB = at(kneeB.x, kneeB.y, L.shin, r.shinB);
   const lowest = Math.max(footF.y, footB.y);
   // Feet stay planted on the ground line; the bob moves only the upper body, like a real walker's torso.
-  const lying = pose === "lie";
+  const lying = pose === "lie" || pose === "sleep";
   // a lying figure rests with its hip on the ground line; it is rotated flat below
   const hipY = lying ? 0 : -lowest;
   const seated = pose === "sit";

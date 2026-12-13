@@ -875,7 +875,7 @@
           "id": "p0",
           "x": 0.36,
           "facing": 1,
-          "pose": "sit",
+          "pose": "glance",
           "color": "#f2c14e",
           "backpack": true,
           "y": 0.765
@@ -931,7 +931,7 @@
           "id": "p0",
           "x": 0.36,
           "facing": 1,
-          "pose": "sit",
+          "pose": "glance",
           "color": "#f2c14e",
           "backpack": true,
           "y": 0.765
@@ -982,7 +982,7 @@
           "id": "p0",
           "x": 0.36,
           "facing": 1,
-          "pose": "lie",
+          "pose": "sleep",
           "color": "#f2c14e",
           "backpack": true,
           "y": 0.765
@@ -1032,7 +1032,7 @@
           "id": "p0",
           "x": 0.36,
           "facing": 1,
-          "pose": "lie",
+          "pose": "sleep",
           "color": "#f2c14e",
           "backpack": true,
           "y": 0.765
@@ -1059,7 +1059,7 @@
       "props": [
         {
           "kind": "bed",
-          "x": 0.2,
+          "x": 0.36,
           "y": 0.66,
           "scale": 1.0
         },
@@ -1070,6 +1070,12 @@
           "scale": 0.85,
           "at": 0.28,
           "cue": "ဒီည"
+        },
+        {
+          "kind": "lamp",
+          "x": 0.92,
+          "y": 0.62,
+          "scale": 0.8
         }
       ],
       "characters": [
@@ -1077,9 +1083,10 @@
           "id": "p0",
           "x": 0.36,
           "facing": 1,
-          "pose": "sad",
+          "pose": "wide",
           "color": "#f2c14e",
-          "backpack": true
+          "backpack": true,
+          "y": 0.765
         }
       ],
       "camera": {
@@ -1129,9 +1136,10 @@
           "id": "p0",
           "x": 0.4,
           "facing": 1,
-          "pose": "point",
+          "pose": "walk",
           "color": "#f2c14e",
-          "backpack": true
+          "backpack": true,
+          "walkTo": 0.58
         }
       ],
       "camera": {
@@ -1191,7 +1199,7 @@
           "id": "p0",
           "x": 0.4,
           "facing": 1,
-          "pose": "happy",
+          "pose": "stretch",
           "color": "#f2c14e",
           "backpack": true
         }
@@ -1260,7 +1268,7 @@
           "id": "p0",
           "x": 0.4,
           "facing": 1,
-          "pose": "happy",
+          "pose": "stretch",
           "color": "#f2c14e",
           "backpack": true
         }

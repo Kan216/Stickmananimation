@@ -12,7 +12,7 @@ CALLOUTS = {'label', 'card', 'bubble'}   # text pinned to a cued word; the text 
 TRANSITIONS = {'cut', 'fade', 'black', 'flash', 'slide-left', 'slide-up'}
 _grounded_block = props_src[props_src.index('export const GROUNDED'):]
 GROUNDED = set(re.findall(r'([a-z]+): \d+', _grounded_block[:_grounded_block.index('};')]))
-POSES = {'stand', 'walk', 'point', 'think', 'wave', 'sad', 'happy', 'sit', 'phone', 'type', 'carry', 'read', 'hold', 'lie'}
+POSES = {'stand', 'walk', 'point', 'think', 'wave', 'sad', 'happy', 'sit', 'phone', 'type', 'carry', 'read', 'hold', 'lie', 'sleep', 'wide', 'glance', 'stretch'}
 CAMS = {'static', 'push-in', 'pull-out', 'pan-left', 'pan-right'}
 BGS = {'street', 'room', 'sky', 'sunset', 'night', 'plain', 'snow', 'hall', 'studio', 'bedroom', 'kitchen', 'nightroom'}
 
