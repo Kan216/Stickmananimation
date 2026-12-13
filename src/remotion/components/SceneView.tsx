@@ -101,10 +101,10 @@ export const SceneView: React.FC<{
             {/* glossy-floor reflection: the same props and figures mirrored below the ground line, fading out */}
             <g mask={`url(#refl-${scene.id})`}>
               <g transform={`translate(0 ${2 * groundY}) scale(1 -1)`} opacity={0.32}>
-                {renderContent(scene, width, height, groundY, fps, true)}
+                {renderContent(scene, width, height, groundY, fps, true, frame)}
               </g>
             </g>
-            {renderContent(scene, width, height, groundY, fps)}
+            {renderContent(scene, width, height, groundY, fps, false, frame)}
           </g>
           {/* near plane: a few blurred particles drifting past faster than the set */}
           <Bokeh width={width} height={height} pan={pan} seed={scene.id} />
@@ -117,7 +117,8 @@ export const SceneView: React.FC<{
 
 // Props and figures for a scene, shared by the scene and its floor reflection.
 // Callouts (labels, bubbles, cards) are not mirrored: only the set and the cast are.
-function renderContent(scene: Scene, width: number, height: number, groundY: number, fps: number, mirror = false) {
+function renderContent(scene: Scene, width: number, height: number, groundY: number, fps: number, mirror = false, frame = 0) {
+  const sceneFrames = Math.max(1, (scene.end - scene.start) * fps);
   return (
     <>
       {scene.props.map((p, i) => {
@@ -158,13 +159,21 @@ function renderContent(scene: Scene, width: number, height: number, groundY: num
       })}
       {/* rim light: a pale copy of each figure offset to the lit (upper-left) side, showing behind its edge */}
       <g style={{ filter: "drop-shadow(-2.5px -2px 0px rgba(255,238,200,0.55))" }}>
-        {scene.characters.map((c) => (
+        {scene.characters.map((c) => {
+          // a figure with a walkTo target walks there over the scene (ease in and out), facing the way it goes
+          const prog = Math.min(1, Math.max(0, frame / sceneFrames));
+          const e = prog < 0.5 ? 2 * prog * prog : 1 - Math.pow(-2 * prog + 2, 2) / 2;
+          const walking = c.walkTo !== undefined && c.walkTo !== c.x;
+          const xFrac = walking ? c.x + (c.walkTo! - c.x) * e : c.x;
+          const moving = walking && prog < 1;
+          const facing = walking ? (c.walkTo! < c.x ? -1 : 1) : c.facing;
+          return (
           <StickFigure
             key={c.id}
-            x={c.x * width}
+            x={xFrac * width}
             groundY={c.y !== undefined ? c.y * height : groundY}
-            facing={c.facing}
-            pose={c.pose}
+            facing={facing}
+            pose={moving ? "walk" : c.pose}
             color={c.color}
             lower={c.lower}
             backpack={c.backpack}
@@ -172,7 +181,8 @@ function renderContent(scene: Scene, width: number, height: number, groundY: num
             hatColor={c.hatColor}
             scale={2.4 * (c.size ?? 1)}
           />
-        ))}
+          );
+        })}
       </g>
     </>
   );

@@ -1863,11 +1863,12 @@
       "characters": [
         {
           "id": "p0",
-          "x": 0.42,
+          "x": 0.22,
           "facing": 1,
           "pose": "walk",
           "color": "#f2c14e",
-          "backpack": true
+          "backpack": true,
+          "walkTo": 0.62
         }
       ],
       "camera": {
@@ -1913,11 +1914,12 @@
       "characters": [
         {
           "id": "p0",
-          "x": 0.42,
+          "x": 0.22,
           "facing": 1,
           "pose": "walk",
           "color": "#f2c14e",
-          "backpack": true
+          "backpack": true,
+          "walkTo": 0.62
         }
       ],
       "camera": {

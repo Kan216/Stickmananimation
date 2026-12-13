@@ -55,6 +55,8 @@ def characters_for(shot, pose):
         ch.update(look)
         if "y" in c:
             ch["y"] = c["y"]
+        if "walk_to" in c:
+            ch["walkTo"] = c["walk_to"]  # the figure walks from x to walk_to over the scene
         out.append(ch)
     return out
 

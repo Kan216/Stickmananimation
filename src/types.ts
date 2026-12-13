@@ -50,7 +50,8 @@ export interface PropPlacement {
 
 export interface CharacterPlacement {
   id: string;
-  x: number; // 0..1 of frame width
+  x: number; // 0..1 of frame width (start of the scene)
+  walkTo?: number; // optional 0..1 target: the figure walks there over the scene
   facing: 1 | -1;
   pose: Pose;
   color: string; // shirt colour

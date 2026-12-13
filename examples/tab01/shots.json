@@ -474,9 +474,10 @@
   "characters": [
    {
     "who": "P",
-    "x": 0.42,
+    "x": 0.22,
     "pose": "walk",
-    "facing": 1
+    "facing": 1,
+    "walk_to": 0.62
    }
   ],
   "props": [

@@ -360,8 +360,6 @@ const SHAPES: Record<string, (accent: string) => React.ReactNode> = {
   clock: () => (
     <>
       <circle cx={0} cy={0} r={46} fill="#ffffff" stroke="#333" strokeWidth={5} />
-      <line x1={0} y1={0} x2={0} y2={-28} stroke="#222" strokeWidth={5} strokeLinecap="round" />
-      <line x1={0} y1={0} x2={20} y2={8} stroke="#222" strokeWidth={5} strokeLinecap="round" />
     </>
   ),
   cross: () => (
@@ -370,8 +368,6 @@ const SHAPES: Record<string, (accent: string) => React.ReactNode> = {
   globe: () => (
     <>
       <circle cx={0} cy={0} r={46} fill="#5aa9e6" />
-      <ellipse cx={-10} cy={-6} rx={18} ry={12} fill="#6fb37a" />
-      <ellipse cx={18} cy={12} rx={12} ry={9} fill="#6fb37a" />
       <ellipse cx={0} cy={0} rx={46} ry={14} fill="none" stroke="#cfe9ff" strokeWidth={2} />
     </>
   ),
@@ -1076,6 +1072,31 @@ function physics(tSec: number, dropPx: number) {
   return { off: bounce, squash };
 }
 
+// animated parts of a few props: the clock hands turn (time passing), the globe's land turns past the front
+const ClockHands: React.FC<{ t: number }> = ({ t }) => {
+  const minute = (t * 150) % 360; // a fast turn: time passing in the story
+  const hour = (t * 12.5) % 360;
+  return (
+    <>
+      <line x1={0} y1={0} x2={0} y2={-28} stroke="#222" strokeWidth={5} strokeLinecap="round" transform={`rotate(${minute})`} />
+      <line x1={0} y1={0} x2={20} y2={8} stroke="#222" strokeWidth={5} strokeLinecap="round" transform={`rotate(${hour})`} />
+    </>
+  );
+};
+
+const GlobeLand: React.FC<{ t: number }> = ({ t }) => (
+  <>
+    {[0, 2.1, 4.2].map((k, i) => {
+      const th = t * 0.7 + k;
+      const x = 40 * Math.sin(th);
+      const front = 0.5 + 0.5 * Math.cos(th);
+      return (
+        <ellipse key={i} cx={x} cy={i === 1 ? 12 : -6 + i * 4} rx={14 - i * 2} ry={10 - i} fill="#6fb37a" opacity={front} />
+      );
+    })}
+  </>
+);
+
 export const Prop: React.FC<{
   kind: string;
   x: number;
@@ -1093,7 +1114,8 @@ export const Prop: React.FC<{
   const grounded = GROUNDED[kind] !== undefined;
   // floor props rest on the floor line; floating props (sun, moon, hearts) keep their height
   const restY = grounded ? groundY - GROUNDED[kind] * scale : y;
-  const drop = grounded ? 150 * scale : 0;
+  // floor props no longer fall from above: they enter in place (scale and fade), see `appear` and `pop`
+  const drop = 0;
   const tSec = (frame - delay) / fps;
   const ph = grounded ? physics(tSec, drop) : { off: 0, squash: 0 };
   // a cued floating prop pops in with a springy overshoot; the COVID character wobbles while it is on screen
@@ -1139,6 +1161,8 @@ export const Prop: React.FC<{
           </linearGradient>
         </defs>
         {shape(accent)}
+        {kind === "clock" && <ClockHands t={tSec} />}
+        {kind === "globe" && <GlobeLand t={tSec} />}
         <g clipPath={`url(#${clipId})`}>
           <rect x={-170} y={-230} width={340} height={310} fill={`url(#${shadeId})`} />
         </g>

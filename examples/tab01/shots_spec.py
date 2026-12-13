@@ -16,10 +16,12 @@ N_SENTENCES = 96
 CAMS = ["push-in", "static", "pan-right", "pull-out", "pan-left"]
 
 
-def C(who, x, pose, facing=1, y=None):
+def C(who, x, pose, facing=1, y=None, walk_to=None):
     c = {"who": who, "x": x, "pose": pose, "facing": facing}
     if y is not None:
         c["y"] = y
+    if walk_to is not None:
+        c["walk_to"] = walk_to
     return c
 
 
@@ -74,7 +76,7 @@ G("13 Or would they push us into an exhaustion we have never known?", "night",
 
 # 14-15: walking into the new world without sleep
 G("14 Today, let us walk together into this new world where sleep has disappeared.", "street",
-  [C("P", 0.42, "walk", 1)], [P("globe", 0.74, 0.40, 1.0, "ကမ္ဘာသစ်ကြီး")])
+  [C("P", 0.22, "walk", 1, walk_to=0.62)], [P("globe", 0.74, 0.40, 1.0, "ကမ္ဘာသစ်ကြီး")])
 G("15 The question of whether we need sleep is really a question about what we measure human life by.", "sunset",
   [C("P", 0.42, "think", 1)], [P("scales", 0.74, 0.50, 1.0, "တိုင်းတာနေကြသလဲ")])
 
