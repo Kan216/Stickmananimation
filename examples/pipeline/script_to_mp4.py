@@ -124,6 +124,14 @@ def process(script: Path, args) -> Path:
     run([sys.executable, PIPE / "build_storyboard.py"], env=env)
     run([sys.executable, PIPE / "lint_storyboard.py"], env=env)
 
+    # 5b. storyboard grid gate: the grid must be shown to the user and approved before any render
+    grid = out_dir / "grid_01.png"
+    approved = out_dir / "grid_approved"
+    if not args.skip_grid_check and not approved.exists():
+        raise RuntimeError(
+            f"storyboard grid not approved: show {grid.parent}/grid_*.png to the user, then create "
+            f"{approved} (touch it) to render, or pass --skip-grid-check")
+
     # 6. render in chunks
     sb = json.loads((pub_dir / "storyboard.json").read_text(encoding="utf-8"))
     total = math.ceil(sb["durationSec"] * sb["fps"])
@@ -170,6 +178,7 @@ def main() -> int:
     ap.add_argument("--chunk-frames", type=int, default=2000)
     ap.add_argument("--concurrency", type=int, default=0)
     ap.add_argument("--title")
+    ap.add_argument("--skip-grid-check", action="store_true", help="render without the approved storyboard grid")
     args = ap.parse_args()
     if args.concurrency <= 0:
         args.concurrency = int(subprocess.run(["nproc"], capture_output=True, text=True).stdout.strip() or 1)

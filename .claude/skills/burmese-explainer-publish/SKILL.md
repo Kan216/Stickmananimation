@@ -118,6 +118,16 @@ npx tsc --noEmit -p .
 3. View it at full size and at phone size (about 320 px wide), and in greyscale.
    Get the user's approval of the image before setting it on YouTube.
 
+## Storyboard grid gate (every video, before any render)
+- Every video gets a richer scene plan, not only the one the user named: every scene matches its
+  narration sentence, with at least two props tied to its words, plus the characters, and a named
+  setting where the sentence names a place. The lint enforces the prop count; the grid shows the rest.
+- Before the render: build the storyboard, run lint, run `stills_grid.py` for all scenes, and
+  SHOW the grid sheets (`out/<name>/grid_*.png`) to the user as files, with a one-line note on
+  which scenes you changed. Do not render until the user has approved the grid.
+- After approval, create `out/<name>/grid_approved` (`touch`). `script_to_mp4.py` refuses to
+  render without that file. `--skip-grid-check` exists only for re-renders the user already approved.
+
 ## 6. Render the full MP4
 ```
 mkdir -p out && nohup npx remotion render src/remotion/index.ts Explainer out/burmese-internet-full.mp4 --concurrency=1 --browser-executable=/opt/pw-browsers/chromium-1243/chrome-linux64/chrome > out/render.log 2>&1 &
