@@ -39,7 +39,70 @@
    }
   ],
   "flash": false,
-  "camera": "push-in"
+  "camera": "push-in",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.36,
+      "pose": "glance",
+      "facing": 1,
+      "y": 0.765
+     }
+    ],
+    "props": [
+     {
+      "kind": "bed",
+      "x": 0.36,
+      "y": 0.66,
+      "scale": 1.0
+     },
+     {
+      "kind": "clock",
+      "x": 0.76,
+      "y": 0.44,
+      "scale": 0.9
+     },
+     {
+      "kind": "lamp",
+      "x": 0.92,
+      "y": 0.62,
+      "scale": 0.8
+     }
+    ],
+    "bg": "nightroom",
+    "camera": "push-in"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.36,
+      "pose": "walk",
+      "facing": 1,
+      "y": 0.765,
+      "walk_to": 0.5
+     }
+    ],
+    "props": [
+     {
+      "kind": "bed",
+      "x": 0.36,
+      "y": 0.66,
+      "scale": 1.0
+     },
+     {
+      "kind": "clock",
+      "x": 0.76,
+      "y": 0.44,
+      "scale": 1.1
+     }
+    ],
+    "bg": "nightroom",
+    "camera": "pan-right"
+   }
+  ]
  },
  {
   "meaning": "1 Normally your eyelids would grow heavy and you would sleep until morning.",
@@ -75,7 +138,102 @@
    }
   ],
   "flash": false,
-  "camera": "static"
+  "camera": "static",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.36,
+      "pose": "sleep",
+      "facing": 1,
+      "y": 0.765
+     }
+    ],
+    "props": [
+     {
+      "kind": "bed",
+      "x": 0.36,
+      "y": 0.66,
+      "scale": 1.0
+     },
+     {
+      "kind": "zzz",
+      "x": 0.62,
+      "y": 0.28,
+      "scale": 1.0
+     }
+    ],
+    "bg": "nightroom",
+    "camera": "static"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.36,
+      "pose": "sleep",
+      "facing": 1,
+      "y": 0.765
+     }
+    ],
+    "props": [
+     {
+      "kind": "bed",
+      "x": 0.36,
+      "y": 0.66,
+      "scale": 1.0
+     },
+     {
+      "kind": "zzz",
+      "x": 0.66,
+      "y": 0.22,
+      "scale": 1.2
+     },
+     {
+      "kind": "plant",
+      "x": 0.88,
+      "y": 0.66,
+      "scale": 0.9
+     }
+    ],
+    "bg": "nightroom",
+    "camera": "pull-out"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.36,
+      "pose": "lie",
+      "facing": 1,
+      "y": 0.765
+     }
+    ],
+    "props": [
+     {
+      "kind": "bed",
+      "x": 0.36,
+      "y": 0.66,
+      "scale": 1.0
+     },
+     {
+      "kind": "moon",
+      "x": 0.82,
+      "y": 0.3,
+      "scale": 0.9
+     },
+     {
+      "kind": "zzz",
+      "x": 0.56,
+      "y": 0.3,
+      "scale": 0.9
+     }
+    ],
+    "bg": "nightroom",
+    "camera": "pan-left"
+   }
+  ]
  },
  {
   "meaning": "2 But tonight that urge to sleep never arrives.",
@@ -111,7 +269,63 @@
    }
   ],
   "flash": false,
-  "camera": "pan-right"
+  "camera": "pan-right",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.36,
+      "pose": "wide",
+      "facing": 1,
+      "y": 0.765
+     }
+    ],
+    "props": [
+     {
+      "kind": "bed",
+      "x": 0.36,
+      "y": 0.66,
+      "scale": 1.0
+     },
+     {
+      "kind": "clock",
+      "x": 0.76,
+      "y": 0.4,
+      "scale": 0.85
+     }
+    ],
+    "bg": "nightroom",
+    "camera": "push-in"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.36,
+      "pose": "wide",
+      "facing": 1,
+      "y": 0.765
+     }
+    ],
+    "props": [
+     {
+      "kind": "bed",
+      "x": 0.36,
+      "y": 0.66,
+      "scale": 1.0
+     },
+     {
+      "kind": "lamp",
+      "x": 0.92,
+      "y": 0.62,
+      "scale": 0.8
+     }
+    ],
+    "bg": "nightroom",
+    "camera": "pan-right"
+   }
+  ]
  },
  {
   "meaning": "3 Three o'clock strikes, four o'clock strikes, and then the sun comes up.",
@@ -148,7 +362,67 @@
    }
   ],
   "flash": false,
-  "camera": "pull-out"
+  "camera": "pull-out",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "point",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "sun",
+      "x": 0.76,
+      "y": 0.26,
+      "scale": 1.0
+     },
+     {
+      "kind": "passcar",
+      "x": 0.05,
+      "y": 0.86,
+      "scale": 1.0
+     }
+    ],
+    "bg": "street",
+    "camera": "pan-right"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "point",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "sun",
+      "x": 0.5,
+      "y": 0.24,
+      "scale": 1.1
+     },
+     {
+      "kind": "passwalker",
+      "x": 0.1,
+      "y": 0.8,
+      "scale": 1.0
+     },
+     {
+      "kind": "tree",
+      "x": 0.91,
+      "y": 0.66,
+      "scale": 0.9
+     }
+    ],
+    "bg": "street",
+    "camera": "push-in"
+   }
+  ]
  },
  {
   "meaning": "4 Your brain is still clear, and your body still feels fresh.",
@@ -183,7 +457,99 @@
    }
   ],
   "flash": false,
-  "camera": "pan-left"
+  "camera": "pan-left",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "stretch",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "sun",
+      "x": 0.16,
+      "y": 0.26,
+      "scale": 0.9
+     },
+     {
+      "kind": "passpigeon",
+      "x": 0.92,
+      "y": 0.3,
+      "scale": 1.0
+     },
+     {
+      "kind": "plant",
+      "x": 0.88,
+      "y": 0.66,
+      "scale": 0.9
+     }
+    ],
+    "bg": "sky",
+    "camera": "pan-left"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "happy",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "brain",
+      "x": 0.74,
+      "y": 0.3,
+      "scale": 1.0
+     },
+     {
+      "kind": "heart",
+      "x": 0.16,
+      "y": 0.4,
+      "scale": 0.9
+     }
+    ],
+    "bg": "sky",
+    "camera": "push-in"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "think",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "bed",
+      "x": 0.14,
+      "y": 0.66,
+      "scale": 1.0
+     },
+     {
+      "kind": "hourglass",
+      "x": 0.36,
+      "y": 0.44,
+      "scale": 1.0
+     },
+     {
+      "kind": "calendar",
+      "x": 0.66,
+      "y": 0.34,
+      "scale": 1.0
+     }
+    ],
+    "bg": "room",
+    "camera": "pan-right"
+   }
+  ]
  },
  {
   "meaning": "5 Suppose you never need sleep again, tonight, tomorrow night, and every night after.",

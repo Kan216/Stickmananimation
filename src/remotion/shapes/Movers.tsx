@@ -93,13 +93,13 @@ const Walker: React.FC<{ t: number }> = ({ t }) => {
         <path d="M-12 -22 L-16 0" stroke="#5a3b22" strokeWidth={6} strokeLinecap="round" transform={`rotate(${s * 12} -12 -22)`} />
         <path d="M4 -22 L0 0" stroke="#5a3b22" strokeWidth={6} strokeLinecap="round" transform={`rotate(${-s * 12} 4 -22)`} />
       </g>
-      <line x1={0} y1={-100} x2={-42} y2={-60} stroke={INK} strokeWidth={2} />
-      {/* walker */}
-      <circle cx={0} cy={-150} r={17} fill={INK} />
-      <line x1={0} y1={-130} x2={0} y2={hipY} stroke={INK} strokeWidth={8} strokeLinecap="round" />
-      <line x1={0} y1={-112} x2={18} y2={-92} stroke={INK} strokeWidth={6} strokeLinecap="round" />
-      <line x1={0} y1={hipY} x2={Math.sin(legA) * 42} y2={Math.cos(legA) * 62 - 4} stroke={INK} strokeWidth={8} strokeLinecap="round" />
-      <line x1={0} y1={hipY} x2={Math.sin(legB) * 42} y2={Math.cos(legB) * 62 - 4} stroke={INK} strokeWidth={8} strokeLinecap="round" />
+      <line x1={0} y1={-100} x2={-42} y2={-60} stroke={INK} strokeWidth={3} />
+      {/* walker: thick limbs so the figure reads as a person at full frame size */}
+      <line x1={0} y1={hipY} x2={Math.sin(legA) * 42} y2={Math.cos(legA) * 62 - 4} stroke="#2c3e50" strokeWidth={14} strokeLinecap="round" />
+      <line x1={0} y1={hipY} x2={Math.sin(legB) * 42} y2={Math.cos(legB) * 62 - 4} stroke="#2c3e50" strokeWidth={14} strokeLinecap="round" />
+      <path d={`M-14 ${-120} Q0 ${-132} 14 ${-120} L14 ${hipY + 6} L-14 ${hipY + 6} Z`} fill="#f2c230" stroke={INK} strokeWidth={2} />
+      <line x1={6} y1={-112} x2={Math.sin(-legA) * 30 + 24} y2={-92 + Math.cos(legA) * 4} stroke={INK} strokeWidth={10} strokeLinecap="round" />
+      <circle cx={0} cy={-150} r={20} fill={INK} />
     </g>
   );
 };

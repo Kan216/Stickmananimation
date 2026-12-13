@@ -128,7 +128,8 @@ cam_i = 0
 for gi, g in enumerate(groups):
     shot = SHOTS[gi]
     dur = g['end'] - g['start']
-    n = max(math.ceil(dur / PIECE) if dur > MAX_SCENE else 1, math.ceil(len(g['text']) / CAP))
+    beats = shot.get('beats')  # hand-written beats: one scene per beat, each with its own cast, props, setting, camera
+    n = len(beats) if beats else max(math.ceil(dur / PIECE) if dur > MAX_SCENE else 1, math.ceil(len(g['text']) / CAP))
     pieces = split_words(g['text'], n) if n > 1 else [g['text']]
     offs = piece_offsets(g['text'], pieces)
     cams = shot['camera'] if isinstance(shot['camera'], list) else [shot['camera']]
@@ -143,7 +144,8 @@ for gi, g in enumerate(groups):
         seg_len = (g['end'] - g['start']) / len(pieces)
         s, e = t, (g['end'] if k == len(pieces) - 1 else t + seg_len)
         props = []
-        for it in shot.get('props', []):
+        beat = beats[k] if beats else None
+        for it in (beat['props'] if beat else shot.get('props', [])):
             p = {"kind": it["kind"], "x": it.get("x", 0.5), "y": it.get("y", 0.66), "scale": it.get("scale", 1)}
             for key in ("text", "tx", "ty"):  # callouts: label text and the point it points at
                 if key in it:
@@ -165,11 +167,14 @@ for gi, g in enumerate(groups):
             props.append(p)
         cam = cams[cam_i % len(cams)]
         cam_i += 1
+        if beat and 'camera' in beat:
+            cam = beat['camera']
+        chars = characters_for({"characters": beat['characters']} if beat else shot, shot.get('pose', 'stand'))
         # no more than two scenes in a row with the same camera move
         if len(scenes) >= 2 and scenes[-1]['camera']['move'] == cam == scenes[-2]['camera']['move']:
             cam = next(c for c in ['push-in', 'pan-left', 'pan-right', 'pull-out', 'static'] if c != cam)
         pose = poses[k % len(poses)]
-        bg = shot['bg']
+        bg = beat.get('bg', shot['bg']) if beat else shot['bg']
         if bg not in PALETTE:
             raise SystemExit(f"group {gi}: unknown background {bg!r}")
         # transitions: hard cut by default; a chapter break fades through black; a reveal flashes
@@ -179,7 +184,7 @@ for gi, g in enumerate(groups):
         if k == 0 and shot.get('flash'):
             trans, tdur = "flash", 0.4
         # identical visuals in a row are one shot: extend the previous scene instead of cutting to a copy
-        sig = json.dumps({"bg": bg, "props": props, "chars": characters_for(shot, pose)}, sort_keys=True)
+        sig = json.dumps({"bg": bg, "props": props, "chars": chars}, sort_keys=True)
         if scenes and scenes[-1].get("_sig") == sig:
             scenes[-1]["end"] = round(e, 2)
             scenes[-1]["narration"] += " " + text
@@ -191,7 +196,7 @@ for gi, g in enumerate(groups):
             "_sig": sig,
             "id": sid, "group": gi, "start": round(s, 2), "end": round(e, 2), "narration": text,
             "background": bg, "palette": PALETTE[bg], "props": props,
-            "characters": characters_for(shot, pose),
+            "characters": chars,
             "camera": {"move": cam, "amount": 0.12 if cam.startswith(("push", "pull")) else 0.06},
             "transitionIn": trans, "transitionDuration": tdur,
         })

@@ -387,6 +387,43 @@ WALK = {
     66: (0.42, 0.66), 72: (0.42, 0.30), 83: (0.42, 0.62), 88: (0.42, 0.60), 90: (0.30, 0.55),
 }
 
+# Beats (paragraph 1, the sample): each sentence group is cut into beats, one scene per beat, so the picture
+# changes every 2 to 3 seconds as the narration goes on. A beat has its own cast (action), props, setting and
+# camera. Props here are uncued: they are on screen for their beat. Keys are the first sentence of a group.
+def B(characters, props, bg=None, camera=None):
+    b = {"characters": list(characters), "props": list(props)}
+    if bg is not None:
+        b["bg"] = bg
+    if camera is not None:
+        b["camera"] = camera
+    return b
+
+
+BEATS = {
+    0: [  # 'It is about eleven at night, and you glance at the clock beside your bed.'
+        B([C("P", 0.36, "glance", 1, 0.765)], [P("bed", 0.36, 0.66), P("clock", 0.76, 0.44, 0.9), P("lamp", 0.92, 0.62, 0.8)], "nightroom", "push-in"),
+        B([C("P", 0.36, "walk", 1, 0.765, walk_to=0.50)], [P("bed", 0.36, 0.66), P("clock", 0.76, 0.44, 1.1)], "nightroom", "pan-right"),
+    ],
+    1: [  # 'Normally your eyelids would grow heavy and you would sleep until morning.'
+        B([C("P", 0.36, "sleep", 1, 0.765)], [P("bed", 0.36, 0.66), P("zzz", 0.62, 0.28, 1.0)], "nightroom", "static"),
+        B([C("P", 0.36, "sleep", 1, 0.765)], [P("bed", 0.36, 0.66), P("zzz", 0.66, 0.22, 1.2), P("plant", 0.88, 0.66, 0.9)], "nightroom", "pull-out"),
+        B([C("P", 0.36, "lie", 1, 0.765)], [P("bed", 0.36, 0.66), P("moon", 0.82, 0.30, 0.9), P("zzz", 0.56, 0.30, 0.9)], "nightroom", "pan-left"),
+    ],
+    2: [  # 'But tonight that urge to sleep never arrives.'
+        B([C("P", 0.36, "wide", 1, 0.765)], [P("bed", 0.36, 0.66), P("clock", 0.76, 0.40, 0.85)], "nightroom", "push-in"),
+        B([C("P", 0.36, "wide", 1, 0.765)], [P("bed", 0.36, 0.66), P("lamp", 0.92, 0.62, 0.8)], "nightroom", "pan-right"),
+    ],
+    3: [  # 'Three o'clock strikes, four o'clock strikes, and then the sun comes up.'
+        B([C("P", 0.40, "point", 1)], [P("sun", 0.76, 0.26, 1.0), P("passcar", 0.05, 0.86, 1.0, None)], "street", "pan-right"),
+        B([C("P", 0.40, "point", 1)], [P("sun", 0.50, 0.24, 1.1), P("passwalker", 0.10, 0.80, 1.0), P("tree", 0.91, 0.66, 0.9)], "street", "push-in"),
+    ],
+    4: [  # 'Your brain is still clear, and your body still feels fresh. Tonight and every night after, you never need sleep.'
+        B([C("P", 0.40, "stretch", 1)], [P("sun", 0.16, 0.26, 0.9), P("passpigeon", 0.92, 0.30, 1.0), P("plant", 0.88, 0.66, 0.9)], "sky", "pan-left"),
+        B([C("P", 0.40, "happy", 1)], [P("brain", 0.74, 0.30, 1.0), P("heart", 0.16, 0.40, 0.9)], "sky", "push-in"),
+        B([C("P", 0.40, "think", 1)], [P("bed", 0.14, 0.66), P("hourglass", 0.36, 0.44), P("calendar", 0.66, 0.34)], "room", "pan-right"),
+    ],
+}
+
 
 if __name__ == "__main__":
     for i, (x0, x1) in WALK.items():
@@ -398,6 +435,8 @@ if __name__ == "__main__":
         SHOTS[i]["props"] += [P(k, x, y, 0.9) for k, x, y in extra]
     for i, s in enumerate(SHOTS):
         s["camera"] = CAMS[i % len(CAMS)]
+    for i, bl in BEATS.items():
+        SHOTS[i]["beats"] = bl
     assert len(SHOTS) == N_SENTENCES, f"expected {N_SENTENCES} entries, got {len(SHOTS)}"
     with open("examples/tab01/shots.json", "w", encoding="utf-8") as f:
         json.dump(SHOTS, f, ensure_ascii=False, indent=1)
