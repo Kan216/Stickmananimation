@@ -1099,7 +1099,13 @@ export const Prop: React.FC<{
   // a cued floating prop pops in with a springy overshoot; the COVID character wobbles while it is on screen
   const pop = cued && !grounded ? (tSec < 0 ? 0 : spring({ frame: frame - delay, fps, config: { damping: 9, stiffness: 200, mass: 0.6 } })) : 1;
   // the COVID character wobbles; trees and plants sway a little in a breeze
-  const wobble = kind === "virus" ? Math.sin(tSec * 3) * 6 : kind === "tree" || kind === "plant" ? Math.sin(tSec * 1.2) * 1.2 : 0;
+  // idle life for every prop: each one has its own phase, so nothing moves in lockstep
+  const phase = (x * 12.9898 + scale * 78.233) % (Math.PI * 2);
+  const life = tSec > 0 ? Math.min(1, tSec / 0.6) : 0; // motion eases in after the prop appears
+  const floatY = grounded ? 0 : Math.sin(tSec * 1.1 + phase) * 6 * scale * life;
+  const breathe = 1 + Math.sin(tSec * 1.6 + phase) * 0.012 * life;
+  const idleTilt = Math.sin(tSec * 0.9 + phase) * 0.8 * life;
+  const wobble = (kind === "virus" ? Math.sin(tSec * 3) * 6 : kind === "tree" || kind === "plant" ? Math.sin(tSec * 1.2) * 1.2 : 0) + idleTilt;
   const appear = interpolate(tSec, [0, 0.12], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
   const sx = scale * (1 + ph.squash * 0.6);
   const sy = scale * (1 - ph.squash);
@@ -1116,7 +1122,7 @@ export const Prop: React.FC<{
       {grounded && (
         <ellipse cx={castX} cy={groundY + 2} rx={shadowW} ry={Math.max(3, 9 * scale * (1 - airborne * 0.5))} fill="#000" opacity={shadowOp} />
       )}
-      <g transform={`translate(${x} ${restY + ph.off * (grounded ? 1 : 0)}) rotate(${wobble}) scale(${sx * pop} ${sy * pop})`} opacity={appear}>
+      <g transform={`translate(${x} ${restY + ph.off * (grounded ? 1 : 0) + floatY}) rotate(${wobble}) scale(${sx * pop * breathe} ${sy * pop * breathe})`} opacity={appear}>
         {kind === "sun" && <circle r={190} fill={`url(#glow-${uid})`} />}
         <defs>
           {kind === "sun" && (
