@@ -4,6 +4,7 @@ import { Background } from "../shapes/Background";
 import { Prop, WaveArcs } from "../shapes/Props";
 import { Crowd } from "../shapes/Crowd";
 import { Ambient } from "../shapes/Ambient";
+import { Mover, MOVER_KINDS } from "../shapes/Movers";
 import { Beam, Bokeh, Bubble, Card, Label } from "../shapes/Callouts";
 import { StickFigure } from "./StickFigure";
 
@@ -124,7 +125,16 @@ function renderContent(scene: Scene, width: number, height: number, groundY: num
       {scene.props.map((p, i) => {
         const delay = p.at !== undefined ? Math.round(p.at * fps) : i * 4;
         const cued = p.at !== undefined;
-        if (mirror && (p.kind === "label" || p.kind === "card" || p.kind === "bubble")) return null;
+        if (mirror && (p.kind === "label" || p.kind === "card" || p.kind === "bubble" || MOVER_KINDS.includes(p.kind))) return null;
+        if (MOVER_KINDS.includes(p.kind)) {
+          // a passer-by crosses from its x to its tx (default: a step to the other side) over the whole scene
+          const prog = Math.min(1, Math.max(0, frame / sceneFrames));
+          const end = p.tx ?? (p.x < 0.5 ? p.x + 0.8 : p.x - 0.8);
+          const xf = p.x + (end - p.x) * prog;
+          return (
+            <Mover key={`${p.kind}-${i}`} kind={p.kind} x={xf * width} y={p.y * height} facing={end >= p.x ? 1 : -1} scale={p.scale * 1.4} />
+          );
+        }
         switch (p.kind) {
           case "waves":
             return <WaveArcs key={`waves-${i}`} x={p.x * width} y={p.y * height} scale={p.scale * 1.6} delay={i * 6} />;

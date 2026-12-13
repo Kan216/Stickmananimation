@@ -7,7 +7,7 @@ PROJECT = os.environ.get('PROJECT', 'burmese-animals')
 SB = json.load(open(f'public/projects/{PROJECT}/storyboard.json', encoding='utf-8'))
 ERRORS, WARN = [], []
 props_src = open('src/remotion/shapes/Props.tsx', encoding='utf-8').read()
-KINDS = set(re.findall(r'^  ([a-z]+): \(', props_src, re.M)) | {'waves', 'crowd', 'label', 'card', 'beam', 'bubble'}
+KINDS = set(re.findall(r'^  ([a-z]+): \(', props_src, re.M)) | {'waves', 'crowd', 'label', 'card', 'beam', 'bubble', 'passcar', 'passbike', 'passpigeon', 'passwalker'}
 CALLOUTS = {'label', 'card', 'bubble'}   # text pinned to a cued word; the text must be a word from that narration
 TRANSITIONS = {'cut', 'fade', 'black', 'flash', 'slide-left', 'slide-up'}
 _grounded_block = props_src[props_src.index('export const GROUNDED'):]
@@ -46,7 +46,7 @@ for i, s in enumerate(scenes):
                 ERRORS.append(f"{s['id']}: {p['kind']} has no text")
             elif p['text'] not in s['narration']:
                 ERRORS.append(f"{s['id']}: {p['kind']} text {p['text']!r} is not in the narration")
-        if p['kind'] not in GROUNDED | CALLOUTS | {'beam', 'crowd'} and p['y'] > 0.6:
+        if p['kind'] not in GROUNDED | CALLOUTS | {'beam', 'crowd', 'passcar', 'passbike', 'passpigeon', 'passwalker'} and p['y'] > 0.6:
             WARN.append(f"{s['id']}: floating {p['kind']} at y={p['y']} sits low")
         if 'at' in p:
             if not (0 <= p['at'] < d):
