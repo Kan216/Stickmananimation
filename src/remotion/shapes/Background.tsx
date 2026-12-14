@@ -18,7 +18,7 @@ export const Background: React.FC<{
   // interiors are left alone, a haze there would wash out the room
   const haze = kind === "night" ? "#34405f" : kind === "sunset" ? "#f6c99a" : kind === "snow" ? "#e4eef7" : "#e8f3f9";
   // interiors keep their own colours: a haze there would wash out the room
-  const INTERIOR = new Set(["room", "hall", "studio", "bedroom", "kitchen", "plain", "nightroom"]);
+  const INTERIOR = new Set(["room", "hall", "studio", "bedroom", "kitchen", "plain", "nightroom", "office", "hospital", "factory", "classroom"]);
   const layer = (factor: number, children: React.ReactNode) => (
     <g transform={`translate(${-pan * factor} 0)`}>
       {children}
@@ -70,6 +70,11 @@ export const Background: React.FC<{
         {kind === "bedroom" && <Bedroom W={W} H={H} layer={layer} />}
         {kind === "nightroom" && <NightRoom W={W} H={H} />}
         {kind === "kitchen" && <Kitchen W={W} H={H} layer={layer} />}
+        {kind === "office" && <Office W={W} H={H} layer={layer} />}
+        {kind === "hospital" && <Hospital W={W} H={H} layer={layer} />}
+        {kind === "factory" && <Factory W={W} H={H} layer={layer} />}
+        {kind === "farm" && <Farm W={W} H={H} layer={layer} />}
+        {kind === "classroom" && <Classroom W={W} H={H} layer={layer} />}
 
       </svg>
     </AbsoluteFill>
@@ -430,6 +435,260 @@ const Kitchen: React.FC<{ W: number; H: number; layer: LayerFn }> = ({ W, H, lay
               <rect key={i} x={-W + col * 80} y={floorY + row * 60} width={80} height={60} fill="#f4f4f4" />
             ) : null;
           })}
+        </>
+      ))}
+    </>
+  );
+};
+
+// Office: grey-blue wall with a row of windows and blinds, a wall clock, two desks with
+// monitors and chairs along the back, a filing cabinet and a water cooler, a pale carpet floor.
+const Office: React.FC<{ W: number; H: number; layer: LayerFn }> = ({ W, H, layer }) => {
+  const floorY = H * 0.74;
+  const desk = (x: number, key: string) => (
+    <g key={key}>
+      <rect x={x} y={floorY - H * 0.13} width={W * 0.16} height={H * 0.02} fill="#8a6a4a" />
+      <rect x={x + W * 0.01} y={floorY - H * 0.11} width={W * 0.012} height={H * 0.11} fill="#6e5238" />
+      <rect x={x + W * 0.138} y={floorY - H * 0.11} width={W * 0.012} height={H * 0.11} fill="#6e5238" />
+      <rect x={x + W * 0.04} y={floorY - H * 0.25} width={W * 0.08} height={H * 0.1} rx={4} fill="#2e3440" />
+      <rect x={x + W * 0.046} y={floorY - H * 0.24} width={W * 0.068} height={H * 0.08} fill="#7fb3e0" />
+      <rect x={x + W * 0.075} y={floorY - H * 0.15} width={W * 0.01} height={H * 0.02} fill="#2e3440" />
+      <rect x={x + W * 0.05} y={floorY - H * 0.06} width={W * 0.06} height={H * 0.06} rx={6} fill="#3b4a6b" opacity={0.85} />
+    </g>
+  );
+  return (
+    <>
+      <rect x={-W} y={0} width={3 * W} height={floorY} fill="#dfe4e8" />
+      {layer(0.35, (
+        <>
+          {[0.08, 0.36, 0.64].map((fx, i) => (
+            <g key={`w${i}`}>
+              <rect x={W * fx} y={H * 0.1} width={W * 0.22} height={H * 0.3} fill="#a9d6ee" stroke="#b8c2cc" strokeWidth={8} />
+              {Array.from({ length: 9 }, (_, j) => (
+                <rect key={j} x={W * fx} y={H * 0.1 + j * H * 0.026} width={W * 0.22} height={H * 0.012} fill="#f4f6f8" opacity={0.85} />
+              ))}
+            </g>
+          ))}
+          <circle cx={W * 0.93} cy={H * 0.18} r={H * 0.05} fill="#fff" stroke="#2e3440" strokeWidth={5} />
+          <line x1={W * 0.93} y1={H * 0.18} x2={W * 0.93} y2={H * 0.145} stroke="#2e3440" strokeWidth={4} />
+          <line x1={W * 0.93} y1={H * 0.18} x2={W * 0.945} y2={H * 0.19} stroke="#2e3440" strokeWidth={4} />
+          <rect x={-W} y={floorY - H * 0.02} width={3 * W} height={H * 0.02} fill="#b8c2cc" />
+        </>
+      ))}
+      {layer(0.6, (
+        <>
+          {desk(W * 0.02, "d1")}
+          {desk(W * 0.78, "d2")}
+          <rect x={W * 0.24} y={floorY - H * 0.22} width={W * 0.06} height={H * 0.22} fill="#9aa6b2" />
+          {[0, 1, 2].map((j) => <rect key={j} x={W * 0.25} y={floorY - H * 0.2 + j * H * 0.07} width={W * 0.04} height={H * 0.05} fill="#b8c2cc" />)}
+          <rect x={W * 0.7} y={floorY - H * 0.14} width={W * 0.035} height={H * 0.14} fill="#c9d2da" />
+          <rect x={W * 0.703} y={floorY - H * 0.21} width={W * 0.029} height={H * 0.07} rx={8} fill="#8fc6ea" opacity={0.9} />
+        </>
+      ))}
+      {layer(1, (
+        <>
+          <rect x={-W} y={floorY} width={3 * W} height={H - floorY} fill="#c7ccd3" />
+          {Array.from({ length: 20 }, (_, i) => (
+            <line key={i} x1={-W + i * W * 0.15} y1={H} x2={W * 0.5 + (i - 10) * W * 0.04} y2={floorY} stroke="#b3b9c2" strokeWidth={2} />
+          ))}
+        </>
+      ))}
+    </>
+  );
+};
+
+// Hospital ward: mint wall with a red-cross sign, a window, a hospital bed with rails,
+// a drip stand, a privacy curtain on a rail, and a pale tiled floor.
+const Hospital: React.FC<{ W: number; H: number; layer: LayerFn }> = ({ W, H, layer }) => {
+  const floorY = H * 0.74;
+  return (
+    <>
+      <rect x={-W} y={0} width={3 * W} height={floorY} fill="#dcefe9" />
+      <rect x={-W} y={floorY - H * 0.24} width={3 * W} height={H * 0.24} fill="#c4e2d8" />
+      {layer(0.35, (
+        <>
+          <rect x={W * 0.42} y={H * 0.08} width={W * 0.08} height={H * 0.12} rx={8} fill="#fff" />
+          <rect x={W * 0.452} y={H * 0.095} width={W * 0.016} height={H * 0.09} fill="#d1473a" />
+          <rect x={W * 0.43} y={H * 0.13} width={W * 0.06} height={H * 0.022} fill="#d1473a" />
+          <rect x={W * 0.6} y={H * 0.12} width={W * 0.2} height={H * 0.28} fill="#a9d6ee" stroke="#f4f8fb" strokeWidth={10} />
+          <line x1={W * 0.7} y1={H * 0.12} x2={W * 0.7} y2={H * 0.4} stroke="#f4f8fb" strokeWidth={8} />
+          <line x1={-W} y1={H * 0.06} x2={W * 0.34} y2={H * 0.06} stroke="#9aa6b2" strokeWidth={6} />
+          {Array.from({ length: 7 }, (_, i) => (
+            <rect key={i} x={W * 0.02 + i * W * 0.04} y={H * 0.06} width={W * 0.04} height={floorY - H * 0.08} fill={i % 2 ? "#9fcfe0" : "#b6dbe8"} opacity={0.9} />
+          ))}
+        </>
+      ))}
+      {layer(0.6, (
+        <>
+          <rect x={W * 0.78} y={floorY - H * 0.18} width={W * 0.2} height={H * 0.05} rx={10} fill="#f4f8fb" stroke="#9aa6b2" strokeWidth={4} />
+          <rect x={W * 0.78} y={floorY - H * 0.21} width={W * 0.05} height={H * 0.04} rx={10} fill="#ffffff" />
+          <rect x={W * 0.775} y={floorY - H * 0.27} width={W * 0.01} height={H * 0.27} fill="#7d8ea0" />
+          <rect x={W * 0.975} y={floorY - H * 0.22} width={W * 0.01} height={H * 0.22} fill="#7d8ea0" />
+          <rect x={W * 0.79} y={floorY - H * 0.13} width={W * 0.18} height={H * 0.13} fill="#7d8ea0" opacity={0.25} />
+          <rect x={W * 0.73} y={floorY - H * 0.4} width={W * 0.006} height={H * 0.4} fill="#7d8ea0" />
+          <rect x={W * 0.718} y={floorY - H * 0.4} width={W * 0.03} height={H * 0.008} fill="#7d8ea0" />
+          <rect x={W * 0.722} y={floorY - H * 0.39} width={W * 0.022} height={H * 0.06} rx={8} fill="#cfe8f5" stroke="#7d8ea0" strokeWidth={2} />
+        </>
+      ))}
+      {layer(1, (
+        <>
+          <rect x={-W} y={floorY} width={3 * W} height={H - floorY} fill="#eef4f2" />
+          {Array.from({ length: 40 }, (_, i) => (
+            <line key={i} x1={-W + i * W * 0.075} y1={floorY} x2={-W + i * W * 0.075} y2={H} stroke="#d6e2de" strokeWidth={2} />
+          ))}
+          <line x1={-W} y1={floorY + H * 0.1} x2={2 * W} y2={floorY + H * 0.1} stroke="#d6e2de" strokeWidth={2} />
+        </>
+      ))}
+    </>
+  );
+};
+
+// Factory floor: steel wall with tall windows, pipes and a hazard-striped beam, gears,
+// a conveyor belt carrying boxes and a jointed robot arm, a concrete floor with a yellow line.
+const Factory: React.FC<{ W: number; H: number; layer: LayerFn }> = ({ W, H, layer }) => {
+  const floorY = H * 0.74;
+  const gear = (cx: number, cy: number, r: number, key: string) => (
+    <g key={key}>
+      {Array.from({ length: 8 }, (_, i) => (
+        <rect key={i} x={cx - r * 0.18} y={cy - r * 1.25} width={r * 0.36} height={r * 0.4} fill="#6b7480"
+          transform={`rotate(${i * 45} ${cx} ${cy})`} />
+      ))}
+      <circle cx={cx} cy={cy} r={r} fill="#6b7480" />
+      <circle cx={cx} cy={cy} r={r * 0.35} fill="#9aa3ad" />
+    </g>
+  );
+  return (
+    <>
+      <rect x={-W} y={0} width={3 * W} height={floorY} fill="#9aa3ad" />
+      {layer(0.3, (
+        <>
+          {Array.from({ length: 6 }, (_, i) => (
+            <g key={i}>
+              <rect x={-W * 0.2 + i * W * 0.24} y={H * 0.06} width={W * 0.14} height={H * 0.3} fill="#cfe0ee" opacity={0.9} />
+              <line x1={-W * 0.2 + i * W * 0.24 + W * 0.07} y1={H * 0.06} x2={-W * 0.2 + i * W * 0.24 + W * 0.07} y2={H * 0.36} stroke="#7d8790" strokeWidth={6} />
+            </g>
+          ))}
+          <rect x={-W} y={H * 0.4} width={3 * W} height={H * 0.035} fill="#f2a33a" />
+          {Array.from({ length: 60 }, (_, i) => (
+            <polygon key={i} points={`${-W + i * 60},${H * 0.4} ${-W + i * 60 + 30},${H * 0.4} ${-W + i * 60},${H * 0.435}`} fill="#2e3440" />
+          ))}
+          <rect x={-W} y={H * 0.46} width={3 * W} height={H * 0.02} fill="#7d8790" />
+          <rect x={-W} y={H * 0.5} width={3 * W} height={H * 0.012} fill="#b0763a" />
+          {gear(W * 0.12, H * 0.58, H * 0.05, "g1")}
+          {gear(W * 0.19, H * 0.55, H * 0.03, "g2")}
+        </>
+      ))}
+      {layer(0.65, (
+        <>
+          <rect x={W * 0.35} y={floorY - H * 0.1} width={W * 0.6} height={H * 0.05} rx={H * 0.025} fill="#3b4048" />
+          {Array.from({ length: 12 }, (_, i) => (
+            <circle key={i} cx={W * 0.37 + i * W * 0.051} cy={floorY - H * 0.075} r={H * 0.016} fill="#6b7480" />
+          ))}
+          {[0.4, 0.55, 0.7, 0.85].map((fx, i) => (
+            <g key={`b${i}`}>
+              <rect x={W * fx} y={floorY - H * 0.17} width={W * 0.06} height={H * 0.07} fill="#c99a5b" />
+              <line x1={W * fx} y1={floorY - H * 0.135} x2={W * (fx + 0.06)} y2={floorY - H * 0.135} stroke="#a77b42" strokeWidth={4} />
+            </g>
+          ))}
+          <rect x={W * 0.36} y={floorY - H * 0.05} width={W * 0.02} height={H * 0.05} fill="#3b4048" />
+          <rect x={W * 0.92} y={floorY - H * 0.05} width={W * 0.02} height={H * 0.05} fill="#3b4048" />
+          {/* robot arm above the belt */}
+          <rect x={W * 0.6} y={floorY - H * 0.5} width={W * 0.05} height={H * 0.04} fill="#f2a33a" />
+          <rect x={W * 0.618} y={floorY - H * 0.46} width={W * 0.014} height={H * 0.16} fill="#f2a33a" transform={`rotate(-25 ${W * 0.625} ${floorY - H * 0.46})`} />
+          <rect x={W * 0.66} y={floorY - H * 0.33} width={W * 0.012} height={H * 0.11} fill="#e0892a" transform={`rotate(20 ${W * 0.666} ${floorY - H * 0.33})`} />
+          <circle cx={W * 0.663} cy={floorY - H * 0.33} r={H * 0.018} fill="#3b4048" />
+        </>
+      ))}
+      {layer(1, (
+        <>
+          <rect x={-W} y={floorY} width={3 * W} height={H - floorY} fill="#7d858e" />
+          <rect x={-W} y={floorY + H * 0.12} width={3 * W} height={H * 0.012} fill="#f2c14e" />
+        </>
+      ))}
+    </>
+  );
+};
+
+// Farm: a rice paddy under the sky; far hills, a farmhouse on stilts, terraced green rows with
+// water between them, rice seedlings in the near row, and a dirt bund the figure stands on.
+const Farm: React.FC<{ W: number; H: number; layer: LayerFn }> = ({ W, H, layer }) => {
+  const groundY = H * 0.8;
+  return (
+    <>
+      <rect x={-W} y={0} width={3 * W} height={H} fill="url(#bg-sky-day)" />
+      {layer(0.15, (
+        <>
+          <ellipse cx={W * 0.2} cy={H * 0.5} rx={W * 0.5} ry={H * 0.2} fill="#8fb8a0" />
+          <ellipse cx={W * 0.85} cy={H * 0.52} rx={W * 0.55} ry={H * 0.22} fill="#7faa90" />
+        </>
+      ))}
+      {layer(0.35, (
+        <>
+          <rect x={W * 0.7} y={H * 0.42} width={W * 0.1} height={H * 0.07} fill="#b0763a" />
+          <polygon points={`${W * 0.68},${H * 0.43} ${W * 0.75},${H * 0.36} ${W * 0.82},${H * 0.43}`} fill="#7a4c28" />
+          {[0.71, 0.74, 0.77, 0.79].map((fx, i) => <rect key={i} x={W * fx} y={H * 0.49} width={W * 0.006} height={H * 0.05} fill="#7a4c28" />)}
+          {Array.from({ length: 4 }, (_, i) => (
+            <g key={i}>
+              <rect x={-W} y={H * (0.54 + i * 0.06)} width={3 * W} height={H * 0.045} fill={i % 2 ? "#8cc26b" : "#7bb35e"} />
+              <rect x={-W} y={H * (0.585 + i * 0.06)} width={3 * W} height={H * 0.015} fill="#a9d6ee" opacity={0.8} />
+            </g>
+          ))}
+        </>
+      ))}
+      {layer(1, (
+        <>
+          <rect x={-W} y={groundY} width={3 * W} height={H - groundY} fill="#b98a5a" />
+          {Array.from({ length: 50 }, (_, i) => (
+            <g key={i}>
+              <line x1={-W + i * 60} y1={groundY - 4} x2={-W + i * 60 - 8} y2={groundY - 30} stroke="#5f9e4a" strokeWidth={4} />
+              <line x1={-W + i * 60} y1={groundY - 4} x2={-W + i * 60 + 8} y2={groundY - 28} stroke="#6fae5a" strokeWidth={4} />
+            </g>
+          ))}
+        </>
+      ))}
+    </>
+  );
+};
+
+// Classroom: cream wall with a green chalkboard (chalk lines and a sum), a world map, a clock,
+// rows of small desks, and a wood floor.
+const Classroom: React.FC<{ W: number; H: number; layer: LayerFn }> = ({ W, H, layer }) => {
+  const floorY = H * 0.74;
+  return (
+    <>
+      <rect x={-W} y={0} width={3 * W} height={floorY} fill="#efe3c8" />
+      {layer(0.35, (
+        <>
+          <rect x={W * 0.18} y={H * 0.1} width={W * 0.5} height={H * 0.3} fill="#2f5d46" stroke="#8a5a33" strokeWidth={12} />
+          <path d={`M ${W * 0.22} ${H * 0.18} q ${W * 0.04} ${-H * 0.04} ${W * 0.08} 0 t ${W * 0.08} 0`} stroke="#eaf2ea" strokeWidth={5} fill="none" />
+          <line x1={W * 0.22} y1={H * 0.26} x2={W * 0.42} y2={H * 0.26} stroke="#eaf2ea" strokeWidth={4} />
+          <line x1={W * 0.22} y1={H * 0.31} x2={W * 0.36} y2={H * 0.31} stroke="#eaf2ea" strokeWidth={4} />
+          <text x={W * 0.5} y={H * 0.29} fontSize={H * 0.07} fill="#eaf2ea" fontFamily="sans-serif">2+2</text>
+          <rect x={W * 0.18} y={H * 0.4} width={W * 0.5} height={H * 0.015} fill="#8a5a33" />
+          <rect x={W * 0.74} y={H * 0.12} width={W * 0.16} height={H * 0.18} fill="#cfe0ee" stroke="#8a5a33" strokeWidth={6} />
+          <ellipse cx={W * 0.79} cy={H * 0.2} rx={W * 0.03} ry={H * 0.04} fill="#8cc26b" />
+          <ellipse cx={W * 0.85} cy={H * 0.23} rx={W * 0.025} ry={H * 0.035} fill="#8cc26b" />
+          <circle cx={W * 0.08} cy={H * 0.18} r={H * 0.05} fill="#fff" stroke="#2e3440" strokeWidth={5} />
+          <line x1={W * 0.08} y1={H * 0.18} x2={W * 0.08} y2={H * 0.145} stroke="#2e3440" strokeWidth={4} />
+        </>
+      ))}
+      {layer(0.7, (
+        <>
+          {[0.05, 0.3, 0.75].map((fx, i) => (
+            <g key={i}>
+              <rect x={W * fx} y={floorY - H * 0.1} width={W * 0.12} height={H * 0.018} fill="#b0763a" />
+              <rect x={W * (fx + 0.01)} y={floorY - H * 0.085} width={W * 0.01} height={H * 0.085} fill="#8a5a33" />
+              <rect x={W * (fx + 0.1)} y={floorY - H * 0.085} width={W * 0.01} height={H * 0.085} fill="#8a5a33" />
+            </g>
+          ))}
+        </>
+      ))}
+      {layer(1, (
+        <>
+          <rect x={-W} y={floorY} width={3 * W} height={H - floorY} fill="#d9a77a" />
+          {Array.from({ length: 14 }, (_, i) => (
+            <line key={i} x1={-W + i * W * 0.3} y1={H} x2={W * 0.5 + (i - 7) * W * 0.05} y2={floorY} stroke="#c4935f" strokeWidth={3} opacity={0.5} />
+          ))}
         </>
       ))}
     </>

@@ -1,551 +1,136 @@
 [
  {
-  "meaning": "0 You hear the alarm clock beside your bed this morning.",
+  "meaning": "0 This morning, the moment the alarm beside your bed rings, how do you feel?",
   "bg": "bedroom",
   "characters": [
    {
     "who": "P",
-    "x": 0.4,
-    "pose": "stretch",
-    "facing": 1,
-    "y": 0.74
-   }
-  ],
-  "props": [
-   {
-    "kind": "clock",
-    "x": 0.2,
-    "y": 0.34,
-    "scale": 1.0
-   },
-   {
-    "kind": "bed",
-    "x": 0.6,
-    "y": 0.66,
-    "scale": 1.0
-   }
-  ],
-  "flash": false,
-  "camera": "push-in"
- },
- {
-  "meaning": "1 Did you jump up ready for work, or press snooze?",
-  "bg": "bedroom",
-  "characters": [
-   {
-    "who": "P",
-    "x": 0.4,
-    "pose": "think",
-    "facing": 1,
-    "y": 0.74
-   }
-  ],
-  "props": [
-   {
-    "kind": "phone",
-    "x": 0.76,
-    "y": 0.54,
-    "scale": 0.9
-   },
-   {
-    "kind": "clock",
-    "x": 0.2,
-    "y": 0.34,
-    "scale": 1.0
-   }
-  ],
-  "flash": false,
-  "camera": "static"
- },
- {
-  "meaning": "2 Traffic jams, endless tasks, month-end deadlines.",
-  "bg": "street",
-  "characters": [
-   {
-    "who": "P",
-    "x": 0.4,
-    "pose": "stand",
-    "facing": 1
-   }
-  ],
-  "props": [
-   {
-    "kind": "car",
-    "x": 0.2,
-    "y": 0.86,
-    "scale": 1.0
-   },
-   {
-    "kind": "calendar",
-    "x": 0.78,
-    "y": 0.34,
-    "scale": 1.0
-   }
-  ],
-  "flash": false,
-  "camera": "pan-right"
- },
- {
-  "meaning": "3 Imagine no alarm tomorrow morning.",
-  "bg": "bedroom",
-  "characters": [
-   {
-    "who": "P",
-    "x": 0.4,
-    "pose": "stretch",
-    "facing": 1,
-    "y": 0.74
-   }
-  ],
-  "props": [
-   {
-    "kind": "bed",
-    "x": 0.62,
-    "y": 0.66,
-    "scale": 1.0
-   },
-   {
-    "kind": "sun",
-    "x": 0.2,
-    "y": 0.26,
-    "scale": 0.8
-   }
-  ],
-  "flash": false,
-  "camera": "pull-out"
- },
- {
-  "meaning": "4 For the next three hundred and sixty-five days.",
-  "bg": "sky",
-  "characters": [
-   {
-    "who": "P",
-    "x": 0.4,
-    "pose": "wide",
-    "facing": 1
-   }
-  ],
-  "props": [
-   {
-    "kind": "calendar",
-    "x": 0.72,
-    "y": 0.3,
-    "scale": 1.0
-   },
-   {
-    "kind": "moon",
-    "x": 0.22,
-    "y": 0.26,
-    "scale": 0.9
-   }
-  ],
-  "flash": false,
-  "camera": "pan-left"
- },
- {
-  "meaning": "5 Within a year, your rent, electricity, water and food bills are paid by a fund.",
-  "bg": "room",
-  "characters": [
-   {
-    "who": "P",
-    "x": 0.4,
-    "pose": "happy",
-    "facing": 1
-   }
-  ],
-  "props": [
-   {
-    "kind": "house",
-    "x": 0.22,
-    "y": 0.66,
-    "scale": 1.0
-   },
-   {
-    "kind": "coin",
-    "x": 0.76,
-    "y": 0.4,
-    "scale": 0.9
-   }
-  ],
-  "flash": false,
-  "camera": "push-in"
- },
- {
-  "meaning": "6 Not only you, but everyone on Earth rests from work for a whole year.",
-  "bg": "street",
-  "characters": [
-   {
-    "who": "P",
-    "x": 0.36,
-    "pose": "wave",
-    "facing": 1
-   },
-   {
-    "who": "F",
-    "x": 0.66,
-    "pose": "wave",
-    "facing": -1
-   }
-  ],
-  "props": [
-   {
-    "kind": "globe",
-    "x": 0.8,
-    "y": 0.34,
-    "scale": 1.0
-   },
-   {
-    "kind": "family",
-    "x": 0.22,
-    "y": 0.66,
-    "scale": 1.0
-   }
-  ],
-  "flash": false,
-  "camera": "static"
- },
- {
-  "meaning": "7 At first, it is the dream every human has had: a pure holiday.",
-  "bg": "bedroom",
-  "characters": [
-   {
-    "who": "P",
-    "x": 0.4,
+    "x": 0.42,
     "pose": "lie",
-    "facing": 1,
-    "y": 0.74
+    "facing": 1
    }
   ],
   "props": [
    {
     "kind": "bed",
-    "x": 0.44,
+    "x": 0.42,
     "y": 0.66,
-    "scale": 1.1
+    "scale": 1.2
    },
-   {
-    "kind": "dream",
-    "x": 0.74,
-    "y": 0.3,
-    "scale": 1.0
-   }
-  ],
-  "flash": false,
-  "camera": "pan-right"
- },
- {
-  "meaning": "8 It feels like a paid year off, a well-earned break.",
-  "bg": "sunset",
-  "characters": [
-   {
-    "who": "P",
-    "x": 0.4,
-    "pose": "sit",
-    "facing": 1,
-    "y": 0.74
-   }
-  ],
-  "props": [
-   {
-    "kind": "sofa",
-    "x": 0.64,
-    "y": 0.66,
-    "scale": 1.0
-   },
-   {
-    "kind": "sun",
-    "x": 0.2,
-    "y": 0.24,
-    "scale": 0.9
-   }
-  ],
-  "flash": false,
-  "camera": "pull-out"
- },
- {
-  "meaning": "9 But after the first week of comfort, think further ahead.",
-  "bg": "room",
-  "characters": [
-   {
-    "who": "P",
-    "x": 0.4,
-    "pose": "think",
-    "facing": 1
-   }
-  ],
-  "props": [
    {
     "kind": "clock",
-    "x": 0.76,
-    "y": 0.34,
-    "scale": 1.0
-   },
-   {
-    "kind": "book",
-    "x": 0.22,
-    "y": 0.56,
-    "scale": 0.9
-   }
-  ],
-  "flash": false,
-  "camera": "pan-left"
- },
- {
-  "meaning": "10 If everyone could live a year without working, what would happen?",
-  "bg": "plain",
-  "characters": [
-   {
-    "who": "P",
-    "x": 0.4,
-    "pose": "point",
-    "facing": 1
-   }
-  ],
-  "props": [
-   {
-    "kind": "plant",
-    "x": 0.22,
-    "y": 0.66,
-    "scale": 1.0
-   },
-   {
-    "kind": "globe",
-    "x": 0.76,
-    "y": 0.34,
-    "scale": 1.0
+    "x": 0.7,
+    "y": 0.36,
+    "scale": 1.1,
+    "cue": "နှိုးစက်သံ"
    }
   ],
   "flash": false,
   "camera": "push-in"
  },
  {
-  "meaning": "11 Our economy, our skills, and our life goals would all be tested.",
-  "bg": "night",
-  "characters": [
-   {
-    "who": "P",
-    "x": 0.4,
-    "pose": "point",
-    "facing": 1
-   }
-  ],
-  "props": [
-   {
-    "kind": "chart",
-    "x": 0.22,
-    "y": 0.36,
-    "scale": 1.0
-   },
-   {
-    "kind": "gradcap",
-    "x": 0.74,
-    "y": 0.3,
-    "scale": 0.9
-   }
-  ],
-  "flash": false,
-  "camera": "static"
- },
- {
-  "meaning": "12 Today, we step together into a world with no work for a year.",
-  "bg": "sky",
-  "characters": [
-   {
-    "who": "P",
-    "x": 0.4,
-    "pose": "walk",
-    "facing": 1
-   }
-  ],
-  "props": [
-   {
-    "kind": "globe",
-    "x": 0.78,
-    "y": 0.34,
-    "scale": 1.0
-   },
-   {
-    "kind": "pole",
-    "x": 0.2,
-    "y": 0.66,
-    "scale": 1.0
-   }
-  ],
-  "flash": false,
-  "camera": "pan-right"
- },
- {
-  "meaning": "13 Why? Because we want to know what happens if we stop working.",
-  "bg": "street",
-  "characters": [
-   {
-    "who": "P",
-    "x": 0.4,
-    "pose": "think",
-    "facing": -1
-   }
-  ],
-  "props": [
-   {
-    "kind": "shop",
-    "x": 0.74,
-    "y": 0.66,
-    "scale": 1.0
-   },
-   {
-    "kind": "stall",
-    "x": 0.22,
-    "y": 0.66,
-    "scale": 0.9
-   }
-  ],
-  "flash": false,
-  "camera": "pull-out"
- },
- {
-  "meaning": "14 Looking back at history, humans spent far more time resting than we do today.",
-  "bg": "plain",
+  "meaning": "1 Do you jump up for work, or switch off the alarm and stay under the blanket ten more minutes?",
+  "bg": "bedroom",
   "characters": [
    {
     "who": "P",
     "x": 0.4,
     "pose": "sit",
-    "facing": 1,
-    "y": 0.74
-   }
-  ],
-  "props": [
-   {
-    "kind": "tree",
-    "x": 0.2,
-    "y": 0.66,
-    "scale": 1.0
-   },
-   {
-    "kind": "fish",
-    "x": 0.78,
-    "y": 0.6,
-    "scale": 0.9
-   }
-  ],
-  "flash": false,
-  "camera": "pan-left"
- },
- {
-  "meaning": "15 Anthropologists found that early hunter-gatherers hunted and gathered for only a few hours a day.",
-  "bg": "plain",
-  "characters": [
-   {
-    "who": "P",
-    "x": 0.4,
-    "pose": "point",
     "facing": 1
    }
   ],
   "props": [
    {
-    "kind": "tree",
-    "x": 0.78,
+    "kind": "bed",
+    "x": 0.42,
     "y": 0.66,
-    "scale": 1.0
+    "scale": 1.2
    },
    {
-    "kind": "family",
-    "x": 0.22,
-    "y": 0.66,
-    "scale": 1.0
-   }
-  ],
-  "flash": false,
-  "camera": "push-in"
- },
- {
-  "meaning": "16 The rest of their time went to sleep, stories, and building friendships.",
-  "bg": "sunset",
-  "characters": [
-   {
-    "who": "P",
-    "x": 0.4,
-    "pose": "read",
-    "facing": 1,
-    "y": 0.74
-   }
-  ],
-  "props": [
-   {
-    "kind": "family",
-    "x": 0.22,
-    "y": 0.66,
-    "scale": 1.0
-   },
-   {
-    "kind": "book",
+    "kind": "clock",
     "x": 0.72,
-    "y": 0.52,
-    "scale": 0.9
-   }
-  ],
-  "flash": false,
-  "camera": "static"
- },
- {
-  "meaning": "17 Later, with farming, and especially in the eighteenth and nineteenth centuries, work grew longer.",
-  "bg": "plain",
-  "characters": [
-   {
-    "who": "P",
-    "x": 0.4,
-    "pose": "carry",
-    "facing": 1
-   }
-  ],
-  "props": [
-   {
-    "kind": "plant",
-    "x": 0.2,
-    "y": 0.66,
-    "scale": 1.0
-   },
-   {
-    "kind": "shovel",
-    "x": 0.76,
-    "y": 0.66,
-    "scale": 1.0
-   }
-  ],
-  "flash": false,
-  "camera": "pan-right"
- },
- {
-  "meaning": "18 In 1930, the famous economist John Maynard Keynes predicted that we would work only about fifteen hours a week.",
-  "bg": "street",
-  "characters": [
-   {
-    "who": "P",
-    "x": 0.4,
-    "pose": "point",
-    "facing": 1
-   }
-  ],
-  "props": [
-   {
-    "kind": "board",
-    "x": 0.74,
     "y": 0.36,
     "scale": 1.0
    },
    {
-    "kind": "clock",
-    "x": 0.22,
+    "kind": "zzz",
+    "x": 0.3,
     "y": 0.3,
     "scale": 0.9
    }
   ],
   "flash": false,
-  "camera": "pull-out"
+  "camera": "pan-right",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.24,
+      "pose": "walk",
+      "facing": 1,
+      "walk_to": 0.62
+     }
+    ],
+    "props": [
+     {
+      "kind": "briefcase",
+      "x": 0.84,
+      "y": 0.66,
+      "scale": 0.9
+     },
+     {
+      "kind": "sun",
+      "x": 0.86,
+      "y": 0.2,
+      "scale": 0.8
+     },
+     {
+      "kind": "passcar",
+      "x": 0.98,
+      "y": 0.86,
+      "scale": 1.0,
+      "tx": 0.04
+     }
+    ],
+    "bg": "street",
+    "camera": "pan-right"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.42,
+      "pose": "sleep",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "bed",
+      "x": 0.42,
+      "y": 0.66,
+      "scale": 1.2
+     },
+     {
+      "kind": "zzz",
+      "x": 0.56,
+      "y": 0.3,
+      "scale": 0.9
+     },
+     {
+      "kind": "clock",
+      "x": 0.72,
+      "y": 0.36,
+      "scale": 0.9
+     }
+    ],
+    "camera": "pull-out"
+   }
+  ]
  },
  {
-  "meaning": "19 Yet even in the twenty-first century, people are still busier and more tired than ever.",
+  "meaning": "2 Forget the traffic, the endless tasks and the month-end accounts for a moment.",
   "bg": "street",
   "characters": [
    {
@@ -557,44 +142,265 @@
   ],
   "props": [
    {
+    "kind": "calendar",
+    "x": 0.78,
+    "y": 0.3,
+    "scale": 1.0
+   },
+   {
     "kind": "briefcase",
-    "x": 0.74,
+    "x": 0.56,
     "y": 0.66,
     "scale": 0.9
    },
    {
+    "kind": "passcar",
+    "x": 0.02,
+    "y": 0.86,
+    "scale": 1.0,
+    "tx": 0.96
+   },
+   {
+    "kind": "passbike",
+    "x": 0.98,
+    "y": 0.86,
+    "scale": 0.9,
+    "tx": 0.1
+   }
+  ],
+  "flash": false,
+  "camera": "pull-out",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "sad",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "car",
+      "x": 0.7,
+      "y": 0.86,
+      "scale": 1.0
+     },
+     {
+      "kind": "passcar",
+      "x": 0.02,
+      "y": 0.86,
+      "scale": 1.0,
+      "tx": 0.96
+     },
+     {
+      "kind": "passbike",
+      "x": 0.98,
+      "y": 0.86,
+      "scale": 1.0,
+      "tx": 0.1
+     }
+    ],
+    "bg": "street",
+    "camera": "pan-right"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "type",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "laptop",
+      "x": 0.62,
+      "y": 0.66,
+      "scale": 0.9
+     },
+     {
+      "kind": "calendar",
+      "x": 0.84,
+      "y": 0.3,
+      "scale": 0.9
+     }
+    ],
+    "bg": "office",
+    "camera": "push-in"
+   }
+  ]
+ },
+ {
+  "meaning": "3 From tomorrow morning you no longer need an alarm.",
+  "bg": "bedroom",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.44,
+    "pose": "stretch",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "bed",
+    "x": 0.3,
+    "y": 0.66,
+    "scale": 1.1
+   },
+   {
+    "kind": "sun",
+    "x": 0.8,
+    "y": 0.24,
+    "scale": 0.9
+   },
+   {
     "kind": "clock",
-    "x": 0.22,
-    "y": 0.3,
-    "scale": 1.0
+    "x": 0.62,
+    "y": 0.36,
+    "scale": 0.9
    }
   ],
   "flash": false,
   "camera": "pan-left"
  },
  {
-  "meaning": "20 They are still exhausted, still worn down.",
-  "bg": "room",
+  "meaning": "4 For the next three hundred and sixty-five days.",
+  "bg": "sky",
   "characters": [
    {
     "who": "P",
-    "x": 0.4,
-    "pose": "lie",
+    "x": 0.36,
+    "pose": "walk",
     "facing": 1,
-    "y": 0.74
+    "walk_to": 0.56
    }
   ],
   "props": [
    {
-    "kind": "bed",
-    "x": 0.6,
+    "kind": "calendar",
+    "x": 0.78,
+    "y": 0.3,
+    "scale": 1.1,
+    "cue": "ရက်ပေါင်း"
+   },
+   {
+    "kind": "tree",
+    "x": 0.12,
     "y": 0.66,
     "scale": 1.0
    },
    {
-    "kind": "zzz",
-    "x": 0.74,
-    "y": 0.3,
+    "kind": "passpigeon",
+    "x": 0.95,
+    "y": 0.24,
+    "scale": 1.0,
+    "tx": 0.2
+   }
+  ],
+  "flash": false,
+  "camera": "static",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.36,
+      "pose": "walk",
+      "facing": 1,
+      "walk_to": 0.56
+     }
+    ],
+    "props": [
+     {
+      "kind": "calendar",
+      "x": 0.78,
+      "y": 0.3,
+      "scale": 1.1
+     },
+     {
+      "kind": "tree",
+      "x": 0.12,
+      "y": 0.66,
+      "scale": 1.0
+     },
+     {
+      "kind": "passpigeon",
+      "x": 0.95,
+      "y": 0.24,
+      "scale": 1.0,
+      "tx": 0.2
+     }
+    ],
+    "bg": "sky",
+    "camera": "pan-right"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.36,
+      "pose": "happy",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "fridge",
+      "x": 0.8,
+      "y": 0.66,
+      "scale": 1.0
+     },
+     {
+      "kind": "coin",
+      "x": 0.56,
+      "y": 0.32,
+      "scale": 1.0
+     },
+     {
+      "kind": "table",
+      "x": 0.58,
+      "y": 0.66,
+      "scale": 1.0
+     }
+    ],
+    "bg": "kitchen",
+    "camera": "push-in"
+   }
+  ]
+ },
+ {
+  "meaning": "5 Within a year, your rent, bills and food are all covered.",
+  "bg": "kitchen",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.36,
+    "pose": "happy",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "fridge",
+    "x": 0.8,
+    "y": 0.66,
+    "scale": 1.0
+   },
+   {
+    "kind": "coin",
+    "x": 0.56,
+    "y": 0.32,
+    "scale": 1.0,
+    "cue": "အိမ်လခ"
+   },
+   {
+    "kind": "table",
+    "x": 0.58,
+    "y": 0.66,
     "scale": 1.0
    }
   ],
@@ -602,36 +408,49 @@
   "camera": "push-in"
  },
  {
-  "meaning": "21 In recent years, Finland ran a basic income trial in 2017 and 2018.",
-  "bg": "plain",
+  "meaning": "6 Not only you: everyone on Earth stops work for a whole year.",
+  "bg": "street",
   "characters": [
    {
     "who": "P",
-    "x": 0.4,
-    "pose": "point",
+    "x": 0.3,
+    "pose": "wave",
     "facing": 1
+   },
+   {
+    "who": "F",
+    "x": 0.62,
+    "pose": "wave",
+    "facing": -1
    }
   ],
   "props": [
    {
-    "kind": "coin",
-    "x": 0.22,
-    "y": 0.44,
+    "kind": "globe",
+    "x": 0.84,
+    "y": 0.3,
     "scale": 1.0
    },
    {
-    "kind": "house",
-    "x": 0.76,
+    "kind": "family",
+    "x": 0.86,
     "y": 0.66,
-    "scale": 1.0
+    "scale": 0.9
+   },
+   {
+    "kind": "passwalker",
+    "x": 0.98,
+    "y": 0.86,
+    "scale": 1.0,
+    "tx": 0.1
    }
   ],
   "flash": false,
-  "camera": "static"
+  "camera": "pan-right"
  },
  {
-  "meaning": "22 But the whole world doing one year at the same time is something else.",
-  "bg": "snow",
+  "meaning": "7 At first it sounds like the paradise every human has dreamed of.",
+  "bg": "sunset",
   "characters": [
    {
     "who": "P",
@@ -642,43 +461,20 @@
   ],
   "props": [
    {
-    "kind": "globe",
-    "x": 0.2,
-    "y": 0.34,
-    "scale": 1.0
-   },
-   {
-    "kind": "factory",
-    "x": 0.76,
-    "y": 0.66,
-    "scale": 1.0
-   }
-  ],
-  "flash": false,
-  "camera": "pan-right"
- },
- {
-  "meaning": "23 On the first morning, the alarms across the country fall silent.",
-  "bg": "bedroom",
-  "characters": [
-   {
-    "who": "P",
-    "x": 0.4,
-    "pose": "stretch",
-    "facing": 1,
-    "y": 0.74
-   }
-  ],
-  "props": [
-   {
-    "kind": "moon",
-    "x": 0.2,
+    "kind": "sun",
+    "x": 0.78,
     "y": 0.26,
-    "scale": 1.0
+    "scale": 1.1
    },
    {
-    "kind": "house",
-    "x": 0.76,
+    "kind": "bird",
+    "x": 0.3,
+    "y": 0.24,
+    "scale": 0.9
+   },
+   {
+    "kind": "tree",
+    "x": 0.12,
     "y": 0.66,
     "scale": 1.0
    }
@@ -687,7 +483,1159 @@
   "camera": "pull-out"
  },
  {
-  "meaning": "24 Our mental health, our economy and our skills all change in ways no one has seen before.",
+  "meaning": "8 It seems like one long paid holiday.",
+  "bg": "room",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.48,
+    "pose": "sit",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "sofa",
+    "x": 0.5,
+    "y": 0.66,
+    "scale": 1.2
+   },
+   {
+    "kind": "tv",
+    "x": 0.82,
+    "y": 0.62,
+    "scale": 1.0
+   },
+   {
+    "kind": "cup",
+    "x": 0.3,
+    "y": 0.58,
+    "scale": 0.8
+   }
+  ],
+  "flash": false,
+  "camera": "pan-left",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.48,
+      "pose": "sit",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "sofa",
+      "x": 0.5,
+      "y": 0.66,
+      "scale": 1.2
+     },
+     {
+      "kind": "tv",
+      "x": 0.82,
+      "y": 0.62,
+      "scale": 1.0
+     },
+     {
+      "kind": "cup",
+      "x": 0.3,
+      "y": 0.58,
+      "scale": 0.8
+     }
+    ],
+    "bg": "room",
+    "camera": "pull-out"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.44,
+      "pose": "think",
+      "facing": -1
+     }
+    ],
+    "props": [
+     {
+      "kind": "calendar",
+      "x": 0.18,
+      "y": 0.3,
+      "scale": 1.0
+     },
+     {
+      "kind": "sofa",
+      "x": 0.7,
+      "y": 0.66,
+      "scale": 1.0
+     }
+    ],
+    "bg": "room",
+    "camera": "push-in"
+   }
+  ]
+ },
+ {
+  "meaning": "9 But think past the first week of comfort.",
+  "bg": "room",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.44,
+    "pose": "think",
+    "facing": -1
+   }
+  ],
+  "props": [
+   {
+    "kind": "calendar",
+    "x": 0.18,
+    "y": 0.3,
+    "scale": 1.0
+   },
+   {
+    "kind": "sofa",
+    "x": 0.7,
+    "y": 0.66,
+    "scale": 1.0
+   }
+  ],
+  "flash": false,
+  "camera": "static"
+ },
+ {
+  "meaning": "10 If everyone could stop working for a whole year, would that free time help the world?",
+  "bg": "street",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "glance",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "globe",
+    "x": 0.78,
+    "y": 0.28,
+    "scale": 1.0
+   },
+   {
+    "kind": "shutter",
+    "x": 0.2,
+    "y": 0.66,
+    "scale": 0.9
+   },
+   {
+    "kind": "passpigeon",
+    "x": 0.05,
+    "y": 0.22,
+    "scale": 1.0,
+    "tx": 0.9
+   }
+  ],
+  "flash": false,
+  "camera": "push-in",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "glance",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "globe",
+      "x": 0.78,
+      "y": 0.28,
+      "scale": 1.0
+     },
+     {
+      "kind": "shutter",
+      "x": 0.2,
+      "y": 0.66,
+      "scale": 0.9
+     },
+     {
+      "kind": "passpigeon",
+      "x": 0.05,
+      "y": 0.22,
+      "scale": 1.0,
+      "tx": 0.9
+     }
+    ],
+    "bg": "street",
+    "camera": "pan-left"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "think",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "globe",
+      "x": 0.74,
+      "y": 0.28,
+      "scale": 1.1
+     },
+     {
+      "kind": "heart",
+      "x": 0.86,
+      "y": 0.26,
+      "scale": 0.8
+     }
+    ],
+    "bg": "sky",
+    "camera": "push-in"
+   }
+  ]
+ },
+ {
+  "meaning": "11 Or would our economy, skills and life goals quietly fall apart?",
+  "bg": "night",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "sad",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "chartdown",
+    "x": 0.76,
+    "y": 0.32,
+    "scale": 1.1,
+    "cue": "စီးပွားရေး"
+   },
+   {
+    "kind": "gradcap",
+    "x": 0.2,
+    "y": 0.3,
+    "scale": 0.9
+   }
+  ],
+  "flash": false,
+  "camera": "pan-right"
+ },
+ {
+  "meaning": "12 Today let us step together into a world with a year of no work.",
+  "bg": "sky",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.2,
+    "pose": "walk",
+    "facing": 1,
+    "walk_to": 0.5
+   },
+   {
+    "who": "F",
+    "x": 0.08,
+    "pose": "walk",
+    "facing": 1,
+    "walk_to": 0.34
+   }
+  ],
+  "props": [
+   {
+    "kind": "globe",
+    "x": 0.8,
+    "y": 0.28,
+    "scale": 1.1
+   },
+   {
+    "kind": "tree",
+    "x": 0.88,
+    "y": 0.66,
+    "scale": 1.0
+   }
+  ],
+  "flash": false,
+  "camera": "pull-out"
+ },
+ {
+  "meaning": "13 Because we will test what happens if we stop working, one area at a time.",
+  "bg": "classroom",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "point",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "chart",
+    "x": 0.72,
+    "y": 0.3,
+    "scale": 1.0
+   },
+   {
+    "kind": "brain",
+    "x": 0.86,
+    "y": 0.32,
+    "scale": 0.9
+   }
+  ],
+  "flash": false,
+  "camera": "pan-left",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "point",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "chart",
+      "x": 0.72,
+      "y": 0.3,
+      "scale": 1.0
+     },
+     {
+      "kind": "brain",
+      "x": 0.86,
+      "y": 0.32,
+      "scale": 0.9
+     }
+    ],
+    "bg": "classroom",
+    "camera": "pan-right"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.44,
+      "pose": "think",
+      "facing": -1
+     }
+    ],
+    "props": [
+     {
+      "kind": "bulb",
+      "x": 0.2,
+      "y": 0.24,
+      "scale": 1.0
+     },
+     {
+      "kind": "scales",
+      "x": 0.7,
+      "y": 0.46,
+      "scale": 0.9
+     }
+    ],
+    "bg": "classroom",
+    "camera": "push-in"
+   }
+  ]
+ },
+ {
+  "meaning": "14 In history, the long working hours we know now are recent.",
+  "bg": "plain",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "read",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "book",
+    "x": 0.62,
+    "y": 0.52,
+    "scale": 1.0
+   },
+   {
+    "kind": "hourglass",
+    "x": 0.82,
+    "y": 0.44,
+    "scale": 1.0
+   }
+  ],
+  "flash": false,
+  "camera": "static",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "read",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "book",
+      "x": 0.62,
+      "y": 0.52,
+      "scale": 1.0
+     },
+     {
+      "kind": "hourglass",
+      "x": 0.82,
+      "y": 0.44,
+      "scale": 1.0
+     }
+    ],
+    "bg": "plain",
+    "camera": "push-in"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "glance",
+      "facing": -1
+     }
+    ],
+    "props": [
+     {
+      "kind": "clock",
+      "x": 0.2,
+      "y": 0.3,
+      "scale": 1.0
+     },
+     {
+      "kind": "briefcase",
+      "x": 0.72,
+      "y": 0.66,
+      "scale": 0.9
+     }
+    ],
+    "bg": "office",
+    "camera": "pull-out"
+   }
+  ]
+ },
+ {
+  "meaning": "15 Anthropologists found early hunter-gatherers spent only a few hours a day finding food.",
+  "bg": "sky",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.34,
+    "pose": "carry",
+    "facing": 1,
+    "walk_to": 0.52
+   }
+  ],
+  "props": [
+   {
+    "kind": "fish",
+    "x": 0.62,
+    "y": 0.5,
+    "scale": 1.0
+   },
+   {
+    "kind": "tree",
+    "x": 0.86,
+    "y": 0.66,
+    "scale": 1.1
+   },
+   {
+    "kind": "goat",
+    "x": 0.14,
+    "y": 0.66,
+    "scale": 0.9
+   }
+  ],
+  "flash": false,
+  "camera": "push-in",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.3,
+      "pose": "carry",
+      "facing": 1,
+      "walk_to": 0.52
+     }
+    ],
+    "props": [
+     {
+      "kind": "fish",
+      "x": 0.62,
+      "y": 0.5,
+      "scale": 1.0
+     },
+     {
+      "kind": "tree",
+      "x": 0.86,
+      "y": 0.66,
+      "scale": 1.1
+     },
+     {
+      "kind": "goat",
+      "x": 0.14,
+      "y": 0.66,
+      "scale": 0.9
+     }
+    ],
+    "bg": "sky",
+    "camera": "pan-right"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "sit",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "tree",
+      "x": 0.7,
+      "y": 0.66,
+      "scale": 1.1
+     },
+     {
+      "kind": "sun",
+      "x": 0.86,
+      "y": 0.22,
+      "scale": 0.8
+     },
+     {
+      "kind": "fish",
+      "x": 0.24,
+      "y": 0.5,
+      "scale": 0.8
+     }
+    ],
+    "bg": "sunset",
+    "camera": "pull-out"
+   }
+  ]
+ },
+ {
+  "meaning": "16 The rest of their time went to rest, stories and friends.",
+  "bg": "sunset",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.3,
+    "pose": "sit",
+    "facing": 1
+   },
+   {
+    "who": "F",
+    "x": 0.6,
+    "pose": "happy",
+    "facing": -1
+   }
+  ],
+  "props": [
+   {
+    "kind": "flame",
+    "x": 0.46,
+    "y": 0.66,
+    "scale": 0.9
+   },
+   {
+    "kind": "family",
+    "x": 0.84,
+    "y": 0.66,
+    "scale": 0.9
+   }
+  ],
+  "flash": false,
+  "camera": "pan-right"
+ },
+ {
+  "meaning": "17 Later, with farming and the factories of the 1700s and 1800s, people worked longer and longer.",
+  "bg": "farm",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "carry",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "shovel",
+    "x": 0.56,
+    "y": 0.66,
+    "scale": 1.0
+   },
+   {
+    "kind": "cow",
+    "x": 0.82,
+    "y": 0.66,
+    "scale": 0.9
+   }
+  ],
+  "flash": false,
+  "camera": "pull-out",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "carry",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "shovel",
+      "x": 0.56,
+      "y": 0.66,
+      "scale": 1.0
+     },
+     {
+      "kind": "cow",
+      "x": 0.82,
+      "y": 0.66,
+      "scale": 0.9
+     }
+    ],
+    "bg": "farm",
+    "camera": "pan-left"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.3,
+      "pose": "carry",
+      "facing": 1,
+      "walk_to": 0.5
+     }
+    ],
+    "props": [
+     {
+      "kind": "parcel",
+      "x": 0.66,
+      "y": 0.62,
+      "scale": 0.9
+     },
+     {
+      "kind": "clock",
+      "x": 0.84,
+      "y": 0.3,
+      "scale": 0.8
+     }
+    ],
+    "bg": "factory",
+    "camera": "pan-right"
+   }
+  ]
+ },
+ {
+  "meaning": "18 In 1930 the economist John Maynard Keynes predicted machines would cut our work to fifteen hours a week.",
+  "bg": "classroom",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "point",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "robot",
+    "x": 0.8,
+    "y": 0.66,
+    "scale": 0.9
+   },
+   {
+    "kind": "clock",
+    "x": 0.18,
+    "y": 0.3,
+    "scale": 0.9,
+    "cue": "၁၉၃၀"
+   }
+  ],
+  "flash": false,
+  "camera": "pan-left",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "read",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "book",
+      "x": 0.62,
+      "y": 0.52,
+      "scale": 1.0
+     },
+     {
+      "kind": "clock",
+      "x": 0.18,
+      "y": 0.3,
+      "scale": 0.9
+     }
+    ],
+    "bg": "classroom",
+    "camera": "push-in"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.3,
+      "pose": "point",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "robot",
+      "x": 0.7,
+      "y": 0.66,
+      "scale": 1.0
+     },
+     {
+      "kind": "gauge",
+      "x": 0.86,
+      "y": 0.34,
+      "scale": 0.8
+     }
+    ],
+    "bg": "factory",
+    "camera": "pan-right"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "happy",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "clock",
+      "x": 0.72,
+      "y": 0.3,
+      "scale": 1.1
+     },
+     {
+      "kind": "calendar",
+      "x": 0.86,
+      "y": 0.32,
+      "scale": 0.8
+     }
+    ],
+    "bg": "classroom",
+    "camera": "pull-out"
+   }
+  ]
+ },
+ {
+  "meaning": "19 But in the twenty-first century, people work even more.",
+  "bg": "office",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.44,
+    "pose": "type",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "laptop",
+    "x": 0.62,
+    "y": 0.66,
+    "scale": 0.9
+   },
+   {
+    "kind": "clock",
+    "x": 0.84,
+    "y": 0.3,
+    "scale": 0.9
+   }
+  ],
+  "flash": false,
+  "camera": "static",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.44,
+      "pose": "type",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "laptop",
+      "x": 0.62,
+      "y": 0.66,
+      "scale": 0.9
+     },
+     {
+      "kind": "clock",
+      "x": 0.84,
+      "y": 0.3,
+      "scale": 0.9
+     }
+    ],
+    "bg": "office",
+    "camera": "push-in"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.44,
+      "pose": "sad",
+      "facing": -1
+     }
+    ],
+    "props": [
+     {
+      "kind": "zzz",
+      "x": 0.56,
+      "y": 0.28,
+      "scale": 0.9
+     },
+     {
+      "kind": "briefcase",
+      "x": 0.2,
+      "y": 0.66,
+      "scale": 0.9
+     }
+    ],
+    "bg": "office",
+    "camera": "pan-left"
+   }
+  ]
+ },
+ {
+  "meaning": "20 And they are more tired than ever.",
+  "bg": "office",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.44,
+    "pose": "sad",
+    "facing": -1
+   }
+  ],
+  "props": [
+   {
+    "kind": "zzz",
+    "x": 0.56,
+    "y": 0.28,
+    "scale": 0.9
+   },
+   {
+    "kind": "briefcase",
+    "x": 0.2,
+    "y": 0.66,
+    "scale": 0.9
+   }
+  ],
+  "flash": false,
+  "camera": "push-in"
+ },
+ {
+  "meaning": "21 In recent years Finland ran a basic income trial in 2017 and 2018, paying people monthly with no conditions.",
+  "bg": "snow",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "hold",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "coin",
+    "x": 0.56,
+    "y": 0.4,
+    "scale": 1.0,
+    "cue": "ဖင်လန်"
+   },
+   {
+    "kind": "house",
+    "x": 0.82,
+    "y": 0.66,
+    "scale": 1.0
+   },
+   {
+    "kind": "flag",
+    "x": 0.16,
+    "y": 0.6,
+    "scale": 1.0
+   }
+  ],
+  "flash": false,
+  "camera": "pan-right",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.3,
+      "pose": "walk",
+      "facing": 1,
+      "walk_to": 0.5
+     }
+    ],
+    "props": [
+     {
+      "kind": "flag",
+      "x": 0.16,
+      "y": 0.6,
+      "scale": 1.0
+     },
+     {
+      "kind": "house",
+      "x": 0.82,
+      "y": 0.66,
+      "scale": 1.0
+     }
+    ],
+    "bg": "snow",
+    "camera": "pan-right"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "hold",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "coin",
+      "x": 0.56,
+      "y": 0.4,
+      "scale": 1.0
+     },
+     {
+      "kind": "calendar",
+      "x": 0.8,
+      "y": 0.3,
+      "scale": 0.9
+     }
+    ],
+    "bg": "snow",
+    "camera": "push-in"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "happy",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "chartup",
+      "x": 0.72,
+      "y": 0.3,
+      "scale": 1.0
+     },
+     {
+      "kind": "heart",
+      "x": 0.86,
+      "y": 0.26,
+      "scale": 0.8
+     }
+    ],
+    "bg": "office",
+    "camera": "pull-out"
+   }
+  ]
+ },
+ {
+  "meaning": "22 But no one has ever seen the whole world stop working for a year at the same time.",
+  "bg": "factory",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.3,
+    "pose": "wide",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "globe",
+    "x": 0.16,
+    "y": 0.3,
+    "scale": 1.0
+   },
+   {
+    "kind": "closed",
+    "x": 0.78,
+    "y": 0.4,
+    "scale": 1.0
+   }
+  ],
+  "flash": false,
+  "camera": "pull-out",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.3,
+      "pose": "wide",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "globe",
+      "x": 0.16,
+      "y": 0.3,
+      "scale": 1.0
+     },
+     {
+      "kind": "closed",
+      "x": 0.78,
+      "y": 0.4,
+      "scale": 1.0
+     }
+    ],
+    "bg": "factory",
+    "camera": "pan-left"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "think",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "globe",
+      "x": 0.72,
+      "y": 0.28,
+      "scale": 1.1
+     },
+     {
+      "kind": "passpigeon",
+      "x": 0.98,
+      "y": 0.22,
+      "scale": 1.0,
+      "tx": 0.1
+     }
+    ],
+    "bg": "sky",
+    "camera": "push-in"
+   }
+  ]
+ },
+ {
+  "meaning": "23 So once the alarms fall silent across the country,",
+  "bg": "night",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "glance",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "moon",
+    "x": 0.8,
+    "y": 0.22,
+    "scale": 1.0
+   },
+   {
+    "kind": "house",
+    "x": 0.2,
+    "y": 0.66,
+    "scale": 1.0
+   },
+   {
+    "kind": "clock",
+    "x": 0.6,
+    "y": 0.32,
+    "scale": 0.8
+   }
+  ],
+  "flash": false,
+  "camera": "pan-left"
+ },
+ {
+  "meaning": "24 let us look at how our mental health, economy and skills would change.",
+  "bg": "classroom",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "point",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "brain",
+    "x": 0.66,
+    "y": 0.3,
+    "scale": 1.0
+   },
+   {
+    "kind": "chart",
+    "x": 0.84,
+    "y": 0.3,
+    "scale": 0.9
+   },
+   {
+    "kind": "gradcap",
+    "x": 0.2,
+    "y": 0.3,
+    "scale": 0.8
+   }
+  ],
+  "flash": false,
+  "camera": "static"
+ },
+ {
+  "meaning": "25 First: mental health and creativity.",
   "bg": "room",
   "characters": [
    {
@@ -700,190 +1648,14 @@
   "props": [
    {
     "kind": "brain",
-    "x": 0.76,
-    "y": 0.34,
-    "scale": 1.0
-   },
-   {
-    "kind": "chart",
-    "x": 0.2,
-    "y": 0.36,
-    "scale": 1.0
-   }
-  ],
-  "flash": false,
-  "camera": "pan-left"
- },
- {
-  "meaning": "25 First, think about mental health and the power to create.",
-  "bg": "room",
-  "characters": [
-   {
-    "who": "P",
-    "x": 0.4,
-    "pose": "happy",
-    "facing": -1
-   }
-  ],
-  "props": [
-   {
-    "kind": "heart",
-    "x": 0.74,
-    "y": 0.34,
-    "scale": 1.0
-   },
-   {
-    "kind": "brain",
-    "x": 0.22,
-    "y": 0.36,
-    "scale": 1.0
-   }
-  ],
-  "flash": false,
-  "camera": "push-in"
- },
- {
-  "meaning": "26 In the first months of a year without work, people sleep, rest and play.",
-  "bg": "room",
-  "characters": [
-   {
-    "who": "P",
-    "x": 0.4,
-    "pose": "sit",
-    "facing": 1,
-    "y": 0.74
-   }
-  ],
-  "props": [
-   {
-    "kind": "sofa",
-    "x": 0.56,
-    "y": 0.66,
-    "scale": 1.1
-   },
-   {
-    "kind": "zzz",
-    "x": 0.78,
+    "x": 0.72,
     "y": 0.3,
-    "scale": 1.0
-   }
-  ],
-  "flash": false,
-  "camera": "static"
- },
- {
-  "meaning": "27 Years of built-up sleep debt are paid back.",
-  "bg": "bedroom",
-  "characters": [
-   {
-    "who": "P",
-    "x": 0.4,
-    "pose": "sleep",
-    "facing": 1,
-    "y": 0.74
-   }
-  ],
-  "props": [
-   {
-    "kind": "bed",
-    "x": 0.6,
-    "y": 0.66,
-    "scale": 1.0
-   },
-   {
-    "kind": "moon",
-    "x": 0.2,
-    "y": 0.24,
-    "scale": 0.9
-   }
-  ],
-  "flash": false,
-  "camera": "pan-right"
- },
- {
-  "meaning": "28 When the body and mind are fully rested, a human being's natural curiosity returns.",
-  "bg": "plain",
-  "characters": [
-   {
-    "who": "P",
-    "x": 0.4,
-    "pose": "stretch",
-    "facing": 1
-   }
-  ],
-  "props": [
-   {
-    "kind": "sun",
-    "x": 0.2,
-    "y": 0.26,
-    "scale": 0.9
-   },
-   {
-    "kind": "tree",
-    "x": 0.78,
-    "y": 0.66,
-    "scale": 1.0
-   }
-  ],
-  "flash": false,
-  "camera": "pull-out"
- },
- {
-  "meaning": "29 Every evening, you get home at seven o'clock, too tired to think.",
-  "bg": "street",
-  "characters": [
-   {
-    "who": "P",
-    "x": 0.4,
-    "pose": "sit",
-    "facing": 1,
-    "y": 0.74
-   }
-  ],
-  "props": [
-   {
-    "kind": "house",
-    "x": 0.22,
-    "y": 0.66,
-    "scale": 1.0
-   },
-   {
-    "kind": "sofa",
-    "x": 0.72,
-    "y": 0.66,
-    "scale": 1.0
-   }
-  ],
-  "flash": false,
-  "camera": "pan-left"
- },
- {
-  "meaning": "30 Without the pressure of earning a living, a year could bring art, literature and science.",
-  "bg": "nightroom",
-  "characters": [
-   {
-    "who": "P",
-    "x": 0.4,
-    "pose": "read",
-    "facing": 1
-   }
-  ],
-  "props": [
-   {
-    "kind": "book",
-    "x": 0.72,
-    "y": 0.52,
-    "scale": 0.9
-   },
-   {
-    "kind": "desk",
-    "x": 0.22,
-    "y": 0.66,
-    "scale": 1.0
+    "scale": 1.1,
+    "cue": "စိတ်ကျန်းမာရေး"
    },
    {
     "kind": "bulb",
-    "x": 0.78,
+    "x": 0.84,
     "y": 0.22,
     "scale": 0.9
    }
@@ -892,290 +1664,356 @@
   "camera": "push-in"
  },
  {
-  "meaning": "31 But after a few months, unexpected psychological problems appear.",
-  "bg": "room",
+  "meaning": "26 In the first month or two without work, society would feel a great relief.",
+  "bg": "sky",
   "characters": [
    {
     "who": "P",
     "x": 0.4,
-    "pose": "sad",
+    "pose": "stretch",
     "facing": 1
    }
   ],
   "props": [
    {
-    "kind": "clock",
-    "x": 0.76,
-    "y": 0.34,
+    "kind": "sun",
+    "x": 0.8,
+    "y": 0.22,
     "scale": 1.0
    },
    {
-    "kind": "zzz",
-    "x": 0.22,
-    "y": 0.3,
+    "kind": "tree",
+    "x": 0.14,
+    "y": 0.66,
     "scale": 1.0
+   },
+   {
+    "kind": "passbike",
+    "x": 0.98,
+    "y": 0.86,
+    "scale": 1.0,
+    "tx": 0.1
    }
   ],
   "flash": false,
-  "camera": "static"
+  "camera": "pan-right",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "stretch",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "sun",
+      "x": 0.8,
+      "y": 0.22,
+      "scale": 1.0
+     },
+     {
+      "kind": "tree",
+      "x": 0.14,
+      "y": 0.66,
+      "scale": 1.0
+     },
+     {
+      "kind": "passbike",
+      "x": 0.98,
+      "y": 0.86,
+      "scale": 1.0,
+      "tx": 0.1
+     }
+    ],
+    "bg": "sky",
+    "camera": "pan-right"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.3,
+      "pose": "happy",
+      "facing": 1
+     },
+     {
+      "who": "F",
+      "x": 0.6,
+      "pose": "wave",
+      "facing": -1
+     }
+    ],
+    "props": [
+     {
+      "kind": "tree",
+      "x": 0.86,
+      "y": 0.66,
+      "scale": 1.0
+     },
+     {
+      "kind": "bird",
+      "x": 0.44,
+      "y": 0.22,
+      "scale": 0.8
+     }
+    ],
+    "bg": "sky",
+    "camera": "pull-out"
+   }
+  ]
  },
  {
-  "meaning": "32 Early retirement and sudden unemployment show the same pattern.",
-  "bg": "kitchen",
+  "meaning": "27 People would sleep off years of lost sleep, spend time with family, and get healthier.",
+  "bg": "bedroom",
   "characters": [
    {
     "who": "P",
-    "x": 0.4,
-    "pose": "sad",
-    "facing": -1
+    "x": 0.42,
+    "pose": "sleep",
+    "facing": 1
    }
   ],
   "props": [
    {
-    "kind": "chair",
-    "x": 0.22,
+    "kind": "bed",
+    "x": 0.42,
     "y": 0.66,
-    "scale": 1.0
+    "scale": 1.2
    },
    {
-    "kind": "briefcase",
-    "x": 0.76,
-    "y": 0.66,
+    "kind": "moon",
+    "x": 0.78,
+    "y": 0.24,
     "scale": 0.9
    }
   ],
   "flash": false,
-  "camera": "pan-right"
+  "camera": "pull-out",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.42,
+      "pose": "sleep",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "bed",
+      "x": 0.42,
+      "y": 0.66,
+      "scale": 1.2
+     },
+     {
+      "kind": "moon",
+      "x": 0.78,
+      "y": 0.24,
+      "scale": 0.9
+     }
+    ],
+    "bg": "bedroom",
+    "camera": "push-in"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.3,
+      "pose": "happy",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "family",
+      "x": 0.7,
+      "y": 0.66,
+      "scale": 1.0
+     },
+     {
+      "kind": "table",
+      "x": 0.48,
+      "y": 0.66,
+      "scale": 0.9
+     }
+    ],
+    "bg": "kitchen",
+    "camera": "pan-left"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.3,
+      "pose": "walk",
+      "facing": 1,
+      "walk_to": 0.64
+     }
+    ],
+    "props": [
+     {
+      "kind": "tree",
+      "x": 0.84,
+      "y": 0.66,
+      "scale": 1.0
+     },
+     {
+      "kind": "heart",
+      "x": 0.5,
+      "y": 0.24,
+      "scale": 0.8
+     },
+     {
+      "kind": "passpigeon",
+      "x": 0.95,
+      "y": 0.22,
+      "scale": 1.0,
+      "tx": 0.1
+     }
+    ],
+    "bg": "sky",
+    "camera": "pan-right"
+   }
+  ]
  },
  {
-  "meaning": "33 When outside schedules and duties disappear, days lose their shape.",
-  "bg": "kitchen",
+  "meaning": "28 When body and mind are rested, natural curiosity comes back.",
+  "bg": "plain",
   "characters": [
    {
     "who": "P",
     "x": 0.4,
-    "pose": "glance",
+    "pose": "happy",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "bulb",
+    "x": 0.66,
+    "y": 0.26,
+    "scale": 1.1
+   },
+   {
+    "kind": "plant",
+    "x": 0.16,
+    "y": 0.66,
+    "scale": 1.0
+   }
+  ],
+  "flash": false,
+  "camera": "pan-left"
+ },
+ {
+  "meaning": "29 The novels, songs and inventions you never got to because you got home at seven too tired...",
+  "bg": "nightroom",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "type",
     "facing": 1
    }
   ],
   "props": [
    {
     "kind": "desk",
-    "x": 0.22,
+    "x": 0.56,
     "y": 0.66,
     "scale": 1.0
    },
-   {
-    "kind": "calendar",
-    "x": 0.76,
-    "y": 0.34,
-    "scale": 1.0
-   }
-  ],
-  "flash": false,
-  "camera": "pull-out"
- },
- {
-  "meaning": "34 People wake each morning without a goal, something to finish, something to prove.",
-  "bg": "bedroom",
-  "characters": [
-   {
-    "who": "P",
-    "x": 0.4,
-    "pose": "sit",
-    "facing": 1,
-    "y": 0.74
-   }
-  ],
-  "props": [
-   {
-    "kind": "clock",
-    "x": 0.76,
-    "y": 0.34,
-    "scale": 1.0
-   },
-   {
-    "kind": "bed",
-    "x": 0.44,
-    "y": 0.66,
-    "scale": 1.0
-   }
-  ],
-  "flash": false,
-  "camera": "pan-left"
- },
- {
-  "meaning": "35 When order and meaning are gone, free time turns into boredom and restlessness.",
-  "bg": "room",
-  "characters": [
-   {
-    "who": "P",
-    "x": 0.4,
-    "pose": "glance",
-    "facing": 1
-   }
-  ],
-  "props": [
-   {
-    "kind": "tv",
-    "x": 0.74,
-    "y": 0.44,
-    "scale": 1.0
-   },
-   {
-    "kind": "clock",
-    "x": 0.22,
-    "y": 0.34,
-    "scale": 1.0
-   }
-  ],
-  "flash": false,
-  "camera": "push-in"
- },
- {
-  "meaning": "36 This is where a question from psychology appears.",
-  "bg": "nightroom",
-  "characters": [
-   {
-    "who": "P",
-    "x": 0.4,
-    "pose": "think",
-    "facing": 1
-   }
-  ],
-  "props": [
-   {
-    "kind": "brain",
-    "x": 0.74,
-    "y": 0.34,
-    "scale": 1.0
-   },
-   {
-    "kind": "bulb",
-    "x": 0.22,
-    "y": 0.26,
-    "scale": 1.0
-   }
-  ],
-  "flash": false,
-  "camera": "static"
- },
- {
-  "meaning": "37 With no work pressure, a year can make people more creative, or leave them dull and empty.",
-  "bg": "nightroom",
-  "characters": [
-   {
-    "who": "P",
-    "x": 0.4,
-    "pose": "point",
-    "facing": 1
-   }
-  ],
-  "props": [
    {
     "kind": "book",
-    "x": 0.76,
+    "x": 0.8,
     "y": 0.52,
     "scale": 0.9
    },
    {
-    "kind": "brain",
-    "x": 0.22,
-    "y": 0.36,
-    "scale": 1.0
-   }
-  ],
-  "flash": false,
-  "camera": "pan-right"
- },
- {
-  "meaning": "38 Or when the purpose of life falls away, a heavy, aimless laziness takes its place.",
-  "bg": "room",
-  "characters": [
-   {
-    "who": "P",
-    "x": 0.4,
-    "pose": "sad",
-    "facing": 1,
-    "y": 0.74
-   }
-  ],
-  "props": [
-   {
-    "kind": "hourglass",
-    "x": 0.74,
-    "y": 0.44,
-    "scale": 1.0
-   },
-   {
-    "kind": "chair",
-    "x": 0.22,
+    "kind": "lamp",
+    "x": 0.24,
     "y": 0.66,
-    "scale": 1.0
+    "scale": 0.9
    }
   ],
   "flash": false,
-  "camera": "pull-out"
- },
- {
-  "meaning": "39 The second area to look at is the economic system.",
-  "bg": "plain",
-  "characters": [
+  "camera": "static",
+  "beats": [
    {
-    "who": "P",
-    "x": 0.4,
-    "pose": "point",
-    "facing": 1
-   }
-  ],
-  "props": [
-   {
-    "kind": "chart",
-    "x": 0.74,
-    "y": 0.36,
-    "scale": 1.0
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "walk",
+      "facing": 1,
+      "walk_to": 0.6
+     }
+    ],
+    "props": [
+     {
+      "kind": "house",
+      "x": 0.82,
+      "y": 0.66,
+      "scale": 1.0
+     },
+     {
+      "kind": "moon",
+      "x": 0.2,
+      "y": 0.22,
+      "scale": 0.9
+     },
+     {
+      "kind": "passcar",
+      "x": 0.98,
+      "y": 0.86,
+      "scale": 1.0,
+      "tx": 0.04
+     }
+    ],
+    "bg": "night",
+    "camera": "pan-right"
    },
    {
-    "kind": "coin",
-    "x": 0.22,
-    "y": 0.44,
-    "scale": 1.0
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "type",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "desk",
+      "x": 0.56,
+      "y": 0.66,
+      "scale": 1.0
+     },
+     {
+      "kind": "book",
+      "x": 0.8,
+      "y": 0.52,
+      "scale": 0.9
+     },
+     {
+      "kind": "lamp",
+      "x": 0.24,
+      "y": 0.66,
+      "scale": 0.9
+     }
+    ],
+    "bg": "nightroom",
+    "camera": "push-in"
    }
-  ],
-  "flash": false,
-  "camera": "pan-left"
+  ]
  },
  {
-  "meaning": "40 Here the thought experiment has two meanings.",
-  "bg": "plain",
-  "characters": [
-   {
-    "who": "P",
-    "x": 0.4,
-    "pose": "think",
-    "facing": -1
-   }
-  ],
-  "props": [
-   {
-    "kind": "board",
-    "x": 0.74,
-    "y": 0.36,
-    "scale": 1.0
-   },
-   {
-    "kind": "chart",
-    "x": 0.22,
-    "y": 0.36,
-    "scale": 1.0
-   }
-  ],
-  "flash": false,
-  "camera": "push-in"
- },
- {
-  "meaning": "41 If nobody worked, nobody would do anything at all.",
-  "bg": "street",
+  "meaning": "30 A year free of the pressure to earn could start a new age of art, writing and science.",
+  "bg": "classroom",
   "characters": [
    {
     "who": "P",
@@ -1186,52 +2024,30 @@
   ],
   "props": [
    {
-    "kind": "plant",
+    "kind": "book",
+    "x": 0.8,
+    "y": 0.52,
+    "scale": 1.0
+   },
+   {
+    "kind": "bulb",
+    "x": 0.66,
+    "y": 0.24,
+    "scale": 1.0
+   },
+   {
+    "kind": "brain",
     "x": 0.2,
-    "y": 0.66,
-    "scale": 1.0
-   },
-   {
-    "kind": "factory",
-    "x": 0.76,
-    "y": 0.66,
-    "scale": 1.0
+    "y": 0.3,
+    "scale": 0.9
    }
   ],
   "flash": false,
-  "camera": "static"
+  "camera": "push-in"
  },
  {
-  "meaning": "42 No one would plant rice, no one would staff hospitals, no one would keep the electricity on.",
-  "bg": "plain",
-  "characters": [
-   {
-    "who": "P",
-    "x": 0.4,
-    "pose": "carry",
-    "facing": 1
-   }
-  ],
-  "props": [
-   {
-    "kind": "plant",
-    "x": 0.22,
-    "y": 0.66,
-    "scale": 1.0
-   },
-   {
-    "kind": "hospital",
-    "x": 0.76,
-    "y": 0.66,
-    "scale": 1.0
-   }
-  ],
-  "flash": false,
-  "camera": "pan-right"
- },
- {
-  "meaning": "43 If that were true, the economy would stop within a week, not a year.",
-  "bg": "street",
+  "meaning": "31 But after four or five months, an unexpected mental crisis could appear.",
+  "bg": "room",
   "characters": [
    {
     "who": "P",
@@ -1242,24 +2058,87 @@
   ],
   "props": [
    {
-    "kind": "shutter",
-    "x": 0.22,
-    "y": 0.66,
+    "kind": "calendar",
+    "x": 0.2,
+    "y": 0.3,
     "scale": 1.0
    },
    {
-    "kind": "stall",
-    "x": 0.76,
+    "kind": "clock",
+    "x": 0.8,
+    "y": 0.3,
+    "scale": 0.9
+   }
+  ],
+  "flash": false,
+  "camera": "pan-right"
+ },
+ {
+  "meaning": "32 Studies of people who suddenly retire or lose their jobs show it.",
+  "bg": "office",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "carry",
+    "facing": -1,
+    "walk_to": 0.18
+   }
+  ],
+  "props": [
+   {
+    "kind": "briefcase",
+    "x": 0.78,
     "y": 0.66,
     "scale": 0.9
+   },
+   {
+    "kind": "closed",
+    "x": 0.86,
+    "y": 0.36,
+    "scale": 0.8
    }
   ],
   "flash": false,
   "camera": "pull-out"
  },
  {
-  "meaning": "44 Yet living without working is not the same as living without money.",
-  "bg": "kitchen",
+  "meaning": "33 When outside schedules and duties disappear, the days blur together.",
+  "bg": "room",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "lie",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "sofa",
+    "x": 0.46,
+    "y": 0.66,
+    "scale": 1.2
+   },
+   {
+    "kind": "clock",
+    "x": 0.8,
+    "y": 0.3,
+    "scale": 0.9
+   },
+   {
+    "kind": "calendar",
+    "x": 0.18,
+    "y": 0.3,
+    "scale": 0.9
+   }
+  ],
+  "flash": false,
+  "camera": "pan-left"
+ },
+ {
+  "meaning": "34 People need a goal to get up for each morning, something to overcome, someone who needs them.",
+  "bg": "bedroom",
   "characters": [
    {
     "who": "P",
@@ -1270,15 +2149,188 @@
   ],
   "props": [
    {
-    "kind": "coin",
-    "x": 0.74,
-    "y": 0.36,
+    "kind": "bed",
+    "x": 0.24,
+    "y": 0.66,
     "scale": 1.0
    },
    {
-    "kind": "bag",
-    "x": 0.22,
+    "kind": "sun",
+    "x": 0.8,
+    "y": 0.22,
+    "scale": 0.9
+   },
+   {
+    "kind": "heart",
+    "x": 0.62,
+    "y": 0.3,
+    "scale": 0.8
+   }
+  ],
+  "flash": false,
+  "camera": "static",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "sit",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "bed",
+      "x": 0.42,
+      "y": 0.66,
+      "scale": 1.1
+     },
+     {
+      "kind": "sun",
+      "x": 0.8,
+      "y": 0.22,
+      "scale": 0.9
+     }
+    ],
+    "bg": "bedroom",
+    "camera": "pull-out"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.3,
+      "pose": "walk",
+      "facing": 1,
+      "walk_to": 0.62
+     }
+    ],
+    "props": [
+     {
+      "kind": "heart",
+      "x": 0.8,
+      "y": 0.26,
+      "scale": 0.9
+     },
+     {
+      "kind": "family",
+      "x": 0.86,
+      "y": 0.66,
+      "scale": 0.9
+     }
+    ],
+    "bg": "street",
+    "camera": "pan-right"
+   }
+  ]
+ },
+ {
+  "meaning": "35 Without that order and meaning, free time turns into boredom and anxiety.",
+  "bg": "nightroom",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.48,
+    "pose": "sit",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "sofa",
+    "x": 0.5,
     "y": 0.66,
+    "scale": 1.1
+   },
+   {
+    "kind": "tv",
+    "x": 0.82,
+    "y": 0.62,
+    "scale": 1.0
+   }
+  ],
+  "flash": false,
+  "camera": "push-in"
+ },
+ {
+  "meaning": "36 Here a question about psychology appears.",
+  "bg": "classroom",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "glance",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "brain",
+    "x": 0.7,
+    "y": 0.3,
+    "scale": 1.1
+   },
+   {
+    "kind": "bulb",
+    "x": 0.84,
+    "y": 0.22,
+    "scale": 0.8
+   }
+  ],
+  "flash": false,
+  "camera": "pan-right"
+ },
+ {
+  "meaning": "37 Does a year without work pressure make people more creative,",
+  "bg": "plain",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "happy",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "bulb",
+    "x": 0.62,
+    "y": 0.24,
+    "scale": 1.1
+   },
+   {
+    "kind": "book",
+    "x": 0.8,
+    "y": 0.52,
+    "scale": 0.9
+   }
+  ],
+  "flash": false,
+  "camera": "pull-out"
+ },
+ {
+  "meaning": "38 or do they lose the anchor of purpose and drift into laziness?",
+  "bg": "room",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.48,
+    "pose": "lie",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "sofa",
+    "x": 0.5,
+    "y": 0.66,
+    "scale": 1.2
+   },
+   {
+    "kind": "zzz",
+    "x": 0.64,
+    "y": 0.3,
     "scale": 0.9
    }
   ],
@@ -1286,8 +2338,8 @@
   "camera": "pan-left"
  },
  {
-  "meaning": "45 For example, automated robot systems or money saved in advance can cover basic needs.",
-  "bg": "plain",
+  "meaning": "39 The second area is the economic system.",
+  "bg": "office",
   "characters": [
    {
     "who": "P",
@@ -1298,24 +2350,202 @@
   ],
   "props": [
    {
-    "kind": "robot",
-    "x": 0.74,
-    "y": 0.66,
-    "scale": 1.0
+    "kind": "chart",
+    "x": 0.72,
+    "y": 0.3,
+    "scale": 1.1
    },
    {
     "kind": "coin",
-    "x": 0.22,
+    "x": 0.86,
     "y": 0.36,
+    "scale": 0.9
+   }
+  ],
+  "flash": false,
+  "camera": "static",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "point",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "chart",
+      "x": 0.72,
+      "y": 0.3,
+      "scale": 1.1
+     },
+     {
+      "kind": "coin",
+      "x": 0.86,
+      "y": 0.36,
+      "scale": 0.9
+     }
+    ],
+    "bg": "office",
+    "camera": "push-in"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "think",
+      "facing": -1
+     }
+    ],
+    "props": [
+     {
+      "kind": "scales",
+      "x": 0.7,
+      "y": 0.46,
+      "scale": 1.0
+     },
+     {
+      "kind": "bulb",
+      "x": 0.2,
+      "y": 0.24,
+      "scale": 0.8
+     }
+    ],
+    "bg": "classroom",
+    "camera": "pan-left"
+   }
+  ]
+ },
+ {
+  "meaning": "40 We need to separate two meanings of this thought experiment.",
+  "bg": "classroom",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "think",
+    "facing": -1
+   }
+  ],
+  "props": [
+   {
+    "kind": "scales",
+    "x": 0.7,
+    "y": 0.46,
     "scale": 1.0
+   },
+   {
+    "kind": "bulb",
+    "x": 0.2,
+    "y": 0.24,
+    "scale": 0.8
    }
   ],
   "flash": false,
   "camera": "push-in"
  },
  {
-  "meaning": "46 In such a case, an interesting trait of human nature appears.",
-  "bg": "sunset",
+  "meaning": "41 If 'no one works' means no one does anything at all,",
+  "bg": "factory",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "wide",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "closed",
+    "x": 0.2,
+    "y": 0.32,
+    "scale": 1.0
+   },
+   {
+    "kind": "zzz",
+    "x": 0.62,
+    "y": 0.3,
+    "scale": 0.9
+   }
+  ],
+  "flash": false,
+  "camera": "pan-right"
+ },
+ {
+  "meaning": "42 no one plants rice, no one cares for patients, no one runs the power stations,",
+  "bg": "farm",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "sad",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "plant",
+    "x": 0.72,
+    "y": 0.66,
+    "scale": 1.0
+   },
+   {
+    "kind": "tower",
+    "x": 0.88,
+    "y": 0.66,
+    "scale": 0.8
+   },
+   {
+    "kind": "hospital",
+    "x": 0.14,
+    "y": 0.66,
+    "scale": 0.8
+   }
+  ],
+  "flash": false,
+  "camera": "pull-out"
+ },
+ {
+  "meaning": "43 then the economy would collapse within a week, not a year.",
+  "bg": "street",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "wide",
+    "facing": -1
+   }
+  ],
+  "props": [
+   {
+    "kind": "chartdown",
+    "x": 0.7,
+    "y": 0.3,
+    "scale": 1.1
+   },
+   {
+    "kind": "shutter",
+    "x": 0.2,
+    "y": 0.66,
+    "scale": 1.0
+   },
+   {
+    "kind": "cart",
+    "x": 0.86,
+    "y": 0.66,
+    "scale": 0.9
+   }
+  ],
+  "flash": false,
+  "camera": "pan-left"
+ },
+ {
+  "meaning": "44 But 'not working' could mean not having to work to eat.",
+  "bg": "kitchen",
   "characters": [
    {
     "who": "P",
@@ -1326,58 +2556,267 @@
   ],
   "props": [
    {
-    "kind": "family",
-    "x": 0.22,
+    "kind": "table",
+    "x": 0.62,
     "y": 0.66,
     "scale": 1.0
    },
    {
-    "kind": "heart",
-    "x": 0.76,
-    "y": 0.34,
-    "scale": 1.0
+    "kind": "cup",
+    "x": 0.62,
+    "y": 0.52,
+    "scale": 0.8
+   },
+   {
+    "kind": "coin",
+    "x": 0.84,
+    "y": 0.32,
+    "scale": 0.9
    }
   ],
   "flash": false,
   "camera": "static"
  },
  {
-  "meaning": "47 Even if no one is paid, many doctors and teachers keep working out of care and passion.",
-  "bg": "plain",
+  "meaning": "45 For example, automated robots or savings set aside in advance could cover the basics.",
+  "bg": "factory",
   "characters": [
    {
     "who": "P",
-    "x": 0.36,
-    "pose": "wave",
+    "x": 0.3,
+    "pose": "point",
     "facing": 1
-   },
-   {
-    "who": "F",
-    "x": 0.66,
-    "pose": "happy",
-    "facing": -1
    }
   ],
   "props": [
    {
-    "kind": "book",
-    "x": 0.76,
-    "y": 0.52,
+    "kind": "robot",
+    "x": 0.7,
+    "y": 0.66,
+    "scale": 1.0
+   },
+   {
+    "kind": "parcel",
+    "x": 0.86,
+    "y": 0.62,
+    "scale": 0.8
+   }
+  ],
+  "flash": false,
+  "camera": "push-in",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.3,
+      "pose": "point",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "robot",
+      "x": 0.7,
+      "y": 0.66,
+      "scale": 1.0
+     },
+     {
+      "kind": "parcel",
+      "x": 0.86,
+      "y": 0.62,
+      "scale": 0.8
+     }
+    ],
+    "bg": "factory",
+    "camera": "pan-right"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "hold",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "coin",
+      "x": 0.56,
+      "y": 0.4,
+      "scale": 1.0
+     },
+     {
+      "kind": "house",
+      "x": 0.82,
+      "y": 0.66,
+      "scale": 0.9
+     }
+    ],
+    "bg": "kitchen",
+    "camera": "push-in"
+   }
+  ]
+ },
+ {
+  "meaning": "46 In that case an interesting human trait appears.",
+  "bg": "street",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "glance",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "heart",
+    "x": 0.7,
+    "y": 0.28,
+    "scale": 1.0
+   },
+   {
+    "kind": "family",
+    "x": 0.84,
+    "y": 0.66,
     "scale": 0.9
    },
    {
-    "kind": "heart",
-    "x": 0.22,
-    "y": 0.34,
-    "scale": 1.0
+    "kind": "passwalker",
+    "x": 0.02,
+    "y": 0.86,
+    "scale": 1.0,
+    "tx": 0.96
    }
   ],
   "flash": false,
   "camera": "pan-right"
  },
  {
-  "meaning": "48 But some jobs, like clearing a sewer at three in the morning in the rain, are hard to give up.",
-  "bg": "street",
+  "meaning": "47 Even unpaid, doctors, teachers and farmers with a calling would keep working.",
+  "bg": "hospital",
+  "characters": [
+   {
+    "who": "F",
+    "x": 0.66,
+    "pose": "hold",
+    "facing": -1
+   },
+   {
+    "who": "P",
+    "x": 0.36,
+    "pose": "happy",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "heart",
+    "x": 0.5,
+    "y": 0.26,
+    "scale": 0.9
+   },
+   {
+    "kind": "pill",
+    "x": 0.82,
+    "y": 0.5,
+    "scale": 0.8
+   }
+  ],
+  "flash": false,
+  "camera": "pull-out",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "F",
+      "x": 0.66,
+      "pose": "hold",
+      "facing": -1
+     },
+     {
+      "who": "P",
+      "x": 0.36,
+      "pose": "happy",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "heart",
+      "x": 0.5,
+      "y": 0.26,
+      "scale": 0.9
+     },
+     {
+      "kind": "pill",
+      "x": 0.82,
+      "y": 0.5,
+      "scale": 0.8
+     }
+    ],
+    "bg": "hospital",
+    "camera": "push-in"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "point",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "book",
+      "x": 0.7,
+      "y": 0.52,
+      "scale": 0.9
+     },
+     {
+      "kind": "gradcap",
+      "x": 0.86,
+      "y": 0.3,
+      "scale": 0.8
+     }
+    ],
+    "bg": "classroom",
+    "camera": "pan-right"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "carry",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "plant",
+      "x": 0.66,
+      "y": 0.66,
+      "scale": 1.0
+     },
+     {
+      "kind": "cow",
+      "x": 0.86,
+      "y": 0.66,
+      "scale": 0.9
+     }
+    ],
+    "bg": "farm",
+    "camera": "pull-out"
+   }
+  ]
+ },
+ {
+  "meaning": "48 But clearing drains at three in the morning, or dangerous jobs in rain and wind...",
+  "bg": "night",
   "characters": [
    {
     "who": "P",
@@ -1388,28 +2827,94 @@
   ],
   "props": [
    {
-    "kind": "pole",
-    "x": 0.76,
+    "kind": "shovel",
+    "x": 0.58,
     "y": 0.66,
     "scale": 1.0
    },
    {
-    "kind": "shovel",
-    "x": 0.22,
+    "kind": "moon",
+    "x": 0.82,
+    "y": 0.22,
+    "scale": 0.9
+   },
+   {
+    "kind": "pole",
+    "x": 0.16,
     "y": 0.66,
     "scale": 1.0
    }
   ],
   "flash": false,
-  "camera": "pull-out"
+  "camera": "pan-left",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "carry",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "shovel",
+      "x": 0.58,
+      "y": 0.66,
+      "scale": 1.0
+     },
+     {
+      "kind": "moon",
+      "x": 0.82,
+      "y": 0.22,
+      "scale": 0.9
+     },
+     {
+      "kind": "clock",
+      "x": 0.2,
+      "y": 0.3,
+      "scale": 0.8
+     }
+    ],
+    "bg": "night",
+    "camera": "push-in"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "sad",
+      "facing": -1
+     }
+    ],
+    "props": [
+     {
+      "kind": "pole",
+      "x": 0.7,
+      "y": 0.66,
+      "scale": 1.0
+     },
+     {
+      "kind": "cable",
+      "x": 0.5,
+      "y": 0.34,
+      "scale": 0.9
+     }
+    ],
+    "bg": "snow",
+    "camera": "pan-left"
+   }
+  ]
  },
  {
-  "meaning": "49 Can robots replace those places?",
-  "bg": "sunset",
+  "meaning": "49 Could robots take over those jobs?",
+  "bg": "factory",
   "characters": [
    {
     "who": "P",
-    "x": 0.4,
+    "x": 0.3,
     "pose": "think",
     "facing": 1
    }
@@ -1417,51 +2922,57 @@
   "props": [
    {
     "kind": "robot",
-    "x": 0.74,
+    "x": 0.66,
     "y": 0.66,
-    "scale": 1.0
+    "scale": 1.1
    },
    {
-    "kind": "pole",
-    "x": 0.22,
-    "y": 0.66,
-    "scale": 1.0
+    "kind": "gauge",
+    "x": 0.86,
+    "y": 0.34,
+    "scale": 0.8
    }
   ],
   "flash": false,
-  "camera": "pan-left"
+  "camera": "static"
  },
  {
-  "meaning": "50 Or should the whole of society share those tasks?",
+  "meaning": "50 Or would the whole society share them out?",
   "bg": "street",
   "characters": [
    {
     "who": "P",
-    "x": 0.4,
+    "x": 0.3,
     "pose": "point",
+    "facing": 1
+   },
+   {
+    "who": "F",
+    "x": 0.62,
+    "pose": "carry",
     "facing": -1
    }
   ],
   "props": [
    {
     "kind": "family",
-    "x": 0.76,
+    "x": 0.86,
     "y": 0.66,
-    "scale": 1.0
+    "scale": 0.9
    },
    {
-    "kind": "globe",
-    "x": 0.22,
-    "y": 0.34,
-    "scale": 1.0
+    "kind": "shovel",
+    "x": 0.48,
+    "y": 0.66,
+    "scale": 0.9
    }
   ],
   "flash": false,
   "camera": "push-in"
  },
  {
-  "meaning": "51 So this leaves a big question about the economy.",
-  "bg": "night",
+  "meaning": "51 So a big question appears for the economy.",
+  "bg": "office",
   "characters": [
    {
     "who": "P",
@@ -1473,51 +2984,130 @@
   "props": [
    {
     "kind": "scales",
-    "x": 0.74,
-    "y": 0.5,
+    "x": 0.7,
+    "y": 0.46,
     "scale": 1.0
    },
    {
     "kind": "chart",
-    "x": 0.22,
-    "y": 0.36,
-    "scale": 1.0
-   }
-  ],
-  "flash": false,
-  "camera": "static"
- },
- {
-  "meaning": "52 Will people help each other out of compassion and a sense of duty, with no money pressure at all?",
-  "bg": "room",
-  "characters": [
-   {
-    "who": "P",
-    "x": 0.4,
-    "pose": "happy",
-    "facing": 1
-   }
-  ],
-  "props": [
-   {
-    "kind": "heart",
-    "x": 0.74,
-    "y": 0.34,
-    "scale": 1.0
-   },
-   {
-    "kind": "plant",
-    "x": 0.22,
-    "y": 0.66,
-    "scale": 1.0
+    "x": 0.86,
+    "y": 0.3,
+    "scale": 0.8
    }
   ],
   "flash": false,
   "camera": "pan-right"
  },
  {
-  "meaning": "53 Or is the need for a living the only force that keeps the wheels of society turning?",
-  "bg": "kitchen",
+  "meaning": "52 Could society run on kindness and duty alone, with no money pressure?",
+  "bg": "sunset",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.32,
+    "pose": "hold",
+    "facing": 1
+   },
+   {
+    "who": "F",
+    "x": 0.6,
+    "pose": "happy",
+    "facing": -1
+   }
+  ],
+  "props": [
+   {
+    "kind": "heart",
+    "x": 0.46,
+    "y": 0.26,
+    "scale": 1.0
+   },
+   {
+    "kind": "plant",
+    "x": 0.84,
+    "y": 0.66,
+    "scale": 1.0
+   }
+  ],
+  "flash": false,
+  "camera": "pull-out",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.32,
+      "pose": "hold",
+      "facing": 1
+     },
+     {
+      "who": "F",
+      "x": 0.6,
+      "pose": "happy",
+      "facing": -1
+     }
+    ],
+    "props": [
+     {
+      "kind": "heart",
+      "x": 0.46,
+      "y": 0.26,
+      "scale": 1.0
+     },
+     {
+      "kind": "plant",
+      "x": 0.84,
+      "y": 0.66,
+      "scale": 1.0
+     }
+    ],
+    "bg": "sunset",
+    "camera": "push-in"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.3,
+      "pose": "carry",
+      "facing": 1
+     },
+     {
+      "who": "F",
+      "x": 0.62,
+      "pose": "carry",
+      "facing": -1
+     }
+    ],
+    "props": [
+     {
+      "kind": "parcel",
+      "x": 0.46,
+      "y": 0.62,
+      "scale": 0.9
+     },
+     {
+      "kind": "house",
+      "x": 0.86,
+      "y": 0.66,
+      "scale": 0.9
+     },
+     {
+      "kind": "passwalker",
+      "x": 0.98,
+      "y": 0.86,
+      "scale": 1.0,
+      "tx": 0.1
+     }
+    ],
+    "bg": "street",
+    "camera": "pan-right"
+   }
+  ]
+ },
+ {
+  "meaning": "53 Or is the need to earn a living what keeps the wheels of society turning?",
+  "bg": "factory",
   "characters": [
    {
     "who": "P",
@@ -1530,50 +3120,50 @@
    {
     "kind": "gauge",
     "x": 0.76,
-    "y": 0.4,
-    "scale": 1.0
-   },
-   {
-    "kind": "coin",
-    "x": 0.22,
-    "y": 0.44,
-    "scale": 1.0
-   }
-  ],
-  "flash": false,
-  "camera": "pull-out"
- },
- {
-  "meaning": "54 The third area to examine is the loss of skill, and the mind.",
-  "bg": "studio",
-  "characters": [
-   {
-    "who": "P",
-    "x": 0.4,
-    "pose": "think",
-    "facing": 1
-   }
-  ],
-  "props": [
-   {
-    "kind": "brain",
-    "x": 0.74,
     "y": 0.34,
     "scale": 1.0
    },
    {
-    "kind": "hourglass",
-    "x": 0.22,
-    "y": 0.44,
-    "scale": 1.0
+    "kind": "coin",
+    "x": 0.18,
+    "y": 0.32,
+    "scale": 0.9
    }
   ],
   "flash": false,
   "camera": "pan-left"
  },
  {
-  "meaning": "55 A surgeon, a pilot and a software engineer who take a year off may find their skills faded.",
-  "bg": "room",
+  "meaning": "54 The third area: losing skills, and identity.",
+  "bg": "classroom",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "think",
+    "facing": -1
+   }
+  ],
+  "props": [
+   {
+    "kind": "brain",
+    "x": 0.7,
+    "y": 0.3,
+    "scale": 1.0
+   },
+   {
+    "kind": "hourglass",
+    "x": 0.2,
+    "y": 0.44,
+    "scale": 0.9
+   }
+  ],
+  "flash": false,
+  "camera": "static"
+ },
+ {
+  "meaning": "55 Think of a surgeon, a pilot or a software engineer stopping for a whole year.",
+  "bg": "hospital",
   "characters": [
    {
     "who": "P",
@@ -1585,51 +3175,102 @@
   "props": [
    {
     "kind": "airplane",
-    "x": 0.76,
+    "x": 0.24,
     "y": 0.24,
-    "scale": 0.9
+    "scale": 0.8
    },
    {
     "kind": "laptop",
-    "x": 0.22,
+    "x": 0.62,
     "y": 0.66,
-    "scale": 1.0
+    "scale": 0.8
    }
   ],
   "flash": false,
-  "camera": "push-in"
- },
- {
-  "meaning": "56 If the human brain and muscles go unused, memory fades.",
-  "bg": "bedroom",
-  "characters": [
+  "camera": "push-in",
+  "beats": [
    {
-    "who": "P",
-    "x": 0.4,
-    "pose": "think",
-    "facing": -1,
-    "y": 0.74
-   }
-  ],
-  "props": [
-   {
-    "kind": "brain",
-    "x": 0.74,
-    "y": 0.34,
-    "scale": 1.0
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "point",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "pill",
+      "x": 0.62,
+      "y": 0.5,
+      "scale": 0.9
+     },
+     {
+      "kind": "heart",
+      "x": 0.8,
+      "y": 0.26,
+      "scale": 0.8
+     }
+    ],
+    "bg": "hospital",
+    "camera": "push-in"
    },
    {
-    "kind": "clock",
-    "x": 0.22,
-    "y": 0.34,
-    "scale": 1.0
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "glance",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "airplane",
+      "x": 0.64,
+      "y": 0.24,
+      "scale": 1.1
+     },
+     {
+      "kind": "sun",
+      "x": 0.86,
+      "y": 0.2,
+      "scale": 0.8
+     }
+    ],
+    "bg": "sky",
+    "camera": "pan-right"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "type",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "laptop",
+      "x": 0.62,
+      "y": 0.66,
+      "scale": 0.9
+     },
+     {
+      "kind": "clock",
+      "x": 0.84,
+      "y": 0.3,
+      "scale": 0.8
+     }
+    ],
+    "bg": "office",
+    "camera": "pull-out"
    }
-  ],
-  "flash": false,
-  "camera": "static"
+  ]
  },
  {
-  "meaning": "57 When they return after a year, their surgical work may shake, and technology may have moved on.",
+  "meaning": "56 Memory in the brain and muscles fades when it is not used.",
   "bg": "plain",
   "characters": [
    {
@@ -1641,24 +3282,990 @@
   ],
   "props": [
    {
-    "kind": "hourglass",
-    "x": 0.22,
-    "y": 0.44,
+    "kind": "brain",
+    "x": 0.7,
+    "y": 0.3,
     "scale": 1.0
    },
    {
-    "kind": "robot",
-    "x": 0.76,
-    "y": 0.66,
-    "scale": 1.0
+    "kind": "hourglass",
+    "x": 0.84,
+    "y": 0.44,
+    "scale": 0.9
    }
   ],
   "flash": false,
   "camera": "pan-right"
  },
  {
-  "meaning": "58 On the other side, people are not machines that stay the same.",
-  "bg": "kitchen",
+  "meaning": "57 After a year, a surgeon's hands might shake and an engineer might fall behind.",
+  "bg": "hospital",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "wide",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "pill",
+    "x": 0.62,
+    "y": 0.5,
+    "scale": 0.9
+   },
+   {
+    "kind": "hourglass",
+    "x": 0.2,
+    "y": 0.44,
+    "scale": 0.9
+   }
+  ],
+  "flash": false,
+  "camera": "pull-out",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "wide",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "pill",
+      "x": 0.62,
+      "y": 0.5,
+      "scale": 0.9
+     },
+     {
+      "kind": "hourglass",
+      "x": 0.2,
+      "y": 0.44,
+      "scale": 0.9
+     }
+    ],
+    "bg": "hospital",
+    "camera": "push-in"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "sad",
+      "facing": -1
+     }
+    ],
+    "props": [
+     {
+      "kind": "laptop",
+      "x": 0.62,
+      "y": 0.66,
+      "scale": 0.9
+     },
+     {
+      "kind": "robot",
+      "x": 0.84,
+      "y": 0.66,
+      "scale": 0.8
+     }
+    ],
+    "bg": "office",
+    "camera": "pan-left"
+   }
+  ]
+ },
+ {
+  "meaning": "58 On the other hand, people are not machines that stay the same.",
+  "bg": "factory",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.3,
+    "pose": "happy",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "robot",
+    "x": 0.76,
+    "y": 0.66,
+    "scale": 0.9
+   },
+   {
+    "kind": "heart",
+    "x": 0.46,
+    "y": 0.26,
+    "scale": 0.9
+   }
+  ],
+  "flash": false,
+  "camera": "pan-left"
+ },
+ {
+  "meaning": "59 A year's break gives people the chance to rethink their work.",
+  "bg": "street",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "think",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "briefcase",
+    "x": 0.18,
+    "y": 0.66,
+    "scale": 0.9
+   },
+   {
+    "kind": "bulb",
+    "x": 0.66,
+    "y": 0.24,
+    "scale": 0.9
+   },
+   {
+    "kind": "passcar",
+    "x": 0.98,
+    "y": 0.86,
+    "scale": 1.0,
+    "tx": 0.1
+   }
+  ],
+  "flash": false,
+  "camera": "static"
+ },
+ {
+  "meaning": "60 Without money worries, they could train for a new career.",
+  "bg": "classroom",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "read",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "book",
+    "x": 0.62,
+    "y": 0.52,
+    "scale": 1.0
+   },
+   {
+    "kind": "gradcap",
+    "x": 0.8,
+    "y": 0.3,
+    "scale": 0.9
+   }
+  ],
+  "flash": false,
+  "camera": "push-in"
+ },
+ {
+  "meaning": "61 It could free people stuck their whole life in a job they had to choose at twenty.",
+  "bg": "office",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "walk",
+    "facing": 1,
+    "walk_to": 0.78
+   }
+  ],
+  "props": [
+   {
+    "kind": "briefcase",
+    "x": 0.2,
+    "y": 0.66,
+    "scale": 0.9
+   },
+   {
+    "kind": "sun",
+    "x": 0.88,
+    "y": 0.22,
+    "scale": 0.8
+   }
+  ],
+  "flash": false,
+  "camera": "pan-right",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.42,
+      "pose": "type",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "laptop",
+      "x": 0.62,
+      "y": 0.66,
+      "scale": 0.9
+     },
+     {
+      "kind": "cage",
+      "x": 0.84,
+      "y": 0.66,
+      "scale": 0.8
+     }
+    ],
+    "bg": "office",
+    "camera": "push-in"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.42,
+      "pose": "walk",
+      "facing": 1,
+      "walk_to": 0.78
+     }
+    ],
+    "props": [
+     {
+      "kind": "briefcase",
+      "x": 0.2,
+      "y": 0.66,
+      "scale": 0.9
+     },
+     {
+      "kind": "sun",
+      "x": 0.88,
+      "y": 0.22,
+      "scale": 0.8
+     }
+    ],
+    "bg": "office",
+    "camera": "pan-right"
+   }
+  ]
+ },
+ {
+  "meaning": "62 Deeper than skill is the link between work and identity.",
+  "bg": "plain",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "glance",
+    "facing": -1
+   }
+  ],
+  "props": [
+   {
+    "kind": "mirror",
+    "x": 0.22,
+    "y": 0.46,
+    "scale": 1.0
+   },
+   {
+    "kind": "briefcase",
+    "x": 0.72,
+    "y": 0.66,
+    "scale": 0.9
+   }
+  ],
+  "flash": false,
+  "camera": "pull-out"
+ },
+ {
+  "meaning": "63 When we meet a stranger, the first question is usually: what do you do?",
+  "bg": "street",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.3,
+    "pose": "wave",
+    "facing": 1
+   },
+   {
+    "who": "F",
+    "x": 0.62,
+    "pose": "point",
+    "facing": -1
+   }
+  ],
+  "props": [
+   {
+    "kind": "tag",
+    "x": 0.62,
+    "y": 0.26,
+    "scale": 0.9
+   },
+   {
+    "kind": "briefcase",
+    "x": 0.86,
+    "y": 0.66,
+    "scale": 0.8
+   },
+   {
+    "kind": "passbike",
+    "x": 0.02,
+    "y": 0.86,
+    "scale": 1.0,
+    "tx": 0.96
+   }
+  ],
+  "flash": false,
+  "camera": "pan-left"
+ },
+ {
+  "meaning": "64 Slowly, our job title becomes who we are.",
+  "bg": "office",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "type",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "tag",
+    "x": 0.66,
+    "y": 0.3,
+    "scale": 1.0
+   },
+   {
+    "kind": "laptop",
+    "x": 0.6,
+    "y": 0.66,
+    "scale": 0.8
+   }
+  ],
+  "flash": false,
+  "camera": "static"
+ },
+ {
+  "meaning": "65 After a year without work, those labels fall away...",
+  "bg": "office",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "stand",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "tag",
+    "x": 0.66,
+    "y": 0.6,
+    "scale": 0.9
+   },
+   {
+    "kind": "briefcase",
+    "x": 0.2,
+    "y": 0.66,
+    "scale": 0.8
+   }
+  ],
+  "flash": false,
+  "camera": "push-in"
+ },
+ {
+  "meaning": "66 and we have to stand as a parent, a friend, a citizen, without a title.",
+  "bg": "sunset",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.3,
+    "pose": "hold",
+    "facing": 1
+   },
+   {
+    "who": "F",
+    "x": 0.58,
+    "pose": "happy",
+    "facing": -1
+   }
+  ],
+  "props": [
+   {
+    "kind": "family",
+    "x": 0.82,
+    "y": 0.66,
+    "scale": 1.0
+   },
+   {
+    "kind": "house",
+    "x": 0.14,
+    "y": 0.66,
+    "scale": 0.9
+   }
+  ],
+  "flash": false,
+  "camera": "pan-right"
+ },
+ {
+  "meaning": "67 Is work what gives people dignity and meaning,",
+  "bg": "farm",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "carry",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "plant",
+    "x": 0.66,
+    "y": 0.66,
+    "scale": 1.0
+   },
+   {
+    "kind": "sun",
+    "x": 0.86,
+    "y": 0.22,
+    "scale": 0.9
+   }
+  ],
+  "flash": false,
+  "camera": "pull-out"
+ },
+ {
+  "meaning": "68 or has it locked our wide abilities inside a job title?",
+  "bg": "office",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "sad",
+    "facing": -1
+   }
+  ],
+  "props": [
+   {
+    "kind": "cage",
+    "x": 0.66,
+    "y": 0.66,
+    "scale": 1.0
+   },
+   {
+    "kind": "tag",
+    "x": 0.86,
+    "y": 0.3,
+    "scale": 0.8
+   }
+  ],
+  "flash": false,
+  "camera": "pan-left"
+ },
+ {
+  "meaning": "69 In a year of free time, neighbours could help each other, and community bonds could grow.",
+  "bg": "street",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.3,
+    "pose": "carry",
+    "facing": 1
+   },
+   {
+    "who": "F",
+    "x": 0.62,
+    "pose": "wave",
+    "facing": -1
+   }
+  ],
+  "props": [
+   {
+    "kind": "parcel",
+    "x": 0.44,
+    "y": 0.62,
+    "scale": 0.8
+   },
+   {
+    "kind": "house",
+    "x": 0.86,
+    "y": 0.66,
+    "scale": 1.0
+   },
+   {
+    "kind": "passwalker",
+    "x": 0.98,
+    "y": 0.86,
+    "scale": 1.0,
+    "tx": 0.1
+   }
+  ],
+  "flash": false,
+  "camera": "static",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.3,
+      "pose": "carry",
+      "facing": 1
+     },
+     {
+      "who": "F",
+      "x": 0.62,
+      "pose": "wave",
+      "facing": -1
+     }
+    ],
+    "props": [
+     {
+      "kind": "parcel",
+      "x": 0.44,
+      "y": 0.62,
+      "scale": 0.8
+     },
+     {
+      "kind": "house",
+      "x": 0.86,
+      "y": 0.66,
+      "scale": 1.0
+     },
+     {
+      "kind": "passwalker",
+      "x": 0.98,
+      "y": 0.86,
+      "scale": 1.0,
+      "tx": 0.1
+     }
+    ],
+    "bg": "street",
+    "camera": "pan-right"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.3,
+      "pose": "hold",
+      "facing": 1
+     },
+     {
+      "who": "F",
+      "x": 0.6,
+      "pose": "happy",
+      "facing": -1
+     }
+    ],
+    "props": [
+     {
+      "kind": "plant",
+      "x": 0.46,
+      "y": 0.66,
+      "scale": 1.0
+     },
+     {
+      "kind": "tree",
+      "x": 0.86,
+      "y": 0.66,
+      "scale": 1.0
+     }
+    ],
+    "bg": "sky",
+    "camera": "push-in"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.3,
+      "pose": "happy",
+      "facing": 1
+     },
+     {
+      "who": "F",
+      "x": 0.58,
+      "pose": "wave",
+      "facing": -1
+     }
+    ],
+    "props": [
+     {
+      "kind": "family",
+      "x": 0.84,
+      "y": 0.66,
+      "scale": 1.0
+     },
+     {
+      "kind": "flame",
+      "x": 0.44,
+      "y": 0.66,
+      "scale": 0.8
+     }
+    ],
+    "bg": "sunset",
+    "camera": "pull-out"
+   }
+  ]
+ },
+ {
+  "meaning": "70 On day 366, when the alarm rings again,",
+  "bg": "bedroom",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.42,
+    "pose": "sit",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "bed",
+    "x": 0.42,
+    "y": 0.66,
+    "scale": 1.2
+   },
+   {
+    "kind": "clock",
+    "x": 0.72,
+    "y": 0.36,
+    "scale": 1.1,
+    "cue": "၃၆၆"
+   }
+  ],
+  "flash": false,
+  "camera": "push-in"
+ },
+ {
+  "meaning": "71 after that year, no one would see Monday morning the same way again.",
+  "bg": "snow",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.3,
+    "pose": "walk",
+    "facing": 1,
+    "walk_to": 0.6
+   }
+  ],
+  "props": [
+   {
+    "kind": "calendar",
+    "x": 0.78,
+    "y": 0.3,
+    "scale": 1.0
+   },
+   {
+    "kind": "sun",
+    "x": 0.14,
+    "y": 0.22,
+    "scale": 0.8
+   }
+  ],
+  "flash": false,
+  "camera": "pan-right"
+ },
+ {
+  "meaning": "72 Summing up: on one side, a year off brings rest, family time and creativity.",
+  "bg": "sky",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.34,
+    "pose": "happy",
+    "facing": 1
+   },
+   {
+    "who": "F",
+    "x": 0.62,
+    "pose": "wave",
+    "facing": -1
+   }
+  ],
+  "props": [
+   {
+    "kind": "family",
+    "x": 0.86,
+    "y": 0.66,
+    "scale": 0.9
+   },
+   {
+    "kind": "bulb",
+    "x": 0.52,
+    "y": 0.24,
+    "scale": 0.9
+   }
+  ],
+  "flash": false,
+  "camera": "pull-out",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "point",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "scales",
+      "x": 0.7,
+      "y": 0.46,
+      "scale": 1.1
+     },
+     {
+      "kind": "bulb",
+      "x": 0.2,
+      "y": 0.24,
+      "scale": 0.8
+     }
+    ],
+    "bg": "classroom",
+    "camera": "push-in"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.42,
+      "pose": "sleep",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "bed",
+      "x": 0.42,
+      "y": 0.66,
+      "scale": 1.2
+     },
+     {
+      "kind": "moon",
+      "x": 0.78,
+      "y": 0.24,
+      "scale": 0.8
+     }
+    ],
+    "bg": "bedroom",
+    "camera": "pan-left"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.34,
+      "pose": "happy",
+      "facing": 1
+     },
+     {
+      "who": "F",
+      "x": 0.62,
+      "pose": "wave",
+      "facing": -1
+     }
+    ],
+    "props": [
+     {
+      "kind": "family",
+      "x": 0.86,
+      "y": 0.66,
+      "scale": 0.9
+     },
+     {
+      "kind": "tree",
+      "x": 0.12,
+      "y": 0.66,
+      "scale": 1.0
+     }
+    ],
+    "bg": "sky",
+    "camera": "pan-right"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "type",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "desk",
+      "x": 0.56,
+      "y": 0.66,
+      "scale": 1.0
+     },
+     {
+      "kind": "bulb",
+      "x": 0.7,
+      "y": 0.24,
+      "scale": 0.9
+     },
+     {
+      "kind": "lamp",
+      "x": 0.22,
+      "y": 0.66,
+      "scale": 0.9
+     }
+    ],
+    "bg": "nightroom",
+    "camera": "pull-out"
+   }
+  ]
+ },
+ {
+  "meaning": "73 On the other side, basic production stops and society could break down.",
+  "bg": "factory",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.3,
+    "pose": "sad",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "closed",
+    "x": 0.7,
+    "y": 0.34,
+    "scale": 1.0
+   },
+   {
+    "kind": "chartdown",
+    "x": 0.86,
+    "y": 0.3,
+    "scale": 0.8
+   }
+  ],
+  "flash": false,
+  "camera": "pan-left",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.3,
+      "pose": "sad",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "closed",
+      "x": 0.7,
+      "y": 0.34,
+      "scale": 1.0
+     },
+     {
+      "kind": "chartdown",
+      "x": 0.86,
+      "y": 0.3,
+      "scale": 0.8
+     }
+    ],
+    "bg": "factory",
+    "camera": "pan-left"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "wide",
+      "facing": -1
+     }
+    ],
+    "props": [
+     {
+      "kind": "shutter",
+      "x": 0.2,
+      "y": 0.66,
+      "scale": 1.0
+     },
+     {
+      "kind": "cart",
+      "x": 0.8,
+      "y": 0.66,
+      "scale": 0.9
+     }
+    ],
+    "bg": "street",
+    "camera": "pull-out"
+   }
+  ]
+ },
+ {
+  "meaning": "74 and people could lose the daily meaning in their lives.",
+  "bg": "nightroom",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.48,
+    "pose": "sit",
+    "facing": -1
+   }
+  ],
+  "props": [
+   {
+    "kind": "sofa",
+    "x": 0.5,
+    "y": 0.66,
+    "scale": 1.1
+   },
+   {
+    "kind": "clock",
+    "x": 0.18,
+    "y": 0.3,
+    "scale": 0.9
+   }
+  ],
+  "flash": false,
+  "camera": "static"
+ },
+ {
+  "meaning": "75 So the answer is both.",
+  "bg": "classroom",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "point",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "scales",
+    "x": 0.7,
+    "y": 0.46,
+    "scale": 1.1
+   },
+   {
+    "kind": "bulb",
+    "x": 0.2,
+    "y": 0.24,
+    "scale": 0.8
+   }
+  ],
+  "flash": false,
+  "camera": "push-in"
+ },
+ {
+  "meaning": "76 This question is not saying work is bad...",
+  "bg": "office",
   "characters": [
    {
     "who": "P",
@@ -1669,23 +4276,85 @@
   ],
   "props": [
    {
+    "kind": "laptop",
+    "x": 0.62,
+    "y": 0.66,
+    "scale": 0.8
+   },
+   {
     "kind": "heart",
-    "x": 0.74,
-    "y": 0.34,
+    "x": 0.8,
+    "y": 0.28,
+    "scale": 0.8
+   }
+  ],
+  "flash": false,
+  "camera": "pan-right"
+ },
+ {
+  "meaning": "77 What it really asks is: do we just see work as a way to make a living,",
+  "bg": "office",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "think",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "coin",
+    "x": 0.7,
+    "y": 0.3,
     "scale": 1.0
    },
    {
-    "kind": "family",
-    "x": 0.22,
+    "kind": "briefcase",
+    "x": 0.2,
     "y": 0.66,
-    "scale": 1.0
+    "scale": 0.8
    }
   ],
   "flash": false,
   "camera": "pull-out"
  },
  {
-  "meaning": "59 A year off from work means freedom from the livelihood that defines your days.",
+  "meaning": "78 or a way to find meaning while helping society with our skills?",
+  "bg": "farm",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.3,
+    "pose": "carry",
+    "facing": 1
+   },
+   {
+    "who": "F",
+    "x": 0.62,
+    "pose": "happy",
+    "facing": -1
+   }
+  ],
+  "props": [
+   {
+    "kind": "plant",
+    "x": 0.46,
+    "y": 0.66,
+    "scale": 1.0
+   },
+   {
+    "kind": "heart",
+    "x": 0.8,
+    "y": 0.26,
+    "scale": 0.9
+   }
+  ],
+  "flash": false,
+  "camera": "pan-left"
+ },
+ {
+  "meaning": "79 Well...",
   "bg": "room",
   "characters": [
    {
@@ -1697,52 +4366,158 @@
   ],
   "props": [
    {
-    "kind": "coin",
-    "x": 0.22,
-    "y": 0.44,
-    "scale": 1.0
+    "kind": "lamp",
+    "x": 0.2,
+    "y": 0.66,
+    "scale": 0.9
    },
    {
-    "kind": "house",
-    "x": 0.76,
+    "kind": "plant",
+    "x": 0.84,
     "y": 0.66,
     "scale": 1.0
    }
   ],
   "flash": false,
-  "camera": "pan-left"
+  "camera": "static"
  },
  {
-  "meaning": "60 Without money worry, you could start a new way to earn a living.",
-  "bg": "street",
+  "meaning": "80 Now, think again of the alarm beside your bed that will ring tomorrow morning.",
+  "bg": "bedroom",
   "characters": [
    {
     "who": "P",
-    "x": 0.4,
-    "pose": "walk",
+    "x": 0.42,
+    "pose": "lie",
     "facing": 1
    }
   ],
   "props": [
    {
-    "kind": "briefcase",
-    "x": 0.74,
+    "kind": "bed",
+    "x": 0.42,
     "y": 0.66,
-    "scale": 0.9
+    "scale": 1.2
    },
    {
-    "kind": "shop",
-    "x": 0.22,
-    "y": 0.66,
-    "scale": 1.0
+    "kind": "clock",
+    "x": 0.72,
+    "y": 0.36,
+    "scale": 1.1
    }
   ],
   "flash": false,
   "camera": "push-in"
  },
  {
-  "meaning": "61 A job you were forced to choose at twenty could be reconsidered over a lifetime.",
-  "bg": "kitchen",
+  "meaning": "81 Tomorrow, the traffic, the tasks and the accounts will be waiting for you again.",
+  "bg": "street",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.3,
+    "pose": "walk",
+    "facing": 1,
+    "walk_to": 0.66
+   }
+  ],
+  "props": [
+   {
+    "kind": "briefcase",
+    "x": 0.8,
+    "y": 0.66,
+    "scale": 0.9
+   },
+   {
+    "kind": "calendar",
+    "x": 0.86,
+    "y": 0.3,
+    "scale": 0.8
+   },
+   {
+    "kind": "passcar",
+    "x": 0.98,
+    "y": 0.86,
+    "scale": 1.0,
+    "tx": 0.04
+   },
+   {
+    "kind": "passbike",
+    "x": 0.02,
+    "y": 0.86,
+    "scale": 1.0,
+    "tx": 0.96
+   }
+  ],
+  "flash": false,
+  "camera": "pan-right",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.3,
+      "pose": "walk",
+      "facing": 1,
+      "walk_to": 0.66
+     }
+    ],
+    "props": [
+     {
+      "kind": "briefcase",
+      "x": 0.8,
+      "y": 0.66,
+      "scale": 0.9
+     },
+     {
+      "kind": "passcar",
+      "x": 0.98,
+      "y": 0.86,
+      "scale": 1.0,
+      "tx": 0.04
+     },
+     {
+      "kind": "passbike",
+      "x": 0.02,
+      "y": 0.86,
+      "scale": 1.0,
+      "tx": 0.96
+     }
+    ],
+    "bg": "street",
+    "camera": "pan-right"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.44,
+      "pose": "type",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "laptop",
+      "x": 0.62,
+      "y": 0.66,
+      "scale": 0.9
+     },
+     {
+      "kind": "calendar",
+      "x": 0.84,
+      "y": 0.3,
+      "scale": 0.9
+     }
+    ],
+    "bg": "office",
+    "camera": "push-in"
+   }
+  ]
+ },
+ {
+  "meaning": "82 Tonight before you sleep, ask yourself one question.",
+  "bg": "nightroom",
   "characters": [
    {
     "who": "P",
@@ -1753,76 +4528,14 @@
   ],
   "props": [
    {
-    "kind": "desk",
-    "x": 0.74,
-    "y": 0.66,
+    "kind": "moon",
+    "x": 0.78,
+    "y": 0.22,
     "scale": 1.0
    },
    {
-    "kind": "hourglass",
-    "x": 0.22,
-    "y": 0.44,
-    "scale": 1.0
-   }
-  ],
-  "flash": false,
-  "camera": "static"
- },
- {
-  "meaning": "62 Deeper than skill is how your work connects to who you are.",
-  "bg": "kitchen",
-  "characters": [
-   {
-    "who": "P",
-    "x": 0.4,
-    "pose": "point",
-    "facing": 1
-   }
-  ],
-  "props": [
-   {
-    "kind": "desk",
-    "x": 0.22,
-    "y": 0.66,
-    "scale": 1.0
-   },
-   {
-    "kind": "mirror",
-    "x": 0.76,
-    "y": 0.4,
-    "scale": 1.0
-   }
-  ],
-  "flash": false,
-  "camera": "pan-right"
- },
- {
-  "meaning": "63 When we meet a stranger, the first question is often what we do for work.",
-  "bg": "street",
-  "characters": [
-   {
-    "who": "P",
-    "x": 0.36,
-    "pose": "wave",
-    "facing": 1
-   },
-   {
-    "who": "F",
-    "x": 0.66,
-    "pose": "wave",
-    "facing": -1
-   }
-  ],
-  "props": [
-   {
-    "kind": "family",
-    "x": 0.8,
-    "y": 0.66,
-    "scale": 1.0
-   },
-   {
-    "kind": "briefcase",
-    "x": 0.22,
+    "kind": "lamp",
+    "x": 0.2,
     "y": 0.66,
     "scale": 0.9
    }
@@ -1831,35 +4544,63 @@
   "camera": "pull-out"
  },
  {
-  "meaning": "64 Gradually, our job title starts to feel like who we are.",
-  "bg": "street",
+  "meaning": "83 If you never had to worry about money and could stop working for a year,",
+  "bg": "sunset",
   "characters": [
    {
     "who": "P",
     "x": 0.4,
-    "pose": "sad",
+    "pose": "wide",
     "facing": 1
    }
   ],
   "props": [
    {
-    "kind": "briefcase",
-    "x": 0.74,
-    "y": 0.66,
+    "kind": "sun",
+    "x": 0.8,
+    "y": 0.24,
     "scale": 1.0
    },
    {
-    "kind": "mask",
-    "x": 0.22,
-    "y": 0.36,
-    "scale": 1.0
+    "kind": "coin",
+    "x": 0.2,
+    "y": 0.32,
+    "scale": 0.8
    }
   ],
   "flash": false,
   "camera": "pan-left"
  },
  {
-  "meaning": "65 After a year with no work, those title labels fall away.",
+  "meaning": "84 what would get you out of bed each morning?",
+  "bg": "bedroom",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.44,
+    "pose": "stretch",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "sun",
+    "x": 0.8,
+    "y": 0.22,
+    "scale": 1.0
+   },
+   {
+    "kind": "bed",
+    "x": 0.24,
+    "y": 0.66,
+    "scale": 1.0
+   }
+  ],
+  "flash": false,
+  "camera": "static"
+ },
+ {
+  "meaning": "85 And that answer will tell you how you really see your work and your life.",
   "bg": "plain",
   "characters": [
    {
@@ -1871,586 +4612,16 @@
   ],
   "props": [
    {
-    "kind": "mask",
-    "x": 0.74,
-    "y": 0.36,
-    "scale": 1.0
-   },
-   {
-    "kind": "hourglass",
-    "x": 0.22,
-    "y": 0.44,
-    "scale": 1.0
-   }
-  ],
-  "flash": false,
-  "camera": "push-in"
- },
- {
-  "meaning": "66 We are still a parent, a friend, a neighbour, without any job title.",
-  "bg": "room",
-  "characters": [
-   {
-    "who": "P",
-    "x": 0.4,
-    "pose": "happy",
-    "facing": 1
-   }
-  ],
-  "props": [
-   {
-    "kind": "family",
-    "x": 0.22,
-    "y": 0.66,
-    "scale": 1.0
-   },
-   {
-    "kind": "house",
-    "x": 0.76,
-    "y": 0.66,
-    "scale": 1.0
-   }
-  ],
-  "flash": false,
-  "camera": "static"
- },
- {
-  "meaning": "67 Work gives people dignity and a sense of purpose, that is clear.",
-  "bg": "sky",
-  "characters": [
-   {
-    "who": "P",
-    "x": 0.4,
-    "pose": "point",
-    "facing": 1
-   }
-  ],
-  "props": [
-   {
-    "kind": "briefcase",
-    "x": 0.74,
-    "y": 0.66,
-    "scale": 1.0
-   },
-   {
-    "kind": "heart",
-    "x": 0.22,
-    "y": 0.34,
-    "scale": 1.0
-   }
-  ],
-  "flash": false,
-  "camera": "pan-right"
- },
- {
-  "meaning": "68 Or perhaps our wide human abilities can outgrow any job title.",
-  "bg": "kitchen",
-  "characters": [
-   {
-    "who": "P",
-    "x": 0.4,
-    "pose": "happy",
-    "facing": -1
-   }
-  ],
-  "props": [
-   {
-    "kind": "brain",
-    "x": 0.74,
-    "y": 0.34,
-    "scale": 1.0
-   },
-   {
-    "kind": "bulb",
-    "x": 0.22,
-    "y": 0.26,
-    "scale": 1.0
-   }
-  ],
-  "flash": false,
-  "camera": "pull-out"
- },
- {
-  "meaning": "69 If everyone were free for a year, neighbourhoods would fill with people helping each other.",
-  "bg": "street",
-  "characters": [
-   {
-    "who": "P",
-    "x": 0.4,
-    "pose": "wave",
-    "facing": 1
-   }
-  ],
-  "props": [
-   {
-    "kind": "family",
-    "x": 0.22,
-    "y": 0.66,
-    "scale": 1.0
-   },
-   {
-    "kind": "plant",
-    "x": 0.76,
-    "y": 0.66,
-    "scale": 1.0
-   }
-  ],
-  "flash": false,
-  "camera": "pan-left"
- },
- {
-  "meaning": "70 On the three hundred and sixty-sixth morning, the alarm rings again.",
-  "bg": "bedroom",
-  "characters": [
-   {
-    "who": "P",
-    "x": 0.4,
-    "pose": "stretch",
-    "facing": 1,
-    "y": 0.74
-   }
-  ],
-  "props": [
-   {
-    "kind": "clock",
-    "x": 0.2,
-    "y": 0.34,
-    "scale": 1.0
-   },
-   {
-    "kind": "bed",
-    "x": 0.6,
-    "y": 0.66,
-    "scale": 1.0
-   }
-  ],
-  "flash": false,
-  "camera": "push-in"
- },
- {
-  "meaning": "71 After the year is over, nobody remembers the difference between one Monday and another.",
-  "bg": "snow",
-  "characters": [
-   {
-    "who": "P",
-    "x": 0.4,
-    "pose": "think",
-    "facing": 1
-   }
-  ],
-  "props": [
-   {
-    "kind": "calendar",
-    "x": 0.76,
-    "y": 0.34,
-    "scale": 1.0
-   },
-   {
-    "kind": "clock",
-    "x": 0.22,
-    "y": 0.34,
-    "scale": 1.0
-   }
-  ],
-  "flash": false,
-  "camera": "static"
- },
- {
-  "meaning": "72 Let us now sum up the two sides we have discussed.",
-  "bg": "night",
-  "characters": [
-   {
-    "who": "P",
-    "x": 0.4,
-    "pose": "point",
-    "facing": 1
-   }
-  ],
-  "props": [
-   {
-    "kind": "chart",
-    "x": 0.74,
-    "y": 0.36,
-    "scale": 1.0
-   },
-   {
-    "kind": "scales",
-    "x": 0.22,
-    "y": 0.5,
-    "scale": 1.0
-   }
-  ],
-  "flash": false,
-  "camera": "pan-right"
- },
- {
-  "meaning": "73 On one side, basic production stops, and daily necessities run short.",
-  "bg": "street",
-  "characters": [
-   {
-    "who": "P",
-    "x": 0.4,
-    "pose": "sad",
-    "facing": 1
-   }
-  ],
-  "props": [
-   {
-    "kind": "factory",
-    "x": 0.74,
-    "y": 0.66,
-    "scale": 1.0
-   },
-   {
-    "kind": "plant",
-    "x": 0.22,
-    "y": 0.66,
-    "scale": 1.0
-   }
-  ],
-  "flash": false,
-  "camera": "pull-out"
- },
- {
-  "meaning": "74 On the other side, the purpose of daily life can vanish, and the mind can suffer.",
-  "bg": "room",
-  "characters": [
-   {
-    "who": "P",
-    "x": 0.4,
-    "pose": "sad",
-    "facing": -1
-   }
-  ],
-  "props": [
-   {
-    "kind": "heart",
-    "x": 0.74,
-    "y": 0.34,
-    "scale": 1.0
-   },
-   {
-    "kind": "zzz",
-    "x": 0.22,
-    "y": 0.3,
-    "scale": 1.0
-   }
-  ],
-  "flash": false,
-  "camera": "pan-left"
- },
- {
-  "meaning": "75 So the answer is both.",
-  "bg": "plain",
-  "characters": [
-   {
-    "who": "P",
-    "x": 0.4,
-    "pose": "point",
-    "facing": 1
-   }
-  ],
-  "props": [
-   {
-    "kind": "scales",
-    "x": 0.74,
-    "y": 0.5,
-    "scale": 1.0
-   },
-   {
-    "kind": "bulb",
-    "x": 0.22,
-    "y": 0.26,
-    "scale": 1.0
-   }
-  ],
-  "flash": false,
-  "camera": "push-in"
- },
- {
-  "meaning": "76 This question does not say that work is bad.",
-  "bg": "kitchen",
-  "characters": [
-   {
-    "who": "P",
-    "x": 0.4,
-    "pose": "happy",
-    "facing": 1
-   }
-  ],
-  "props": [
-   {
-    "kind": "desk",
-    "x": 0.74,
-    "y": 0.66,
-    "scale": 1.0
-   },
-   {
-    "kind": "plant",
-    "x": 0.22,
-    "y": 0.66,
-    "scale": 1.0
-   }
-  ],
-  "flash": false,
-  "camera": "static"
- },
- {
-  "meaning": "77 What it asks is how we would contribute to each other, and what we would do with our time.",
-  "bg": "street",
-  "characters": [
-   {
-    "who": "P",
-    "x": 0.4,
-    "pose": "think",
-    "facing": 1
-   }
-  ],
-  "props": [
-   {
-    "kind": "family",
-    "x": 0.74,
-    "y": 0.66,
-    "scale": 1.0
-   },
-   {
-    "kind": "globe",
-    "x": 0.22,
-    "y": 0.34,
-    "scale": 1.0
-   }
-  ],
-  "flash": false,
-  "camera": "pan-right"
- },
- {
-  "meaning": "78 Our personal skills and our society both need to be served, and our life's meaning grows from both.",
-  "bg": "sunset",
-  "characters": [
-   {
-    "who": "P",
-    "x": 0.4,
-    "pose": "point",
-    "facing": 1
-   }
-  ],
-  "props": [
-   {
-    "kind": "brain",
-    "x": 0.74,
-    "y": 0.34,
-    "scale": 1.0
-   },
-   {
-    "kind": "family",
-    "x": 0.22,
-    "y": 0.66,
-    "scale": 1.0
-   }
-  ],
-  "flash": false,
-  "camera": "pull-out"
- },
- {
-  "meaning": "79 So... now.",
-  "bg": "room",
-  "characters": [
-   {
-    "who": "P",
-    "x": 0.4,
-    "pose": "stand",
-    "facing": 1
-   }
-  ],
-  "props": [
-   {
-    "kind": "plant",
-    "x": 0.22,
-    "y": 0.66,
-    "scale": 1.0
-   },
-   {
-    "kind": "lamp",
-    "x": 0.76,
-    "y": 0.66,
-    "scale": 0.9
-   }
-  ],
-  "flash": false,
-  "camera": "pan-left"
- },
- {
-  "meaning": "80 Back to where the story began: the alarm beside your bed for tomorrow morning.",
-  "bg": "bedroom",
-  "characters": [
-   {
-    "who": "P",
-    "x": 0.4,
-    "pose": "sit",
-    "facing": 1,
-    "y": 0.74
-   }
-  ],
-  "props": [
-   {
-    "kind": "clock",
-    "x": 0.2,
-    "y": 0.34,
-    "scale": 1.0
-   },
-   {
-    "kind": "bed",
-    "x": 0.6,
-    "y": 0.66,
-    "scale": 1.0
-   }
-  ],
-  "flash": false,
-  "camera": "push-in"
- },
- {
-  "meaning": "81 When tomorrow comes, traffic jams, work tasks and the briefcase are waiting for you.",
-  "bg": "street",
-  "characters": [
-   {
-    "who": "P",
-    "x": 0.4,
-    "pose": "walk",
-    "facing": 1
-   }
-  ],
-  "props": [
-   {
-    "kind": "car",
-    "x": 0.2,
-    "y": 0.86,
-    "scale": 1.0
-   },
-   {
-    "kind": "briefcase",
-    "x": 0.74,
-    "y": 0.66,
-    "scale": 0.9
-   }
-  ],
-  "flash": false,
-  "camera": "static"
- },
- {
-  "meaning": "82 Tonight, before you sleep, ask yourself one question.",
-  "bg": "room",
-  "characters": [
-   {
-    "who": "P",
-    "x": 0.4,
-    "pose": "think",
-    "facing": 1,
-    "y": 0.74
-   }
-  ],
-  "props": [
-   {
-    "kind": "moon",
-    "x": 0.22,
-    "y": 0.26,
-    "scale": 1.0
-   },
-   {
-    "kind": "heart",
-    "x": 0.76,
-    "y": 0.34,
-    "scale": 1.0
-   }
-  ],
-  "flash": false,
-  "camera": "pan-right"
- },
- {
-  "meaning": "83 If money worry were gone and you had a year off, what would you do with it?",
-  "bg": "street",
-  "characters": [
-   {
-    "who": "P",
-    "x": 0.4,
-    "pose": "happy",
-    "facing": 1
-   }
-  ],
-  "props": [
-   {
-    "kind": "globe",
-    "x": 0.22,
-    "y": 0.34,
-    "scale": 1.0
-   },
-   {
-    "kind": "bag",
-    "x": 0.76,
-    "y": 0.66,
-    "scale": 0.9
-   }
-  ],
-  "flash": false,
-  "camera": "pull-out"
- },
- {
-  "meaning": "84 Every morning, when you wake up, what motivates you to get out of bed?",
-  "bg": "room",
-  "characters": [
-   {
-    "who": "P",
-    "x": 0.4,
-    "pose": "stretch",
-    "facing": 1,
-    "y": 0.74
-   }
-  ],
-  "props": [
-   {
-    "kind": "sun",
-    "x": 0.2,
-    "y": 0.26,
-    "scale": 1.0
-   },
-   {
-    "kind": "plant",
-    "x": 0.76,
-    "y": 0.66,
-    "scale": 1.0
-   }
-  ],
-  "flash": false,
-  "camera": "pan-left"
- },
- {
-  "meaning": "85 And how do you really see your work in your life?",
-  "bg": "plain",
-  "characters": [
-   {
-    "who": "P",
-    "x": 0.4,
-    "pose": "think",
-    "facing": -1
-   }
-  ],
-  "props": [
-   {
-    "kind": "desk",
-    "x": 0.74,
-    "y": 0.66,
-    "scale": 1.0
-   },
-   {
     "kind": "mirror",
-    "x": 0.22,
-    "y": 0.4,
+    "x": 0.7,
+    "y": 0.46,
     "scale": 1.0
    },
    {
     "kind": "heart",
-    "x": 0.76,
-    "y": 0.34,
-    "scale": 1.0
+    "x": 0.86,
+    "y": 0.26,
+    "scale": 0.8
    }
   ],
   "flash": false,

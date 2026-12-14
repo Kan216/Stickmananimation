@@ -32,6 +32,9 @@ PALETTE = {
   "studio": {"base": "#1d3360", "accent": "#e0523a"}, "bedroom": {"base": "#a9c2e0", "accent": "#e8a33d"},
   "kitchen": {"base": "#e9e3d6", "accent": "#3f8f5a"},
   "nightroom": {"base": "#263466", "accent": "#fff4c4"},
+  "office": {"base": "#dfe4e8", "accent": "#3b6fd6"}, "hospital": {"base": "#dcefe9", "accent": "#d1473a"},
+  "factory": {"base": "#9aa3ad", "accent": "#f2a33a"}, "farm": {"base": "#bfe0f2", "accent": "#6fae6a"},
+  "classroom": {"base": "#efe3c8", "accent": "#2f5d46"},
 }
 
 # The cast: the same people in every scene. Keys match `who` in shots_spec.py.
