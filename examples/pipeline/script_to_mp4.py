@@ -111,6 +111,17 @@ def process(script: Path, args) -> Path:
     # 3. alignment
     run([sys.executable, PIPE / "align_sentences.py", narration], env=env)
     timings = json.loads((pub_dir / "timings.json").read_text(encoding="utf-8"))
+    # 3b. hand fixes where the aligner put a sentence boundary in the wrong pause:
+    # examples/<name>/timing_fixes.json maps a sentence index to [start, end] in seconds
+    fixes_file = proj_dir / "timing_fixes.json"
+    if fixes_file.exists():
+        for k, (a, b) in json.loads(fixes_file.read_text(encoding="utf-8")).items():
+            timings[int(k)]["start"], timings[int(k)]["end"] = a, b
+        for i in range(1, len(timings)):
+            if abs(timings[i]["start"] - timings[i - 1]["end"]) > 0.01:
+                raise RuntimeError(f"{fixes_file}: sentence {i} does not start where sentence {i - 1} ends")
+        (pub_dir / "timings.json").write_text(json.dumps(timings, ensure_ascii=False, indent=1), encoding="utf-8")
+        print(f"applied {fixes_file}")
 
     # 4. shot plan
     shots_file = proj_dir / "shots.json"

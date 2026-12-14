@@ -1,0 +1,5235 @@
+[
+ {
+  "meaning": "0 Eight in the morning...",
+  "bg": "street",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "stand",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "clock",
+    "x": 0.72,
+    "y": 0.3,
+    "scale": 1.1,
+    "cue": "ရှစ်နာရီ"
+   },
+   {
+    "kind": "sun",
+    "x": 0.88,
+    "y": 0.2,
+    "scale": 0.8
+   },
+   {
+    "kind": "passpigeon",
+    "x": 0.95,
+    "y": 0.24,
+    "scale": 0.65,
+    "tx": 0.08
+   }
+  ],
+  "flash": false,
+  "camera": "push-in",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "stand",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "clock",
+      "x": 0.72,
+      "y": 0.3,
+      "scale": 1.1,
+      "cue": "ရှစ်နာရီ"
+     },
+     {
+      "kind": "sun",
+      "x": 0.88,
+      "y": 0.2,
+      "scale": 0.8
+     },
+     {
+      "kind": "passpigeon",
+      "x": 0.95,
+      "y": 0.24,
+      "scale": 0.65,
+      "tx": 0.08
+     }
+    ],
+    "bg": "street",
+    "camera": "push-in"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.3,
+      "pose": "walk",
+      "facing": 1,
+      "walk_to": 0.44
+     }
+    ],
+    "props": [
+     {
+      "kind": "crowd",
+      "x": 0.74,
+      "y": 0.66,
+      "scale": 1.0
+     },
+     {
+      "kind": "stall",
+      "x": 0.14,
+      "y": 0.66,
+      "scale": 0.9
+     },
+     {
+      "kind": "passcar",
+      "x": 0.98,
+      "y": 0.78,
+      "scale": 0.65,
+      "tx": 0.04
+     },
+     {
+      "kind": "passbike",
+      "x": 0.02,
+      "y": 0.78,
+      "scale": 0.65,
+      "tx": 0.96
+     }
+    ],
+    "bg": "street",
+    "camera": "pan-right"
+   }
+  ]
+ },
+ {
+  "meaning": "1 Normally horns, buses, vendors and crowds of commuters fill the main road you walk onto.",
+  "bg": "street",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.3,
+    "pose": "walk",
+    "facing": 1,
+    "walk_to": 0.44
+   }
+  ],
+  "props": [
+   {
+    "kind": "crowd",
+    "x": 0.74,
+    "y": 0.66,
+    "scale": 1.0
+   },
+   {
+    "kind": "stall",
+    "x": 0.14,
+    "y": 0.66,
+    "scale": 0.9
+   },
+   {
+    "kind": "passcar",
+    "x": 0.98,
+    "y": 0.78,
+    "scale": 0.65,
+    "tx": 0.04
+   },
+   {
+    "kind": "passbike",
+    "x": 0.02,
+    "y": 0.78,
+    "scale": 0.65,
+    "tx": 0.96
+   }
+  ],
+  "flash": false,
+  "camera": "pan-right"
+ },
+ {
+  "meaning": "2 But this morning there is not one engine sound.",
+  "bg": "street",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "stand",
+    "facing": -1
+   }
+  ],
+  "props": [
+   {
+    "kind": "car",
+    "x": 0.74,
+    "y": 0.86,
+    "scale": 1.0
+   },
+   {
+    "kind": "leaf",
+    "x": 0.2,
+    "y": 0.4,
+    "scale": 0.8
+   },
+   {
+    "kind": "passpigeon",
+    "x": 0.05,
+    "y": 0.24,
+    "scale": 0.65,
+    "tx": 0.92
+   }
+  ],
+  "flash": false,
+  "camera": "pull-out"
+ },
+ {
+  "meaning": "3 The tower windows are all dark; traffic lights still change for no cars.",
+  "bg": "night",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.36,
+    "pose": "think",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "pole",
+    "x": 0.7,
+    "y": 0.66,
+    "scale": 1.0
+   },
+   {
+    "kind": "moon",
+    "x": 0.86,
+    "y": 0.22,
+    "scale": 0.9
+   }
+  ],
+  "flash": false,
+  "camera": "pan-left",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.36,
+      "pose": "think",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "pole",
+      "x": 0.7,
+      "y": 0.66,
+      "scale": 1.0
+     },
+     {
+      "kind": "moon",
+      "x": 0.86,
+      "y": 0.22,
+      "scale": 0.9
+     }
+    ],
+    "bg": "night",
+    "camera": "push-in"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.3,
+      "pose": "point",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "pole",
+      "x": 0.62,
+      "y": 0.66,
+      "scale": 1.0
+     },
+     {
+      "kind": "closed",
+      "x": 0.84,
+      "y": 0.3,
+      "scale": 0.8
+     },
+     {
+      "kind": "passpigeon",
+      "x": 0.95,
+      "y": 0.24,
+      "scale": 0.65,
+      "tx": 0.08
+     }
+    ],
+    "bg": "street",
+    "camera": "pan-left"
+   }
+  ]
+ },
+ {
+  "meaning": "4 The only sounds are wind between the towers and birds landing on the power lines.",
+  "bg": "sky",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "stand",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "cable",
+    "x": 0.68,
+    "y": 0.34,
+    "scale": 1.1
+   },
+   {
+    "kind": "bird",
+    "x": 0.74,
+    "y": 0.26,
+    "scale": 0.9
+   },
+   {
+    "kind": "passpigeon",
+    "x": 0.98,
+    "y": 0.24,
+    "scale": 0.65,
+    "tx": 0.2
+   }
+  ],
+  "flash": false,
+  "camera": "static"
+ },
+ {
+  "meaning": "5 Today more than eight billion people live on our planet.",
+  "bg": "plain",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.3,
+    "pose": "wave",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "globe",
+    "x": 0.54,
+    "y": 0.3,
+    "scale": 1.1
+   },
+   {
+    "kind": "crowd",
+    "x": 0.76,
+    "y": 0.66,
+    "scale": 1.0
+   }
+  ],
+  "flash": false,
+  "camera": "push-in"
+ },
+ {
+  "meaning": "6 Now let's imagine...",
+  "bg": "room",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "think",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "bulb",
+    "x": 0.58,
+    "y": 0.24,
+    "scale": 1.0
+   },
+   {
+    "kind": "dream",
+    "x": 0.74,
+    "y": 0.3,
+    "scale": 0.9
+   }
+  ],
+  "flash": false,
+  "camera": "pan-right"
+ },
+ {
+  "meaning": "7 With no wars and no bombing at all...",
+  "bg": "sunset",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "happy",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "flag",
+    "x": 0.7,
+    "y": 0.4,
+    "scale": 1.0
+   },
+   {
+    "kind": "heart",
+    "x": 0.84,
+    "y": 0.26,
+    "scale": 0.8
+   }
+  ],
+  "flash": false,
+  "camera": "pull-out"
+ },
+ {
+  "meaning": "8 suddenly the world's population is only one hundred million.",
+  "bg": "plain",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "sad",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "globe",
+    "x": 0.7,
+    "y": 0.3,
+    "scale": 1.1
+   },
+   {
+    "kind": "chartdown",
+    "x": 0.86,
+    "y": 0.34,
+    "scale": 0.9
+   }
+  ],
+  "flash": false,
+  "camera": "pan-left"
+ },
+ {
+  "meaning": "9 Of eighty people standing on the earth yesterday, seventy-nine vanish and one is left.",
+  "bg": "plain",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.26,
+    "pose": "stand",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "crowd",
+    "x": 0.78,
+    "y": 0.66,
+    "scale": 1.0
+   },
+   {
+    "kind": "calendar",
+    "x": 0.46,
+    "y": 0.28,
+    "scale": 0.9
+   }
+  ],
+  "flash": false,
+  "camera": "static"
+ },
+ {
+  "meaning": "10 A city of five million people would keep only about sixty thousand...",
+  "bg": "street",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "walk",
+    "facing": 1,
+    "walk_to": 0.56
+   }
+  ],
+  "props": [
+   {
+    "kind": "house",
+    "x": 0.82,
+    "y": 0.66,
+    "scale": 1.0
+   },
+   {
+    "kind": "chartdown",
+    "x": 0.18,
+    "y": 0.3,
+    "scale": 0.9
+   },
+   {
+    "kind": "passpigeon",
+    "x": 0.95,
+    "y": 0.24,
+    "scale": 0.65,
+    "tx": 0.08
+   }
+  ],
+  "flash": false,
+  "camera": "push-in"
+ },
+ {
+  "meaning": "11 and a country of fifty million would keep only a middle-sized town.",
+  "bg": "farm",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "point",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "map",
+    "x": 0.7,
+    "y": 0.32,
+    "scale": 1.1
+   },
+   {
+    "kind": "house",
+    "x": 0.86,
+    "y": 0.66,
+    "scale": 0.8
+   }
+  ],
+  "flash": false,
+  "camera": "pan-right"
+ },
+ {
+  "meaning": "12 At first this silent, empty scene looks like a terrible disaster.",
+  "bg": "night",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "sad",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "closed",
+    "x": 0.72,
+    "y": 0.32,
+    "scale": 1.0
+   },
+   {
+    "kind": "flame",
+    "x": 0.86,
+    "y": 0.66,
+    "scale": 0.8
+   }
+  ],
+  "flash": false,
+  "camera": "pull-out"
+ },
+ {
+  "meaning": "13 But stop and picture the earth breathing again under a smoke-free blue sky...",
+  "bg": "sky",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "stretch",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "tree",
+    "x": 0.8,
+    "y": 0.66,
+    "scale": 1.0
+   },
+   {
+    "kind": "leaf",
+    "x": 0.62,
+    "y": 0.3,
+    "scale": 0.9
+   },
+   {
+    "kind": "sun",
+    "x": 0.88,
+    "y": 0.2,
+    "scale": 0.8
+   }
+  ],
+  "flash": false,
+  "camera": "pan-left"
+ },
+ {
+  "meaning": "14 If only one hundred million people were left, would it be a disaster for civilization...",
+  "bg": "factory",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "think",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "closed",
+    "x": 0.2,
+    "y": 0.3,
+    "scale": 0.9
+   },
+   {
+    "kind": "chartdown",
+    "x": 0.84,
+    "y": 0.3,
+    "scale": 0.9
+   }
+  ],
+  "flash": false,
+  "camera": "static"
+ },
+ {
+  "meaning": "15 or an unexpected new chance for the earth and for people?",
+  "bg": "sunset",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "happy",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "bulb",
+    "x": 0.62,
+    "y": 0.24,
+    "scale": 1.0
+   },
+   {
+    "kind": "plant",
+    "x": 0.8,
+    "y": 0.66,
+    "scale": 1.0
+   }
+  ],
+  "flash": false,
+  "camera": "push-in"
+ },
+ {
+  "meaning": "16 Today let's walk those silent streets together.",
+  "bg": "street",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.22,
+    "pose": "walk",
+    "facing": 1,
+    "walk_to": 0.46
+   },
+   {
+    "who": "F",
+    "x": 0.4,
+    "pose": "walk",
+    "facing": 1,
+    "walk_to": 0.64
+   }
+  ],
+  "props": [
+   {
+    "kind": "tree",
+    "x": 0.86,
+    "y": 0.66,
+    "scale": 0.9
+   },
+   {
+    "kind": "passpigeon",
+    "x": 0.95,
+    "y": 0.24,
+    "scale": 0.65,
+    "tx": 0.08
+   }
+  ],
+  "flash": false,
+  "camera": "pan-right"
+ },
+ {
+  "meaning": "17 Imagining a nearly empty world tests whether a big population is a burden on the earth...",
+  "bg": "plain",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "think",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "scales",
+    "x": 0.7,
+    "y": 0.44,
+    "scale": 1.1
+   },
+   {
+    "kind": "crowd",
+    "x": 0.18,
+    "y": 0.66,
+    "scale": 1.0
+   }
+  ],
+  "flash": false,
+  "camera": "pull-out",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "think",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "scales",
+      "x": 0.7,
+      "y": 0.44,
+      "scale": 1.1
+     },
+     {
+      "kind": "crowd",
+      "x": 0.18,
+      "y": 0.66,
+      "scale": 1.0
+     }
+    ],
+    "bg": "plain",
+    "camera": "pull-out"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "stand",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "globe",
+      "x": 0.68,
+      "y": 0.3,
+      "scale": 1.0
+     },
+     {
+      "kind": "chain",
+      "x": 0.84,
+      "y": 0.3,
+      "scale": 0.8
+     }
+    ],
+    "bg": "sky",
+    "camera": "pan-right"
+   }
+  ]
+ },
+ {
+  "meaning": "18 or the main strength of our civilization.",
+  "bg": "factory",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "happy",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "chartup",
+    "x": 0.72,
+    "y": 0.3,
+    "scale": 1.0
+   },
+   {
+    "kind": "robot",
+    "x": 0.86,
+    "y": 0.66,
+    "scale": 0.8
+   }
+  ],
+  "flash": false,
+  "camera": "pan-left"
+ },
+ {
+  "meaning": "19 To see how small one hundred million is, let's look back at history.",
+  "bg": "classroom",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "point",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "book",
+    "x": 0.66,
+    "y": 0.5,
+    "scale": 1.0
+   },
+   {
+    "kind": "hourglass",
+    "x": 0.82,
+    "y": 0.4,
+    "scale": 0.9
+   }
+  ],
+  "flash": false,
+  "camera": "static"
+ },
+ {
+  "meaning": "20 About two thousand five hundred years ago...",
+  "bg": "farm",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "stand",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "pagoda",
+    "x": 0.78,
+    "y": 0.66,
+    "scale": 1.0
+   },
+   {
+    "kind": "sun",
+    "x": 0.88,
+    "y": 0.2,
+    "scale": 0.8
+   }
+  ],
+  "flash": false,
+  "camera": "push-in"
+ },
+ {
+  "meaning": "21 around 500 BC, the whole world had only about one hundred million people.",
+  "bg": "farm",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "carry",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "plant",
+    "x": 0.66,
+    "y": 0.66,
+    "scale": 1.0
+   },
+   {
+    "kind": "globe",
+    "x": 0.84,
+    "y": 0.3,
+    "scale": 0.9
+   }
+  ],
+  "flash": false,
+  "camera": "pan-right",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "carry",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "plant",
+      "x": 0.66,
+      "y": 0.66,
+      "scale": 1.0
+     },
+     {
+      "kind": "globe",
+      "x": 0.84,
+      "y": 0.3,
+      "scale": 0.9
+     }
+    ],
+    "bg": "farm",
+    "camera": "push-in"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "wave",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "globe",
+      "x": 0.68,
+      "y": 0.3,
+      "scale": 1.0
+     },
+     {
+      "kind": "hourglass",
+      "x": 0.86,
+      "y": 0.4,
+      "scale": 0.8
+     }
+    ],
+    "bg": "sky",
+    "camera": "pan-left"
+   }
+  ]
+ },
+ {
+  "meaning": "22 Over nearly three hundred thousand years of human history, numbers grew slowly...",
+  "bg": "plain",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.3,
+    "pose": "walk",
+    "facing": 1,
+    "walk_to": 0.5
+   }
+  ],
+  "props": [
+   {
+    "kind": "hourglass",
+    "x": 0.74,
+    "y": 0.4,
+    "scale": 1.0
+   },
+   {
+    "kind": "chartup",
+    "x": 0.88,
+    "y": 0.3,
+    "scale": 0.8
+   }
+  ],
+  "flash": false,
+  "camera": "pull-out"
+ },
+ {
+  "meaning": "23 and only around 1804 did the world reach one billion people for the first time.",
+  "bg": "classroom",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "point",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "chartup",
+    "x": 0.7,
+    "y": 0.3,
+    "scale": 1.1,
+    "cue": "၁၈၀၄"
+   },
+   {
+    "kind": "globe",
+    "x": 0.86,
+    "y": 0.36,
+    "scale": 0.8
+   }
+  ],
+  "flash": false,
+  "camera": "pan-left"
+ },
+ {
+  "meaning": "24 In about two hundred years, clean water, vaccines, medicine and farm technology raised it eightfold, past eight billion in 2022.",
+  "bg": "hospital",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "hold",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "pill",
+    "x": 0.66,
+    "y": 0.4,
+    "scale": 1.0
+   },
+   {
+    "kind": "chartup",
+    "x": 0.84,
+    "y": 0.3,
+    "scale": 0.9
+   }
+  ],
+  "flash": false,
+  "camera": "static",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "hold",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "pill",
+      "x": 0.66,
+      "y": 0.4,
+      "scale": 1.0
+     },
+     {
+      "kind": "chartup",
+      "x": 0.84,
+      "y": 0.3,
+      "scale": 0.9
+     }
+    ],
+    "bg": "hospital",
+    "camera": "push-in"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "carry",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "plant",
+      "x": 0.66,
+      "y": 0.66,
+      "scale": 1.0
+     },
+     {
+      "kind": "factory",
+      "x": 0.86,
+      "y": 0.66,
+      "scale": 0.7
+     }
+    ],
+    "bg": "farm",
+    "camera": "pan-right"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "point",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "chartup",
+      "x": 0.7,
+      "y": 0.3,
+      "scale": 1.1,
+      "cue": "၂၀၂၂"
+     },
+     {
+      "kind": "globe",
+      "x": 0.86,
+      "y": 0.36,
+      "scale": 0.8
+     }
+    ],
+    "bg": "classroom",
+    "camera": "pull-out"
+   }
+  ]
+ },
+ {
+  "meaning": "25 Most of our species' growth happened within two or three lifetimes.",
+  "bg": "sunset",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.26,
+    "pose": "happy",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "family",
+    "x": 0.66,
+    "y": 0.66,
+    "scale": 1.0
+   },
+   {
+    "kind": "hourglass",
+    "x": 0.86,
+    "y": 0.36,
+    "scale": 0.8
+   }
+  ],
+  "flash": false,
+  "camera": "push-in"
+ },
+ {
+  "meaning": "26 Only when the hands and brains of eight billion came together did modern society appear.",
+  "bg": "factory",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "carry",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "brain",
+    "x": 0.62,
+    "y": 0.28,
+    "scale": 0.9
+   },
+   {
+    "kind": "parcel",
+    "x": 0.66,
+    "y": 0.62,
+    "scale": 0.8
+   },
+   {
+    "kind": "robot",
+    "x": 0.86,
+    "y": 0.66,
+    "scale": 0.8
+   }
+  ],
+  "flash": false,
+  "camera": "pan-right",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "carry",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "brain",
+      "x": 0.62,
+      "y": 0.28,
+      "scale": 0.9
+     },
+     {
+      "kind": "parcel",
+      "x": 0.66,
+      "y": 0.62,
+      "scale": 0.8
+     },
+     {
+      "kind": "robot",
+      "x": 0.86,
+      "y": 0.66,
+      "scale": 0.8
+     }
+    ],
+    "bg": "factory",
+    "camera": "push-in"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "type",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "laptop",
+      "x": 0.62,
+      "y": 0.66,
+      "scale": 0.9
+     },
+     {
+      "kind": "brain",
+      "x": 0.82,
+      "y": 0.28,
+      "scale": 0.9
+     }
+    ],
+    "bg": "office",
+    "camera": "pan-left"
+   }
+  ]
+ },
+ {
+  "meaning": "27 You will notice it yourself...",
+  "bg": "room",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "stand",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "laptop",
+    "x": 0.66,
+    "y": 0.66,
+    "scale": 0.8
+   },
+   {
+    "kind": "bulb",
+    "x": 0.8,
+    "y": 0.24,
+    "scale": 0.8
+   }
+  ],
+  "flash": false,
+  "camera": "pull-out",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "stand",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "laptop",
+      "x": 0.66,
+      "y": 0.66,
+      "scale": 0.8
+     },
+     {
+      "kind": "bulb",
+      "x": 0.8,
+      "y": 0.24,
+      "scale": 0.8
+     }
+    ],
+    "bg": "room",
+    "camera": "push-in"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "carry",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "shovel",
+      "x": 0.66,
+      "y": 0.66,
+      "scale": 1.0
+     },
+     {
+      "kind": "tower",
+      "x": 0.86,
+      "y": 0.66,
+      "scale": 0.8
+     }
+    ],
+    "bg": "factory",
+    "camera": "pan-right"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "type",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "laptop",
+      "x": 0.62,
+      "y": 0.66,
+      "scale": 0.9
+     },
+     {
+      "kind": "robot",
+      "x": 0.84,
+      "y": 0.66,
+      "scale": 0.8
+     }
+    ],
+    "bg": "office",
+    "camera": "pull-out"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "think",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "heart",
+      "x": 0.68,
+      "y": 0.3,
+      "scale": 1.0
+     },
+     {
+      "kind": "mask",
+      "x": 0.84,
+      "y": 0.36,
+      "scale": 0.8
+     }
+    ],
+    "bg": "hospital",
+    "camera": "pan-left"
+   }
+  ]
+ },
+ {
+  "meaning": "28 No one person today can mine iron, make chips, write software, build turbines and do heart surgery.",
+  "bg": "factory",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "type",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "shovel",
+    "x": 0.66,
+    "y": 0.66,
+    "scale": 1.0
+   },
+   {
+    "kind": "chain",
+    "x": 0.84,
+    "y": 0.3,
+    "scale": 0.8
+   }
+  ],
+  "flash": false,
+  "camera": "pan-left"
+ },
+ {
+  "meaning": "29 Millions of skilled people across continents share the work; that keeps our easy lives going.",
+  "bg": "sky",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "wave",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "globe",
+    "x": 0.66,
+    "y": 0.3,
+    "scale": 1.1
+   },
+   {
+    "kind": "airplane",
+    "x": 0.86,
+    "y": 0.22,
+    "scale": 0.9
+   }
+  ],
+  "flash": false,
+  "camera": "static",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "wave",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "globe",
+      "x": 0.66,
+      "y": 0.3,
+      "scale": 1.1
+     },
+     {
+      "kind": "airplane",
+      "x": 0.86,
+      "y": 0.22,
+      "scale": 0.9
+     }
+    ],
+    "bg": "sky",
+    "camera": "pan-right"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.3,
+      "pose": "point",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "ship",
+      "x": 0.7,
+      "y": 0.66,
+      "scale": 1.0
+     },
+     {
+      "kind": "globe",
+      "x": 0.86,
+      "y": 0.3,
+      "scale": 0.8
+     }
+    ],
+    "bg": "plain",
+    "camera": "push-in"
+   }
+  ]
+ },
+ {
+  "meaning": "30 So the cities, factories and machines built by eight billion would all remain...",
+  "bg": "street",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "walk",
+    "facing": 1,
+    "walk_to": 0.56
+   }
+  ],
+  "props": [
+   {
+    "kind": "factory",
+    "x": 0.82,
+    "y": 0.66,
+    "scale": 0.9
+   },
+   {
+    "kind": "tower",
+    "x": 0.12,
+    "y": 0.66,
+    "scale": 0.8
+   },
+   {
+    "kind": "passpigeon",
+    "x": 0.95,
+    "y": 0.24,
+    "scale": 0.65,
+    "tx": 0.08
+   }
+  ],
+  "flash": false,
+  "camera": "push-in"
+ },
+ {
+  "meaning": "31 Only the people drop to one hundred million: how would nature, economy and culture change?",
+  "bg": "classroom",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "point",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "leaf",
+    "x": 0.62,
+    "y": 0.3,
+    "scale": 0.9
+   },
+   {
+    "kind": "coin",
+    "x": 0.76,
+    "y": 0.3,
+    "scale": 0.9
+   },
+   {
+    "kind": "book",
+    "x": 0.88,
+    "y": 0.5,
+    "scale": 0.8
+   }
+  ],
+  "flash": false,
+  "camera": "pan-right",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "point",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "leaf",
+      "x": 0.62,
+      "y": 0.3,
+      "scale": 0.9
+     },
+     {
+      "kind": "coin",
+      "x": 0.76,
+      "y": 0.3,
+      "scale": 0.9
+     },
+     {
+      "kind": "book",
+      "x": 0.88,
+      "y": 0.5,
+      "scale": 0.8
+     }
+    ],
+    "bg": "classroom",
+    "camera": "push-in"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "think",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "tree",
+      "x": 0.8,
+      "y": 0.66,
+      "scale": 1.0
+     },
+     {
+      "kind": "coin",
+      "x": 0.62,
+      "y": 0.3,
+      "scale": 0.9
+     }
+    ],
+    "bg": "plain",
+    "camera": "pan-right"
+   }
+  ]
+ },
+ {
+  "meaning": "32 The first area to look at is resources and ecosystems.",
+  "bg": "farm",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "stand",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "tree",
+    "x": 0.8,
+    "y": 0.66,
+    "scale": 1.0
+   },
+   {
+    "kind": "plant",
+    "x": 0.62,
+    "y": 0.66,
+    "scale": 0.9
+   }
+  ],
+  "flash": false,
+  "camera": "pull-out"
+ },
+ {
+  "meaning": "33 On the good side, every person would have unbelievably plentiful resources.",
+  "bg": "farm",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "happy",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "coin",
+    "x": 0.66,
+    "y": 0.3,
+    "scale": 1.0
+   },
+   {
+    "kind": "plant",
+    "x": 0.82,
+    "y": 0.66,
+    "scale": 1.0
+   }
+  ],
+  "flash": false,
+  "camera": "pan-left",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "happy",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "coin",
+      "x": 0.66,
+      "y": 0.3,
+      "scale": 1.0
+     },
+     {
+      "kind": "plant",
+      "x": 0.82,
+      "y": 0.66,
+      "scale": 1.0
+     }
+    ],
+    "bg": "farm",
+    "camera": "push-in"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "stretch",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "sun",
+      "x": 0.86,
+      "y": 0.2,
+      "scale": 0.9
+     },
+     {
+      "kind": "house",
+      "x": 0.76,
+      "y": 0.66,
+      "scale": 1.0
+     }
+    ],
+    "bg": "sunset",
+    "camera": "pull-out"
+   }
+  ]
+ },
+ {
+  "meaning": "34 Clean water, rich farmland and living space would all be more than enough.",
+  "bg": "farm",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "carry",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "house",
+    "x": 0.82,
+    "y": 0.66,
+    "scale": 1.0
+   },
+   {
+    "kind": "plant",
+    "x": 0.62,
+    "y": 0.66,
+    "scale": 0.8
+   }
+  ],
+  "flash": false,
+  "camera": "static"
+ },
+ {
+  "meaning": "35 Carbon emissions fall near zero, oceans recover, trees grow over empty highways and forests return.",
+  "bg": "sky",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "stretch",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "leaf",
+    "x": 0.66,
+    "y": 0.3,
+    "scale": 1.0
+   },
+   {
+    "kind": "tree",
+    "x": 0.84,
+    "y": 0.66,
+    "scale": 1.0
+   }
+  ],
+  "flash": false,
+  "camera": "push-in",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "stretch",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "leaf",
+      "x": 0.66,
+      "y": 0.3,
+      "scale": 1.0
+     },
+     {
+      "kind": "tree",
+      "x": 0.84,
+      "y": 0.66,
+      "scale": 1.0
+     }
+    ],
+    "bg": "sky",
+    "camera": "push-in"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.3,
+      "pose": "point",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "ship",
+      "x": 0.72,
+      "y": 0.66,
+      "scale": 1.0
+     },
+     {
+      "kind": "fish",
+      "x": 0.56,
+      "y": 0.4,
+      "scale": 0.9
+     },
+     {
+      "kind": "fish",
+      "x": 0.88,
+      "y": 0.34,
+      "scale": 0.7
+     }
+    ],
+    "bg": "plain",
+    "camera": "pan-right"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.3,
+      "pose": "walk",
+      "facing": 1,
+      "walk_to": 0.5
+     }
+    ],
+    "props": [
+     {
+      "kind": "tree",
+      "x": 0.76,
+      "y": 0.66,
+      "scale": 1.0
+     },
+     {
+      "kind": "plant",
+      "x": 0.9,
+      "y": 0.66,
+      "scale": 0.8
+     },
+     {
+      "kind": "passpigeon",
+      "x": 0.95,
+      "y": 0.24,
+      "scale": 0.65,
+      "tx": 0.08
+     }
+    ],
+    "bg": "street",
+    "camera": "pull-out"
+   }
+  ]
+ },
+ {
+  "meaning": "36 For wild animals it would be a golden age.",
+  "bg": "sunset",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.3,
+    "pose": "happy",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "tiger",
+    "x": 0.66,
+    "y": 0.66,
+    "scale": 1.0
+   },
+   {
+    "kind": "elephant",
+    "x": 0.86,
+    "y": 0.66,
+    "scale": 0.9
+   }
+  ],
+  "flash": false,
+  "camera": "pan-right"
+ },
+ {
+  "meaning": "37 Tigers, elephants, whales and birds would return to rivers, valleys and city parks.",
+  "bg": "street",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.3,
+    "pose": "point",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "tiger",
+    "x": 0.7,
+    "y": 0.66,
+    "scale": 1.0
+   },
+   {
+    "kind": "bird",
+    "x": 0.84,
+    "y": 0.26,
+    "scale": 0.9
+   },
+   {
+    "kind": "passpigeon",
+    "x": 0.95,
+    "y": 0.24,
+    "scale": 0.65,
+    "tx": 0.08
+   }
+  ],
+  "flash": false,
+  "camera": "pull-out",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.3,
+      "pose": "point",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "tiger",
+      "x": 0.7,
+      "y": 0.66,
+      "scale": 1.0
+     },
+     {
+      "kind": "bird",
+      "x": 0.84,
+      "y": 0.26,
+      "scale": 0.9
+     },
+     {
+      "kind": "passpigeon",
+      "x": 0.95,
+      "y": 0.24,
+      "scale": 0.65,
+      "tx": 0.08
+     }
+    ],
+    "bg": "street",
+    "camera": "pan-right"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.3,
+      "pose": "wave",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "elephant",
+      "x": 0.72,
+      "y": 0.66,
+      "scale": 1.0
+     },
+     {
+      "kind": "bird",
+      "x": 0.86,
+      "y": 0.24,
+      "scale": 0.8
+     }
+    ],
+    "bg": "plain",
+    "camera": "push-in"
+   }
+  ]
+ },
+ {
+  "meaning": "38 Within decades the air clears and global warming slows clearly.",
+  "bg": "sky",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "sad",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "thermo",
+    "x": 0.68,
+    "y": 0.36,
+    "scale": 1.0
+   },
+   {
+    "kind": "sun",
+    "x": 0.86,
+    "y": 0.2,
+    "scale": 0.8
+   }
+  ],
+  "flash": false,
+  "camera": "pan-left",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "sad",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "thermo",
+      "x": 0.68,
+      "y": 0.36,
+      "scale": 1.0
+     },
+     {
+      "kind": "sun",
+      "x": 0.86,
+      "y": 0.2,
+      "scale": 0.8
+     }
+    ],
+    "bg": "sky",
+    "camera": "push-in"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "stretch",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "leaf",
+      "x": 0.64,
+      "y": 0.3,
+      "scale": 0.9
+     },
+     {
+      "kind": "tree",
+      "x": 0.84,
+      "y": 0.66,
+      "scale": 1.0
+     }
+    ],
+    "bg": "farm",
+    "camera": "pan-left"
+   }
+  ]
+ },
+ {
+  "meaning": "39 But look closely at the cities and infrastructure left behind: plenty turns into crisis.",
+  "bg": "night",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "think",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "tower",
+    "x": 0.74,
+    "y": 0.66,
+    "scale": 1.0
+   },
+   {
+    "kind": "chartdown",
+    "x": 0.86,
+    "y": 0.3,
+    "scale": 0.8
+   }
+  ],
+  "flash": false,
+  "camera": "static",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "think",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "tower",
+      "x": 0.74,
+      "y": 0.66,
+      "scale": 1.0
+     },
+     {
+      "kind": "chartdown",
+      "x": 0.86,
+      "y": 0.3,
+      "scale": 0.8
+     }
+    ],
+    "bg": "night",
+    "camera": "push-in"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "stand",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "shop",
+      "x": 0.78,
+      "y": 0.66,
+      "scale": 0.9
+     },
+     {
+      "kind": "closed",
+      "x": 0.78,
+      "y": 0.28,
+      "scale": 0.8
+     },
+     {
+      "kind": "passpigeon",
+      "x": 0.95,
+      "y": 0.24,
+      "scale": 0.65,
+      "tx": 0.08
+     }
+    ],
+    "bg": "street",
+    "camera": "pan-right"
+   }
+  ]
+ },
+ {
+  "meaning": "40 Power grids, nuclear and chemical plants, dams and water plants were not built to run without people.",
+  "bg": "factory",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "sad",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "tower",
+    "x": 0.7,
+    "y": 0.66,
+    "scale": 0.9
+   },
+   {
+    "kind": "cable",
+    "x": 0.84,
+    "y": 0.32,
+    "scale": 0.9
+   }
+  ],
+  "flash": false,
+  "camera": "push-in",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "sad",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "tower",
+      "x": 0.7,
+      "y": 0.66,
+      "scale": 0.9
+     },
+     {
+      "kind": "cable",
+      "x": 0.84,
+      "y": 0.32,
+      "scale": 0.9
+     }
+    ],
+    "bg": "factory",
+    "camera": "push-in"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "point",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "gauge",
+      "x": 0.68,
+      "y": 0.32,
+      "scale": 1.0
+     },
+     {
+      "kind": "flame",
+      "x": 0.86,
+      "y": 0.66,
+      "scale": 0.8
+     }
+    ],
+    "bg": "factory",
+    "camera": "pan-left"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.3,
+      "pose": "sad",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "wall",
+      "x": 0.7,
+      "y": 0.66,
+      "scale": 1.0
+     },
+     {
+      "kind": "gauge",
+      "x": 0.86,
+      "y": 0.32,
+      "scale": 0.8
+     }
+    ],
+    "bg": "plain",
+    "camera": "pull-out"
+   }
+  ]
+ },
+ {
+  "meaning": "41 They stay safe only because thousands of skilled workers watch them day and night.",
+  "bg": "factory",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "type",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "gauge",
+    "x": 0.68,
+    "y": 0.32,
+    "scale": 1.0
+   },
+   {
+    "kind": "clock",
+    "x": 0.84,
+    "y": 0.28,
+    "scale": 0.8
+   }
+  ],
+  "flash": false,
+  "camera": "pan-right"
+ },
+ {
+  "meaning": "42 Without enough people: blackouts within days, leaks and fires, and supermarket food rotting without fridges.",
+  "bg": "night",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "think",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "nosignal",
+    "x": 0.7,
+    "y": 0.3,
+    "scale": 1.0
+   },
+   {
+    "kind": "bulb",
+    "x": 0.84,
+    "y": 0.24,
+    "scale": 0.8
+   }
+  ],
+  "flash": false,
+  "camera": "pull-out",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "think",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "nosignal",
+      "x": 0.7,
+      "y": 0.3,
+      "scale": 1.0
+     },
+     {
+      "kind": "bulb",
+      "x": 0.84,
+      "y": 0.24,
+      "scale": 0.8
+     }
+    ],
+    "bg": "night",
+    "camera": "push-in"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "sad",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "flame",
+      "x": 0.7,
+      "y": 0.66,
+      "scale": 1.0
+     },
+     {
+      "kind": "closed",
+      "x": 0.86,
+      "y": 0.3,
+      "scale": 0.8
+     }
+    ],
+    "bg": "factory",
+    "camera": "pan-right"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "stand",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "fridge",
+      "x": 0.72,
+      "y": 0.66,
+      "scale": 1.0
+     },
+     {
+      "kind": "fish",
+      "x": 0.56,
+      "y": 0.5,
+      "scale": 0.7
+     }
+    ],
+    "bg": "kitchen",
+    "camera": "pull-out"
+   }
+  ]
+ },
+ {
+  "meaning": "43 Here a question appears.",
+  "bg": "classroom",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "think",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "board",
+    "x": 0.7,
+    "y": 0.4,
+    "scale": 1.0
+   },
+   {
+    "kind": "bulb",
+    "x": 0.86,
+    "y": 0.24,
+    "scale": 0.8
+   }
+  ],
+  "flash": false,
+  "camera": "pan-left",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "think",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "board",
+      "x": 0.7,
+      "y": 0.4,
+      "scale": 1.0
+     },
+     {
+      "kind": "bulb",
+      "x": 0.86,
+      "y": 0.24,
+      "scale": 0.8
+     }
+    ],
+    "bg": "classroom",
+    "camera": "push-in"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "point",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "chart",
+      "x": 0.7,
+      "y": 0.3,
+      "scale": 1.0
+     },
+     {
+      "kind": "coin",
+      "x": 0.86,
+      "y": 0.3,
+      "scale": 0.8
+     }
+    ],
+    "bg": "office",
+    "camera": "pan-right"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "stand",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "mask",
+      "x": 0.68,
+      "y": 0.36,
+      "scale": 1.0
+     },
+     {
+      "kind": "pill",
+      "x": 0.84,
+      "y": 0.4,
+      "scale": 0.8
+     }
+    ],
+    "bg": "hospital",
+    "camera": "pull-out"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "type",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "tower",
+      "x": 0.72,
+      "y": 0.66,
+      "scale": 0.9
+     },
+     {
+      "kind": "gauge",
+      "x": 0.88,
+      "y": 0.32,
+      "scale": 0.8
+     }
+    ],
+    "bg": "factory",
+    "camera": "pan-left"
+   }
+  ]
+ },
+ {
+  "meaning": "44 Could one hundred million keep the economy, hospitals and power plants running...",
+  "bg": "office",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "point",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "chart",
+    "x": 0.7,
+    "y": 0.3,
+    "scale": 1.0
+   },
+   {
+    "kind": "hospital",
+    "x": 0.86,
+    "y": 0.66,
+    "scale": 0.7
+   }
+  ],
+  "flash": false,
+  "camera": "static"
+ },
+ {
+  "meaning": "45 or would they leave the big cities and retreat to small villages?",
+  "bg": "farm",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.3,
+    "pose": "walk",
+    "facing": 1,
+    "walk_to": 0.52
+   }
+  ],
+  "props": [
+   {
+    "kind": "bag",
+    "x": 0.2,
+    "y": 0.66,
+    "scale": 0.8
+   },
+   {
+    "kind": "house",
+    "x": 0.82,
+    "y": 0.66,
+    "scale": 1.0
+   }
+  ],
+  "flash": false,
+  "camera": "push-in"
+ },
+ {
+  "meaning": "46 The second area is the loss of skills and knowledge.",
+  "bg": "classroom",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "point",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "brain",
+    "x": 0.68,
+    "y": 0.3,
+    "scale": 1.0
+   },
+   {
+    "kind": "book",
+    "x": 0.84,
+    "y": 0.5,
+    "scale": 0.9
+   }
+  ],
+  "flash": false,
+  "camera": "pan-right"
+ },
+ {
+  "meaning": "47 When seventy-nine of eighty vanish, special skills are cut off unevenly...",
+  "bg": "office",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "sad",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "chain",
+    "x": 0.68,
+    "y": 0.3,
+    "scale": 1.0
+   },
+   {
+    "kind": "gradcap",
+    "x": 0.84,
+    "y": 0.3,
+    "scale": 0.8
+   }
+  ],
+  "flash": false,
+  "camera": "pull-out"
+ },
+ {
+  "meaning": "48 the one heart surgeon left in a city could be gone...",
+  "bg": "hospital",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "think",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "heart",
+    "x": 0.68,
+    "y": 0.3,
+    "scale": 1.0
+   },
+   {
+    "kind": "mask",
+    "x": 0.84,
+    "y": 0.36,
+    "scale": 0.8
+   }
+  ],
+  "flash": false,
+  "camera": "pan-left"
+ },
+ {
+  "meaning": "49 and a whole country might have no aircraft engineer, turbine expert or vaccine scientist left.",
+  "bg": "sky",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "stand",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "airplane",
+    "x": 0.7,
+    "y": 0.24,
+    "scale": 1.0
+   },
+   {
+    "kind": "closed",
+    "x": 0.2,
+    "y": 0.3,
+    "scale": 0.8
+   }
+  ],
+  "flash": false,
+  "camera": "static",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "stand",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "airplane",
+      "x": 0.7,
+      "y": 0.24,
+      "scale": 1.0
+     },
+     {
+      "kind": "closed",
+      "x": 0.2,
+      "y": 0.3,
+      "scale": 0.8
+     }
+    ],
+    "bg": "sky",
+    "camera": "push-in"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "think",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "tower",
+      "x": 0.72,
+      "y": 0.66,
+      "scale": 0.9
+     },
+     {
+      "kind": "gauge",
+      "x": 0.88,
+      "y": 0.32,
+      "scale": 0.8
+     }
+    ],
+    "bg": "factory",
+    "camera": "pan-right"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "sad",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "pill",
+      "x": 0.66,
+      "y": 0.4,
+      "scale": 1.0
+     },
+     {
+      "kind": "mask",
+      "x": 0.84,
+      "y": 0.36,
+      "scale": 0.8
+     }
+    ],
+    "bg": "hospital",
+    "camera": "pull-out"
+   }
+  ]
+ },
+ {
+  "meaning": "50 But isn't all that knowledge still in library books, hard drives and servers?",
+  "bg": "room",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "think",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "bookshelf",
+    "x": 0.72,
+    "y": 0.66,
+    "scale": 1.0
+   },
+   {
+    "kind": "router",
+    "x": 0.88,
+    "y": 0.4,
+    "scale": 0.8
+   }
+  ],
+  "flash": false,
+  "camera": "push-in",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "think",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "bookshelf",
+      "x": 0.72,
+      "y": 0.66,
+      "scale": 1.0
+     },
+     {
+      "kind": "router",
+      "x": 0.88,
+      "y": 0.4,
+      "scale": 0.8
+     }
+    ],
+    "bg": "room",
+    "camera": "push-in"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "type",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "laptop",
+      "x": 0.62,
+      "y": 0.66,
+      "scale": 0.9
+     },
+     {
+      "kind": "router",
+      "x": 0.82,
+      "y": 0.4,
+      "scale": 0.8
+     }
+    ],
+    "bg": "office",
+    "camera": "pan-left"
+   }
+  ]
+ },
+ {
+  "meaning": "51 Yes, the information would remain.",
+  "bg": "room",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "read",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "book",
+    "x": 0.6,
+    "y": 0.5,
+    "scale": 0.9
+   },
+   {
+    "kind": "laptop",
+    "x": 0.8,
+    "y": 0.66,
+    "scale": 0.8
+   }
+  ],
+  "flash": false,
+  "camera": "pan-right",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "read",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "book",
+      "x": 0.6,
+      "y": 0.5,
+      "scale": 0.9
+     },
+     {
+      "kind": "laptop",
+      "x": 0.8,
+      "y": 0.66,
+      "scale": 0.8
+     }
+    ],
+    "bg": "room",
+    "camera": "push-in"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "sad",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "router",
+      "x": 0.7,
+      "y": 0.4,
+      "scale": 1.0
+     },
+     {
+      "kind": "nosignal",
+      "x": 0.84,
+      "y": 0.3,
+      "scale": 0.8
+     }
+    ],
+    "bg": "nightroom",
+    "camera": "pan-right"
+   }
+  ]
+ },
+ {
+  "meaning": "52 But when the power goes, the internet and servers stop, and digital storage decays within decades.",
+  "bg": "nightroom",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "sad",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "router",
+    "x": 0.7,
+    "y": 0.4,
+    "scale": 1.0
+   },
+   {
+    "kind": "nosignal",
+    "x": 0.84,
+    "y": 0.3,
+    "scale": 0.8
+   }
+  ],
+  "flash": false,
+  "camera": "pull-out"
+ },
+ {
+  "meaning": "53 More importantly, being able to read a surgery book...",
+  "bg": "hospital",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "read",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "book",
+    "x": 0.62,
+    "y": 0.5,
+    "scale": 1.0
+   },
+   {
+    "kind": "mask",
+    "x": 0.82,
+    "y": 0.36,
+    "scale": 0.8
+   }
+  ],
+  "flash": false,
+  "camera": "pan-left",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "read",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "book",
+      "x": 0.62,
+      "y": 0.5,
+      "scale": 1.0
+     },
+     {
+      "kind": "mask",
+      "x": 0.82,
+      "y": 0.36,
+      "scale": 0.8
+     }
+    ],
+    "bg": "hospital",
+    "camera": "push-in"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.3,
+      "pose": "think",
+      "facing": 1
+     },
+     {
+      "who": "F",
+      "x": 0.6,
+      "pose": "hold",
+      "facing": -1
+     }
+    ],
+    "props": [
+     {
+      "kind": "clock",
+      "x": 0.84,
+      "y": 0.28,
+      "scale": 0.8
+     },
+     {
+      "kind": "heart",
+      "x": 0.46,
+      "y": 0.26,
+      "scale": 0.7
+     }
+    ],
+    "bg": "hospital",
+    "camera": "pull-out"
+   }
+  ]
+ },
+ {
+  "meaning": "54 does not give the hands of a doctor who learned ten years in the operating room.",
+  "bg": "hospital",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.3,
+    "pose": "think",
+    "facing": 1
+   },
+   {
+    "who": "F",
+    "x": 0.6,
+    "pose": "hold",
+    "facing": -1
+   }
+  ],
+  "props": [
+   {
+    "kind": "clock",
+    "x": 0.84,
+    "y": 0.28,
+    "scale": 0.8
+   },
+   {
+    "kind": "heart",
+    "x": 0.46,
+    "y": 0.26,
+    "scale": 0.7
+   }
+  ],
+  "flash": false,
+  "camera": "static"
+ },
+ {
+  "meaning": "55 Real knowledge lives not on paper but in the trained brains and hands of people.",
+  "bg": "classroom",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "point",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "brain",
+    "x": 0.66,
+    "y": 0.3,
+    "scale": 1.0
+   },
+   {
+    "kind": "book",
+    "x": 0.84,
+    "y": 0.5,
+    "scale": 0.8
+   }
+  ],
+  "flash": false,
+  "camera": "push-in"
+ },
+ {
+  "meaning": "56 So how long would rebuilding take?",
+  "bg": "plain",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "think",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "hourglass",
+    "x": 0.68,
+    "y": 0.4,
+    "scale": 1.0
+   },
+   {
+    "kind": "house",
+    "x": 0.86,
+    "y": 0.66,
+    "scale": 0.8
+   }
+  ],
+  "flash": false,
+  "camera": "pan-right",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "think",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "hourglass",
+      "x": 0.68,
+      "y": 0.4,
+      "scale": 1.0
+     },
+     {
+      "kind": "house",
+      "x": 0.86,
+      "y": 0.66,
+      "scale": 0.8
+     }
+    ],
+    "bg": "plain",
+    "camera": "push-in"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.3,
+      "pose": "carry",
+      "facing": 1
+     },
+     {
+      "who": "F",
+      "x": 0.56,
+      "pose": "walk",
+      "facing": 1,
+      "walk_to": 0.7
+     }
+    ],
+    "props": [
+     {
+      "kind": "plant",
+      "x": 0.84,
+      "y": 0.66,
+      "scale": 1.0
+     },
+     {
+      "kind": "sun",
+      "x": 0.88,
+      "y": 0.2,
+      "scale": 0.8
+     }
+    ],
+    "bg": "farm",
+    "camera": "pan-right"
+   }
+  ]
+ },
+ {
+  "meaning": "57 Survivors would gather in river valleys, easy to farm and good for solar power...",
+  "bg": "farm",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.3,
+    "pose": "carry",
+    "facing": 1
+   },
+   {
+    "who": "F",
+    "x": 0.56,
+    "pose": "walk",
+    "facing": 1,
+    "walk_to": 0.7
+   }
+  ],
+  "props": [
+   {
+    "kind": "plant",
+    "x": 0.84,
+    "y": 0.66,
+    "scale": 1.0
+   },
+   {
+    "kind": "sun",
+    "x": 0.88,
+    "y": 0.2,
+    "scale": 0.8
+   }
+  ],
+  "flash": false,
+  "camera": "pull-out"
+ },
+ {
+  "meaning": "58 collecting paper books and teaching a new generation.",
+  "bg": "classroom",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.3,
+    "pose": "point",
+    "facing": 1
+   },
+   {
+    "who": "F",
+    "x": 0.62,
+    "pose": "read",
+    "facing": -1
+   }
+  ],
+  "props": [
+   {
+    "kind": "book",
+    "x": 0.46,
+    "y": 0.5,
+    "scale": 0.9
+   },
+   {
+    "kind": "board",
+    "x": 0.84,
+    "y": 0.4,
+    "scale": 0.8
+   }
+  ],
+  "flash": false,
+  "camera": "pan-left"
+ },
+ {
+  "meaning": "59 Modern technology could take one or two generations to return, and some might stop for a century.",
+  "bg": "factory",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "sad",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "hourglass",
+    "x": 0.66,
+    "y": 0.4,
+    "scale": 1.0
+   },
+   {
+    "kind": "closed",
+    "x": 0.84,
+    "y": 0.3,
+    "scale": 0.8
+   }
+  ],
+  "flash": false,
+  "camera": "static",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "think",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "hourglass",
+      "x": 0.66,
+      "y": 0.4,
+      "scale": 1.0
+     },
+     {
+      "kind": "gradcap",
+      "x": 0.84,
+      "y": 0.3,
+      "scale": 0.8
+     }
+    ],
+    "bg": "classroom",
+    "camera": "push-in"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "sad",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "closed",
+      "x": 0.7,
+      "y": 0.3,
+      "scale": 1.0
+     },
+     {
+      "kind": "robot",
+      "x": 0.86,
+      "y": 0.66,
+      "scale": 0.8
+     }
+    ],
+    "bg": "factory",
+    "camera": "pan-left"
+   }
+  ]
+ },
+ {
+  "meaning": "60 Here a question about human progress appears.",
+  "bg": "sunset",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "think",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "bulb",
+    "x": 0.62,
+    "y": 0.24,
+    "scale": 1.0
+   },
+   {
+    "kind": "chartup",
+    "x": 0.82,
+    "y": 0.3,
+    "scale": 0.8
+   }
+  ],
+  "flash": false,
+  "camera": "push-in"
+ },
+ {
+  "meaning": "61 Is our knowledge really safe in books and computers...",
+  "bg": "room",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "read",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "bookshelf",
+    "x": 0.72,
+    "y": 0.66,
+    "scale": 1.0
+   },
+   {
+    "kind": "laptop",
+    "x": 0.88,
+    "y": 0.66,
+    "scale": 0.7
+   }
+  ],
+  "flash": false,
+  "camera": "pan-right"
+ },
+ {
+  "meaning": "62 or does a whole civilization slide back once too few people use and pass on that knowledge?",
+  "bg": "night",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "sad",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "chartdown",
+    "x": 0.7,
+    "y": 0.3,
+    "scale": 1.0
+   },
+   {
+    "kind": "closed",
+    "x": 0.86,
+    "y": 0.34,
+    "scale": 0.8
+   }
+  ],
+  "flash": false,
+  "camera": "pull-out",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "sad",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "chartdown",
+      "x": 0.7,
+      "y": 0.3,
+      "scale": 1.0
+     },
+     {
+      "kind": "closed",
+      "x": 0.86,
+      "y": 0.34,
+      "scale": 0.8
+     }
+    ],
+    "bg": "night",
+    "camera": "push-in"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "carry",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "house",
+      "x": 0.8,
+      "y": 0.66,
+      "scale": 1.0
+     },
+     {
+      "kind": "plant",
+      "x": 0.62,
+      "y": 0.66,
+      "scale": 0.8
+     }
+    ],
+    "bg": "farm",
+    "camera": "pan-right"
+   }
+  ]
+ },
+ {
+  "meaning": "63 The third area is the loss of culture and language.",
+  "bg": "classroom",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "point",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "map",
+    "x": 0.68,
+    "y": 0.32,
+    "scale": 1.0
+   },
+   {
+    "kind": "book",
+    "x": 0.86,
+    "y": 0.5,
+    "scale": 0.8
+   }
+  ],
+  "flash": false,
+  "camera": "pan-left"
+ },
+ {
+  "meaning": "64 Of nearly seven thousand languages spoken today, about half are already close to dying out.",
+  "bg": "classroom",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "stand",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "globe",
+    "x": 0.66,
+    "y": 0.3,
+    "scale": 1.0
+   },
+   {
+    "kind": "chartdown",
+    "x": 0.84,
+    "y": 0.3,
+    "scale": 0.8
+   }
+  ],
+  "flash": false,
+  "camera": "static"
+ },
+ {
+  "meaning": "65 With only one hundred million people, thousands of minority languages could vanish within one generation.",
+  "bg": "plain",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.3,
+    "pose": "wave",
+    "facing": 1
+   },
+   {
+    "who": "F",
+    "x": 0.62,
+    "pose": "sad",
+    "facing": -1
+   }
+  ],
+  "props": [
+   {
+    "kind": "hourglass",
+    "x": 0.86,
+    "y": 0.4,
+    "scale": 0.8
+   },
+   {
+    "kind": "map",
+    "x": 0.46,
+    "y": 0.26,
+    "scale": 0.7
+   }
+  ],
+  "flash": false,
+  "camera": "push-in",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.3,
+      "pose": "wave",
+      "facing": 1
+     },
+     {
+      "who": "F",
+      "x": 0.62,
+      "pose": "sad",
+      "facing": -1
+     }
+    ],
+    "props": [
+     {
+      "kind": "hourglass",
+      "x": 0.86,
+      "y": 0.4,
+      "scale": 0.8
+     },
+     {
+      "kind": "map",
+      "x": 0.46,
+      "y": 0.26,
+      "scale": 0.7
+     }
+    ],
+    "bg": "plain",
+    "camera": "push-in"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "stand",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "mic",
+      "x": 0.66,
+      "y": 0.5,
+      "scale": 0.9
+     },
+     {
+      "kind": "hourglass",
+      "x": 0.84,
+      "y": 0.4,
+      "scale": 0.8
+     }
+    ],
+    "bg": "classroom",
+    "camera": "pan-left"
+   }
+  ]
+ },
+ {
+  "meaning": "66 Losing a language is not only losing words...",
+  "bg": "room",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "sad",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "book",
+    "x": 0.64,
+    "y": 0.5,
+    "scale": 0.9
+   },
+   {
+    "kind": "mic",
+    "x": 0.82,
+    "y": 0.5,
+    "scale": 0.8
+   }
+  ],
+  "flash": false,
+  "camera": "pan-right"
+ },
+ {
+  "meaning": "67 it loses that people's poems, oral history, folk medicine and whole view of the world.",
+  "bg": "sunset",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.3,
+    "pose": "read",
+    "facing": 1
+   },
+   {
+    "who": "F",
+    "x": 0.6,
+    "pose": "sit",
+    "facing": -1
+   }
+  ],
+  "props": [
+   {
+    "kind": "lotus",
+    "x": 0.84,
+    "y": 0.66,
+    "scale": 0.9
+   },
+   {
+    "kind": "leaf",
+    "x": 0.46,
+    "y": 0.3,
+    "scale": 0.8
+   }
+  ],
+  "flash": false,
+  "camera": "pull-out"
+ },
+ {
+  "meaning": "68 Scattered survivors would move together into bigger hub towns, for food, schooling and safety...",
+  "bg": "street",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.3,
+    "pose": "walk",
+    "facing": 1,
+    "walk_to": 0.5
+   },
+   {
+    "who": "F",
+    "x": 0.1,
+    "pose": "carry",
+    "facing": 1,
+    "walk_to": 0.32
+   }
+  ],
+  "props": [
+   {
+    "kind": "house",
+    "x": 0.84,
+    "y": 0.66,
+    "scale": 1.0
+   },
+   {
+    "kind": "bag",
+    "x": 0.66,
+    "y": 0.66,
+    "scale": 0.7
+   },
+   {
+    "kind": "passpigeon",
+    "x": 0.95,
+    "y": 0.24,
+    "scale": 0.65,
+    "tx": 0.08
+   }
+  ],
+  "flash": false,
+  "camera": "pan-left",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.3,
+      "pose": "walk",
+      "facing": 1,
+      "walk_to": 0.5
+     },
+     {
+      "who": "F",
+      "x": 0.1,
+      "pose": "carry",
+      "facing": 1,
+      "walk_to": 0.32
+     }
+    ],
+    "props": [
+     {
+      "kind": "house",
+      "x": 0.84,
+      "y": 0.66,
+      "scale": 1.0
+     },
+     {
+      "kind": "bag",
+      "x": 0.66,
+      "y": 0.66,
+      "scale": 0.7
+     },
+     {
+      "kind": "passpigeon",
+      "x": 0.95,
+      "y": 0.24,
+      "scale": 0.65,
+      "tx": 0.08
+     }
+    ],
+    "bg": "street",
+    "camera": "pan-right"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "carry",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "plant",
+      "x": 0.66,
+      "y": 0.66,
+      "scale": 1.0
+     },
+     {
+      "kind": "house",
+      "x": 0.86,
+      "y": 0.66,
+      "scale": 0.8
+     }
+    ],
+    "bg": "farm",
+    "camera": "push-in"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.3,
+      "pose": "point",
+      "facing": 1
+     },
+     {
+      "who": "F",
+      "x": 0.62,
+      "pose": "read",
+      "facing": -1
+     }
+    ],
+    "props": [
+     {
+      "kind": "book",
+      "x": 0.46,
+      "y": 0.5,
+      "scale": 0.9
+     },
+     {
+      "kind": "board",
+      "x": 0.84,
+      "y": 0.4,
+      "scale": 0.8
+     }
+    ],
+    "bg": "classroom",
+    "camera": "pull-out"
+   }
+  ]
+ },
+ {
+  "meaning": "69 With one shared language, local music, traditional food and customs could slowly fade.",
+  "bg": "plain",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "sad",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "radio",
+    "x": 0.66,
+    "y": 0.5,
+    "scale": 0.9
+   },
+   {
+    "kind": "pagoda",
+    "x": 0.84,
+    "y": 0.66,
+    "scale": 0.8
+   }
+  ],
+  "flash": false,
+  "camera": "static",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "sad",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "radio",
+      "x": 0.66,
+      "y": 0.5,
+      "scale": 0.9
+     },
+     {
+      "kind": "pagoda",
+      "x": 0.84,
+      "y": 0.66,
+      "scale": 0.8
+     }
+    ],
+    "bg": "plain",
+    "camera": "push-in"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "stand",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "cup",
+      "x": 0.62,
+      "y": 0.5,
+      "scale": 0.8
+     },
+     {
+      "kind": "fish",
+      "x": 0.78,
+      "y": 0.5,
+      "scale": 0.8
+     }
+    ],
+    "bg": "kitchen",
+    "camera": "pan-right"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "sad",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "pagoda",
+      "x": 0.78,
+      "y": 0.66,
+      "scale": 1.0
+     },
+     {
+      "kind": "candles",
+      "x": 0.6,
+      "y": 0.5,
+      "scale": 0.8
+     }
+    ],
+    "bg": "sunset",
+    "camera": "pull-out"
+   }
+  ]
+ },
+ {
+  "meaning": "70 Then we must ask ourselves a deep question.",
+  "bg": "night",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "think",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "moon",
+    "x": 0.8,
+    "y": 0.22,
+    "scale": 1.0
+   },
+   {
+    "kind": "bulb",
+    "x": 0.62,
+    "y": 0.26,
+    "scale": 0.8
+   }
+  ],
+  "flash": false,
+  "camera": "push-in"
+ },
+ {
+  "meaning": "71 Is humankind just the number of living bodies...",
+  "bg": "plain",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.26,
+    "pose": "stand",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "crowd",
+    "x": 0.74,
+    "y": 0.66,
+    "scale": 1.0
+   },
+   {
+    "kind": "chart",
+    "x": 0.46,
+    "y": 0.28,
+    "scale": 0.8
+   }
+  ],
+  "flash": false,
+  "camera": "pan-right"
+ },
+ {
+  "meaning": "72 or the languages, arts and heritage we create and keep together?",
+  "bg": "sunset",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "happy",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "pagoda",
+    "x": 0.78,
+    "y": 0.66,
+    "scale": 1.0
+   },
+   {
+    "kind": "book",
+    "x": 0.6,
+    "y": 0.5,
+    "scale": 0.8
+   }
+  ],
+  "flash": false,
+  "camera": "pull-out"
+ },
+ {
+  "meaning": "73 Think too of the silence in the mind of the survivors, beyond machines and numbers.",
+  "bg": "nightroom",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.48,
+    "pose": "sit",
+    "facing": -1
+   }
+  ],
+  "props": [
+   {
+    "kind": "sofa",
+    "x": 0.5,
+    "y": 0.66,
+    "scale": 1.1
+   },
+   {
+    "kind": "clock",
+    "x": 0.18,
+    "y": 0.3,
+    "scale": 0.9
+   }
+  ],
+  "flash": false,
+  "camera": "pan-left"
+ },
+ {
+  "meaning": "74 People are by nature social creatures.",
+  "bg": "street",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.3,
+    "pose": "wave",
+    "facing": 1
+   },
+   {
+    "who": "F",
+    "x": 0.62,
+    "pose": "wave",
+    "facing": -1
+   }
+  ],
+  "props": [
+   {
+    "kind": "heart",
+    "x": 0.46,
+    "y": 0.26,
+    "scale": 0.9
+   },
+   {
+    "kind": "house",
+    "x": 0.86,
+    "y": 0.66,
+    "scale": 0.9
+   },
+   {
+    "kind": "passpigeon",
+    "x": 0.95,
+    "y": 0.24,
+    "scale": 0.65,
+    "tx": 0.08
+   }
+  ],
+  "flash": false,
+  "camera": "static"
+ },
+ {
+  "meaning": "75 The loneliness of walking among empty flats and malls, and grief for lost loved ones, would be huge.",
+  "bg": "night",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.3,
+    "pose": "walk",
+    "facing": 1,
+    "walk_to": 0.52
+   }
+  ],
+  "props": [
+   {
+    "kind": "shop",
+    "x": 0.8,
+    "y": 0.66,
+    "scale": 0.9
+   },
+   {
+    "kind": "closed",
+    "x": 0.8,
+    "y": 0.3,
+    "scale": 0.8
+   }
+  ],
+  "flash": false,
+  "camera": "push-in",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.3,
+      "pose": "walk",
+      "facing": 1,
+      "walk_to": 0.52
+     }
+    ],
+    "props": [
+     {
+      "kind": "shop",
+      "x": 0.8,
+      "y": 0.66,
+      "scale": 0.9
+     },
+     {
+      "kind": "closed",
+      "x": 0.8,
+      "y": 0.3,
+      "scale": 0.8
+     }
+    ],
+    "bg": "night",
+    "camera": "pan-right"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "sad",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "family",
+      "x": 0.7,
+      "y": 0.66,
+      "scale": 0.9
+     },
+     {
+      "kind": "mirror",
+      "x": 0.2,
+      "y": 0.46,
+      "scale": 0.9
+     }
+    ],
+    "bg": "bedroom",
+    "camera": "push-in"
+   }
+  ]
+ },
+ {
+  "meaning": "76 Soon the survivors would look for each other...",
+  "bg": "street",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.2,
+    "pose": "walk",
+    "facing": 1,
+    "walk_to": 0.4
+   },
+   {
+    "who": "F",
+    "x": 0.8,
+    "pose": "walk",
+    "facing": -1,
+    "walk_to": 0.6
+   }
+  ],
+  "props": [
+   {
+    "kind": "tree",
+    "x": 0.5,
+    "y": 0.66,
+    "scale": 0.8
+   },
+   {
+    "kind": "passpigeon",
+    "x": 0.95,
+    "y": 0.24,
+    "scale": 0.65,
+    "tx": 0.08
+   }
+  ],
+  "flash": false,
+  "camera": "pan-right"
+ },
+ {
+  "meaning": "77 light fires in wide squares and cook together...",
+  "bg": "sunset",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.3,
+    "pose": "carry",
+    "facing": 1
+   },
+   {
+    "who": "F",
+    "x": 0.64,
+    "pose": "happy",
+    "facing": -1
+   }
+  ],
+  "props": [
+   {
+    "kind": "flame",
+    "x": 0.48,
+    "y": 0.66,
+    "scale": 0.9
+   },
+   {
+    "kind": "cup",
+    "x": 0.82,
+    "y": 0.5,
+    "scale": 0.7
+   }
+  ],
+  "flash": false,
+  "camera": "pull-out"
+ },
+ {
+  "meaning": "78 However wide the world, people cannot live apart; they will surely rebuild families and communities.",
+  "bg": "farm",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.3,
+    "pose": "happy",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "family",
+    "x": 0.66,
+    "y": 0.66,
+    "scale": 1.0
+   },
+   {
+    "kind": "house",
+    "x": 0.88,
+    "y": 0.66,
+    "scale": 0.9
+   }
+  ],
+  "flash": false,
+  "camera": "pan-left",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.3,
+      "pose": "happy",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "family",
+      "x": 0.66,
+      "y": 0.66,
+      "scale": 1.0
+     },
+     {
+      "kind": "house",
+      "x": 0.88,
+      "y": 0.66,
+      "scale": 0.9
+     }
+    ],
+    "bg": "farm",
+    "camera": "push-in"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.3,
+      "pose": "wave",
+      "facing": 1
+     },
+     {
+      "who": "F",
+      "x": 0.62,
+      "pose": "wave",
+      "facing": -1
+     }
+    ],
+    "props": [
+     {
+      "kind": "heart",
+      "x": 0.46,
+      "y": 0.26,
+      "scale": 0.9
+     },
+     {
+      "kind": "house",
+      "x": 0.86,
+      "y": 0.66,
+      "scale": 0.9
+     }
+    ],
+    "bg": "street",
+    "camera": "pan-left"
+   }
+  ]
+ },
+ {
+  "meaning": "79 Summing up the two sides we have discussed...",
+  "bg": "classroom",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "point",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "scales",
+    "x": 0.7,
+    "y": 0.44,
+    "scale": 1.1
+   },
+   {
+    "kind": "board",
+    "x": 0.88,
+    "y": 0.4,
+    "scale": 0.8
+   }
+  ],
+  "flash": false,
+  "camera": "static"
+ },
+ {
+  "meaning": "80 On one side, fewer people bring abundance, a recovering climate and nature breathing again.",
+  "bg": "sky",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "stretch",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "tree",
+    "x": 0.8,
+    "y": 0.66,
+    "scale": 1.0
+   },
+   {
+    "kind": "leaf",
+    "x": 0.62,
+    "y": 0.3,
+    "scale": 0.9
+   }
+  ],
+  "flash": false,
+  "camera": "push-in",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "stretch",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "tree",
+      "x": 0.8,
+      "y": 0.66,
+      "scale": 1.0
+     },
+     {
+      "kind": "leaf",
+      "x": 0.62,
+      "y": 0.3,
+      "scale": 0.9
+     }
+    ],
+    "bg": "sky",
+    "camera": "push-in"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.3,
+      "pose": "point",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "ship",
+      "x": 0.74,
+      "y": 0.66,
+      "scale": 1.0
+     },
+     {
+      "kind": "fish",
+      "x": 0.58,
+      "y": 0.4,
+      "scale": 0.9
+     }
+    ],
+    "bg": "plain",
+    "camera": "pan-right"
+   }
+  ]
+ },
+ {
+  "meaning": "81 On the other, economic collapse, lost skills and thousands of lost languages and cultures.",
+  "bg": "factory",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "sad",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "chartdown",
+    "x": 0.7,
+    "y": 0.3,
+    "scale": 1.0
+   },
+   {
+    "kind": "closed",
+    "x": 0.86,
+    "y": 0.34,
+    "scale": 0.8
+   }
+  ],
+  "flash": false,
+  "camera": "pan-right",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "sad",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "chartdown",
+      "x": 0.7,
+      "y": 0.3,
+      "scale": 1.0
+     },
+     {
+      "kind": "closed",
+      "x": 0.86,
+      "y": 0.34,
+      "scale": 0.8
+     }
+    ],
+    "bg": "factory",
+    "camera": "push-in"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "stand",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "book",
+      "x": 0.66,
+      "y": 0.5,
+      "scale": 0.9
+     },
+     {
+      "kind": "chain",
+      "x": 0.84,
+      "y": 0.3,
+      "scale": 0.8
+     }
+    ],
+    "bg": "classroom",
+    "camera": "pan-left"
+   }
+  ]
+ },
+ {
+  "meaning": "82 So the answer is both.",
+  "bg": "classroom",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "point",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "scales",
+    "x": 0.7,
+    "y": 0.44,
+    "scale": 1.1
+   },
+   {
+    "kind": "bulb",
+    "x": 0.2,
+    "y": 0.24,
+    "scale": 0.8
+   }
+  ],
+  "flash": false,
+  "camera": "pull-out",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "point",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "scales",
+      "x": 0.7,
+      "y": 0.44,
+      "scale": 1.1
+     },
+     {
+      "kind": "bulb",
+      "x": 0.2,
+      "y": 0.24,
+      "scale": 0.8
+     }
+    ],
+    "bg": "classroom",
+    "camera": "push-in"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.26,
+      "pose": "think",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "crowd",
+      "x": 0.74,
+      "y": 0.66,
+      "scale": 1.0
+     },
+     {
+      "kind": "scales",
+      "x": 0.46,
+      "y": 0.28,
+      "scale": 0.7
+     }
+    ],
+    "bg": "plain",
+    "camera": "pull-out"
+   }
+  ]
+ },
+ {
+  "meaning": "83 This question does not say fewer people is better, nor that more people is simply good...",
+  "bg": "plain",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.26,
+    "pose": "think",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "crowd",
+    "x": 0.74,
+    "y": 0.66,
+    "scale": 1.0
+   },
+   {
+    "kind": "scales",
+    "x": 0.46,
+    "y": 0.28,
+    "scale": 0.7
+   }
+  ],
+  "flash": false,
+  "camera": "pan-left"
+ },
+ {
+  "meaning": "84 The real truth is that population is not automatically a burden...",
+  "bg": "plain",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "stand",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "chain",
+    "x": 0.68,
+    "y": 0.3,
+    "scale": 1.0
+   },
+   {
+    "kind": "globe",
+    "x": 0.84,
+    "y": 0.3,
+    "scale": 0.8
+   }
+  ],
+  "flash": false,
+  "camera": "static"
+ },
+ {
+  "meaning": "85 nor automatically a strength.",
+  "bg": "sky",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "sad",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "chartup",
+    "x": 0.7,
+    "y": 0.3,
+    "scale": 1.0
+   },
+   {
+    "kind": "chartdown",
+    "x": 0.86,
+    "y": 0.3,
+    "scale": 0.8
+   }
+  ],
+  "flash": false,
+  "camera": "push-in"
+ },
+ {
+  "meaning": "86 Eight billion people who are selfish and destroy nature can become a burden...",
+  "bg": "factory",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "sad",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "flame",
+    "x": 0.7,
+    "y": 0.66,
+    "scale": 0.9
+   },
+   {
+    "kind": "chartdown",
+    "x": 0.86,
+    "y": 0.3,
+    "scale": 0.8
+   }
+  ],
+  "flash": false,
+  "camera": "pan-right"
+ },
+ {
+  "meaning": "87 but when they work together and share knowledge and kindness, they become the greatest force to make the world beautiful.",
+  "bg": "sunset",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.3,
+    "pose": "happy",
+    "facing": 1
+   },
+   {
+    "who": "F",
+    "x": 0.58,
+    "pose": "wave",
+    "facing": -1
+   }
+  ],
+  "props": [
+   {
+    "kind": "heart",
+    "x": 0.44,
+    "y": 0.26,
+    "scale": 0.9
+   },
+   {
+    "kind": "globe",
+    "x": 0.84,
+    "y": 0.3,
+    "scale": 0.9
+   }
+  ],
+  "flash": false,
+  "camera": "pull-out",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.3,
+      "pose": "happy",
+      "facing": 1
+     },
+     {
+      "who": "F",
+      "x": 0.58,
+      "pose": "wave",
+      "facing": -1
+     }
+    ],
+    "props": [
+     {
+      "kind": "heart",
+      "x": 0.44,
+      "y": 0.26,
+      "scale": 0.9
+     },
+     {
+      "kind": "globe",
+      "x": 0.84,
+      "y": 0.3,
+      "scale": 0.9
+     }
+    ],
+    "bg": "sunset",
+    "camera": "push-in"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.3,
+      "pose": "carry",
+      "facing": 1
+     },
+     {
+      "who": "F",
+      "x": 0.62,
+      "pose": "happy",
+      "facing": -1
+     }
+    ],
+    "props": [
+     {
+      "kind": "plant",
+      "x": 0.46,
+      "y": 0.66,
+      "scale": 0.9
+     },
+     {
+      "kind": "heart",
+      "x": 0.8,
+      "y": 0.26,
+      "scale": 0.9
+     }
+    ],
+    "bg": "farm",
+    "camera": "pan-right"
+   }
+  ]
+ },
+ {
+  "meaning": "88 Well...",
+  "bg": "street",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "stand",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "clock",
+    "x": 0.72,
+    "y": 0.3,
+    "scale": 1.0
+   },
+   {
+    "kind": "tree",
+    "x": 0.88,
+    "y": 0.66,
+    "scale": 0.8
+   },
+   {
+    "kind": "passpigeon",
+    "x": 0.95,
+    "y": 0.24,
+    "scale": 0.65,
+    "tx": 0.08
+   }
+  ],
+  "flash": false,
+  "camera": "pan-left",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "stand",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "clock",
+      "x": 0.72,
+      "y": 0.3,
+      "scale": 1.0
+     },
+     {
+      "kind": "tree",
+      "x": 0.88,
+      "y": 0.66,
+      "scale": 0.8
+     },
+     {
+      "kind": "passpigeon",
+      "x": 0.95,
+      "y": 0.24,
+      "scale": 0.65,
+      "tx": 0.08
+     }
+    ],
+    "bg": "sky",
+    "camera": "push-in"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.24,
+      "pose": "walk",
+      "facing": 1,
+      "walk_to": 0.5
+     }
+    ],
+    "props": [
+     {
+      "kind": "clock",
+      "x": 0.72,
+      "y": 0.3,
+      "scale": 1.0,
+      "cue": "ရှစ်နာရီ"
+     },
+     {
+      "kind": "pole",
+      "x": 0.86,
+      "y": 0.66,
+      "scale": 0.9
+     },
+     {
+      "kind": "passpigeon",
+      "x": 0.95,
+      "y": 0.24,
+      "scale": 0.65,
+      "tx": 0.08
+     }
+    ],
+    "bg": "street",
+    "camera": "pan-right"
+   }
+  ]
+ },
+ {
+  "meaning": "89 Now let's go back to the silent main street at eight in the morning where you stood at the start.",
+  "bg": "street",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.24,
+    "pose": "walk",
+    "facing": 1,
+    "walk_to": 0.5
+   }
+  ],
+  "props": [
+   {
+    "kind": "clock",
+    "x": 0.72,
+    "y": 0.3,
+    "scale": 1.0,
+    "cue": "ရှစ်နာရီ"
+   },
+   {
+    "kind": "pole",
+    "x": 0.86,
+    "y": 0.66,
+    "scale": 0.9
+   },
+   {
+    "kind": "passpigeon",
+    "x": 0.95,
+    "y": 0.24,
+    "scale": 0.65,
+    "tx": 0.08
+   }
+  ],
+  "flash": false,
+  "camera": "static"
+ },
+ {
+  "meaning": "90 On a road with no car sounds...",
+  "bg": "street",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "stand",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "car",
+    "x": 0.76,
+    "y": 0.86,
+    "scale": 1.0
+   },
+   {
+    "kind": "leaf",
+    "x": 0.2,
+    "y": 0.4,
+    "scale": 0.8
+   }
+  ],
+  "flash": false,
+  "camera": "push-in",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "stand",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "car",
+      "x": 0.76,
+      "y": 0.86,
+      "scale": 1.0
+     },
+     {
+      "kind": "leaf",
+      "x": 0.2,
+      "y": 0.4,
+      "scale": 0.8
+     }
+    ],
+    "bg": "street",
+    "camera": "push-in"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.24,
+      "pose": "walk",
+      "facing": 1,
+      "walk_to": 0.6
+     }
+    ],
+    "props": [
+     {
+      "kind": "tree",
+      "x": 0.86,
+      "y": 0.66,
+      "scale": 0.9
+     },
+     {
+      "kind": "passpigeon",
+      "x": 0.95,
+      "y": 0.24,
+      "scale": 0.65,
+      "tx": 0.08
+     }
+    ],
+    "bg": "street",
+    "camera": "pan-right"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.3,
+      "pose": "stand",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "sun",
+      "x": 0.86,
+      "y": 0.2,
+      "scale": 0.9
+     },
+     {
+      "kind": "crowd",
+      "x": 0.76,
+      "y": 0.66,
+      "scale": 1.0
+     }
+    ],
+    "bg": "plain",
+    "camera": "pull-out"
+   }
+  ]
+ },
+ {
+  "meaning": "91 picture the moment when only your footsteps are heard, the one left of eighty.",
+  "bg": "plain",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.3,
+    "pose": "stand",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "sun",
+    "x": 0.86,
+    "y": 0.2,
+    "scale": 0.9
+   },
+   {
+    "kind": "crowd",
+    "x": 0.76,
+    "y": 0.66,
+    "scale": 1.0
+   }
+  ],
+  "flash": false,
+  "camera": "pan-right"
+ },
+ {
+  "meaning": "92 Before you go back into today's noisy world, I'd like to leave you one question.",
+  "bg": "sunset",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "point",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "bulb",
+    "x": 0.66,
+    "y": 0.24,
+    "scale": 1.0
+   },
+   {
+    "kind": "heart",
+    "x": 0.82,
+    "y": 0.28,
+    "scale": 0.8
+   }
+  ],
+  "flash": false,
+  "camera": "pull-out"
+ },
+ {
+  "meaning": "93 If only one hundred million people were left and you had to build a new community...",
+  "bg": "farm",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "carry",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "house",
+    "x": 0.8,
+    "y": 0.66,
+    "scale": 1.0
+   },
+   {
+    "kind": "plant",
+    "x": 0.62,
+    "y": 0.66,
+    "scale": 0.8
+   }
+  ],
+  "flash": false,
+  "camera": "pan-left"
+ },
+ {
+  "meaning": "94 who would you look for first, to have beside you...",
+  "bg": "street",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.3,
+    "pose": "wave",
+    "facing": 1
+   },
+   {
+    "who": "F",
+    "x": 0.7,
+    "pose": "walk",
+    "facing": -1,
+    "walk_to": 0.52
+   }
+  ],
+  "props": [
+   {
+    "kind": "heart",
+    "x": 0.5,
+    "y": 0.26,
+    "scale": 0.9
+   },
+   {
+    "kind": "passpigeon",
+    "x": 0.95,
+    "y": 0.24,
+    "scale": 0.65,
+    "tx": 0.08
+   }
+  ],
+  "flash": false,
+  "camera": "static"
+ },
+ {
+  "meaning": "95 and doesn't that answer show who matters most in your life today?",
+  "bg": "sunset",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.3,
+    "pose": "happy",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "family",
+    "x": 0.66,
+    "y": 0.66,
+    "scale": 1.0
+   },
+   {
+    "kind": "heart",
+    "x": 0.84,
+    "y": 0.26,
+    "scale": 0.9
+   }
+  ],
+  "flash": false,
+  "camera": "push-in"
+ }
+]
