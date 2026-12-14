@@ -35,6 +35,8 @@ PALETTE = {
   "office": {"base": "#dfe4e8", "accent": "#3b6fd6"}, "hospital": {"base": "#dcefe9", "accent": "#d1473a"},
   "factory": {"base": "#9aa3ad", "accent": "#f2a33a"}, "farm": {"base": "#bfe0f2", "accent": "#6fae6a"},
   "classroom": {"base": "#efe3c8", "accent": "#2f5d46"},
+  "underwater": {"base": "#1d6b93", "accent": "#4fd1a5"},
+  "habitat": {"base": "#c9d3da", "accent": "#2f7fb5"},
   "sea": {"base": "#bfe0f2", "accent": "#2f7fb5"},
 }
 

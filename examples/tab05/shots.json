@@ -1,0 +1,4354 @@
+[
+ {
+  "meaning": "0 Imagine waking one morning and pulling open the bedroom curtain.",
+  "bg": "habitat",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "stretch",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "curtain",
+    "x": 0.86,
+    "y": 0.4,
+    "scale": 1.0
+   },
+   {
+    "kind": "clock",
+    "x": 0.94,
+    "y": 0.3,
+    "scale": 0.7
+   }
+  ],
+  "flash": false,
+  "camera": "push-in"
+ },
+ {
+  "meaning": "1 But outside you don't see concrete towers or a dusty road...",
+  "bg": "street",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "think",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "car",
+    "x": 0.74,
+    "y": 0.86,
+    "scale": 1.0
+   },
+   {
+    "kind": "closed",
+    "x": 0.86,
+    "y": 0.3,
+    "scale": 0.8
+   },
+   {
+    "kind": "passcar",
+    "x": 0.98,
+    "y": 0.78,
+    "scale": 0.65,
+    "tx": 0.04
+   }
+  ],
+  "flash": false,
+  "camera": "pan-right"
+ },
+ {
+  "meaning": "2 Beyond the thick glass is blue-green sea, silver fish pass your balcony, sunlight ripples down, and far off underwater towns shine.",
+  "bg": "habitat",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.3,
+    "pose": "point",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "fish",
+    "x": 0.5,
+    "y": 0.3,
+    "scale": 0.8
+   },
+   {
+    "kind": "bulb",
+    "x": 0.86,
+    "y": 0.26,
+    "scale": 0.7
+   }
+  ],
+  "flash": false,
+  "camera": "pull-out",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.3,
+      "pose": "point",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "fish",
+      "x": 0.5,
+      "y": 0.3,
+      "scale": 0.8
+     },
+     {
+      "kind": "bulb",
+      "x": 0.86,
+      "y": 0.26,
+      "scale": 0.7
+     }
+    ],
+    "bg": "habitat",
+    "camera": "push-in"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.3,
+      "pose": "happy",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "fish",
+      "x": 0.56,
+      "y": 0.3,
+      "scale": 0.9
+     },
+     {
+      "kind": "fish",
+      "x": 0.7,
+      "y": 0.4,
+      "scale": 0.7
+     },
+     {
+      "kind": "coral",
+      "x": 0.86,
+      "y": 0.66,
+      "scale": 0.9
+     }
+    ],
+    "bg": "underwater",
+    "camera": "pan-right"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.3,
+      "pose": "stand",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "dome",
+      "x": 0.7,
+      "y": 0.66,
+      "scale": 1.1
+     },
+     {
+      "kind": "seaweed",
+      "x": 0.92,
+      "y": 0.66,
+      "scale": 0.8
+     }
+    ],
+    "bg": "underwater",
+    "camera": "pull-out"
+   }
+  ]
+ },
+ {
+  "meaning": "3 Seventy-one percent of the earth's surface is water.",
+  "bg": "sea",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.3,
+    "pose": "point",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "globe",
+    "x": 0.62,
+    "y": 0.26,
+    "scale": 1.1,
+    "cue": "ခုနစ်ဆယ့်တစ်"
+   },
+   {
+    "kind": "dolphin",
+    "x": 0.8,
+    "y": 0.62,
+    "scale": 0.9
+   },
+   {
+    "kind": "sun",
+    "x": 0.88,
+    "y": 0.2,
+    "scale": 0.8
+   }
+  ],
+  "flash": false,
+  "camera": "pan-left"
+ },
+ {
+  "meaning": "4 Yet almost all of human history has been crowded onto the remaining twenty-nine percent of land.",
+  "bg": "street",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.26,
+    "pose": "sad",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "crowd",
+    "x": 0.74,
+    "y": 0.66,
+    "scale": 1.0
+   },
+   {
+    "kind": "map",
+    "x": 0.46,
+    "y": 0.28,
+    "scale": 0.8
+   }
+  ],
+  "flash": false,
+  "camera": "static"
+ },
+ {
+  "meaning": "5 Now let's imagine...",
+  "bg": "habitat",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "think",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "bulb",
+    "x": 0.86,
+    "y": 0.26,
+    "scale": 0.9
+   },
+   {
+    "kind": "dream",
+    "x": 0.94,
+    "y": 0.5,
+    "scale": 0.8
+   }
+  ],
+  "flash": false,
+  "camera": "push-in",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "think",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "bulb",
+      "x": 0.86,
+      "y": 0.26,
+      "scale": 0.9
+     },
+     {
+      "kind": "dream",
+      "x": 0.94,
+      "y": 0.5,
+      "scale": 0.8
+     }
+    ],
+    "bg": "habitat",
+    "camera": "push-in"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.3,
+      "pose": "walk",
+      "facing": 1,
+      "walk_to": 0.5
+     }
+    ],
+    "props": [
+     {
+      "kind": "dome",
+      "x": 0.8,
+      "y": 0.66,
+      "scale": 1.0
+     },
+     {
+      "kind": "fish",
+      "x": 0.56,
+      "y": 0.3,
+      "scale": 0.8
+     }
+    ],
+    "bg": "underwater",
+    "camera": "pan-right"
+   }
+  ]
+ },
+ {
+  "meaning": "6 If technology or evolution let people live under the sea for good, how would the world map change?",
+  "bg": "underwater",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.3,
+    "pose": "walk",
+    "facing": 1,
+    "walk_to": 0.5
+   }
+  ],
+  "props": [
+   {
+    "kind": "dome",
+    "x": 0.8,
+    "y": 0.66,
+    "scale": 1.0
+   },
+   {
+    "kind": "fish",
+    "x": 0.56,
+    "y": 0.3,
+    "scale": 0.8
+   }
+  ],
+  "flash": false,
+  "camera": "pan-right"
+ },
+ {
+  "meaning": "7 Picture those glittering underwater cities: a whole second world right under our feet.",
+  "bg": "underwater",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.3,
+    "pose": "happy",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "dome",
+    "x": 0.66,
+    "y": 0.66,
+    "scale": 1.0
+   },
+   {
+    "kind": "dome",
+    "x": 0.9,
+    "y": 0.66,
+    "scale": 0.6
+   },
+   {
+    "kind": "coral",
+    "x": 0.12,
+    "y": 0.66,
+    "scale": 0.8
+   }
+  ],
+  "flash": false,
+  "camera": "pull-out",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.3,
+      "pose": "happy",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "dome",
+      "x": 0.66,
+      "y": 0.66,
+      "scale": 1.0
+     },
+     {
+      "kind": "dome",
+      "x": 0.9,
+      "y": 0.66,
+      "scale": 0.6
+     },
+     {
+      "kind": "coral",
+      "x": 0.12,
+      "y": 0.66,
+      "scale": 0.8
+     }
+    ],
+    "bg": "underwater",
+    "camera": "push-in"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.3,
+      "pose": "point",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "globe",
+      "x": 0.66,
+      "y": 0.28,
+      "scale": 1.0
+     },
+     {
+      "kind": "dome",
+      "x": 0.86,
+      "y": 0.66,
+      "scale": 0.6
+     }
+    ],
+    "bg": "sea",
+    "camera": "pan-left"
+   }
+  ]
+ },
+ {
+  "meaning": "8 But looking down into the deep trenches, a question appears...",
+  "bg": "underwater",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "think",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "seaweed",
+    "x": 0.76,
+    "y": 0.66,
+    "scale": 1.0
+   },
+   {
+    "kind": "bulb",
+    "x": 0.6,
+    "y": 0.26,
+    "scale": 0.8
+   }
+  ],
+  "flash": false,
+  "camera": "pan-left"
+ },
+ {
+  "meaning": "9 If we could live underwater, would the oceans be a new place of endless freedom...",
+  "bg": "sea",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "stretch",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "sun",
+    "x": 0.86,
+    "y": 0.2,
+    "scale": 0.9
+   },
+   {
+    "kind": "dolphin",
+    "x": 0.7,
+    "y": 0.6,
+    "scale": 0.9
+   }
+  ],
+  "flash": false,
+  "camera": "static",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "stretch",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "sun",
+      "x": 0.86,
+      "y": 0.2,
+      "scale": 0.9
+     },
+     {
+      "kind": "dolphin",
+      "x": 0.7,
+      "y": 0.6,
+      "scale": 0.9
+     }
+    ],
+    "bg": "sea",
+    "camera": "push-in"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.3,
+      "pose": "walk",
+      "facing": 1,
+      "walk_to": 0.5
+     }
+    ],
+    "props": [
+     {
+      "kind": "fish",
+      "x": 0.66,
+      "y": 0.3,
+      "scale": 0.9
+     },
+     {
+      "kind": "dolphin",
+      "x": 0.84,
+      "y": 0.4,
+      "scale": 0.8
+     }
+    ],
+    "bg": "underwater",
+    "camera": "pan-right"
+   }
+  ]
+ },
+ {
+  "meaning": "10 or a tighter, more complicated trap?",
+  "bg": "habitat",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "sad",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "cage",
+    "x": 0.2,
+    "y": 0.66,
+    "scale": 1.3
+   },
+   {
+    "kind": "clock",
+    "x": 0.86,
+    "y": 0.3,
+    "scale": 0.7
+   }
+  ],
+  "flash": false,
+  "camera": "push-in"
+ },
+ {
+  "meaning": "11 Today let's dive below the surface together.",
+  "bg": "sea",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.24,
+    "pose": "walk",
+    "facing": 1,
+    "walk_to": 0.44
+   }
+  ],
+  "props": [
+   {
+    "kind": "submarine",
+    "x": 0.74,
+    "y": 0.64,
+    "scale": 0.8
+   },
+   {
+    "kind": "sun",
+    "x": 0.88,
+    "y": 0.2,
+    "scale": 0.8
+   }
+  ],
+  "flash": false,
+  "camera": "pan-right"
+ },
+ {
+  "meaning": "12 Imagining life underwater is not only a tech fantasy: it asks how we treat every new frontier we find.",
+  "bg": "classroom",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "point",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "map",
+    "x": 0.7,
+    "y": 0.32,
+    "scale": 1.0
+   },
+   {
+    "kind": "flag",
+    "x": 0.88,
+    "y": 0.4,
+    "scale": 0.8
+   }
+  ],
+  "flash": false,
+  "camera": "pull-out",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "point",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "map",
+      "x": 0.7,
+      "y": 0.32,
+      "scale": 1.0
+     },
+     {
+      "kind": "flag",
+      "x": 0.88,
+      "y": 0.4,
+      "scale": 0.8
+     }
+    ],
+    "bg": "classroom",
+    "camera": "push-in"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "think",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "flag",
+      "x": 0.7,
+      "y": 0.4,
+      "scale": 1.0
+     },
+     {
+      "kind": "globe",
+      "x": 0.86,
+      "y": 0.3,
+      "scale": 0.8
+     }
+    ],
+    "bg": "plain",
+    "camera": "pan-left"
+   }
+  ]
+ },
+ {
+  "meaning": "13 Before building cities on the seabed, we must understand the physics and biology that keep us out.",
+  "bg": "classroom",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "read",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "book",
+    "x": 0.62,
+    "y": 0.5,
+    "scale": 0.9
+   },
+   {
+    "kind": "gauge",
+    "x": 0.84,
+    "y": 0.32,
+    "scale": 0.9
+   }
+  ],
+  "flash": false,
+  "camera": "pan-left",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "read",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "book",
+      "x": 0.62,
+      "y": 0.5,
+      "scale": 0.9
+     },
+     {
+      "kind": "gauge",
+      "x": 0.84,
+      "y": 0.32,
+      "scale": 0.9
+     }
+    ],
+    "bg": "classroom",
+    "camera": "push-in"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "think",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "brain",
+      "x": 0.66,
+      "y": 0.28,
+      "scale": 0.9
+     },
+     {
+      "kind": "gauge",
+      "x": 0.84,
+      "y": 0.32,
+      "scale": 0.8
+     }
+    ],
+    "bg": "hospital",
+    "camera": "pan-right"
+   }
+  ]
+ },
+ {
+  "meaning": "14 The ocean is a very harsh place...",
+  "bg": "underwater",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "sad",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "seaweed",
+    "x": 0.76,
+    "y": 0.66,
+    "scale": 1.0
+   },
+   {
+    "kind": "fish",
+    "x": 0.6,
+    "y": 0.3,
+    "scale": 0.7
+   }
+  ],
+  "flash": false,
+  "camera": "static"
+ },
+ {
+  "meaning": "15 Every ten metres down, the water pressure rises by one more atmosphere.",
+  "bg": "underwater",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "point",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "gauge",
+    "x": 0.66,
+    "y": 0.3,
+    "scale": 1.1
+   },
+   {
+    "kind": "chartup",
+    "x": 0.84,
+    "y": 0.3,
+    "scale": 0.8
+   }
+  ],
+  "flash": false,
+  "camera": "push-in"
+ },
+ {
+  "meaning": "16 At about a hundred metres, unprotected human lungs can be squeezed flat...",
+  "bg": "hospital",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "think",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "mask",
+    "x": 0.66,
+    "y": 0.36,
+    "scale": 1.0
+   },
+   {
+    "kind": "gauge",
+    "x": 0.84,
+    "y": 0.3,
+    "scale": 0.8
+   }
+  ],
+  "flash": false,
+  "camera": "pan-right",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "think",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "mask",
+      "x": 0.66,
+      "y": 0.36,
+      "scale": 1.0
+     },
+     {
+      "kind": "gauge",
+      "x": 0.84,
+      "y": 0.3,
+      "scale": 0.8
+     }
+    ],
+    "bg": "hospital",
+    "camera": "push-in"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "point",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "gauge",
+      "x": 0.66,
+      "y": 0.3,
+      "scale": 1.1
+     },
+     {
+      "kind": "chartup",
+      "x": 0.84,
+      "y": 0.3,
+      "scale": 0.8
+     }
+    ],
+    "bg": "underwater",
+    "camera": "pull-out"
+   }
+  ]
+ },
+ {
+  "meaning": "17 below a thousand metres no sunlight reaches: a dark world near freezing.",
+  "bg": "underwater",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "stand",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "thermo",
+    "x": 0.66,
+    "y": 0.34,
+    "scale": 1.0
+   },
+   {
+    "kind": "moon",
+    "x": 0.84,
+    "y": 0.22,
+    "scale": 0.7
+   }
+  ],
+  "flash": false,
+  "camera": "pull-out"
+ },
+ {
+  "meaning": "18 We have no gills, and deep pressure brings nitrogen narcosis, oxygen poisoning and the bends.",
+  "bg": "hospital",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "sad",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "fish",
+    "x": 0.64,
+    "y": 0.34,
+    "scale": 0.9
+   },
+   {
+    "kind": "pill",
+    "x": 0.82,
+    "y": 0.4,
+    "scale": 0.8
+   }
+  ],
+  "flash": false,
+  "camera": "pan-left",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "sad",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "fish",
+      "x": 0.64,
+      "y": 0.34,
+      "scale": 0.9
+     },
+     {
+      "kind": "pill",
+      "x": 0.82,
+      "y": 0.4,
+      "scale": 0.8
+     }
+    ],
+    "bg": "hospital",
+    "camera": "push-in"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "think",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "gauge",
+      "x": 0.66,
+      "y": 0.3,
+      "scale": 1.0
+     },
+     {
+      "kind": "heart",
+      "x": 0.84,
+      "y": 0.28,
+      "scale": 0.8
+     }
+    ],
+    "bg": "underwater",
+    "camera": "pan-left"
+   }
+  ]
+ },
+ {
+  "meaning": "19 Still, people have tried living underwater for short stays...",
+  "bg": "underwater",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.3,
+    "pose": "walk",
+    "facing": 1,
+    "walk_to": 0.48
+   }
+  ],
+  "props": [
+   {
+    "kind": "dome",
+    "x": 0.8,
+    "y": 0.66,
+    "scale": 0.8
+   },
+   {
+    "kind": "fish",
+    "x": 0.56,
+    "y": 0.3,
+    "scale": 0.7
+   }
+  ],
+  "flash": false,
+  "camera": "static"
+ },
+ {
+  "meaning": "20 In the 1960s Cousteau's undersea station tests, and today the Aquarius lab twenty metres down off Florida, kept scientists living there for weeks.",
+  "bg": "classroom",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "point",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "calendar",
+    "x": 0.7,
+    "y": 0.3,
+    "scale": 1.0,
+    "cue": "၁၉၆၀"
+   },
+   {
+    "kind": "book",
+    "x": 0.86,
+    "y": 0.5,
+    "scale": 0.8
+   }
+  ],
+  "flash": false,
+  "camera": "push-in",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "point",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "calendar",
+      "x": 0.7,
+      "y": 0.3,
+      "scale": 1.0,
+      "cue": "၁၉၆၀"
+     },
+     {
+      "kind": "book",
+      "x": 0.86,
+      "y": 0.5,
+      "scale": 0.8
+     }
+    ],
+    "bg": "classroom",
+    "camera": "push-in"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.3,
+      "pose": "read",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "dome",
+      "x": 0.72,
+      "y": 0.66,
+      "scale": 0.8
+     },
+     {
+      "kind": "book",
+      "x": 0.5,
+      "y": 0.5,
+      "scale": 0.7
+     }
+    ],
+    "bg": "underwater",
+    "camera": "pan-right"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "type",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "laptop",
+      "x": 0.62,
+      "y": 0.66,
+      "scale": 0.8
+     },
+     {
+      "kind": "calendar",
+      "x": 0.86,
+      "y": 0.3,
+      "scale": 0.8
+     }
+    ],
+    "bg": "habitat",
+    "camera": "pull-out"
+   }
+  ]
+ },
+ {
+  "meaning": "21 But days in a small lab are nothing like cities of millions who have children, go to school and work.",
+  "bg": "habitat",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "type",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "laptop",
+    "x": 0.64,
+    "y": 0.66,
+    "scale": 0.8
+   },
+   {
+    "kind": "calendar",
+    "x": 0.86,
+    "y": 0.3,
+    "scale": 0.8
+   }
+  ],
+  "flash": false,
+  "camera": "pan-right",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "stand",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "bed",
+      "x": 0.2,
+      "y": 0.66,
+      "scale": 1.6
+     },
+     {
+      "kind": "clock",
+      "x": 0.86,
+      "y": 0.3,
+      "scale": 0.7
+     }
+    ],
+    "bg": "habitat",
+    "camera": "push-in"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.3,
+      "pose": "happy",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "family",
+      "x": 0.56,
+      "y": 0.66,
+      "scale": 0.9
+     },
+     {
+      "kind": "dome",
+      "x": 0.84,
+      "y": 0.66,
+      "scale": 0.9
+     }
+    ],
+    "bg": "underwater",
+    "camera": "pan-right"
+   }
+  ]
+ },
+ {
+  "meaning": "22 In our thought experiment, pressure-proof glass domes and systems making oxygen from water are ready...",
+  "bg": "underwater",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.3,
+    "pose": "point",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "dome",
+    "x": 0.7,
+    "y": 0.66,
+    "scale": 1.1
+   },
+   {
+    "kind": "gauge",
+    "x": 0.9,
+    "y": 0.3,
+    "scale": 0.7
+   }
+  ],
+  "flash": false,
+  "camera": "pull-out",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.3,
+      "pose": "point",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "dome",
+      "x": 0.7,
+      "y": 0.66,
+      "scale": 1.1
+     },
+     {
+      "kind": "gauge",
+      "x": 0.9,
+      "y": 0.3,
+      "scale": 0.7
+     }
+    ],
+    "bg": "underwater",
+    "camera": "push-in"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "carry",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "factory",
+      "x": 0.74,
+      "y": 0.66,
+      "scale": 0.8
+     },
+     {
+      "kind": "leaf",
+      "x": 0.6,
+      "y": 0.3,
+      "scale": 0.7
+     }
+    ],
+    "bg": "underwater",
+    "camera": "pan-left"
+   }
+  ]
+ },
+ {
+  "meaning": "23 let's assume people can live underwater safely.",
+  "bg": "habitat",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "happy",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "heart",
+    "x": 0.86,
+    "y": 0.28,
+    "scale": 0.8
+   },
+   {
+    "kind": "bed",
+    "x": 0.3,
+    "y": 0.66,
+    "scale": 1.6
+   }
+  ],
+  "flash": false,
+  "camera": "pan-left"
+ },
+ {
+  "meaning": "24 Once the engineering is solved, the hard questions come from economics, ecology and politics.",
+  "bg": "classroom",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "point",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "coin",
+    "x": 0.66,
+    "y": 0.3,
+    "scale": 0.9
+   },
+   {
+    "kind": "leaf",
+    "x": 0.78,
+    "y": 0.3,
+    "scale": 0.9
+   },
+   {
+    "kind": "flag",
+    "x": 0.9,
+    "y": 0.4,
+    "scale": 0.8
+   }
+  ],
+  "flash": false,
+  "camera": "static",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "point",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "coin",
+      "x": 0.66,
+      "y": 0.3,
+      "scale": 0.9
+     },
+     {
+      "kind": "leaf",
+      "x": 0.78,
+      "y": 0.3,
+      "scale": 0.9
+     },
+     {
+      "kind": "flag",
+      "x": 0.9,
+      "y": 0.4,
+      "scale": 0.8
+     }
+    ],
+    "bg": "classroom",
+    "camera": "push-in"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "think",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "coin",
+      "x": 0.62,
+      "y": 0.3,
+      "scale": 0.9
+     },
+     {
+      "kind": "flag",
+      "x": 0.84,
+      "y": 0.4,
+      "scale": 0.8
+     }
+    ],
+    "bg": "office",
+    "camera": "pan-right"
+   }
+  ]
+ },
+ {
+  "meaning": "25 The first area is new space and resources.",
+  "bg": "underwater",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "stand",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "map",
+    "x": 0.66,
+    "y": 0.3,
+    "scale": 1.0
+   },
+   {
+    "kind": "coin",
+    "x": 0.84,
+    "y": 0.3,
+    "scale": 0.8
+   }
+  ],
+  "flash": false,
+  "camera": "push-in"
+ },
+ {
+  "meaning": "26 Once we can live underwater, the area people can live on grows many times over...",
+  "bg": "underwater",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.3,
+    "pose": "happy",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "dome",
+    "x": 0.62,
+    "y": 0.66,
+    "scale": 0.9
+   },
+   {
+    "kind": "dome",
+    "x": 0.88,
+    "y": 0.66,
+    "scale": 0.7
+   }
+  ],
+  "flash": false,
+  "camera": "pan-right"
+ },
+ {
+  "meaning": "27 The shallow continental shelves alone cover millions of square kilometres: room for crowded coastal cities and a refuge from rising seas.",
+  "bg": "classroom",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "point",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "map",
+    "x": 0.7,
+    "y": 0.32,
+    "scale": 1.0
+   },
+   {
+    "kind": "chartup",
+    "x": 0.88,
+    "y": 0.3,
+    "scale": 0.8
+   }
+  ],
+  "flash": false,
+  "camera": "pull-out",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "point",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "map",
+      "x": 0.7,
+      "y": 0.32,
+      "scale": 1.0
+     },
+     {
+      "kind": "chartup",
+      "x": 0.88,
+      "y": 0.3,
+      "scale": 0.8
+     }
+    ],
+    "bg": "classroom",
+    "camera": "push-in"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.26,
+      "pose": "sad",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "crowd",
+      "x": 0.74,
+      "y": 0.66,
+      "scale": 1.0
+     },
+     {
+      "kind": "house",
+      "x": 0.46,
+      "y": 0.66,
+      "scale": 0.7
+     }
+    ],
+    "bg": "street",
+    "camera": "pan-right"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.24,
+      "pose": "walk",
+      "facing": 1,
+      "walk_to": 0.46
+     }
+    ],
+    "props": [
+     {
+      "kind": "suitcase",
+      "x": 0.14,
+      "y": 0.66,
+      "scale": 0.8
+     },
+     {
+      "kind": "dome",
+      "x": 0.8,
+      "y": 0.66,
+      "scale": 0.9
+     }
+    ],
+    "bg": "underwater",
+    "camera": "pull-out"
+   }
+  ]
+ },
+ {
+  "meaning": "28 More tempting than space are the rich resources under the seabed.",
+  "bg": "underwater",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "think",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "coin",
+    "x": 0.66,
+    "y": 0.3,
+    "scale": 1.0
+   },
+   {
+    "kind": "coral",
+    "x": 0.84,
+    "y": 0.66,
+    "scale": 0.8
+   }
+  ],
+  "flash": false,
+  "camera": "pan-left"
+ },
+ {
+  "meaning": "29 There are big oil and gas fields under the sea...",
+  "bg": "sea",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.3,
+    "pose": "point",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "ship",
+    "x": 0.72,
+    "y": 0.66,
+    "scale": 1.0
+   },
+   {
+    "kind": "flame",
+    "x": 0.9,
+    "y": 0.66,
+    "scale": 0.7
+   }
+  ],
+  "flash": false,
+  "camera": "static",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.3,
+      "pose": "point",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "ship",
+      "x": 0.72,
+      "y": 0.66,
+      "scale": 1.0
+     },
+     {
+      "kind": "flame",
+      "x": 0.9,
+      "y": 0.66,
+      "scale": 0.7
+     }
+    ],
+    "bg": "sea",
+    "camera": "push-in"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "carry",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "battery",
+      "x": 0.66,
+      "y": 0.4,
+      "scale": 1.0
+     },
+     {
+      "kind": "coin",
+      "x": 0.84,
+      "y": 0.7,
+      "scale": 0.8
+     }
+    ],
+    "bg": "underwater",
+    "camera": "pan-right"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "stand",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "car",
+      "x": 0.7,
+      "y": 0.86,
+      "scale": 1.0
+     },
+     {
+      "kind": "battery",
+      "x": 0.88,
+      "y": 0.4,
+      "scale": 0.8
+     },
+     {
+      "kind": "passcar",
+      "x": 0.02,
+      "y": 0.78,
+      "scale": 0.65,
+      "tx": 0.96
+     }
+    ],
+    "bg": "street",
+    "camera": "pull-out"
+   }
+  ]
+ },
+ {
+  "meaning": "30 and billions of lumps of cobalt, nickel, manganese and copper, needed for batteries and electric cars, lie on the seabed.",
+  "bg": "underwater",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "carry",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "battery",
+    "x": 0.66,
+    "y": 0.4,
+    "scale": 1.0
+   },
+   {
+    "kind": "coin",
+    "x": 0.84,
+    "y": 0.7,
+    "scale": 0.8
+   }
+  ],
+  "flash": false,
+  "camera": "push-in"
+ },
+ {
+  "meaning": "31 Tidal energy and underwater farming would also be big business.",
+  "bg": "underwater",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.3,
+    "pose": "happy",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "seaweed",
+    "x": 0.62,
+    "y": 0.66,
+    "scale": 1.0
+   },
+   {
+    "kind": "bulb",
+    "x": 0.82,
+    "y": 0.26,
+    "scale": 0.9
+   }
+  ],
+  "flash": false,
+  "camera": "pan-right"
+ },
+ {
+  "meaning": "32 But once underwater land is worth something, the hardest question appears...",
+  "bg": "office",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "think",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "chart",
+    "x": 0.7,
+    "y": 0.3,
+    "scale": 1.0
+   },
+   {
+    "kind": "coin",
+    "x": 0.86,
+    "y": 0.3,
+    "scale": 0.8
+   }
+  ],
+  "flash": false,
+  "camera": "pull-out"
+ },
+ {
+  "meaning": "33 who owns that underwater territory?",
+  "bg": "underwater",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "point",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "flag",
+    "x": 0.7,
+    "y": 0.46,
+    "scale": 1.0
+   },
+   {
+    "kind": "map",
+    "x": 0.86,
+    "y": 0.28,
+    "scale": 0.8
+   }
+  ],
+  "flash": false,
+  "camera": "pan-left",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "point",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "flag",
+      "x": 0.7,
+      "y": 0.46,
+      "scale": 1.0
+     },
+     {
+      "kind": "map",
+      "x": 0.86,
+      "y": 0.28,
+      "scale": 0.8
+     }
+    ],
+    "bg": "underwater",
+    "camera": "push-in"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "read",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "map",
+      "x": 0.7,
+      "y": 0.32,
+      "scale": 1.0,
+      "cue": "၁၉၈၂"
+     },
+     {
+      "kind": "book",
+      "x": 0.86,
+      "y": 0.5,
+      "scale": 0.8
+     }
+    ],
+    "bg": "classroom",
+    "camera": "pan-right"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.3,
+      "pose": "point",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "ship",
+      "x": 0.72,
+      "y": 0.66,
+      "scale": 1.0
+     },
+     {
+      "kind": "flag",
+      "x": 0.9,
+      "y": 0.4,
+      "scale": 0.7
+     }
+    ],
+    "bg": "sea",
+    "camera": "pull-out"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.3,
+      "pose": "happy",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "globe",
+      "x": 0.66,
+      "y": 0.3,
+      "scale": 1.0
+     },
+     {
+      "kind": "heart",
+      "x": 0.84,
+      "y": 0.28,
+      "scale": 0.8
+     }
+    ],
+    "bg": "plain",
+    "camera": "pan-left"
+   }
+  ]
+ },
+ {
+  "meaning": "34 Under the 1982 UN law of the sea, coastal states have 200 nautical miles of exclusive zone; beyond that the seabed is the common heritage of all people.",
+  "bg": "classroom",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "read",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "map",
+    "x": 0.7,
+    "y": 0.32,
+    "scale": 1.0,
+    "cue": "၁၉၈၂"
+   },
+   {
+    "kind": "book",
+    "x": 0.86,
+    "y": 0.5,
+    "scale": 0.8
+   }
+  ],
+  "flash": false,
+  "camera": "static"
+ },
+ {
+  "meaning": "35 If nations build permanent cities underwater...",
+  "bg": "underwater",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.3,
+    "pose": "stand",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "dome",
+    "x": 0.7,
+    "y": 0.66,
+    "scale": 1.0
+   },
+   {
+    "kind": "flag",
+    "x": 0.9,
+    "y": 0.46,
+    "scale": 0.7
+   }
+  ],
+  "flash": false,
+  "camera": "push-in"
+ },
+ {
+  "meaning": "36 would planting flags not lead to underwater border wars?",
+  "bg": "night",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "sad",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "flag",
+    "x": 0.7,
+    "y": 0.46,
+    "scale": 1.0
+   },
+   {
+    "kind": "flame",
+    "x": 0.86,
+    "y": 0.66,
+    "scale": 0.8
+   }
+  ],
+  "flash": false,
+  "camera": "pan-right"
+ },
+ {
+  "meaning": "37 Here an economic question appears.",
+  "bg": "office",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "think",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "coin",
+    "x": 0.68,
+    "y": 0.3,
+    "scale": 1.0
+   },
+   {
+    "kind": "chart",
+    "x": 0.84,
+    "y": 0.3,
+    "scale": 0.8
+   }
+  ],
+  "flash": false,
+  "camera": "pull-out"
+ },
+ {
+  "meaning": "38 When we can use seventy-one percent of the surface, will we share that wealth fairly...",
+  "bg": "classroom",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "point",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "scales",
+    "x": 0.7,
+    "y": 0.44,
+    "scale": 1.1
+   },
+   {
+    "kind": "globe",
+    "x": 0.88,
+    "y": 0.3,
+    "scale": 0.8
+   }
+  ],
+  "flash": false,
+  "camera": "pan-left",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "point",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "scales",
+      "x": 0.7,
+      "y": 0.44,
+      "scale": 1.1
+     },
+     {
+      "kind": "globe",
+      "x": 0.88,
+      "y": 0.3,
+      "scale": 0.8
+     }
+    ],
+    "bg": "classroom",
+    "camera": "push-in"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "think",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "coin",
+      "x": 0.66,
+      "y": 0.3,
+      "scale": 1.0
+     },
+     {
+      "kind": "globe",
+      "x": 0.84,
+      "y": 0.3,
+      "scale": 0.8
+     }
+    ],
+    "bg": "office",
+    "camera": "pan-right"
+   }
+  ]
+ },
+ {
+  "meaning": "39 or carry the greed and land-grabbing of the land down to the seabed?",
+  "bg": "underwater",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "sad",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "coin",
+    "x": 0.66,
+    "y": 0.3,
+    "scale": 1.0
+   },
+   {
+    "kind": "chain",
+    "x": 0.84,
+    "y": 0.3,
+    "scale": 0.8
+   }
+  ],
+  "flash": false,
+  "camera": "static"
+ },
+ {
+  "meaning": "40 The second area is damage to ecosystems.",
+  "bg": "underwater",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "point",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "coral",
+    "x": 0.7,
+    "y": 0.66,
+    "scale": 1.1
+   },
+   {
+    "kind": "fish",
+    "x": 0.86,
+    "y": 0.34,
+    "scale": 0.8
+   }
+  ],
+  "flash": false,
+  "camera": "push-in"
+ },
+ {
+  "meaning": "41 Building underwater cities is not as simple as dropping harmless glass balls into the water...",
+  "bg": "habitat",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "think",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "globe",
+    "x": 0.86,
+    "y": 0.28,
+    "scale": 0.8
+   },
+   {
+    "kind": "gauge",
+    "x": 0.94,
+    "y": 0.5,
+    "scale": 0.6
+   }
+  ],
+  "flash": false,
+  "camera": "pan-right"
+ },
+ {
+  "meaning": "42 Building stirs up seabed mud and can wreck coral reefs that a quarter of sea species depend on...",
+  "bg": "underwater",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.3,
+    "pose": "sad",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "robot",
+    "x": 0.62,
+    "y": 0.66,
+    "scale": 0.9
+   },
+   {
+    "kind": "coral",
+    "x": 0.86,
+    "y": 0.66,
+    "scale": 0.9
+   }
+  ],
+  "flash": false,
+  "camera": "pull-out",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.3,
+      "pose": "sad",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "robot",
+      "x": 0.62,
+      "y": 0.66,
+      "scale": 0.9
+     },
+     {
+      "kind": "coral",
+      "x": 0.86,
+      "y": 0.66,
+      "scale": 0.9
+     }
+    ],
+    "bg": "underwater",
+    "camera": "push-in"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "point",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "coral",
+      "x": 0.7,
+      "y": 0.66,
+      "scale": 1.0
+     },
+     {
+      "kind": "fish",
+      "x": 0.86,
+      "y": 0.34,
+      "scale": 0.7
+     }
+    ],
+    "bg": "underwater",
+    "camera": "pan-left"
+   }
+  ]
+ },
+ {
+  "meaning": "43 and city lights, machine noise, sewage and waste heat spread through the always-dark deep.",
+  "bg": "night",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "stand",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "bulb",
+    "x": 0.62,
+    "y": 0.26,
+    "scale": 1.0
+   },
+   {
+    "kind": "factory",
+    "x": 0.84,
+    "y": 0.66,
+    "scale": 0.8
+   }
+  ],
+  "flash": false,
+  "camera": "pan-left"
+ },
+ {
+  "meaning": "44 Whales and dolphins that find their way by sound could get lost in the noise of underwater highways and submarines...",
+  "bg": "underwater",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.26,
+    "pose": "think",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "dolphin",
+    "x": 0.56,
+    "y": 0.36,
+    "scale": 1.0
+   },
+   {
+    "kind": "submarine",
+    "x": 0.82,
+    "y": 0.3,
+    "scale": 0.7
+   }
+  ],
+  "flash": false,
+  "camera": "static",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.26,
+      "pose": "think",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "dolphin",
+      "x": 0.56,
+      "y": 0.36,
+      "scale": 1.0
+     },
+     {
+      "kind": "submarine",
+      "x": 0.82,
+      "y": 0.3,
+      "scale": 0.7
+     }
+    ],
+    "bg": "underwater",
+    "camera": "push-in"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.3,
+      "pose": "point",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "submarine",
+      "x": 0.7,
+      "y": 0.28,
+      "scale": 0.9
+     },
+     {
+      "kind": "dolphin",
+      "x": 0.86,
+      "y": 0.48,
+      "scale": 0.8
+     }
+    ],
+    "bg": "underwater",
+    "camera": "pan-right"
+   }
+  ]
+ },
+ {
+  "meaning": "45 People have already polluted many rivers and coasts with industrial waste.",
+  "bg": "factory",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "sad",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "flame",
+    "x": 0.7,
+    "y": 0.66,
+    "scale": 0.9
+   },
+   {
+    "kind": "chartdown",
+    "x": 0.86,
+    "y": 0.3,
+    "scale": 0.8
+   }
+  ],
+  "flash": false,
+  "camera": "push-in"
+ },
+ {
+  "meaning": "46 The ocean makes over half the world's oxygen and steadies the climate; ruin it too and the whole ecosystem could collapse.",
+  "bg": "sea",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "stretch",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "sun",
+    "x": 0.86,
+    "y": 0.2,
+    "scale": 0.9
+   },
+   {
+    "kind": "leaf",
+    "x": 0.66,
+    "y": 0.3,
+    "scale": 0.9
+   }
+  ],
+  "flash": false,
+  "camera": "pan-right",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "stretch",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "sun",
+      "x": 0.86,
+      "y": 0.2,
+      "scale": 0.9
+     },
+     {
+      "kind": "leaf",
+      "x": 0.66,
+      "y": 0.3,
+      "scale": 0.9
+     }
+    ],
+    "bg": "sea",
+    "camera": "push-in"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "sad",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "chartdown",
+      "x": 0.7,
+      "y": 0.3,
+      "scale": 1.0
+     },
+     {
+      "kind": "globe",
+      "x": 0.86,
+      "y": 0.3,
+      "scale": 0.8
+     }
+    ],
+    "bg": "plain",
+    "camera": "pull-out"
+   }
+  ]
+ },
+ {
+  "meaning": "47 Yet looking back up at the land, we see an unexpected benefit.",
+  "bg": "sky",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "stand",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "tree",
+    "x": 0.8,
+    "y": 0.66,
+    "scale": 1.0
+   },
+   {
+    "kind": "sun",
+    "x": 0.88,
+    "y": 0.2,
+    "scale": 0.8
+   }
+  ],
+  "flash": false,
+  "camera": "pull-out"
+ },
+ {
+  "meaning": "48 If billions moved to underwater cities and floating farms...",
+  "bg": "underwater",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.24,
+    "pose": "walk",
+    "facing": 1,
+    "walk_to": 0.44
+   },
+   {
+    "who": "F",
+    "x": 0.08,
+    "pose": "walk",
+    "facing": 1,
+    "walk_to": 0.28
+   }
+  ],
+  "props": [
+   {
+    "kind": "dome",
+    "x": 0.8,
+    "y": 0.66,
+    "scale": 1.0
+   },
+   {
+    "kind": "fish",
+    "x": 0.56,
+    "y": 0.3,
+    "scale": 0.8
+   }
+  ],
+  "flash": false,
+  "camera": "pan-left"
+ },
+ {
+  "meaning": "49 the pressure on land resources would drop a lot.",
+  "bg": "farm",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "happy",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "plant",
+    "x": 0.66,
+    "y": 0.66,
+    "scale": 1.0
+   },
+   {
+    "kind": "chartdown",
+    "x": 0.84,
+    "y": 0.3,
+    "scale": 0.8
+   }
+  ],
+  "flash": false,
+  "camera": "static"
+ },
+ {
+  "meaning": "50 Logging stops, forests grow back on old farmland, and wild animals can breathe again.",
+  "bg": "sky",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.3,
+    "pose": "stretch",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "tree",
+    "x": 0.7,
+    "y": 0.66,
+    "scale": 1.0
+   },
+   {
+    "kind": "tiger",
+    "x": 0.88,
+    "y": 0.66,
+    "scale": 0.8
+   }
+  ],
+  "flash": false,
+  "camera": "push-in",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.3,
+      "pose": "stretch",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "tree",
+      "x": 0.7,
+      "y": 0.66,
+      "scale": 1.0
+     },
+     {
+      "kind": "tiger",
+      "x": 0.88,
+      "y": 0.66,
+      "scale": 0.8
+     }
+    ],
+    "bg": "sky",
+    "camera": "push-in"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.3,
+      "pose": "walk",
+      "facing": 1,
+      "walk_to": 0.5
+     }
+    ],
+    "props": [
+     {
+      "kind": "tree",
+      "x": 0.8,
+      "y": 0.66,
+      "scale": 1.0
+     },
+     {
+      "kind": "elephant",
+      "x": 0.62,
+      "y": 0.66,
+      "scale": 0.8
+     }
+    ],
+    "bg": "farm",
+    "camera": "pan-left"
+   }
+  ]
+ },
+ {
+  "meaning": "51 So living underwater creates a paradox for nature.",
+  "bg": "classroom",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "think",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "scales",
+    "x": 0.7,
+    "y": 0.44,
+    "scale": 1.1
+   },
+   {
+    "kind": "leaf",
+    "x": 0.88,
+    "y": 0.3,
+    "scale": 0.8
+   }
+  ],
+  "flash": false,
+  "camera": "pan-right"
+ },
+ {
+  "meaning": "52 Could moving into the ocean save the tired forests on land...",
+  "bg": "farm",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "carry",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "tree",
+    "x": 0.76,
+    "y": 0.66,
+    "scale": 1.0
+   },
+   {
+    "kind": "leaf",
+    "x": 0.6,
+    "y": 0.3,
+    "scale": 0.8
+   }
+  ],
+  "flash": false,
+  "camera": "pull-out"
+ },
+ {
+  "meaning": "53 or spread our pollution and damage to the last clean ocean on earth?",
+  "bg": "underwater",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "sad",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "plastic",
+    "x": 0.64,
+    "y": 0.4,
+    "scale": 1.0
+   },
+   {
+    "kind": "fish",
+    "x": 0.84,
+    "y": 0.3,
+    "scale": 0.8
+   }
+  ],
+  "flash": false,
+  "camera": "pan-left",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "sad",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "plastic",
+      "x": 0.64,
+      "y": 0.4,
+      "scale": 1.0
+     },
+     {
+      "kind": "fish",
+      "x": 0.84,
+      "y": 0.3,
+      "scale": 0.8
+     }
+    ],
+    "bg": "underwater",
+    "camera": "push-in"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "think",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "plastic",
+      "x": 0.66,
+      "y": 0.4,
+      "scale": 0.9
+     },
+     {
+      "kind": "dome",
+      "x": 0.84,
+      "y": 0.66,
+      "scale": 0.8
+     }
+    ],
+    "bg": "underwater",
+    "camera": "pan-right"
+   }
+  ]
+ },
+ {
+  "meaning": "54 The third area is political tension and freedom.",
+  "bg": "classroom",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "point",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "flag",
+    "x": 0.7,
+    "y": 0.4,
+    "scale": 1.0
+   },
+   {
+    "kind": "map",
+    "x": 0.86,
+    "y": 0.32,
+    "scale": 0.8
+   }
+  ],
+  "flash": false,
+  "camera": "static"
+ },
+ {
+  "meaning": "55 Even today, over ninety-five percent of world internet data runs through fibre cables on the ocean floor.",
+  "bg": "underwater",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "stand",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "cable",
+    "x": 0.66,
+    "y": 0.7,
+    "scale": 1.2
+   },
+   {
+    "kind": "router",
+    "x": 0.84,
+    "y": 0.4,
+    "scale": 0.8
+   }
+  ],
+  "flash": false,
+  "camera": "push-in"
+ },
+ {
+  "meaning": "56 If cities, mines and transport routes are built underwater...",
+  "bg": "underwater",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.3,
+    "pose": "walk",
+    "facing": 1,
+    "walk_to": 0.48
+   }
+  ],
+  "props": [
+   {
+    "kind": "dome",
+    "x": 0.8,
+    "y": 0.66,
+    "scale": 0.9
+   },
+   {
+    "kind": "submarine",
+    "x": 0.6,
+    "y": 0.28,
+    "scale": 0.6
+   }
+  ],
+  "flash": false,
+  "camera": "pan-right"
+ },
+ {
+  "meaning": "57 sea-border disputes become a three-dimensional chessboard thousands of metres deep.",
+  "bg": "office",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "think",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "map",
+    "x": 0.7,
+    "y": 0.3,
+    "scale": 1.0
+   },
+   {
+    "kind": "flag",
+    "x": 0.86,
+    "y": 0.4,
+    "scale": 0.8
+   }
+  ],
+  "flash": false,
+  "camera": "pull-out"
+ },
+ {
+  "meaning": "58 Big powers could compete harder over straits, islands and pipelines, with unseen underwater watching and land-grabs.",
+  "bg": "sea",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.3,
+    "pose": "point",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "ship",
+    "x": 0.72,
+    "y": 0.66,
+    "scale": 1.0
+   },
+   {
+    "kind": "flag",
+    "x": 0.9,
+    "y": 0.4,
+    "scale": 0.7
+   }
+  ],
+  "flash": false,
+  "camera": "pan-left",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.3,
+      "pose": "point",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "ship",
+      "x": 0.72,
+      "y": 0.66,
+      "scale": 1.0
+     },
+     {
+      "kind": "flag",
+      "x": 0.9,
+      "y": 0.4,
+      "scale": 0.7
+     }
+    ],
+    "bg": "sea",
+    "camera": "push-in"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "think",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "submarine",
+      "x": 0.7,
+      "y": 0.3,
+      "scale": 0.9
+     },
+     {
+      "kind": "camera",
+      "x": 0.86,
+      "y": 0.5,
+      "scale": 0.7
+     }
+    ],
+    "bg": "underwater",
+    "camera": "pan-left"
+   }
+  ]
+ },
+ {
+  "meaning": "59 Under the sea, tension is even harder to watch than borders on land.",
+  "bg": "night",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "stand",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "camera",
+    "x": 0.7,
+    "y": 0.36,
+    "scale": 1.0
+   },
+   {
+    "kind": "wall",
+    "x": 0.86,
+    "y": 0.66,
+    "scale": 0.8
+   }
+  ],
+  "flash": false,
+  "camera": "static"
+ },
+ {
+  "meaning": "60 Beyond politics, think of the daily freedom of an ordinary person in an underwater city...",
+  "bg": "habitat",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "think",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "clock",
+    "x": 0.86,
+    "y": 0.3,
+    "scale": 0.7
+   },
+   {
+    "kind": "bulb",
+    "x": 0.94,
+    "y": 0.26,
+    "scale": 0.7
+   }
+  ],
+  "flash": false,
+  "camera": "push-in"
+ },
+ {
+  "meaning": "61 On land, when you feel shut in, you open the door, step outside and breathe fresh air for free.",
+  "bg": "street",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "stretch",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "tree",
+    "x": 0.8,
+    "y": 0.66,
+    "scale": 1.0
+   },
+   {
+    "kind": "sun",
+    "x": 0.88,
+    "y": 0.2,
+    "scale": 0.8
+   },
+   {
+    "kind": "passpigeon",
+    "x": 0.95,
+    "y": 0.24,
+    "scale": 0.65,
+    "tx": 0.08
+   }
+  ],
+  "flash": false,
+  "camera": "pan-right"
+ },
+ {
+  "meaning": "62 Underwater, your whole life depends on the oxygen plant, the power plant and thick pressure glass.",
+  "bg": "habitat",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "sad",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "gauge",
+    "x": 0.86,
+    "y": 0.3,
+    "scale": 0.9
+   },
+   {
+    "kind": "battery",
+    "x": 0.94,
+    "y": 0.5,
+    "scale": 0.7
+   }
+  ],
+  "flash": false,
+  "camera": "pull-out",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "sad",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "gauge",
+      "x": 0.86,
+      "y": 0.3,
+      "scale": 0.9
+     },
+     {
+      "kind": "battery",
+      "x": 0.94,
+      "y": 0.5,
+      "scale": 0.7
+     }
+    ],
+    "bg": "habitat",
+    "camera": "push-in"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "type",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "gauge",
+      "x": 0.68,
+      "y": 0.32,
+      "scale": 1.0
+     },
+     {
+      "kind": "battery",
+      "x": 0.86,
+      "y": 0.4,
+      "scale": 0.8
+     }
+    ],
+    "bg": "factory",
+    "camera": "pan-right"
+   }
+  ]
+ },
+ {
+  "meaning": "63 One small crack in the glass...",
+  "bg": "habitat",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.3,
+    "pose": "point",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "gauge",
+    "x": 0.86,
+    "y": 0.3,
+    "scale": 0.8
+   },
+   {
+    "kind": "clock",
+    "x": 0.94,
+    "y": 0.26,
+    "scale": 0.6
+   }
+  ],
+  "flash": false,
+  "camera": "pan-left",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.3,
+      "pose": "point",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "gauge",
+      "x": 0.86,
+      "y": 0.3,
+      "scale": 0.8
+     },
+     {
+      "kind": "clock",
+      "x": 0.94,
+      "y": 0.26,
+      "scale": 0.6
+     }
+    ],
+    "bg": "habitat",
+    "camera": "push-in"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "sad",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "closed",
+      "x": 0.86,
+      "y": 0.3,
+      "scale": 0.9
+     },
+     {
+      "kind": "cage",
+      "x": 0.1,
+      "y": 0.66,
+      "scale": 1.3
+     }
+    ],
+    "bg": "habitat",
+    "camera": "pull-out"
+   }
+  ]
+ },
+ {
+  "meaning": "64 or if the authorities who control air and power flip the switch, no one inside can escape.",
+  "bg": "habitat",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "sad",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "closed",
+    "x": 0.86,
+    "y": 0.3,
+    "scale": 0.9
+   },
+   {
+    "kind": "cage",
+    "x": 0.1,
+    "y": 0.66,
+    "scale": 1.3
+   }
+  ],
+  "flash": false,
+  "camera": "static"
+ },
+ {
+  "meaning": "65 This gives you an important question to think about.",
+  "bg": "classroom",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "think",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "bulb",
+    "x": 0.66,
+    "y": 0.24,
+    "scale": 1.0
+   },
+   {
+    "kind": "board",
+    "x": 0.84,
+    "y": 0.4,
+    "scale": 0.8
+   }
+  ],
+  "flash": false,
+  "camera": "push-in"
+ },
+ {
+  "meaning": "66 Is underwater life a freedom from the limits of land...",
+  "bg": "sea",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "stretch",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "dolphin",
+    "x": 0.7,
+    "y": 0.6,
+    "scale": 1.0
+   },
+   {
+    "kind": "sun",
+    "x": 0.88,
+    "y": 0.2,
+    "scale": 0.8
+   }
+  ],
+  "flash": false,
+  "camera": "pan-right"
+ },
+ {
+  "meaning": "67 or a high-pressure glass cage where we ask power and technology for permission to breathe?",
+  "bg": "habitat",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "sad",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "cage",
+    "x": 0.2,
+    "y": 0.66,
+    "scale": 1.3
+   },
+   {
+    "kind": "gauge",
+    "x": 0.86,
+    "y": 0.3,
+    "scale": 0.7
+   }
+  ],
+  "flash": false,
+  "camera": "pull-out"
+ },
+ {
+  "meaning": "68 The last point is how people would feel.",
+  "bg": "room",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "think",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "brain",
+    "x": 0.66,
+    "y": 0.28,
+    "scale": 1.0
+   },
+   {
+    "kind": "heart",
+    "x": 0.82,
+    "y": 0.28,
+    "scale": 0.8
+   }
+  ],
+  "flash": false,
+  "camera": "pan-left"
+ },
+ {
+  "meaning": "69 Our eyes and feelings evolved under wide blue skies, changing weather, breeze on our skin and the smell of earth.",
+  "bg": "sky",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "stretch",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "sun",
+    "x": 0.86,
+    "y": 0.2,
+    "scale": 0.9
+   },
+   {
+    "kind": "bird",
+    "x": 0.68,
+    "y": 0.26,
+    "scale": 0.8
+   }
+  ],
+  "flash": false,
+  "camera": "static",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "stretch",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "sun",
+      "x": 0.86,
+      "y": 0.2,
+      "scale": 0.9
+     },
+     {
+      "kind": "bird",
+      "x": 0.68,
+      "y": 0.26,
+      "scale": 0.8
+     }
+    ],
+    "bg": "sky",
+    "camera": "push-in"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.3,
+      "pose": "walk",
+      "facing": 1,
+      "walk_to": 0.5
+     }
+    ],
+    "props": [
+     {
+      "kind": "tree",
+      "x": 0.8,
+      "y": 0.66,
+      "scale": 1.0
+     },
+     {
+      "kind": "leaf",
+      "x": 0.62,
+      "y": 0.3,
+      "scale": 0.8
+     }
+    ],
+    "bg": "farm",
+    "camera": "pan-right"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "happy",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "sun",
+      "x": 0.84,
+      "y": 0.22,
+      "scale": 0.9
+     },
+     {
+      "kind": "bird",
+      "x": 0.66,
+      "y": 0.26,
+      "scale": 0.7
+     }
+    ],
+    "bg": "sunset",
+    "camera": "pull-out"
+   }
+  ]
+ },
+ {
+  "meaning": "70 For months...",
+  "bg": "habitat",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "sit",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "chair",
+    "x": 0.4,
+    "y": 0.66,
+    "scale": 1.0
+   },
+   {
+    "kind": "calendar",
+    "x": 0.86,
+    "y": 0.3,
+    "scale": 0.8
+   }
+  ],
+  "flash": false,
+  "camera": "push-in",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "sit",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "chair",
+      "x": 0.4,
+      "y": 0.66,
+      "scale": 1.0
+     },
+     {
+      "kind": "calendar",
+      "x": 0.86,
+      "y": 0.3,
+      "scale": 0.8
+     }
+    ],
+    "bg": "habitat",
+    "camera": "push-in"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "sad",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "bulb",
+      "x": 0.86,
+      "y": 0.26,
+      "scale": 0.8
+     },
+     {
+      "kind": "clock",
+      "x": 0.94,
+      "y": 0.3,
+      "scale": 0.7
+     }
+    ],
+    "bg": "habitat",
+    "camera": "pan-left"
+   }
+  ]
+ },
+ {
+  "meaning": "71 for years, under fake light, hearing the pumps hum and watching the water press in all around...",
+  "bg": "habitat",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "sad",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "bulb",
+    "x": 0.86,
+    "y": 0.26,
+    "scale": 0.8
+   },
+   {
+    "kind": "clock",
+    "x": 0.94,
+    "y": 0.3,
+    "scale": 0.7
+   }
+  ],
+  "flash": false,
+  "camera": "pan-right"
+ },
+ {
+  "meaning": "72 could bring a cramped, shut-in feeling and a strong urge to walk barefoot on the earth.",
+  "bg": "farm",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.3,
+    "pose": "walk",
+    "facing": 1,
+    "walk_to": 0.54
+   }
+  ],
+  "props": [
+   {
+    "kind": "plant",
+    "x": 0.78,
+    "y": 0.66,
+    "scale": 1.0
+   },
+   {
+    "kind": "leaf",
+    "x": 0.62,
+    "y": 0.3,
+    "scale": 0.8
+   }
+  ],
+  "flash": false,
+  "camera": "pull-out",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "stand",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "cage",
+      "x": 0.2,
+      "y": 0.66,
+      "scale": 1.3
+     },
+     {
+      "kind": "clock",
+      "x": 0.86,
+      "y": 0.3,
+      "scale": 0.7
+     }
+    ],
+    "bg": "habitat",
+    "camera": "push-in"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.3,
+      "pose": "walk",
+      "facing": 1,
+      "walk_to": 0.54
+     }
+    ],
+    "props": [
+     {
+      "kind": "plant",
+      "x": 0.78,
+      "y": 0.66,
+      "scale": 1.0
+     },
+     {
+      "kind": "leaf",
+      "x": 0.62,
+      "y": 0.3,
+      "scale": 0.8
+     }
+    ],
+    "bg": "farm",
+    "camera": "pan-right"
+   }
+  ]
+ },
+ {
+  "meaning": "73 Summing up the two sides we have discussed...",
+  "bg": "classroom",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "point",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "scales",
+    "x": 0.7,
+    "y": 0.44,
+    "scale": 1.1
+   },
+   {
+    "kind": "board",
+    "x": 0.88,
+    "y": 0.4,
+    "scale": 0.8
+   }
+  ],
+  "flash": false,
+  "camera": "pan-left"
+ },
+ {
+  "meaning": "74 On one side: huge new space, rich minerals and energy, business chances and rest for land forests.",
+  "bg": "underwater",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.3,
+    "pose": "happy",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "dome",
+    "x": 0.66,
+    "y": 0.66,
+    "scale": 1.0
+   },
+   {
+    "kind": "coin",
+    "x": 0.86,
+    "y": 0.3,
+    "scale": 0.8
+   }
+  ],
+  "flash": false,
+  "camera": "static",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.3,
+      "pose": "happy",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "dome",
+      "x": 0.66,
+      "y": 0.66,
+      "scale": 1.0
+     },
+     {
+      "kind": "coin",
+      "x": 0.86,
+      "y": 0.3,
+      "scale": 0.8
+     }
+    ],
+    "bg": "underwater",
+    "camera": "push-in"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "stretch",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "tree",
+      "x": 0.8,
+      "y": 0.66,
+      "scale": 1.0
+     },
+     {
+      "kind": "leaf",
+      "x": 0.62,
+      "y": 0.3,
+      "scale": 0.8
+     }
+    ],
+    "bg": "sky",
+    "camera": "pan-right"
+   }
+  ]
+ },
+ {
+  "meaning": "75 On the other: damage to reefs and sea life, tension over waters and resources, engineering danger and lonely confinement.",
+  "bg": "underwater",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "sad",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "coral",
+    "x": 0.66,
+    "y": 0.66,
+    "scale": 1.0
+   },
+   {
+    "kind": "flag",
+    "x": 0.86,
+    "y": 0.46,
+    "scale": 0.8
+   }
+  ],
+  "flash": false,
+  "camera": "push-in"
+ },
+ {
+  "meaning": "76 So the answer is both.",
+  "bg": "classroom",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "point",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "scales",
+    "x": 0.7,
+    "y": 0.44,
+    "scale": 1.1
+   },
+   {
+    "kind": "bulb",
+    "x": 0.2,
+    "y": 0.24,
+    "scale": 0.8
+   }
+  ],
+  "flash": false,
+  "camera": "pan-right"
+ },
+ {
+  "meaning": "77 This question isn't saying people should go and live underwater...",
+  "bg": "plain",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "think",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "dome",
+    "x": 0.72,
+    "y": 0.66,
+    "scale": 0.8
+   },
+   {
+    "kind": "cross",
+    "x": 0.72,
+    "y": 0.3,
+    "scale": 0.7
+   }
+  ],
+  "flash": false,
+  "camera": "pull-out"
+ },
+ {
+  "meaning": "78 What it really asks: if we can't even keep the twenty-nine percent of land we live on clean and peaceful...",
+  "bg": "street",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "sad",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "plastic",
+    "x": 0.66,
+    "y": 0.44,
+    "scale": 0.9
+   },
+   {
+    "kind": "flame",
+    "x": 0.86,
+    "y": 0.66,
+    "scale": 0.8
+   }
+  ],
+  "flash": false,
+  "camera": "pan-left",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "sad",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "plastic",
+      "x": 0.66,
+      "y": 0.44,
+      "scale": 0.9
+     },
+     {
+      "kind": "flame",
+      "x": 0.86,
+      "y": 0.66,
+      "scale": 0.8
+     }
+    ],
+    "bg": "street",
+    "camera": "push-in"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "think",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "tree",
+      "x": 0.8,
+      "y": 0.66,
+      "scale": 1.0
+     },
+     {
+      "kind": "flag",
+      "x": 0.62,
+      "y": 0.4,
+      "scale": 0.8
+     }
+    ],
+    "bg": "plain",
+    "camera": "pan-left"
+   }
+  ]
+ },
+ {
+  "meaning": "79 will moving into the other seventy-one percent, the ocean, really fix our problems?",
+  "bg": "sea",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "point",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "globe",
+    "x": 0.66,
+    "y": 0.28,
+    "scale": 1.0
+   },
+   {
+    "kind": "ship",
+    "x": 0.84,
+    "y": 0.66,
+    "scale": 0.7
+   }
+  ],
+  "flash": false,
+  "camera": "static"
+ },
+ {
+  "meaning": "80 Well...",
+  "bg": "habitat",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "stand",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "curtain",
+    "x": 0.86,
+    "y": 0.4,
+    "scale": 1.0
+   }
+  ],
+  "flash": false,
+  "camera": "push-in"
+ },
+ {
+  "meaning": "81 Now let's go back to the little underwater bedroom you looked out from at the start.",
+  "bg": "habitat",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.2,
+    "pose": "walk",
+    "facing": 1,
+    "walk_to": 0.36
+   }
+  ],
+  "props": [
+   {
+    "kind": "curtain",
+    "x": 0.86,
+    "y": 0.4,
+    "scale": 1.0
+   },
+   {
+    "kind": "bed",
+    "x": 0.88,
+    "y": 0.66,
+    "scale": 1.6
+   }
+  ],
+  "flash": false,
+  "camera": "pan-right"
+ },
+ {
+  "meaning": "82 Picture again that quiet world beyond the thick glass, blue-green water moving and small schools of fish swimming.",
+  "bg": "underwater",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.3,
+    "pose": "happy",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "fish",
+    "x": 0.58,
+    "y": 0.3,
+    "scale": 1.0
+   },
+   {
+    "kind": "fish",
+    "x": 0.78,
+    "y": 0.4,
+    "scale": 0.8
+   },
+   {
+    "kind": "coral",
+    "x": 0.86,
+    "y": 0.66,
+    "scale": 0.9
+   }
+  ],
+  "flash": false,
+  "camera": "pull-out",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.3,
+      "pose": "point",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "curtain",
+      "x": 0.86,
+      "y": 0.4,
+      "scale": 1.0
+     },
+     {
+      "kind": "clock",
+      "x": 0.94,
+      "y": 0.26,
+      "scale": 0.6
+     }
+    ],
+    "bg": "habitat",
+    "camera": "push-in"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.3,
+      "pose": "happy",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "fish",
+      "x": 0.58,
+      "y": 0.3,
+      "scale": 1.0
+     },
+     {
+      "kind": "fish",
+      "x": 0.78,
+      "y": 0.4,
+      "scale": 0.8
+     },
+     {
+      "kind": "coral",
+      "x": 0.86,
+      "y": 0.66,
+      "scale": 0.9
+     }
+    ],
+    "bg": "underwater",
+    "camera": "pan-right"
+   }
+  ]
+ },
+ {
+  "meaning": "83 Before you rise back to the fresh air above, I'd like to leave you one last question...",
+  "bg": "sea",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "point",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "bulb",
+    "x": 0.66,
+    "y": 0.24,
+    "scale": 1.0
+   },
+   {
+    "kind": "sun",
+    "x": 0.88,
+    "y": 0.2,
+    "scale": 0.8
+   }
+  ],
+  "flash": false,
+  "camera": "pan-left"
+ },
+ {
+  "meaning": "84 If you could live safely underwater, which sea or ocean of the world would you choose...",
+  "bg": "underwater",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "think",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "globe",
+    "x": 0.66,
+    "y": 0.3,
+    "scale": 1.0
+   },
+   {
+    "kind": "map",
+    "x": 0.84,
+    "y": 0.3,
+    "scale": 0.8
+   }
+  ],
+  "flash": false,
+  "camera": "static",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "think",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "globe",
+      "x": 0.66,
+      "y": 0.3,
+      "scale": 1.0
+     },
+     {
+      "kind": "map",
+      "x": 0.84,
+      "y": 0.3,
+      "scale": 0.8
+     }
+    ],
+    "bg": "underwater",
+    "camera": "push-in"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "happy",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "map",
+      "x": 0.66,
+      "y": 0.28,
+      "scale": 1.0
+     },
+     {
+      "kind": "dolphin",
+      "x": 0.84,
+      "y": 0.6,
+      "scale": 0.8
+     }
+    ],
+    "bg": "sea",
+    "camera": "pan-right"
+   }
+  ]
+ },
+ {
+  "meaning": "85 and what would you really be looking for down there that you can't find on land?",
+  "bg": "habitat",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "stand",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "dream",
+    "x": 0.86,
+    "y": 0.3,
+    "scale": 0.9
+   },
+   {
+    "kind": "heart",
+    "x": 0.94,
+    "y": 0.26,
+    "scale": 0.7
+   }
+  ],
+  "flash": false,
+  "camera": "push-in"
+ }
+]

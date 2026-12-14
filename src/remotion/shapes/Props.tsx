@@ -754,6 +754,49 @@ const SHAPES: Record<string, (accent: string) => React.ReactNode> = {
     </>
   ),
   // Container ship with stacked containers on its deck.
+  coral: () => (
+    <>
+      <path d="M 0 0 L 0 -50 M 0 -36 L -26 -66 M -26 -66 L -34 -92 M -26 -66 L -10 -86 M 0 -50 L 18 -84 M 18 -84 L 34 -100 M 18 -84 L 8 -108 M 0 -20 L 30 -44 L 44 -60" stroke="#f07a6a" strokeWidth={10} strokeLinecap="round" fill="none" />
+      <circle cx={-34} cy={-92} r={7} fill="#f6a08f" />
+      <circle cx={34} cy={-100} r={7} fill="#f6a08f" />
+      <circle cx={8} cy={-108} r={7} fill="#f6a08f" />
+      <ellipse cx={-50} cy={-8} rx={22} ry={12} fill="#f2a33a" />
+      <ellipse cx={52} cy={-8} rx={18} ry={10} fill="#b06fd1" />
+    </>
+  ),
+  seaweed: () => (
+    <>
+      {[[-20, "#3e9a6a"], [0, "#4fae78"], [22, "#2f8a5a"]].map(([x, c], i) => (
+        <path key={i} d={`M ${x} 0 q -16 -30 0 -60 q 16 -30 0 -60 q -12 -24 0 -46`} stroke={c as string} strokeWidth={9} strokeLinecap="round" fill="none" />
+      ))}
+    </>
+  ),
+  dome: () => (
+    <>
+      <path d="M -130 0 A 130 120 0 0 1 130 0 Z" fill="#bfeaf7" opacity={0.55} />
+      {[[-90, 60, "#f2c14e"], [-50, 96, "#e9e4d8"], [-8, 70, "#3b6fd6"], [30, 104, "#e9e4d8"], [72, 56, "#f07a6a"]].map(([x, h, c], i) => (
+        <g key={i}>
+          <rect x={x as number} y={-(h as number)} width={34} height={h as number} fill={c as string} />
+          {[0.25, 0.5, 0.75].map((f, j) => <rect key={j} x={(x as number) + 8} y={-(h as number) * f} width={8} height={7} fill="#fff6c8" />)}
+        </g>
+      ))}
+      <path d="M -130 0 A 130 120 0 0 1 130 0" fill="none" stroke="#e8fbff" strokeWidth={6} />
+      <path d="M -60 -100 A 130 120 0 0 1 40 -116" fill="none" stroke="#ffffff" strokeWidth={5} opacity={0.7} />
+      <rect x={-140} y={-6} width={280} height={14} rx={6} fill="#5d6873" />
+    </>
+  ),
+  submarine: () => (
+    <>
+      <ellipse cx={0} cy={0} rx={110} ry={38} fill="#f2c14e" />
+      <rect x={-24} y={-66} width={52} height={34} rx={10} fill="#e0a92e" />
+      <line x1={10} y1={-66} x2={10} y2={-90} stroke="#5d6873" strokeWidth={5} />
+      <line x1={10} y1={-90} x2={26} y2={-90} stroke="#5d6873" strokeWidth={5} />
+      {[-50, -10, 30].map((x, i) => (
+        <circle key={i} cx={x} cy={-2} r={12} fill="#9fd3ff" stroke="#8a6a1e" strokeWidth={4} />
+      ))}
+      <polygon points="-108,0 -136,-26 -136,26" fill="#d18e1f" />
+    </>
+  ),
   ship: () => (
     <>
       <path d="M -120 6 L 120 6 L 96 38 L -96 38 Z" fill="#27509e" />
@@ -1053,7 +1096,7 @@ export const WaveArcs: React.FC<{ x: number; y: number; scale: number; delay: nu
 
 // Props that stand on the floor. BASE is the distance from the shape's origin down to
 // the floor, so the prop's bottom sits on the ground line instead of hovering.
-export const GROUNDED: Record<string, number> = { house: 80, truck: 50, car: 40, table: 88, lamp: 80, plant: 50, tree: 90, pagoda: 90, chair: 40, dog: 50, cat: 48, cow: 52, pig: 48, chicken: 38, goat: 48, horse: 60, elephant: 56, turtle: 28, bed: 32, cage: 50, tv: 48, wall: 50, tiger: 52, factory: 70, train: 46, robot: 74, mat: 10, hospital: 80, family: 60, stall: 50, bag: 46, desk: 60, briefcase: 40, sofa: 22, whale: 28, tower: 90, lotus: 30, suitcase: 40, shutter: 60, pole: 80, ship: 30, shop: 60, shovel: 46, laptop: 44, fridge: 20, flame: 80, cart: 46, parcel: 40, bookshelf: 20 };
+export const GROUNDED: Record<string, number> = { house: 80, truck: 50, car: 40, table: 88, lamp: 80, plant: 50, tree: 90, pagoda: 90, chair: 40, dog: 50, cat: 48, cow: 52, pig: 48, chicken: 38, goat: 48, horse: 60, elephant: 56, turtle: 28, bed: 32, cage: 50, tv: 48, wall: 50, tiger: 52, factory: 70, train: 46, robot: 74, mat: 10, hospital: 80, family: 60, stall: 50, bag: 46, desk: 60, briefcase: 40, sofa: 22, whale: 28, tower: 90, lotus: 30, suitcase: 40, shutter: 60, pole: 80, ship: 30, shop: 60, shovel: 46, laptop: 44, fridge: 20, flame: 80, cart: 46, parcel: 40, bookshelf: 20, coral: 0, seaweed: 0, dome: 8 };
 
 // Gravity drop with one damped bounce and a squash on impact. Returns a vertical offset
 // (negative = above the floor) and the squash factor for that instant.

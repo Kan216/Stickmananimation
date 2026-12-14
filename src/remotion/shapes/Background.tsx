@@ -16,9 +16,9 @@ export const Background: React.FC<{
   // Crisp layers: no blur or vignette, which made the earlier frames look muddy.
   // atmospheric perspective: far layers (factor < 0.5) are veiled with the sky colour so they recede;
   // interiors are left alone, a haze there would wash out the room
-  const haze = kind === "night" ? "#34405f" : kind === "sunset" ? "#f6c99a" : kind === "snow" ? "#e4eef7" : "#e8f3f9";
+  const haze = kind === "underwater" ? "#1f6f93" : kind === "night" ? "#34405f" : kind === "sunset" ? "#f6c99a" : kind === "snow" ? "#e4eef7" : "#e8f3f9";
   // interiors keep their own colours: a haze there would wash out the room
-  const INTERIOR = new Set(["room", "hall", "studio", "bedroom", "kitchen", "plain", "nightroom", "office", "hospital", "factory", "classroom"]);
+  const INTERIOR = new Set(["room", "hall", "studio", "bedroom", "kitchen", "plain", "nightroom", "office", "hospital", "factory", "classroom", "habitat"]);
   const layer = (factor: number, children: React.ReactNode) => (
     <g transform={`translate(${-pan * factor} 0)`}>
       {children}
@@ -41,6 +41,11 @@ export const Background: React.FC<{
             <stop offset="45%" stopColor="#f5a86e" />
             <stop offset="80%" stopColor="#fbd38f" />
             <stop offset="100%" stopColor="#ffe9b8" />
+          </linearGradient>
+          <linearGradient id="bg-deep" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stopColor="#3fa7c9" />
+            <stop offset="55%" stopColor="#1d6b93" />
+            <stop offset="100%" stopColor="#123f63" />
           </linearGradient>
           <linearGradient id="bg-wood" x1="0" y1="0" x2="0" y2="1">
             <stop offset="0%" stopColor="#f2d2ae" />
@@ -75,6 +80,8 @@ export const Background: React.FC<{
         {kind === "factory" && <Factory W={W} H={H} layer={layer} />}
         {kind === "farm" && <Farm W={W} H={H} layer={layer} />}
         {kind === "sea" && <Sea W={W} H={H} layer={layer} />}
+        {kind === "underwater" && <Underwater W={W} H={H} layer={layer} />}
+        {kind === "habitat" && <Habitat W={W} H={H} layer={layer} />}
         {kind === "classroom" && <Classroom W={W} H={H} layer={layer} />}
 
       </svg>
@@ -740,6 +747,111 @@ const Sea: React.FC<{ W: number; H: number; layer: LayerFn }> = ({ W, H, layer }
           {Array.from({ length: 10 }, (_, i) => (
             <rect key={i} x={-W + i * 360} y={groundY - H * 0.07} width={W * 0.012} height={H * 0.07} fill="#7a4c28" />
           ))}
+        </>
+      ))}
+    </>
+  );
+};
+
+// Underwater: deep water fading from teal to navy, light rays from the surface, a far glass-dome
+// city glowing on the seabed, rocks and swaying weed in the middle, and a sandy floor with pebbles.
+const Underwater: React.FC<{ W: number; H: number; layer: LayerFn }> = ({ W, H, layer }) => {
+  const groundY = H * 0.8;
+  return (
+    <>
+      <rect x={-W} y={0} width={3 * W} height={H} fill="url(#bg-deep)" />
+      {[0.1, 0.32, 0.55, 0.8].map((fx, i) => (
+        <polygon key={i} points={`${W * fx},0 ${W * (fx + 0.08)},0 ${W * (fx + 0.2)},${H * 0.8} ${W * (fx + 0.06)},${H * 0.8}`} fill="#bfefff" opacity={0.1} />
+      ))}
+      {layer(0.15, (
+        <>
+          {[0.15, 0.62, 1.1].map((fx, i) => (
+            <g key={i}>
+              <ellipse cx={W * fx} cy={H * 0.62} rx={W * 0.09} ry={H * 0.11} fill="#7fd3ef" opacity={0.35} />
+              {[-0.05, -0.02, 0.01, 0.04].map((dx, j) => (
+                <rect key={j} x={W * (fx + dx)} y={H * (0.55 + (j % 2) * 0.03)} width={W * 0.02} height={H * (0.07 - (j % 2) * 0.03)} fill="#f2c14e" opacity={0.55} />
+              ))}
+              <rect x={W * (fx - 0.1)} y={H * 0.62} width={W * 0.2} height={H * 0.02} fill="#0f3550" opacity={0.5} />
+            </g>
+          ))}
+          <rect x={-W} y={H * 0.63} width={3 * W} height={H * 0.05} fill="#18557a" />
+        </>
+      ))}
+      {layer(0.5, (
+        <>
+          {Array.from({ length: 12 }, (_, i) => (
+            <ellipse key={i} cx={-W + i * 300} cy={H * 0.73} rx={W * 0.07} ry={H * 0.06} fill="#2b5f73" />
+          ))}
+          {Array.from({ length: 18 }, (_, i) => (
+            <path key={`w${i}`} d={`M ${-W + i * 200 + 80} ${H * 0.76} q -18 -40 0 -80 q 18 -40 0 -80`} stroke="#3e9a6a" strokeWidth={7} fill="none" strokeLinecap="round" />
+          ))}
+        </>
+      ))}
+      {layer(1, (
+        <>
+          <rect x={-W} y={groundY} width={3 * W} height={H - groundY} fill="#d8c08a" />
+          <rect x={-W} y={groundY} width={3 * W} height={H * 0.012} fill="#c3a56f" />
+          {Array.from({ length: 40 }, (_, i) => (
+            <ellipse key={i} cx={-W + i * 95 + (i % 3) * 20} cy={groundY + H * (0.05 + (i % 4) * 0.035)} rx={10 + (i % 3) * 4} ry={5} fill="#b89a64" />
+          ))}
+          {Array.from({ length: 14 }, (_, i) => (
+            <circle key={`b${i}`} cx={-W + i * 260 + 40} cy={H * (0.2 + (i % 5) * 0.1)} r={6 + (i % 3) * 3} fill="none" stroke="#d8f6ff" strokeWidth={2} opacity={0.6} />
+          ))}
+        </>
+      ))}
+    </>
+  );
+};
+
+// Habitat: inside an underwater home; curved steel walls with rivets, a big round window onto the
+// blue water with passing fish, a pipe along the ceiling, a lit panel, and a rubber floor.
+const Habitat: React.FC<{ W: number; H: number; layer: LayerFn }> = ({ W, H, layer }) => {
+  const floorY = H * 0.74;
+  const cx = W * 0.62;
+  const cy = H * 0.34;
+  const r = H * 0.25;
+  return (
+    <>
+      <rect x={-W} y={0} width={3 * W} height={floorY} fill="#c9d3da" />
+      {layer(0.35, (
+        <>
+          <circle cx={cx} cy={cy} r={r + 22} fill="#8a96a1" />
+          <circle cx={cx} cy={cy} r={r} fill="url(#bg-deep)" />
+          <polygon points={`${cx - r * 0.5},${cy - r} ${cx - r * 0.25},${cy - r} ${cx + r * 0.2},${cy + r} ${cx - r * 0.1},${cy + r}`} fill="#bfefff" opacity={0.15} />
+          {[[-0.4, -0.2], [0.2, 0.1], [-0.1, 0.45]].map(([dx, dy], i) => (
+            <g key={i} transform={`translate(${cx + r * dx} ${cy + r * dy})`}>
+              <ellipse cx={0} cy={0} rx={22} ry={10} fill="#c8d8e4" />
+              <polygon points="20,0 34,-9 34,9" fill="#c8d8e4" />
+            </g>
+          ))}
+          {Array.from({ length: 12 }, (_, i) => {
+            const a = (i / 12) * Math.PI * 2;
+            return <circle key={`r${i}`} cx={cx + Math.cos(a) * (r + 11)} cy={cy + Math.sin(a) * (r + 11)} r={4} fill="#5d6873" />;
+          })}
+          <rect x={W * 0.1} y={H * 0.16} width={W * 0.14} height={H * 0.18} rx={8} fill="#2e3440" />
+          <rect x={W * 0.115} y={H * 0.18} width={W * 0.11} height={H * 0.03} fill="#4fd1a5" />
+          <rect x={W * 0.115} y={H * 0.23} width={W * 0.07} height={H * 0.03} fill="#f2c14e" />
+          <rect x={W * 0.115} y={H * 0.28} width={W * 0.09} height={H * 0.03} fill="#4fd1a5" />
+        </>
+      ))}
+      {layer(0.7, (
+        <>
+          <rect x={-W} y={H * 0.04} width={3 * W} height={H * 0.035} fill="#9aa5ae" />
+          {Array.from({ length: 16 }, (_, i) => (
+            <rect key={i} x={-W + i * 220} y={H * 0.03} width={W * 0.012} height={H * 0.055} fill="#7a858f" />
+          ))}
+          {Array.from({ length: 10 }, (_, i) => (
+            <rect key={`s${i}`} x={-W + i * 340} y={H * 0.08} width={W * 0.01} height={floorY - H * 0.08} fill="#b3bec6" />
+          ))}
+        </>
+      ))}
+      {layer(1, (
+        <>
+          <rect x={-W} y={floorY} width={3 * W} height={H - floorY} fill="#5d6873" />
+          {Array.from({ length: 30 }, (_, i) => (
+            <rect key={i} x={-W + i * 120} y={floorY} width={4} height={H - floorY} fill="#4b5560" />
+          ))}
+          <rect x={-W} y={floorY} width={3 * W} height={H * 0.012} fill="#7a858f" />
         </>
       ))}
     </>
