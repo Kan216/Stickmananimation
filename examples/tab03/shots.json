@@ -320,7 +320,7 @@
  },
  {
   "meaning": "11 Our economy, our skills, and our life goals would all be tested.",
-  "bg": "studio",
+  "bg": "night",
   "characters": [
    {
     "who": "P",
@@ -518,7 +518,7 @@
  },
  {
   "meaning": "18 In 1930, the famous economist John Maynard Keynes predicted that we would work only about fifteen hours a week.",
-  "bg": "hall",
+  "bg": "street",
   "characters": [
    {
     "who": "P",
@@ -603,7 +603,7 @@
  },
  {
   "meaning": "21 In recent years, Finland ran a basic income trial in 2017 and 2018.",
-  "bg": "hall",
+  "bg": "plain",
   "characters": [
    {
     "who": "P",
@@ -688,7 +688,7 @@
  },
  {
   "meaning": "24 Our mental health, our economy and our skills all change in ways no one has seen before.",
-  "bg": "studio",
+  "bg": "room",
   "characters": [
    {
     "who": "P",
@@ -859,7 +859,7 @@
  },
  {
   "meaning": "30 Without the pressure of earning a living, a year could bring art, literature and science.",
-  "bg": "studio",
+  "bg": "nightroom",
   "characters": [
    {
     "who": "P",
@@ -921,7 +921,7 @@
  },
  {
   "meaning": "32 Early retirement and sudden unemployment show the same pattern.",
-  "bg": "hall",
+  "bg": "kitchen",
   "characters": [
    {
     "who": "P",
@@ -1034,7 +1034,7 @@
  },
  {
   "meaning": "36 This is where a question from psychology appears.",
-  "bg": "studio",
+  "bg": "nightroom",
   "characters": [
    {
     "who": "P",
@@ -1062,7 +1062,7 @@
  },
  {
   "meaning": "37 With no work pressure, a year can make people more creative, or leave them dull and empty.",
-  "bg": "studio",
+  "bg": "nightroom",
   "characters": [
    {
     "who": "P",
@@ -1119,7 +1119,7 @@
  },
  {
   "meaning": "39 The second area to look at is the economic system.",
-  "bg": "hall",
+  "bg": "plain",
   "characters": [
    {
     "who": "P",
@@ -1147,7 +1147,7 @@
  },
  {
   "meaning": "40 Here the thought experiment has two meanings.",
-  "bg": "studio",
+  "bg": "plain",
   "characters": [
    {
     "who": "P",
@@ -1405,7 +1405,7 @@
  },
  {
   "meaning": "49 Can robots replace those places?",
-  "bg": "hall",
+  "bg": "sunset",
   "characters": [
    {
     "who": "P",
@@ -1433,7 +1433,7 @@
  },
  {
   "meaning": "50 Or should the whole of society share those tasks?",
-  "bg": "hall",
+  "bg": "street",
   "characters": [
    {
     "who": "P",
@@ -1461,7 +1461,7 @@
  },
  {
   "meaning": "51 So this leaves a big question about the economy.",
-  "bg": "hall",
+  "bg": "night",
   "characters": [
    {
     "who": "P",
@@ -1573,7 +1573,7 @@
  },
  {
   "meaning": "55 A surgeon, a pilot and a software engineer who take a year off may find their skills faded.",
-  "bg": "hall",
+  "bg": "room",
   "characters": [
    {
     "who": "P",
@@ -1770,7 +1770,7 @@
  },
  {
   "meaning": "62 Deeper than skill is how your work connects to who you are.",
-  "bg": "studio",
+  "bg": "kitchen",
   "characters": [
    {
     "who": "P",
@@ -2029,7 +2029,7 @@
  },
  {
   "meaning": "71 After the year is over, nobody remembers the difference between one Monday and another.",
-  "bg": "hall",
+  "bg": "snow",
   "characters": [
    {
     "who": "P",
@@ -2057,7 +2057,7 @@
  },
  {
   "meaning": "72 Let us now sum up the two sides we have discussed.",
-  "bg": "hall",
+  "bg": "night",
   "characters": [
    {
     "who": "P",

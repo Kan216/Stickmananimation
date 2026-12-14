@@ -57,7 +57,7 @@ G("9 But after the first week of comfort, think further ahead.", "room",
   [C("P", 0.40, "think", 1)], [P("clock", 0.76, 0.34, 1.0), P("book", 0.22, 0.56, 0.9)])
 G("10 If everyone could live a year without working, what would happen?", "plain",
   [C("P", 0.40, "point", 1)], [P("plant", 0.22, 0.66, 1.0), P("globe", 0.76, 0.34, 1.0)])
-G("11 Our economy, our skills, and our life goals would all be tested.", "studio",
+G("11 Our economy, our skills, and our life goals would all be tested.", "night",
   [C("P", 0.40, "point", 1)], [P("chart", 0.22, 0.36, 1.0), P("gradcap", 0.74, 0.30, 0.9)])
 G("12 Today, we step together into a world with no work for a year.", "sky",
   [C("P", 0.40, "walk", 1)], [P("globe", 0.78, 0.34, 1.0), P("pole", 0.20, 0.66, 1.0)])
@@ -75,7 +75,7 @@ G("17 Later, with farming, and especially in the eighteenth and nineteenth centu
   [C("P", 0.40, "carry", 1)], [P("plant", 0.20, 0.66, 1.0), P("shovel", 0.76, 0.66, 1.0)])
 
 # 18-20: 1930 prediction, and today's exhausted workers.
-G("18 In 1930, the famous economist John Maynard Keynes predicted that we would work only about fifteen hours a week.", "hall",
+G("18 In 1930, the famous economist John Maynard Keynes predicted that we would work only about fifteen hours a week.", "street",
   [C("P", 0.40, "point", 1)], [P("board", 0.74, 0.36, 1.0), P("clock", 0.22, 0.30, 0.9)])
 G("19 Yet even in the twenty-first century, people are still busier and more tired than ever.", "street",
   [C("P", 0.40, "sad", 1)], [P("briefcase", 0.74, 0.66, 0.9), P("clock", 0.22, 0.30, 1.0)])
@@ -83,13 +83,13 @@ G("20 They are still exhausted, still worn down.", "room",
   [C("P", 0.40, "lie", 1, 0.74)], [P("bed", 0.60, 0.66, 1.0), P("zzz", 0.74, 0.30, 1.0)])
 
 # 21-27: real trials of basic income and the first sleep.
-G("21 In recent years, Finland ran a basic income trial in 2017 and 2018.", "hall",
+G("21 In recent years, Finland ran a basic income trial in 2017 and 2018.", "plain",
   [C("P", 0.40, "point", 1)], [P("coin", 0.22, 0.44, 1.0), P("house", 0.76, 0.66, 1.0)])
 G("22 But the whole world doing one year at the same time is something else.", "snow",
   [C("P", 0.40, "wide", 1)], [P("globe", 0.20, 0.34, 1.0), P("factory", 0.76, 0.66, 1.0)])
 G("23 On the first morning, the alarms across the country fall silent.", "bedroom",
   [C("P", 0.40, "stretch", 1, 0.74)], [P("moon", 0.20, 0.26, 1.0), P("house", 0.76, 0.66, 1.0)])
-G("24 Our mental health, our economy and our skills all change in ways no one has seen before.", "studio",
+G("24 Our mental health, our economy and our skills all change in ways no one has seen before.", "room",
   [C("P", 0.40, "think", 1)], [P("brain", 0.76, 0.34, 1.0), P("chart", 0.20, 0.36, 1.0)])
 G("25 First, think about mental health and the power to create.", "room",
   [C("P", 0.40, "happy", -1)], [P("heart", 0.74, 0.34, 1.0), P("brain", 0.22, 0.36, 1.0)])
@@ -103,11 +103,11 @@ G("28 When the body and mind are fully rested, a human being's natural curiosity
   [C("P", 0.40, "stretch", 1)], [P("sun", 0.20, 0.26, 0.9), P("tree", 0.78, 0.66, 1.0)])
 G("29 Every evening, you get home at seven o'clock, too tired to think.", "street",
   [C("P", 0.40, "sit", 1, 0.74)], [P("house", 0.22, 0.66, 1.0), P("sofa", 0.72, 0.66, 1.0)])
-G("30 Without the pressure of earning a living, a year could bring art, literature and science.", "studio",
+G("30 Without the pressure of earning a living, a year could bring art, literature and science.", "nightroom",
   [C("P", 0.40, "read", 1)], [P("book", 0.72, 0.52, 0.9), P("desk", 0.22, 0.66, 1.0), P("bulb", 0.78, 0.22, 0.9)])
 G("31 But after a few months, unexpected psychological problems appear.", "room",
   [C("P", 0.40, "sad", 1)], [P("clock", 0.76, 0.34, 1.0), P("zzz", 0.22, 0.30, 1.0)])
-G("32 Early retirement and sudden unemployment show the same pattern.", "hall",
+G("32 Early retirement and sudden unemployment show the same pattern.", "kitchen",
   [C("P", 0.40, "sad", -1)], [P("chair", 0.22, 0.66, 1.0), P("briefcase", 0.76, 0.66, 0.9)])
 G("33 When outside schedules and duties disappear, days lose their shape.", "kitchen",
   [C("P", 0.40, "glance", 1)], [P("desk", 0.22, 0.66, 1.0), P("calendar", 0.76, 0.34, 1.0)])
@@ -117,15 +117,15 @@ G("35 When order and meaning are gone, free time turns into boredom and restless
   [C("P", 0.40, "glance", 1)], [P("tv", 0.74, 0.44, 1.0), P("clock", 0.22, 0.34, 1.0)])
 
 # 36-41: the psychology question, and the economic thought experiment.
-G("36 This is where a question from psychology appears.", "studio",
+G("36 This is where a question from psychology appears.", "nightroom",
   [C("P", 0.40, "think", 1)], [P("brain", 0.74, 0.34, 1.0), P("bulb", 0.22, 0.26, 1.0)])
-G("37 With no work pressure, a year can make people more creative, or leave them dull and empty.", "studio",
+G("37 With no work pressure, a year can make people more creative, or leave them dull and empty.", "nightroom",
   [C("P", 0.40, "point", 1)], [P("book", 0.76, 0.52, 0.9), P("brain", 0.22, 0.36, 1.0)])
 G("38 Or when the purpose of life falls away, a heavy, aimless laziness takes its place.", "room",
   [C("P", 0.40, "sad", 1, 0.74)], [P("hourglass", 0.74, 0.44, 1.0), P("chair", 0.22, 0.66, 1.0)])
-G("39 The second area to look at is the economic system.", "hall",
+G("39 The second area to look at is the economic system.", "plain",
   [C("P", 0.40, "point", 1)], [P("chart", 0.74, 0.36, 1.0), P("coin", 0.22, 0.44, 1.0)])
-G("40 Here the thought experiment has two meanings.", "studio",
+G("40 Here the thought experiment has two meanings.", "plain",
   [C("P", 0.40, "think", -1)], [P("board", 0.74, 0.36, 1.0), P("chart", 0.22, 0.36, 1.0)])
 G("41 If nobody worked, nobody would do anything at all.", "street",
   [C("P", 0.40, "wide", 1)], [P("plant", 0.20, 0.66, 1.0), P("factory", 0.76, 0.66, 1.0)])
@@ -147,11 +147,11 @@ G("48 But some jobs, like clearing a sewer at three in the morning in the rain, 
   [C("P", 0.40, "carry", 1)], [P("pole", 0.76, 0.66, 1.0), P("shovel", 0.22, 0.66, 1.0)])
 
 # 49-53: machines, or the whole society sharing the load.
-G("49 Can robots replace those places?", "hall",
+G("49 Can robots replace those places?", "sunset",
   [C("P", 0.40, "think", 1)], [P("robot", 0.74, 0.66, 1.0), P("pole", 0.22, 0.66, 1.0)])
-G("50 Or should the whole of society share those tasks?", "hall",
+G("50 Or should the whole of society share those tasks?", "street",
   [C("P", 0.40, "point", -1)], [P("family", 0.76, 0.66, 1.0), P("globe", 0.22, 0.34, 1.0)])
-G("51 So this leaves a big question about the economy.", "hall",
+G("51 So this leaves a big question about the economy.", "night",
   [C("P", 0.40, "think", 1)], [P("scales", 0.74, 0.50, 1.0), P("chart", 0.22, 0.36, 1.0)])
 G("52 Will people help each other out of compassion and a sense of duty, with no money pressure at all?", "room",
   [C("P", 0.40, "happy", 1)], [P("heart", 0.74, 0.34, 1.0), P("plant", 0.22, 0.66, 1.0)])
@@ -161,7 +161,7 @@ G("53 Or is the need for a living the only force that keeps the wheels of societ
 # 54-58: the third area, losing skills.
 G("54 The third area to examine is the loss of skill, and the mind.", "studio",
   [C("P", 0.40, "think", 1)], [P("brain", 0.74, 0.34, 1.0), P("hourglass", 0.22, 0.44, 1.0)])
-G("55 A surgeon, a pilot and a software engineer who take a year off may find their skills faded.", "hall",
+G("55 A surgeon, a pilot and a software engineer who take a year off may find their skills faded.", "room",
   [C("P", 0.40, "point", 1)], [P("airplane", 0.76, 0.24, 0.9), P("laptop", 0.22, 0.66, 1.0)])
 G("56 If the human brain and muscles go unused, memory fades.", "bedroom",
   [C("P", 0.40, "think", -1, 0.74)], [P("brain", 0.74, 0.34, 1.0), P("clock", 0.22, 0.34, 1.0)])
@@ -177,7 +177,7 @@ G("60 Without money worry, you could start a new way to earn a living.", "street
   [C("P", 0.40, "walk", 1)], [P("briefcase", 0.74, 0.66, 0.9), P("shop", 0.22, 0.66, 1.0)])
 G("61 A job you were forced to choose at twenty could be reconsidered over a lifetime.", "kitchen",
   [C("P", 0.40, "think", 1)], [P("desk", 0.74, 0.66, 1.0), P("hourglass", 0.22, 0.44, 1.0)])
-G("62 Deeper than skill is how your work connects to who you are.", "studio",
+G("62 Deeper than skill is how your work connects to who you are.", "kitchen",
   [C("P", 0.40, "point", 1)], [P("desk", 0.22, 0.66, 1.0), P("mirror", 0.76, 0.40, 1.0)])
 G("63 When we meet a stranger, the first question is often what we do for work.", "street",
   [C("P", 0.36, "wave", 1), C("F", 0.66, "wave", -1)], [P("family", 0.80, 0.66, 1.0), P("briefcase", 0.22, 0.66, 0.9)])
@@ -197,11 +197,11 @@ G("69 If everyone were free for a year, neighbourhoods would fill with people he
   [C("P", 0.40, "wave", 1)], [P("family", 0.22, 0.66, 1.0), P("plant", 0.76, 0.66, 1.0)])
 G("70 On the three hundred and sixty-sixth morning, the alarm rings again.", "bedroom",
   [C("P", 0.40, "stretch", 1, 0.74)], [P("clock", 0.20, 0.34, 1.0), P("bed", 0.60, 0.66, 1.0)])
-G("71 After the year is over, nobody remembers the difference between one Monday and another.", "hall",
+G("71 After the year is over, nobody remembers the difference between one Monday and another.", "snow",
   [C("P", 0.40, "think", 1)], [P("calendar", 0.76, 0.34, 1.0), P("clock", 0.22, 0.34, 1.0)])
 
 # 72-80: summary of both sides, and the closing question.
-G("72 Let us now sum up the two sides we have discussed.", "hall",
+G("72 Let us now sum up the two sides we have discussed.", "night",
   [C("P", 0.40, "point", 1)], [P("chart", 0.74, 0.36, 1.0), P("scales", 0.22, 0.50, 1.0)])
 G("73 On one side, basic production stops, and daily necessities run short.", "street",
   [C("P", 0.40, "sad", 1)], [P("factory", 0.74, 0.66, 1.0), P("plant", 0.22, 0.66, 1.0)])
