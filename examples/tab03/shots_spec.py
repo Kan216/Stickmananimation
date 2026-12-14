@@ -30,7 +30,7 @@ def P(kind, x, y=0.5, scale=1.0, cue=None):
     return p
 
 
-def M(kind, x, tx, y=0.86, scale=1.0):
+def M(kind, x, tx, y=0.78, scale=0.65):
     """A mover that crosses the frame from x to tx (passcar, passbike, passwalker, passpigeon)."""
     return dict(P(kind, x, y, scale), tx=tx)
 
@@ -50,7 +50,7 @@ G("1 Do you jump up for work, or switch off the alarm and stay under the blanket
   [C("P", 0.40, "sit", 1)], [P("bed", 0.42, 0.66, 1.2), P("clock", 0.72, 0.36, 1.0), P("zzz", 0.30, 0.30, 0.9)])
 G("2 Forget the traffic, the endless tasks and the month-end accounts for a moment.", "street",
   [C("P", 0.40, "sad", 1)], [P("calendar", 0.78, 0.30, 1.0), P("briefcase", 0.56, 0.66, 0.9),
-                             M("passcar", 0.02, 0.96), M("passbike", 0.98, 0.10, 0.86, 0.9)])
+                             M("passcar", 0.02, 0.96), M("passbike", 0.98, 0.10)])
 
 # ---- P1 (3-6): no alarm for a year, the whole world at once ----
 G("3 From tomorrow morning you no longer need an alarm.", "bedroom",
@@ -157,7 +157,7 @@ G("39 The second area is the economic system.", "office",
 G("40 We need to separate two meanings of this thought experiment.", "classroom",
   [C("P", 0.40, "think", -1)], [P("scales", 0.70, 0.46, 1.0), P("bulb", 0.20, 0.24, 0.8)])
 G("41 If 'no one works' means no one does anything at all,", "factory",
-  [C("P", 0.40, "wide", 1)], [P("closed", 0.20, 0.32, 1.0), P("zzz", 0.62, 0.30, 0.9)])
+  [C("P", 0.40, "wide", 1)], [P("closed", 0.20, 0.32, 1.0), P("chartdown", 0.86, 0.30, 0.9)])
 G("42 no one plants rice, no one cares for patients, no one runs the power stations,", "farm",
   [C("P", 0.40, "sad", 1)], [P("plant", 0.72, 0.66, 1.0), P("tower", 0.88, 0.66, 0.8), P("hospital", 0.14, 0.66, 0.8)])
 G("43 then the economy would collapse within a week, not a year.", "street",
@@ -217,7 +217,7 @@ G("63 When we meet a stranger, the first question is usually: what do you do?", 
                                                           M("passbike", 0.02, 0.96)])
 G("64 Slowly, our job title becomes who we are.", "office",
   [C("P", 0.40, "type", 1)], [P("tag", 0.66, 0.30, 1.0), P("laptop", 0.60, 0.66, 0.8)])
-G("65 After a year without work, those labels fall away...", "office",
+G("65 After a year without work, those labels fall away...", "plain",
   [C("P", 0.40, "stand", 1)], [P("tag", 0.66, 0.60, 0.9), P("briefcase", 0.20, 0.66, 0.8)])
 G("66 and we have to stand as a parent, a friend, a citizen, without a title.", "sunset",
   [C("P", 0.30, "hold", 1), C("F", 0.58, "happy", -1)], [P("family", 0.82, 0.66, 1.0), P("house", 0.14, 0.66, 0.9)])
@@ -225,7 +225,7 @@ G("66 and we have to stand as a parent, a friend, a citizen, without a title.", 
 # ---- P19 (67-68): dignity or a cage ----
 G("67 Is work what gives people dignity and meaning,", "farm",
   [C("P", 0.40, "carry", 1)], [P("plant", 0.66, 0.66, 1.0), P("sun", 0.86, 0.22, 0.9)])
-G("68 or has it locked our wide abilities inside a job title?", "office",
+G("68 or has it locked our wide abilities inside a job title?", "night",
   [C("P", 0.40, "sad", -1)], [P("cage", 0.66, 0.66, 1.0), P("tag", 0.86, 0.30, 0.8)])
 
 # ---- P20 (69-71): the neighbourhood and day 366 ----
@@ -252,7 +252,7 @@ G("75 So the answer is both.", "classroom",
   [C("P", 0.40, "point", 1)], [P("scales", 0.70, 0.46, 1.1), P("bulb", 0.20, 0.24, 0.8)])
 G("76 This question is not saying work is bad...", "office",
   [C("P", 0.40, "happy", 1)], [P("laptop", 0.62, 0.66, 0.8), P("heart", 0.80, 0.28, 0.8)])
-G("77 What it really asks is: do we just see work as a way to make a living,", "office",
+G("77 What it really asks is: do we just see work as a way to make a living,", "kitchen",
   [C("P", 0.40, "think", 1)], [P("coin", 0.70, 0.30, 1.0), P("briefcase", 0.20, 0.66, 0.8)])
 G("78 or a way to find meaning while helping society with our skills?", "farm",
   [C("P", 0.30, "carry", 1), C("F", 0.62, "happy", -1)], [P("plant", 0.46, 0.66, 1.0), P("heart", 0.80, 0.26, 0.9)])
@@ -296,7 +296,7 @@ BEATS = {
         B([C("P", 0.42, "sleep", 1)], [P("bed", 0.42, 0.66, 1.2), P("zzz", 0.56, 0.30, 0.9), P("clock", 0.72, 0.36, 0.9)], camera="pull-out"),
     ],
     2: [  # traffic, endless tasks, then month-end accounts
-        B([C("P", 0.40, "sad", 1)], [P("car", 0.70, 0.86, 1.0), M("passcar", 0.02, 0.96), M("passbike", 0.98, 0.10)], "street", "pan-right"),
+        B([C("P", 0.40, "sad", 1)], [P("car", 0.72, 0.86, 1.0), P("clock", 0.20, 0.30, 0.9), M("passbike", 0.98, 0.04)], "street", "pan-right"),
         B([C("P", 0.40, "type", 1)], [P("laptop", 0.62, 0.66, 0.9), P("calendar", 0.84, 0.30, 0.9)], "office", "push-in"),
     ],
     4: [  # 365 days ... rent, bills, food covered
@@ -394,7 +394,7 @@ BEATS = {
     ],
     61: [  # stuck at twenty ... freed
         B([C("P", 0.42, "type", 1)], [P("laptop", 0.62, 0.66, 0.9), P("cage", 0.84, 0.66, 0.8)], "office", "push-in"),
-        B([C("P", 0.42, "walk", 1, None, 0.78)], [P("briefcase", 0.20, 0.66, 0.9), P("sun", 0.88, 0.22, 0.8)], "office", "pan-right"),
+        B([C("P", 0.42, "walk", 1, None, 0.78)], [P("briefcase", 0.20, 0.66, 0.9), P("sun", 0.88, 0.22, 0.8)], "street", "pan-right"),
     ],
     69: [  # neighbours help ... community bonds grow
         B([C("P", 0.30, "carry", 1), C("F", 0.62, "wave", -1)], [P("parcel", 0.44, 0.62, 0.8), P("house", 0.86, 0.66, 1.0), M("passwalker", 0.98, 0.10)], "street", "pan-right"),

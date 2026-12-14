@@ -89,8 +89,8 @@
      {
       "kind": "passcar",
       "x": 0.98,
-      "y": 0.86,
-      "scale": 1.0,
+      "y": 0.78,
+      "scale": 0.65,
       "tx": 0.04
      }
     ],
@@ -158,15 +158,15 @@
    {
     "kind": "passcar",
     "x": 0.02,
-    "y": 0.86,
-    "scale": 1.0,
+    "y": 0.78,
+    "scale": 0.65,
     "tx": 0.96
    },
    {
     "kind": "passbike",
     "x": 0.98,
-    "y": 0.86,
-    "scale": 0.9,
+    "y": 0.78,
+    "scale": 0.65,
     "tx": 0.1
    }
   ],
@@ -185,23 +185,22 @@
     "props": [
      {
       "kind": "car",
-      "x": 0.7,
+      "x": 0.72,
       "y": 0.86,
       "scale": 1.0
      },
      {
-      "kind": "passcar",
-      "x": 0.02,
-      "y": 0.86,
-      "scale": 1.0,
-      "tx": 0.96
+      "kind": "clock",
+      "x": 0.2,
+      "y": 0.3,
+      "scale": 0.9
      },
      {
       "kind": "passbike",
       "x": 0.98,
-      "y": 0.86,
-      "scale": 1.0,
-      "tx": 0.1
+      "y": 0.78,
+      "scale": 0.65,
+      "tx": 0.04
      }
     ],
     "bg": "street",
@@ -299,7 +298,7 @@
     "kind": "passpigeon",
     "x": 0.95,
     "y": 0.24,
-    "scale": 1.0,
+    "scale": 0.65,
     "tx": 0.2
    }
   ],
@@ -333,7 +332,7 @@
       "kind": "passpigeon",
       "x": 0.95,
       "y": 0.24,
-      "scale": 1.0,
+      "scale": 0.65,
       "tx": 0.2
      }
     ],
@@ -442,8 +441,8 @@
    {
     "kind": "passwalker",
     "x": 0.98,
-    "y": 0.86,
-    "scale": 1.0,
+    "y": 0.78,
+    "scale": 0.65,
     "tx": 0.1
    }
   ],
@@ -634,7 +633,7 @@
     "kind": "passpigeon",
     "x": 0.05,
     "y": 0.22,
-    "scale": 1.0,
+    "scale": 0.65,
     "tx": 0.9
    }
   ],
@@ -667,7 +666,7 @@
       "kind": "passpigeon",
       "x": 0.05,
       "y": 0.22,
-      "scale": 1.0,
+      "scale": 0.65,
       "tx": 0.9
      }
     ],
@@ -1559,7 +1558,7 @@
       "kind": "passpigeon",
       "x": 0.98,
       "y": 0.22,
-      "scale": 1.0,
+      "scale": 0.65,
       "tx": 0.1
      }
     ],
@@ -1692,8 +1691,8 @@
    {
     "kind": "passbike",
     "x": 0.98,
-    "y": 0.86,
-    "scale": 1.0,
+    "y": 0.78,
+    "scale": 0.65,
     "tx": 0.1
    }
   ],
@@ -1725,8 +1724,8 @@
      {
       "kind": "passbike",
       "x": 0.98,
-      "y": 0.86,
-      "scale": 1.0,
+      "y": 0.78,
+      "scale": 0.65,
       "tx": 0.1
      }
     ],
@@ -1876,7 +1875,7 @@
       "kind": "passpigeon",
       "x": 0.95,
       "y": 0.22,
-      "scale": 1.0,
+      "scale": 0.65,
       "tx": 0.1
      }
     ],
@@ -1973,8 +1972,8 @@
      {
       "kind": "passcar",
       "x": 0.98,
-      "y": 0.86,
-      "scale": 1.0,
+      "y": 0.78,
+      "scale": 0.65,
       "tx": 0.04
      }
     ],
@@ -2472,8 +2471,8 @@
     "scale": 1.0
    },
    {
-    "kind": "zzz",
-    "x": 0.62,
+    "kind": "chartdown",
+    "x": 0.86,
     "y": 0.3,
     "scale": 0.9
    }
@@ -2692,8 +2691,8 @@
    {
     "kind": "passwalker",
     "x": 0.02,
-    "y": 0.86,
-    "scale": 1.0,
+    "y": 0.78,
+    "scale": 0.65,
     "tx": 0.96
    }
   ],
@@ -3101,8 +3100,8 @@
      {
       "kind": "passwalker",
       "x": 0.98,
-      "y": 0.86,
-      "scale": 1.0,
+      "y": 0.78,
+      "scale": 0.65,
       "tx": 0.1
      }
     ],
@@ -3440,8 +3439,8 @@
    {
     "kind": "passcar",
     "x": 0.98,
-    "y": 0.86,
-    "scale": 1.0,
+    "y": 0.78,
+    "scale": 0.65,
     "tx": 0.1
    }
   ],
@@ -3555,7 +3554,7 @@
       "scale": 0.8
      }
     ],
-    "bg": "office",
+    "bg": "street",
     "camera": "pan-right"
    }
   ]
@@ -3621,8 +3620,8 @@
    {
     "kind": "passbike",
     "x": 0.02,
-    "y": 0.86,
-    "scale": 1.0,
+    "y": 0.78,
+    "scale": 0.65,
     "tx": 0.96
    }
   ],
@@ -3659,7 +3658,7 @@
  },
  {
   "meaning": "65 After a year without work, those labels fall away...",
-  "bg": "office",
+  "bg": "plain",
   "characters": [
    {
     "who": "P",
@@ -3749,7 +3748,7 @@
  },
  {
   "meaning": "68 or has it locked our wide abilities inside a job title?",
-  "bg": "office",
+  "bg": "night",
   "characters": [
    {
     "who": "P",
@@ -3808,8 +3807,8 @@
    {
     "kind": "passwalker",
     "x": 0.98,
-    "y": 0.86,
-    "scale": 1.0,
+    "y": 0.78,
+    "scale": 0.65,
     "tx": 0.1
    }
   ],
@@ -3847,8 +3846,8 @@
      {
       "kind": "passwalker",
       "x": 0.98,
-      "y": 0.86,
-      "scale": 1.0,
+      "y": 0.78,
+      "scale": 0.65,
       "tx": 0.1
      }
     ],
@@ -4300,7 +4299,7 @@
  },
  {
   "meaning": "77 What it really asks is: do we just see work as a way to make a living,",
-  "bg": "office",
+  "bg": "kitchen",
   "characters": [
    {
     "who": "P",
@@ -4445,15 +4444,15 @@
    {
     "kind": "passcar",
     "x": 0.98,
-    "y": 0.86,
-    "scale": 1.0,
+    "y": 0.78,
+    "scale": 0.65,
     "tx": 0.04
    },
    {
     "kind": "passbike",
     "x": 0.02,
-    "y": 0.86,
-    "scale": 1.0,
+    "y": 0.78,
+    "scale": 0.65,
     "tx": 0.96
    }
   ],
@@ -4480,15 +4479,15 @@
      {
       "kind": "passcar",
       "x": 0.98,
-      "y": 0.86,
-      "scale": 1.0,
+      "y": 0.78,
+      "scale": 0.65,
       "tx": 0.04
      },
      {
       "kind": "passbike",
       "x": 0.02,
-      "y": 0.86,
-      "scale": 1.0,
+      "y": 0.78,
+      "scale": 0.65,
       "tx": 0.96
      }
     ],
