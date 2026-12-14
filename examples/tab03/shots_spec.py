@@ -109,7 +109,7 @@ G("31 But after a few months, unexpected psychological problems appear.", "room"
   [C("P", 0.40, "sad", 1)], [P("clock", 0.76, 0.34, 1.0), P("zzz", 0.22, 0.30, 1.0)])
 G("32 Early retirement and sudden unemployment show the same pattern.", "hall",
   [C("P", 0.40, "sad", -1)], [P("chair", 0.22, 0.66, 1.0), P("briefcase", 0.76, 0.66, 0.9)])
-G("33 When outside schedules and duties disappear, days lose their shape.", "studio",
+G("33 When outside schedules and duties disappear, days lose their shape.", "kitchen",
   [C("P", 0.40, "glance", 1)], [P("desk", 0.22, 0.66, 1.0), P("calendar", 0.76, 0.34, 1.0)])
 G("34 People wake each morning without a goal, something to finish, something to prove.", "bedroom",
   [C("P", 0.40, "sit", 1, 0.74)], [P("clock", 0.76, 0.34, 1.0), P("bed", 0.44, 0.66, 1.0)])
@@ -137,7 +137,7 @@ G("43 If that were true, the economy would stop within a week, not a year.", "st
   [C("P", 0.40, "sad", 1)], [P("shutter", 0.22, 0.66, 1.0), P("stall", 0.76, 0.66, 0.9)])
 G("44 Yet living without working is not the same as living without money.", "kitchen",
   [C("P", 0.40, "think", 1)], [P("coin", 0.74, 0.36, 1.0), P("bag", 0.22, 0.66, 0.9)])
-G("45 For example, automated robot systems or money saved in advance can cover basic needs.", "studio",
+G("45 For example, automated robot systems or money saved in advance can cover basic needs.", "plain",
   [C("P", 0.40, "point", 1)], [P("robot", 0.74, 0.66, 1.0), P("coin", 0.22, 0.36, 1.0)])
 G("46 In such a case, an interesting trait of human nature appears.", "sunset",
   [C("P", 0.40, "happy", 1)], [P("family", 0.22, 0.66, 1.0), P("heart", 0.76, 0.34, 1.0)])
@@ -167,7 +167,7 @@ G("56 If the human brain and muscles go unused, memory fades.", "bedroom",
   [C("P", 0.40, "think", -1, 0.74)], [P("brain", 0.74, 0.34, 1.0), P("clock", 0.22, 0.34, 1.0)])
 G("57 When they return after a year, their surgical work may shake, and technology may have moved on.", "plain",
   [C("P", 0.40, "sad", 1)], [P("hourglass", 0.22, 0.44, 1.0), P("robot", 0.76, 0.66, 1.0)])
-G("58 On the other side, people are not machines that stay the same.", "studio",
+G("58 On the other side, people are not machines that stay the same.", "kitchen",
   [C("P", 0.40, "happy", 1)], [P("heart", 0.74, 0.34, 1.0), P("family", 0.22, 0.66, 1.0)])
 
 # 59-65: rest as freedom, the job title, and who we are.
@@ -183,7 +183,7 @@ G("63 When we meet a stranger, the first question is often what we do for work."
   [C("P", 0.36, "wave", 1), C("F", 0.66, "wave", -1)], [P("family", 0.80, 0.66, 1.0), P("briefcase", 0.22, 0.66, 0.9)])
 G("64 Gradually, our job title starts to feel like who we are.", "street",
   [C("P", 0.40, "sad", 1)], [P("briefcase", 0.74, 0.66, 1.0), P("mask", 0.22, 0.36, 1.0)])
-G("65 After a year with no work, those title labels fall away.", "studio",
+G("65 After a year with no work, those title labels fall away.", "plain",
   [C("P", 0.40, "glance", 1)], [P("mask", 0.74, 0.36, 1.0), P("hourglass", 0.22, 0.44, 1.0)])
 
 # 66-71: a person without a title, and the year ending.
@@ -191,7 +191,7 @@ G("66 We are still a parent, a friend, a neighbour, without any job title.", "ro
   [C("P", 0.40, "happy", 1)], [P("family", 0.22, 0.66, 1.0), P("house", 0.76, 0.66, 1.0)])
 G("67 Work gives people dignity and a sense of purpose, that is clear.", "sky",
   [C("P", 0.40, "point", 1)], [P("briefcase", 0.74, 0.66, 1.0), P("heart", 0.22, 0.34, 1.0)])
-G("68 Or perhaps our wide human abilities can outgrow any job title.", "studio",
+G("68 Or perhaps our wide human abilities can outgrow any job title.", "kitchen",
   [C("P", 0.40, "happy", -1)], [P("brain", 0.74, 0.34, 1.0), P("bulb", 0.22, 0.26, 1.0)])
 G("69 If everyone were free for a year, neighbourhoods would fill with people helping each other.", "street",
   [C("P", 0.40, "wave", 1)], [P("family", 0.22, 0.66, 1.0), P("plant", 0.76, 0.66, 1.0)])
@@ -207,9 +207,9 @@ G("73 On one side, basic production stops, and daily necessities run short.", "s
   [C("P", 0.40, "sad", 1)], [P("factory", 0.74, 0.66, 1.0), P("plant", 0.22, 0.66, 1.0)])
 G("74 On the other side, the purpose of daily life can vanish, and the mind can suffer.", "room",
   [C("P", 0.40, "sad", -1)], [P("heart", 0.74, 0.34, 1.0), P("zzz", 0.22, 0.30, 1.0)])
-G("75 So the answer is both.", "studio",
+G("75 So the answer is both.", "plain",
   [C("P", 0.40, "point", 1)], [P("scales", 0.74, 0.50, 1.0), P("bulb", 0.22, 0.26, 1.0)])
-G("76 This question does not say that work is bad.", "studio",
+G("76 This question does not say that work is bad.", "kitchen",
   [C("P", 0.40, "happy", 1)], [P("desk", 0.74, 0.66, 1.0), P("plant", 0.22, 0.66, 1.0)])
 G("77 What it asks is how we would contribute to each other, and what we would do with our time.", "street",
   [C("P", 0.40, "think", 1)], [P("family", 0.74, 0.66, 1.0), P("globe", 0.22, 0.34, 1.0)])
@@ -229,7 +229,7 @@ G("83 If money worry were gone and you had a year off, what would you do with it
   [C("P", 0.40, "happy", 1)], [P("globe", 0.22, 0.34, 1.0), P("bag", 0.76, 0.66, 0.9)])
 G("84 Every morning, when you wake up, what motivates you to get out of bed?", "room",
   [C("P", 0.40, "stretch", 1, 0.74)], [P("sun", 0.20, 0.26, 1.0), P("plant", 0.76, 0.66, 1.0)])
-G("85 And how do you really see your work in your life?", "studio",
+G("85 And how do you really see your work in your life?", "plain",
   [C("P", 0.40, "think", -1)], [P("desk", 0.74, 0.66, 1.0), P("mirror", 0.22, 0.40, 1.0), P("heart", 0.76, 0.34, 1.0)])
 
 assert len(SHOTS) == N_SENTENCES, f"expected {N_SENTENCES} entries, got {len(SHOTS)}"
