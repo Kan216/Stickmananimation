@@ -74,6 +74,7 @@ export const Background: React.FC<{
         {kind === "hospital" && <Hospital W={W} H={H} layer={layer} />}
         {kind === "factory" && <Factory W={W} H={H} layer={layer} />}
         {kind === "farm" && <Farm W={W} H={H} layer={layer} />}
+        {kind === "sea" && <Sea W={W} H={H} layer={layer} />}
         {kind === "classroom" && <Classroom W={W} H={H} layer={layer} />}
 
       </svg>
@@ -688,6 +689,56 @@ const Classroom: React.FC<{ W: number; H: number; layer: LayerFn }> = ({ W, H, l
           <rect x={-W} y={floorY} width={3 * W} height={H - floorY} fill="#d9a77a" />
           {Array.from({ length: 14 }, (_, i) => (
             <line key={i} x1={-W + i * W * 0.3} y1={H} x2={W * 0.5 + (i - 7) * W * 0.05} y2={floorY} stroke="#c4935f" strokeWidth={3} opacity={0.5} />
+          ))}
+        </>
+      ))}
+    </>
+  );
+};
+
+// Sea: open water under the sky seen from a wooden pier; a far island and sailboat on the
+// horizon, rows of wave crests getting bigger toward the front, and the pier deck the cast stands on.
+const Sea: React.FC<{ W: number; H: number; layer: LayerFn }> = ({ W, H, layer }) => {
+  const groundY = H * 0.8;
+  const horizon = H * 0.46;
+  return (
+    <>
+      <rect x={-W} y={0} width={3 * W} height={H} fill="url(#bg-sky-day)" />
+      <rect x={-W} y={horizon} width={3 * W} height={H - horizon} fill="#2f7fb5" />
+      {layer(0.15, (
+        <>
+          <ellipse cx={W * 0.78} cy={horizon} rx={W * 0.12} ry={H * 0.05} fill="#6f9e7c" />
+          <ellipse cx={W * 0.86} cy={horizon} rx={W * 0.07} ry={H * 0.035} fill="#5f8e6c" />
+          <rect x={-W} y={horizon} width={3 * W} height={H * 0.02} fill="#5aa0cf" />
+        </>
+      ))}
+      {layer(0.35, (
+        <>
+          <polygon points={`${W * 0.5},${H * 0.505} ${W * 0.58},${H * 0.505} ${W * 0.565},${H * 0.525} ${W * 0.515},${H * 0.525}`} fill="#f4efe4" />
+          <line x1={W * 0.54} y1={H * 0.505} x2={W * 0.54} y2={H * 0.42} stroke="#5e3d27" strokeWidth={3} />
+          <polygon points={`${W * 0.542},${H * 0.425} ${W * 0.542},${H * 0.5} ${W * 0.58},${H * 0.5}`} fill="#f2a33a" />
+          {Array.from({ length: 30 }, (_, i) => (
+            <path key={i} d={`M ${-W + i * 110} ${H * 0.56} q 20 -9 40 0`} stroke="#8cc4e8" strokeWidth={3} fill="none" />
+          ))}
+        </>
+      ))}
+      {layer(0.7, (
+        <>
+          <rect x={-W} y={H * 0.62} width={3 * W} height={groundY - H * 0.62} fill="#2a72a6" />
+          {Array.from({ length: 24 }, (_, i) => (
+            <path key={i} d={`M ${-W + i * 140 + (i % 2) * 60} ${H * (0.66 + (i % 3) * 0.04)} q 30 -14 60 0`} stroke="#bfe0f5" strokeWidth={4} fill="none" />
+          ))}
+        </>
+      ))}
+      {layer(1, (
+        <>
+          <rect x={-W} y={groundY} width={3 * W} height={H - groundY} fill="#a8774c" />
+          {Array.from({ length: 40 }, (_, i) => (
+            <line key={i} x1={-W + i * 90} y1={groundY} x2={-W + i * 90} y2={H} stroke="#8a5f3a" strokeWidth={3} />
+          ))}
+          <rect x={-W} y={groundY} width={3 * W} height={H * 0.012} fill="#c69465" />
+          {Array.from({ length: 10 }, (_, i) => (
+            <rect key={i} x={-W + i * 360} y={groundY - H * 0.07} width={W * 0.012} height={H * 0.07} fill="#7a4c28" />
           ))}
         </>
       ))}

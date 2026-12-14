@@ -29,6 +29,7 @@ const PALETTES: Record<BackgroundKind, { base: string; accent: string }> = {
   hospital: { base: "#dcefe9", accent: "#d1473a" },
   factory: { base: "#9aa3ad", accent: "#f2a33a" },
   farm: { base: "#bfe0f2", accent: "#6fae6a" },
+  sea: { base: "#bfe0f2", accent: "#2f7fb5" },
   classroom: { base: "#efe3c8", accent: "#2f5d46" },
 };
 

@@ -1438,18 +1438,18 @@
     "props": [
      {
       "kind": "ship",
-      "x": 0.7,
+      "x": 0.72,
       "y": 0.66,
       "scale": 1.0
      },
      {
       "kind": "globe",
       "x": 0.86,
-      "y": 0.3,
+      "y": 0.26,
       "scale": 0.8
      }
     ],
-    "bg": "plain",
+    "bg": "sea",
     "camera": "push-in"
    }
   ]
@@ -1787,25 +1787,25 @@
     ],
     "props": [
      {
-      "kind": "ship",
-      "x": 0.72,
-      "y": 0.66,
-      "scale": 1.0
-     },
-     {
       "kind": "fish",
-      "x": 0.56,
-      "y": 0.4,
+      "x": 0.6,
+      "y": 0.68,
       "scale": 0.9
      },
      {
       "kind": "fish",
-      "x": 0.88,
-      "y": 0.34,
+      "x": 0.86,
+      "y": 0.64,
       "scale": 0.7
+     },
+     {
+      "kind": "dolphin",
+      "x": 0.74,
+      "y": 0.58,
+      "scale": 0.9
      }
     ],
-    "bg": "plain",
+    "bg": "sea",
     "camera": "pan-right"
    },
    {
@@ -4440,18 +4440,18 @@
     "props": [
      {
       "kind": "ship",
-      "x": 0.74,
+      "x": 0.76,
       "y": 0.66,
       "scale": 1.0
      },
      {
       "kind": "fish",
       "x": 0.58,
-      "y": 0.4,
+      "y": 0.68,
       "scale": 0.9
      }
     ],
-    "bg": "plain",
+    "bg": "sea",
     "camera": "pan-right"
    }
   ]
