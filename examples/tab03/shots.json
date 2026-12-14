@@ -7,7 +7,8 @@
     "who": "P",
     "x": 0.42,
     "pose": "lie",
-    "facing": 1
+    "facing": 1,
+    "y": 0.685
    }
   ],
   "props": [
@@ -15,7 +16,7 @@
     "kind": "bed",
     "x": 0.42,
     "y": 0.66,
-    "scale": 1.2
+    "scale": 2.2
    },
    {
     "kind": "clock",
@@ -102,7 +103,8 @@
       "who": "P",
       "x": 0.42,
       "pose": "sleep",
-      "facing": 1
+      "facing": 1,
+      "y": 0.685
      }
     ],
     "props": [
@@ -110,7 +112,7 @@
       "kind": "bed",
       "x": 0.42,
       "y": 0.66,
-      "scale": 1.2
+      "scale": 2.2
      },
      {
       "kind": "zzz",
@@ -1773,7 +1775,8 @@
     "who": "P",
     "x": 0.42,
     "pose": "sleep",
-    "facing": 1
+    "facing": 1,
+    "y": 0.685
    }
   ],
   "props": [
@@ -1781,7 +1784,7 @@
     "kind": "bed",
     "x": 0.42,
     "y": 0.66,
-    "scale": 1.2
+    "scale": 2.2
    },
    {
     "kind": "moon",
@@ -1799,7 +1802,8 @@
       "who": "P",
       "x": 0.42,
       "pose": "sleep",
-      "facing": 1
+      "facing": 1,
+      "y": 0.685
      }
     ],
     "props": [
@@ -1807,7 +1811,7 @@
       "kind": "bed",
       "x": 0.42,
       "y": 0.66,
-      "scale": 1.2
+      "scale": 2.2
      },
      {
       "kind": "moon",
@@ -2110,15 +2114,16 @@
     "who": "P",
     "x": 0.4,
     "pose": "lie",
-    "facing": 1
+    "facing": 1,
+    "y": 0.7
    }
   ],
   "props": [
    {
     "kind": "sofa",
-    "x": 0.46,
+    "x": 0.4,
     "y": 0.66,
-    "scale": 1.2
+    "scale": 1.0
    },
    {
     "kind": "clock",
@@ -2317,15 +2322,16 @@
     "who": "P",
     "x": 0.48,
     "pose": "lie",
-    "facing": 1
+    "facing": 1,
+    "y": 0.7
    }
   ],
   "props": [
    {
     "kind": "sofa",
-    "x": 0.5,
+    "x": 0.48,
     "y": 0.66,
-    "scale": 1.2
+    "scale": 1.0
    },
    {
     "kind": "zzz",
@@ -4039,7 +4045,8 @@
       "who": "P",
       "x": 0.42,
       "pose": "sleep",
-      "facing": 1
+      "facing": 1,
+      "y": 0.685
      }
     ],
     "props": [
@@ -4047,7 +4054,7 @@
       "kind": "bed",
       "x": 0.42,
       "y": 0.66,
-      "scale": 1.2
+      "scale": 2.2
      },
      {
       "kind": "moon",
@@ -4389,7 +4396,8 @@
     "who": "P",
     "x": 0.42,
     "pose": "lie",
-    "facing": 1
+    "facing": 1,
+    "y": 0.685
    }
   ],
   "props": [
@@ -4397,7 +4405,7 @@
     "kind": "bed",
     "x": 0.42,
     "y": 0.66,
-    "scale": 1.2
+    "scale": 2.2
    },
    {
     "kind": "clock",

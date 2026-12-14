@@ -782,7 +782,7 @@
           "kind": "bed",
           "x": 0.42,
           "y": 0.66,
-          "scale": 1.2
+          "scale": 2.2
         },
         {
           "kind": "clock",
@@ -800,7 +800,8 @@
           "facing": 1,
           "pose": "lie",
           "color": "#f2c14e",
-          "backpack": true
+          "backpack": true,
+          "y": 0.685
         }
       ],
       "camera": {
@@ -826,7 +827,7 @@
           "kind": "bed",
           "x": 0.42,
           "y": 0.66,
-          "scale": 1.2
+          "scale": 2.2
         },
         {
           "kind": "clock",
@@ -843,7 +844,8 @@
           "facing": 1,
           "pose": "lie",
           "color": "#f2c14e",
-          "backpack": true
+          "backpack": true,
+          "y": 0.685
         }
       ],
       "camera": {
@@ -919,7 +921,7 @@
           "kind": "bed",
           "x": 0.42,
           "y": 0.66,
-          "scale": 1.2
+          "scale": 2.2
         },
         {
           "kind": "zzz",
@@ -941,7 +943,8 @@
           "facing": 1,
           "pose": "sleep",
           "color": "#f2c14e",
-          "backpack": true
+          "backpack": true,
+          "y": 0.685
         }
       ],
       "camera": {
@@ -2695,7 +2698,7 @@
           "kind": "bed",
           "x": 0.42,
           "y": 0.66,
-          "scale": 1.2
+          "scale": 2.2
         },
         {
           "kind": "moon",
@@ -2711,7 +2714,8 @@
           "facing": 1,
           "pose": "sleep",
           "color": "#f2c14e",
-          "backpack": true
+          "backpack": true,
+          "y": 0.685
         }
       ],
       "camera": {
@@ -3100,9 +3104,9 @@
       "props": [
         {
           "kind": "sofa",
-          "x": 0.46,
+          "x": 0.4,
           "y": 0.66,
-          "scale": 1.2
+          "scale": 1.0
         },
         {
           "kind": "clock",
@@ -3124,7 +3128,8 @@
           "facing": 1,
           "pose": "lie",
           "color": "#f2c14e",
-          "backpack": true
+          "backpack": true,
+          "y": 0.7
         }
       ],
       "camera": {
@@ -3359,9 +3364,9 @@
       "props": [
         {
           "kind": "sofa",
-          "x": 0.5,
+          "x": 0.48,
           "y": 0.66,
-          "scale": 1.2
+          "scale": 1.0
         },
         {
           "kind": "zzz",
@@ -3377,7 +3382,8 @@
           "facing": 1,
           "pose": "lie",
           "color": "#f2c14e",
-          "backpack": true
+          "backpack": true,
+          "y": 0.7
         }
       ],
       "camera": {
@@ -5441,7 +5447,7 @@
           "kind": "bed",
           "x": 0.42,
           "y": 0.66,
-          "scale": 1.2
+          "scale": 2.2
         },
         {
           "kind": "moon",
@@ -5457,7 +5463,8 @@
           "facing": 1,
           "pose": "sleep",
           "color": "#f2c14e",
-          "backpack": true
+          "backpack": true,
+          "y": 0.685
         }
       ],
       "camera": {
@@ -5867,7 +5874,7 @@
           "kind": "bed",
           "x": 0.42,
           "y": 0.66,
-          "scale": 1.2
+          "scale": 2.2
         },
         {
           "kind": "clock",

@@ -417,7 +417,27 @@ BEATS = {
     ],
 }
 
+def lay_on_furniture(entry, bg):
+    """A lying or sleeping figure lies on the bed or sofa in its scene, not on the floor in front of it."""
+    for ch in entry["characters"]:
+        if ch["pose"] in ("lie", "sleep") and "y" not in ch:
+            beds = [p for p in entry["props"] if p["kind"] in ("bed", "sofa")]
+            if beds:
+                beds[0]["x"] = ch["x"]
+                if beds[0]["kind"] == "sofa" and bg == "room":
+                    beds[0]["scale"] = 1.0
+                    ch["y"] = 0.70
+                else:  # a big bed, so the sleeper sits clear of the caption band
+                    beds[0]["scale"] = 2.2
+                    ch["y"] = 0.685
+
+
 if __name__ == "__main__":
+    for s in SHOTS:
+        lay_on_furniture(s, s["bg"])
+    for i, bl in BEATS.items():
+        for b in bl:
+            lay_on_furniture(b, b.get("bg", SHOTS[i]["bg"]))
     for i, s in enumerate(SHOTS):
         s["camera"] = CAMS[i % len(CAMS)]
     for i, bl in BEATS.items():
