@@ -1,0 +1,5248 @@
+[
+ {
+  "meaning": "0 Imagine one evening standing before a thick glass window caked with red dust.",
+  "bg": "colony",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "stand",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "clock",
+    "x": 0.86,
+    "y": 0.3,
+    "scale": 0.6
+   },
+   {
+    "kind": "gauge",
+    "x": 0.6,
+    "y": 0.4,
+    "scale": 0.7
+   }
+  ],
+  "flash": false,
+  "camera": "push-in"
+ },
+ {
+  "meaning": "1 Outside, a red-brown desert without a single tree, and a pale pink sky...",
+  "bg": "mars",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.3,
+    "pose": "think",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "rover",
+    "x": 0.72,
+    "y": 0.66,
+    "scale": 0.9
+   },
+   {
+    "kind": "rocket",
+    "x": 0.9,
+    "y": 0.66,
+    "scale": 0.7
+   }
+  ],
+  "flash": false,
+  "camera": "pan-right"
+ },
+ {
+  "meaning": "2 High in the sky a blue dot twinkles like a tiny star: the Earth where you were born.",
+  "bg": "colony",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "point",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "globe",
+    "x": 0.74,
+    "y": 0.2,
+    "scale": 0.5,
+    "cue": "ကမ္ဘာမြေကြီး"
+   },
+   {
+    "kind": "heart",
+    "x": 0.88,
+    "y": 0.32,
+    "scale": 0.6
+   },
+   {
+    "kind": "satellite",
+    "x": 0.58,
+    "y": 0.22,
+    "scale": 0.5
+   }
+  ],
+  "flash": false,
+  "camera": "pull-out"
+ },
+ {
+  "meaning": "3 Behind you in the small domed town, vegetables grow under purple lamps...",
+  "bg": "colony",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "carry",
+    "facing": -1
+   }
+  ],
+  "props": [
+   {
+    "kind": "plant",
+    "x": 0.56,
+    "y": 0.66,
+    "scale": 0.9
+   },
+   {
+    "kind": "bulb",
+    "x": 0.86,
+    "y": 0.3,
+    "scale": 0.7
+   }
+  ],
+  "flash": false,
+  "camera": "pan-left",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "carry",
+      "facing": -1
+     }
+    ],
+    "props": [
+     {
+      "kind": "plant",
+      "x": 0.56,
+      "y": 0.66,
+      "scale": 0.9
+     },
+     {
+      "kind": "bulb",
+      "x": 0.86,
+      "y": 0.3,
+      "scale": 0.7
+     }
+    ],
+    "bg": "colony",
+    "camera": "pan-left"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "hold",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "plant",
+      "x": 0.58,
+      "y": 0.66,
+      "scale": 0.9
+     },
+     {
+      "kind": "cup",
+      "x": 0.86,
+      "y": 0.34,
+      "scale": 0.6
+     }
+    ],
+    "bg": "colony",
+    "camera": "push-in"
+   }
+  ]
+ },
+ {
+  "meaning": "4 Drinking water the plant recycles and always watching the air-pressure gauges: a life on Mars.",
+  "bg": "mars",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.3,
+    "pose": "hold",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "cup",
+    "x": 0.46,
+    "y": 0.46,
+    "scale": 0.6
+   },
+   {
+    "kind": "gauge",
+    "x": 0.66,
+    "y": 0.34,
+    "scale": 0.9
+   },
+   {
+    "kind": "dome",
+    "x": 0.86,
+    "y": 0.66,
+    "scale": 0.8
+   }
+  ],
+  "flash": false,
+  "camera": "static",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.3,
+      "pose": "hold",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "cup",
+      "x": 0.46,
+      "y": 0.46,
+      "scale": 0.6
+     },
+     {
+      "kind": "gauge",
+      "x": 0.66,
+      "y": 0.34,
+      "scale": 0.9
+     },
+     {
+      "kind": "dome",
+      "x": 0.86,
+      "y": 0.66,
+      "scale": 0.8
+     }
+    ],
+    "bg": "mars",
+    "camera": "push-in"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "point",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "gauge",
+      "x": 0.62,
+      "y": 0.34,
+      "scale": 1.1
+     },
+     {
+      "kind": "oxygen",
+      "x": 0.84,
+      "y": 0.66,
+      "scale": 0.7
+     }
+    ],
+    "bg": "colony",
+    "camera": "pull-out"
+   }
+  ]
+ },
+ {
+  "meaning": "5 People first stepped on the Moon in 1969: more than fifty years ago.",
+  "bg": "space",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.46,
+    "pose": "wave",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "flag",
+    "x": 0.64,
+    "y": 0.66,
+    "scale": 0.9,
+    "cue": "၁၉၆၉"
+   },
+   {
+    "kind": "moon",
+    "x": 0.8,
+    "y": 0.26,
+    "scale": 1.0
+   },
+   {
+    "kind": "calendar",
+    "x": 0.92,
+    "y": 0.42,
+    "scale": 0.6
+   }
+  ],
+  "flash": false,
+  "camera": "push-in",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.46,
+      "pose": "wave",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "flag",
+      "x": 0.64,
+      "y": 0.66,
+      "scale": 0.9,
+      "cue": "၁၉၆၉"
+     },
+     {
+      "kind": "moon",
+      "x": 0.8,
+      "y": 0.26,
+      "scale": 1.0
+     },
+     {
+      "kind": "calendar",
+      "x": 0.92,
+      "y": 0.42,
+      "scale": 0.6
+     }
+    ],
+    "bg": "space",
+    "camera": "push-in"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "point",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "calendar",
+      "x": 0.62,
+      "y": 0.3,
+      "scale": 0.9,
+      "cue": "ငါးဆယ်"
+     },
+     {
+      "kind": "moon",
+      "x": 0.84,
+      "y": 0.3,
+      "scale": 0.7
+     }
+    ],
+    "bg": "classroom",
+    "camera": "pan-right"
+   }
+  ]
+ },
+ {
+  "meaning": "6 Today space agencies and private companies race to return to the Moon and send people to Mars.",
+  "bg": "office",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "point",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "rocket",
+    "x": 0.7,
+    "y": 0.66,
+    "scale": 0.8
+   },
+   {
+    "kind": "redplanet",
+    "x": 0.88,
+    "y": 0.3,
+    "scale": 0.6
+   },
+   {
+    "kind": "chartup",
+    "x": 0.56,
+    "y": 0.3,
+    "scale": 0.7
+   }
+  ],
+  "flash": false,
+  "camera": "pan-right",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "point",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "rocket",
+      "x": 0.7,
+      "y": 0.66,
+      "scale": 0.8
+     },
+     {
+      "kind": "redplanet",
+      "x": 0.88,
+      "y": 0.3,
+      "scale": 0.6
+     },
+     {
+      "kind": "chartup",
+      "x": 0.56,
+      "y": 0.3,
+      "scale": 0.7
+     }
+    ],
+    "bg": "office",
+    "camera": "push-in"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "wave",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "rocket",
+      "x": 0.7,
+      "y": 0.4,
+      "scale": 1.0
+     },
+     {
+      "kind": "redplanet",
+      "x": 0.88,
+      "y": 0.22,
+      "scale": 0.6
+     }
+    ],
+    "bg": "space",
+    "camera": "pan-left"
+   }
+  ]
+ },
+ {
+  "meaning": "7 Now let's push that future forward a little...",
+  "bg": "sky",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "think",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "hourglass",
+    "x": 0.62,
+    "y": 0.36,
+    "scale": 0.8
+   },
+   {
+    "kind": "dream",
+    "x": 0.8,
+    "y": 0.3,
+    "scale": 0.8
+   },
+   {
+    "kind": "passpigeon",
+    "x": 0.95,
+    "y": 0.2,
+    "scale": 0.6,
+    "tx": 0.1
+   }
+  ],
+  "flash": false,
+  "camera": "pull-out",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "think",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "hourglass",
+      "x": 0.62,
+      "y": 0.36,
+      "scale": 0.8
+     },
+     {
+      "kind": "dream",
+      "x": 0.8,
+      "y": 0.3,
+      "scale": 0.8
+     },
+     {
+      "kind": "passpigeon",
+      "x": 0.95,
+      "y": 0.2,
+      "scale": 0.6,
+      "tx": 0.1
+     }
+    ],
+    "bg": "sky",
+    "camera": "push-in"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.3,
+      "pose": "walk",
+      "facing": 1,
+      "walk_to": 0.44
+     }
+    ],
+    "props": [
+     {
+      "kind": "dome",
+      "x": 0.7,
+      "y": 0.66,
+      "scale": 1.1
+     },
+     {
+      "kind": "rocket",
+      "x": 0.9,
+      "y": 0.66,
+      "scale": 0.7
+     }
+    ],
+    "bg": "mars",
+    "camera": "pan-right"
+   }
+  ]
+ },
+ {
+  "meaning": "8 If people built cities and space colonies on Mars, how would our society change?",
+  "bg": "mars",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.3,
+    "pose": "walk",
+    "facing": 1,
+    "walk_to": 0.44
+   }
+  ],
+  "props": [
+   {
+    "kind": "dome",
+    "x": 0.7,
+    "y": 0.66,
+    "scale": 1.1
+   },
+   {
+    "kind": "rocket",
+    "x": 0.9,
+    "y": 0.66,
+    "scale": 0.7
+   }
+  ],
+  "flash": false,
+  "camera": "pan-left"
+ },
+ {
+  "meaning": "9 At first glance becoming a many-planet species looks like history's greatest triumph.",
+  "bg": "hall",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "happy",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "flag",
+    "x": 0.62,
+    "y": 0.66,
+    "scale": 0.9
+   },
+   {
+    "kind": "redplanet",
+    "x": 0.8,
+    "y": 0.3,
+    "scale": 0.7
+   },
+   {
+    "kind": "globe",
+    "x": 0.92,
+    "y": 0.36,
+    "scale": 0.5
+   }
+  ],
+  "flash": false,
+  "camera": "static"
+ },
+ {
+  "meaning": "10 But thinking past the flames of the rockets...",
+  "bg": "space",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.5,
+    "pose": "think",
+    "facing": -1
+   }
+  ],
+  "props": [
+   {
+    "kind": "rocket",
+    "x": 0.76,
+    "y": 0.4,
+    "scale": 0.9
+   },
+   {
+    "kind": "bulb",
+    "x": 0.62,
+    "y": 0.26,
+    "scale": 0.6
+   }
+  ],
+  "flash": false,
+  "camera": "push-in"
+ },
+ {
+  "meaning": "11 would a Mars colony be a new step that secures humanity's future...",
+  "bg": "mars",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.3,
+    "pose": "point",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "dome",
+    "x": 0.62,
+    "y": 0.66,
+    "scale": 1.0
+   },
+   {
+    "kind": "family",
+    "x": 0.84,
+    "y": 0.66,
+    "scale": 0.8
+   }
+  ],
+  "flash": false,
+  "camera": "pan-right",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.3,
+      "pose": "point",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "dome",
+      "x": 0.62,
+      "y": 0.66,
+      "scale": 1.0
+     },
+     {
+      "kind": "family",
+      "x": 0.84,
+      "y": 0.66,
+      "scale": 0.8
+     }
+    ],
+    "bg": "mars",
+    "camera": "push-in"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "happy",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "family",
+      "x": 0.62,
+      "y": 0.66,
+      "scale": 0.8
+     },
+     {
+      "kind": "plant",
+      "x": 0.84,
+      "y": 0.66,
+      "scale": 0.7
+     }
+    ],
+    "bg": "colony",
+    "camera": "pan-left"
+   }
+  ]
+ },
+ {
+  "meaning": "12 or an old story carrying Earth's inequality and wars into space?",
+  "bg": "night",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "sad",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "scales",
+    "x": 0.66,
+    "y": 0.36,
+    "scale": 0.9
+   },
+   {
+    "kind": "flame",
+    "x": 0.84,
+    "y": 0.66,
+    "scale": 0.7
+   }
+  ],
+  "flash": false,
+  "camera": "pull-out"
+ },
+ {
+  "meaning": "13 Today let's travel into space together.",
+  "bg": "space",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.46,
+    "pose": "wave",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "rocket",
+    "x": 0.74,
+    "y": 0.4,
+    "scale": 1.0
+   },
+   {
+    "kind": "satellite",
+    "x": 0.9,
+    "y": 0.32,
+    "scale": 0.6
+   }
+  ],
+  "flash": false,
+  "camera": "pan-left"
+ },
+ {
+  "meaning": "14 Because asking what society we'd build on Mars is really asking what kind of people we are on Earth.",
+  "bg": "street",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.3,
+    "pose": "think",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "mirror",
+    "x": 0.56,
+    "y": 0.62,
+    "scale": 0.9
+   },
+   {
+    "kind": "globe",
+    "x": 0.74,
+    "y": 0.3,
+    "scale": 0.7
+   },
+   {
+    "kind": "passwalker",
+    "x": 0.98,
+    "y": 0.82,
+    "scale": 0.6,
+    "tx": 0.7
+   }
+  ],
+  "flash": false,
+  "camera": "static",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.3,
+      "pose": "think",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "mirror",
+      "x": 0.56,
+      "y": 0.62,
+      "scale": 0.9
+     },
+     {
+      "kind": "globe",
+      "x": 0.74,
+      "y": 0.3,
+      "scale": 0.7
+     },
+     {
+      "kind": "passwalker",
+      "x": 0.98,
+      "y": 0.82,
+      "scale": 0.6,
+      "tx": 0.7
+     }
+    ],
+    "bg": "street",
+    "camera": "pan-right"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "think",
+      "facing": -1
+     }
+    ],
+    "props": [
+     {
+      "kind": "redplanet",
+      "x": 0.2,
+      "y": 0.3,
+      "scale": 0.7
+     },
+     {
+      "kind": "globe",
+      "x": 0.66,
+      "y": 0.3,
+      "scale": 0.8
+     }
+    ],
+    "bg": "space",
+    "camera": "push-in"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "point",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "mirror",
+      "x": 0.62,
+      "y": 0.62,
+      "scale": 0.9
+     },
+     {
+      "kind": "family",
+      "x": 0.84,
+      "y": 0.66,
+      "scale": 0.7
+     }
+    ],
+    "bg": "room",
+    "camera": "pull-out"
+   }
+  ]
+ },
+ {
+  "meaning": "15 Before colonies, we must understand the real physics and environment of living on Mars.",
+  "bg": "classroom",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "read",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "book",
+    "x": 0.58,
+    "y": 0.48,
+    "scale": 0.8
+   },
+   {
+    "kind": "redplanet",
+    "x": 0.76,
+    "y": 0.3,
+    "scale": 0.7
+   }
+  ],
+  "flash": false,
+  "camera": "push-in"
+ },
+ {
+  "meaning": "16 Mars is about 225 million km away; even at closest approach a ship takes six to nine months.",
+  "bg": "space",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "point",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "rocket",
+    "x": 0.62,
+    "y": 0.4,
+    "scale": 0.7
+   },
+   {
+    "kind": "calendar",
+    "x": 0.74,
+    "y": 0.3,
+    "scale": 0.7,
+    "cue": "ခြောက်လ"
+   },
+   {
+    "kind": "map",
+    "x": 0.88,
+    "y": 0.44,
+    "scale": 0.6
+   }
+  ],
+  "flash": false,
+  "camera": "pan-right",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "point",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "rocket",
+      "x": 0.62,
+      "y": 0.4,
+      "scale": 0.7
+     },
+     {
+      "kind": "calendar",
+      "x": 0.74,
+      "y": 0.3,
+      "scale": 0.7,
+      "cue": "ခြောက်လ"
+     },
+     {
+      "kind": "map",
+      "x": 0.88,
+      "y": 0.44,
+      "scale": 0.6
+     }
+    ],
+    "bg": "space",
+    "camera": "pan-right"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "stand",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "calendar",
+      "x": 0.62,
+      "y": 0.3,
+      "scale": 0.9,
+      "cue": "ကိုးလ"
+     },
+     {
+      "kind": "rocket",
+      "x": 0.84,
+      "y": 0.66,
+      "scale": 0.6
+     }
+    ],
+    "bg": "office",
+    "camera": "push-in"
+   }
+  ]
+ },
+ {
+  "meaning": "17 A Mars day is 24 hours 40 minutes, close to Earth's, but gravity is only 38 percent.",
+  "bg": "mars",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.3,
+    "pose": "stretch",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "clock",
+    "x": 0.56,
+    "y": 0.3,
+    "scale": 0.8
+   },
+   {
+    "kind": "chartdown",
+    "x": 0.76,
+    "y": 0.3,
+    "scale": 0.8,
+    "cue": "သုံးဆယ့်ရှစ်"
+   },
+   {
+    "kind": "sun",
+    "x": 0.9,
+    "y": 0.18,
+    "scale": 0.7
+   }
+  ],
+  "flash": false,
+  "camera": "pull-out",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.3,
+      "pose": "stretch",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "clock",
+      "x": 0.56,
+      "y": 0.3,
+      "scale": 0.8
+     },
+     {
+      "kind": "chartdown",
+      "x": 0.76,
+      "y": 0.3,
+      "scale": 0.8,
+      "cue": "သုံးဆယ့်ရှစ်"
+     },
+     {
+      "kind": "sun",
+      "x": 0.9,
+      "y": 0.18,
+      "scale": 0.7
+     }
+    ],
+    "bg": "mars",
+    "camera": "push-in"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.3,
+      "pose": "happy",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "chartdown",
+      "x": 0.6,
+      "y": 0.3,
+      "scale": 0.9,
+      "cue": "ဆွဲငင်အား"
+     },
+     {
+      "kind": "rover",
+      "x": 0.82,
+      "y": 0.66,
+      "scale": 0.7
+     }
+    ],
+    "bg": "mars",
+    "camera": "pan-left"
+   }
+  ]
+ },
+ {
+  "meaning": "18 Average temperature is about minus sixty, the air is thin and 95 percent carbon dioxide.",
+  "bg": "mars",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.3,
+    "pose": "sad",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "thermo",
+    "x": 0.56,
+    "y": 0.34,
+    "scale": 1.0
+   },
+   {
+    "kind": "snowpile",
+    "x": 0.8,
+    "y": 0.66,
+    "scale": 0.8
+   }
+  ],
+  "flash": false,
+  "camera": "pan-left",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.3,
+      "pose": "sad",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "thermo",
+      "x": 0.56,
+      "y": 0.34,
+      "scale": 1.0
+     },
+     {
+      "kind": "snowpile",
+      "x": 0.8,
+      "y": 0.66,
+      "scale": 0.8
+     }
+    ],
+    "bg": "mars",
+    "camera": "push-in"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "stand",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "mask",
+      "x": 0.62,
+      "y": 0.36,
+      "scale": 0.9,
+      "cue": "ကာဗွန်ဒိုင်အောက်ဆိုက်"
+     },
+     {
+      "kind": "oxygen",
+      "x": 0.84,
+      "y": 0.66,
+      "scale": 0.7
+     }
+    ],
+    "bg": "colony",
+    "camera": "pan-right"
+   }
+  ]
+ },
+ {
+  "meaning": "19 Worse, Mars has no strong magnetic field, so solar and cosmic radiation falls straight on the surface.",
+  "bg": "space",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.46,
+    "pose": "sad",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "sun",
+    "x": 0.8,
+    "y": 0.26,
+    "scale": 1.1
+   },
+   {
+    "kind": "redplanet",
+    "x": 0.66,
+    "y": 0.4,
+    "scale": 0.6
+   }
+  ],
+  "flash": false,
+  "camera": "static",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.46,
+      "pose": "sad",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "sun",
+      "x": 0.8,
+      "y": 0.26,
+      "scale": 1.1
+     },
+     {
+      "kind": "redplanet",
+      "x": 0.66,
+      "y": 0.4,
+      "scale": 0.6
+     }
+    ],
+    "bg": "space",
+    "camera": "pan-left"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.3,
+      "pose": "sad",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "sun",
+      "x": 0.84,
+      "y": 0.2,
+      "scale": 1.0
+     },
+     {
+      "kind": "rover",
+      "x": 0.66,
+      "y": 0.66,
+      "scale": 0.7
+     }
+    ],
+    "bg": "mars",
+    "camera": "push-in"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "point",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "dome",
+      "x": 0.66,
+      "y": 0.66,
+      "scale": 1.0
+     },
+     {
+      "kind": "gauge",
+      "x": 0.88,
+      "y": 0.3,
+      "scale": 0.6
+     }
+    ],
+    "bg": "mars",
+    "camera": "pull-out"
+   }
+  ]
+ },
+ {
+  "meaning": "20 Settlers could not take one step outside without a spacesuit...",
+  "bg": "colony",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "point",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "spacesuit",
+    "x": 0.58,
+    "y": 0.66,
+    "scale": 0.9
+   },
+   {
+    "kind": "closed",
+    "x": 0.86,
+    "y": 0.3,
+    "scale": 0.6
+   }
+  ],
+  "flash": false,
+  "camera": "push-in"
+ },
+ {
+  "meaning": "21 and would crowd into radiation-shielded domes or underground lava tubes.",
+  "bg": "mars",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.3,
+    "pose": "walk",
+    "facing": 1,
+    "walk_to": 0.44
+   }
+  ],
+  "props": [
+   {
+    "kind": "dome",
+    "x": 0.68,
+    "y": 0.66,
+    "scale": 1.0
+   },
+   {
+    "kind": "crowd",
+    "x": 0.84,
+    "y": 0.66,
+    "scale": 0.7
+   }
+  ],
+  "flash": false,
+  "camera": "pan-right"
+ },
+ {
+  "meaning": "22 Legally, space is still a territory with incomplete rules.",
+  "bg": "office",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "think",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "scales",
+    "x": 0.66,
+    "y": 0.34,
+    "scale": 0.9
+   },
+   {
+    "kind": "book",
+    "x": 0.84,
+    "y": 0.46,
+    "scale": 0.7
+   }
+  ],
+  "flash": false,
+  "camera": "pull-out"
+ },
+ {
+  "meaning": "23 Under the 1967 Outer Space Treaty, signed by over a hundred nations, no country may claim the Moon or Mars.",
+  "bg": "hall",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "read",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "book",
+    "x": 0.58,
+    "y": 0.48,
+    "scale": 0.8,
+    "cue": "၁၉၆၇"
+   },
+   {
+    "kind": "globe",
+    "x": 0.76,
+    "y": 0.3,
+    "scale": 0.8
+   },
+   {
+    "kind": "flag",
+    "x": 0.9,
+    "y": 0.66,
+    "scale": 0.7
+   }
+  ],
+  "flash": false,
+  "camera": "pan-left",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "read",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "book",
+      "x": 0.58,
+      "y": 0.48,
+      "scale": 0.8,
+      "cue": "၁၉၆၇"
+     },
+     {
+      "kind": "globe",
+      "x": 0.76,
+      "y": 0.3,
+      "scale": 0.8
+     },
+     {
+      "kind": "flag",
+      "x": 0.9,
+      "y": 0.66,
+      "scale": 0.7
+     }
+    ],
+    "bg": "hall",
+    "camera": "push-in"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "point",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "moon",
+      "x": 0.62,
+      "y": 0.26,
+      "scale": 0.8
+     },
+     {
+      "kind": "closed",
+      "x": 0.8,
+      "y": 0.34,
+      "scale": 0.7
+     },
+     {
+      "kind": "redplanet",
+      "x": 0.9,
+      "y": 0.2,
+      "scale": 0.5
+     }
+    ],
+    "bg": "space",
+    "camera": "pan-right"
+   }
+  ]
+ },
+ {
+  "meaning": "24 But it was written in the Cold War, without thinking of permanent cities and mining camps.",
+  "bg": "night",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "stand",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "radio",
+    "x": 0.62,
+    "y": 0.5,
+    "scale": 0.8
+   },
+   {
+    "kind": "calendar",
+    "x": 0.82,
+    "y": 0.3,
+    "scale": 0.7
+   }
+  ],
+  "flash": false,
+  "camera": "static",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "stand",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "radio",
+      "x": 0.62,
+      "y": 0.5,
+      "scale": 0.8
+     },
+     {
+      "kind": "calendar",
+      "x": 0.82,
+      "y": 0.3,
+      "scale": 0.7
+     }
+    ],
+    "bg": "night",
+    "camera": "push-in"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.3,
+      "pose": "think",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "tower",
+      "x": 0.6,
+      "y": 0.66,
+      "scale": 0.8
+     },
+     {
+      "kind": "shovel",
+      "x": 0.8,
+      "y": 0.66,
+      "scale": 0.8
+     }
+    ],
+    "bg": "mars",
+    "camera": "pan-left"
+   }
+  ]
+ },
+ {
+  "meaning": "25 So once engineering beats radiation and rocket problems...",
+  "bg": "factory",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "carry",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "rocket",
+    "x": 0.7,
+    "y": 0.66,
+    "scale": 0.8
+   },
+   {
+    "kind": "robot",
+    "x": 0.88,
+    "y": 0.66,
+    "scale": 0.7
+   }
+  ],
+  "flash": false,
+  "camera": "push-in"
+ },
+ {
+  "meaning": "26 the real battles on Mars will be about identity, justice and power.",
+  "bg": "hall",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "point",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "scales",
+    "x": 0.62,
+    "y": 0.34,
+    "scale": 0.9
+   },
+   {
+    "kind": "flag",
+    "x": 0.8,
+    "y": 0.66,
+    "scale": 0.8
+   }
+  ],
+  "flash": false,
+  "camera": "pan-right"
+ },
+ {
+  "meaning": "27 The first thing to weigh is humanity's expansion and science.",
+  "bg": "classroom",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "point",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "board",
+    "x": 0.66,
+    "y": 0.32,
+    "scale": 0.9
+   },
+   {
+    "kind": "rocket",
+    "x": 0.86,
+    "y": 0.66,
+    "scale": 0.6
+   }
+  ],
+  "flash": false,
+  "camera": "pull-out"
+ },
+ {
+  "meaning": "28 In Earth's history, asteroid strikes and huge eruptions caused mass extinctions again and again...",
+  "bg": "sunset",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.3,
+    "pose": "sad",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "flame",
+    "x": 0.66,
+    "y": 0.66,
+    "scale": 0.9,
+    "cue": "မီးတောင်"
+   },
+   {
+    "kind": "chartdown",
+    "x": 0.86,
+    "y": 0.3,
+    "scale": 0.7
+   }
+  ],
+  "flash": false,
+  "camera": "pan-left",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.3,
+      "pose": "sad",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "flame",
+      "x": 0.66,
+      "y": 0.66,
+      "scale": 0.9,
+      "cue": "မီးတောင်"
+     },
+     {
+      "kind": "chartdown",
+      "x": 0.86,
+      "y": 0.3,
+      "scale": 0.7
+     }
+    ],
+    "bg": "sunset",
+    "camera": "push-in"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.3,
+      "pose": "sad",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "tiger",
+      "x": 0.62,
+      "y": 0.66,
+      "scale": 0.7
+     },
+     {
+      "kind": "cross",
+      "x": 0.82,
+      "y": 0.34,
+      "scale": 0.6
+     }
+    ],
+    "bg": "plain",
+    "camera": "pan-right"
+   }
+  ]
+ },
+ {
+  "meaning": "29 and today there are human-made dangers like nuclear war or a severe pandemic.",
+  "bg": "hospital",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "think",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "virus",
+    "x": 0.62,
+    "y": 0.32,
+    "scale": 0.9
+   },
+   {
+    "kind": "mask",
+    "x": 0.82,
+    "y": 0.36,
+    "scale": 0.7
+   }
+  ],
+  "flash": false,
+  "camera": "static"
+ },
+ {
+  "meaning": "30 As Sagan and Hawking warned, living on one planet is like keeping all your eggs in one basket.",
+  "bg": "kitchen",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "hold",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "eggbasket",
+    "x": 0.62,
+    "y": 0.52,
+    "scale": 1.0,
+    "cue": "ကြက်ဥ"
+   },
+   {
+    "kind": "globe",
+    "x": 0.82,
+    "y": 0.3,
+    "scale": 0.7
+   },
+   {
+    "kind": "chicken",
+    "x": 0.86,
+    "y": 0.66,
+    "scale": 0.7
+   }
+  ],
+  "flash": false,
+  "camera": "push-in",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "read",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "book",
+      "x": 0.6,
+      "y": 0.48,
+      "scale": 0.8
+     },
+     {
+      "kind": "brain",
+      "x": 0.8,
+      "y": 0.3,
+      "scale": 0.8
+     }
+    ],
+    "bg": "classroom",
+    "camera": "push-in"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "hold",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "eggbasket",
+      "x": 0.62,
+      "y": 0.52,
+      "scale": 1.0,
+      "cue": "ကြက်ဥ"
+     },
+     {
+      "kind": "globe",
+      "x": 0.82,
+      "y": 0.3,
+      "scale": 0.7
+     },
+     {
+      "kind": "chicken",
+      "x": 0.86,
+      "y": 0.66,
+      "scale": 0.7
+     }
+    ],
+    "bg": "kitchen",
+    "camera": "pan-left"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.46,
+      "pose": "point",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "globe",
+      "x": 0.66,
+      "y": 0.3,
+      "scale": 0.9
+     },
+     {
+      "kind": "chartdown",
+      "x": 0.84,
+      "y": 0.36,
+      "scale": 0.6
+     }
+    ],
+    "bg": "space",
+    "camera": "pull-out"
+   }
+  ]
+ },
+ {
+  "meaning": "31 A self-sufficient colony on Mars could be a lifeboat for humanity's survival.",
+  "bg": "space",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.46,
+    "pose": "happy",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "rocket",
+    "x": 0.7,
+    "y": 0.4,
+    "scale": 0.9
+   },
+   {
+    "kind": "redplanet",
+    "x": 0.66,
+    "y": 0.2,
+    "scale": 0.6
+   },
+   {
+    "kind": "family",
+    "x": 0.88,
+    "y": 0.66,
+    "scale": 0.6
+   }
+  ],
+  "flash": false,
+  "camera": "pan-right",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.46,
+      "pose": "happy",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "rocket",
+      "x": 0.7,
+      "y": 0.4,
+      "scale": 0.9
+     },
+     {
+      "kind": "redplanet",
+      "x": 0.66,
+      "y": 0.2,
+      "scale": 0.6
+     },
+     {
+      "kind": "family",
+      "x": 0.88,
+      "y": 0.66,
+      "scale": 0.6
+     }
+    ],
+    "bg": "space",
+    "camera": "push-in"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.3,
+      "pose": "walk",
+      "facing": 1,
+      "walk_to": 0.46
+     }
+    ],
+    "props": [
+     {
+      "kind": "dome",
+      "x": 0.7,
+      "y": 0.66,
+      "scale": 1.0
+     },
+     {
+      "kind": "family",
+      "x": 0.88,
+      "y": 0.66,
+      "scale": 0.6
+     }
+    ],
+    "bg": "mars",
+    "camera": "pan-right"
+   }
+  ]
+ },
+ {
+  "meaning": "32 At the same time, surviving on a harsh planet would push science and technology forward unbelievably...",
+  "bg": "factory",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "type",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "laptop",
+    "x": 0.6,
+    "y": 0.66,
+    "scale": 0.8
+   },
+   {
+    "kind": "chartup",
+    "x": 0.8,
+    "y": 0.3,
+    "scale": 0.8
+   }
+  ],
+  "flash": false,
+  "camera": "pull-out"
+ },
+ {
+  "meaning": "33 Water recycling, radiation-proof crops and energy storage made for Mars could save lives in Earth's droughts and disasters.",
+  "bg": "farm",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.3,
+    "pose": "carry",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "plant",
+    "x": 0.52,
+    "y": 0.66,
+    "scale": 0.9
+   },
+   {
+    "kind": "battery",
+    "x": 0.7,
+    "y": 0.34,
+    "scale": 0.8
+   },
+   {
+    "kind": "cup",
+    "x": 0.86,
+    "y": 0.4,
+    "scale": 0.6
+   }
+  ],
+  "flash": false,
+  "camera": "pan-left",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.3,
+      "pose": "carry",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "plant",
+      "x": 0.52,
+      "y": 0.66,
+      "scale": 0.9
+     },
+     {
+      "kind": "battery",
+      "x": 0.7,
+      "y": 0.34,
+      "scale": 0.8
+     },
+     {
+      "kind": "cup",
+      "x": 0.86,
+      "y": 0.4,
+      "scale": 0.6
+     }
+    ],
+    "bg": "farm",
+    "camera": "pan-left"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "point",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "plant",
+      "x": 0.58,
+      "y": 0.66,
+      "scale": 0.9
+     },
+     {
+      "kind": "bulb",
+      "x": 0.86,
+      "y": 0.3,
+      "scale": 0.7
+     }
+    ],
+    "bg": "colony",
+    "camera": "push-in"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "happy",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "cup",
+      "x": 0.58,
+      "y": 0.44,
+      "scale": 0.8
+     },
+     {
+      "kind": "family",
+      "x": 0.82,
+      "y": 0.66,
+      "scale": 0.7
+     }
+    ],
+    "bg": "sky",
+    "camera": "pull-out"
+   }
+  ]
+ },
+ {
+  "meaning": "34 But think two generations ahead.",
+  "bg": "colony",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "think",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "hourglass",
+    "x": 0.86,
+    "y": 0.3,
+    "scale": 0.7
+   },
+   {
+    "kind": "family",
+    "x": 0.62,
+    "y": 0.66,
+    "scale": 0.7
+   }
+  ],
+  "flash": false,
+  "camera": "static",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "think",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "hourglass",
+      "x": 0.86,
+      "y": 0.3,
+      "scale": 0.7
+     },
+     {
+      "kind": "family",
+      "x": 0.62,
+      "y": 0.66,
+      "scale": 0.7
+     }
+    ],
+    "bg": "colony",
+    "camera": "push-in"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.3,
+      "pose": "point",
+      "facing": 1
+     },
+     {
+      "who": "F",
+      "x": 0.48,
+      "pose": "happy",
+      "facing": -1
+     }
+    ],
+    "props": [
+     {
+      "kind": "dome",
+      "x": 0.74,
+      "y": 0.66,
+      "scale": 1.0
+     },
+     {
+      "kind": "gradcap",
+      "x": 0.9,
+      "y": 0.3,
+      "scale": 0.6
+     }
+    ],
+    "bg": "mars",
+    "camera": "pan-right"
+   }
+  ]
+ },
+ {
+  "meaning": "35 Consider the children born and raised under Mars's glass domes...",
+  "bg": "mars",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.3,
+    "pose": "point",
+    "facing": 1
+   },
+   {
+    "who": "F",
+    "x": 0.48,
+    "pose": "happy",
+    "facing": -1
+   }
+  ],
+  "props": [
+   {
+    "kind": "dome",
+    "x": 0.74,
+    "y": 0.66,
+    "scale": 1.0
+   },
+   {
+    "kind": "gradcap",
+    "x": 0.9,
+    "y": 0.3,
+    "scale": 0.6
+   }
+  ],
+  "flash": false,
+  "camera": "push-in"
+ },
+ {
+  "meaning": "36 They have never smelled rain on soil, never run under an open blue sky.",
+  "bg": "sky",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "sad",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "leaf",
+    "x": 0.62,
+    "y": 0.34,
+    "scale": 0.8
+   },
+   {
+    "kind": "tree",
+    "x": 0.84,
+    "y": 0.66,
+    "scale": 0.9
+   },
+   {
+    "kind": "passpigeon",
+    "x": 0.95,
+    "y": 0.2,
+    "scale": 0.6,
+    "tx": 0.1
+   }
+  ],
+  "flash": false,
+  "camera": "pan-right"
+ },
+ {
+  "meaning": "37 Raised in lower gravity, their bones and muscles might not cope on Earth.",
+  "bg": "hospital",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "stand",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "heart",
+    "x": 0.62,
+    "y": 0.32,
+    "scale": 0.8
+   },
+   {
+    "kind": "chartdown",
+    "x": 0.82,
+    "y": 0.3,
+    "scale": 0.8
+   }
+  ],
+  "flash": false,
+  "camera": "pull-out",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "stand",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "heart",
+      "x": 0.62,
+      "y": 0.32,
+      "scale": 0.8
+     },
+     {
+      "kind": "chartdown",
+      "x": 0.82,
+      "y": 0.3,
+      "scale": 0.8
+     }
+    ],
+    "bg": "hospital",
+    "camera": "push-in"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.3,
+      "pose": "sad",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "chartdown",
+      "x": 0.6,
+      "y": 0.3,
+      "scale": 0.8,
+      "cue": "အရိုး"
+     },
+     {
+      "kind": "globe",
+      "x": 0.82,
+      "y": 0.3,
+      "scale": 0.6
+     }
+    ],
+    "bg": "sky",
+    "camera": "pan-left"
+   }
+  ]
+ },
+ {
+  "meaning": "38 Radio takes four to twenty-four minutes each way, so you can't even phone Earth live.",
+  "bg": "colony",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "phone",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "nosignal",
+    "x": 0.58,
+    "y": 0.3,
+    "scale": 0.8
+   },
+   {
+    "kind": "clock",
+    "x": 0.86,
+    "y": 0.3,
+    "scale": 0.7
+   },
+   {
+    "kind": "satellite",
+    "x": 0.74,
+    "y": 0.18,
+    "scale": 0.5
+   }
+  ],
+  "flash": false,
+  "camera": "pan-left",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "phone",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "nosignal",
+      "x": 0.58,
+      "y": 0.3,
+      "scale": 0.8
+     },
+     {
+      "kind": "clock",
+      "x": 0.86,
+      "y": 0.3,
+      "scale": 0.7
+     },
+     {
+      "kind": "satellite",
+      "x": 0.74,
+      "y": 0.18,
+      "scale": 0.5
+     }
+    ],
+    "bg": "colony",
+    "camera": "push-in"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.46,
+      "pose": "phone",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "satellite",
+      "x": 0.66,
+      "y": 0.3,
+      "scale": 0.8
+     },
+     {
+      "kind": "clock",
+      "x": 0.84,
+      "y": 0.34,
+      "scale": 0.6,
+      "cue": "မိနစ်"
+     }
+    ],
+    "bg": "space",
+    "camera": "pan-right"
+   }
+  ]
+ },
+ {
+  "meaning": "39 Here a strange question appears.",
+  "bg": "classroom",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "think",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "bulb",
+    "x": 0.62,
+    "y": 0.26,
+    "scale": 0.9
+   },
+   {
+    "kind": "board",
+    "x": 0.8,
+    "y": 0.32,
+    "scale": 0.8
+   }
+  ],
+  "flash": false,
+  "camera": "static"
+ },
+ {
+  "meaning": "40 Are people born on Mars Earthlings...",
+  "bg": "space",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.46,
+    "pose": "point",
+    "facing": -1
+   }
+  ],
+  "props": [
+   {
+    "kind": "globe",
+    "x": 0.62,
+    "y": 0.3,
+    "scale": 0.8,
+    "cue": "ကမ္ဘာသားတွေ"
+   },
+   {
+    "kind": "satellite",
+    "x": 0.8,
+    "y": 0.38,
+    "scale": 0.6
+   }
+  ],
+  "flash": false,
+  "camera": "push-in"
+ },
+ {
+  "meaning": "41 or Martians with their own culture, spirit and identity?",
+  "bg": "mars",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.3,
+    "pose": "happy",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "flag",
+    "x": 0.56,
+    "y": 0.66,
+    "scale": 0.9
+   },
+   {
+    "kind": "redplanet",
+    "x": 0.78,
+    "y": 0.3,
+    "scale": 0.6,
+    "cue": "အင်္ဂါသားတွေ"
+   },
+   {
+    "kind": "dome",
+    "x": 0.9,
+    "y": 0.66,
+    "scale": 0.6
+   }
+  ],
+  "flash": false,
+  "camera": "pan-right"
+ },
+ {
+  "meaning": "42 The second thing to examine is global inequality.",
+  "bg": "street",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.3,
+    "pose": "think",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "scales",
+    "x": 0.56,
+    "y": 0.34,
+    "scale": 0.9
+   },
+   {
+    "kind": "shop",
+    "x": 0.8,
+    "y": 0.66,
+    "scale": 0.8
+   },
+   {
+    "kind": "passcar",
+    "x": 0.98,
+    "y": 0.78,
+    "scale": 0.65,
+    "tx": 0.04
+   }
+  ],
+  "flash": false,
+  "camera": "pull-out"
+ },
+ {
+  "meaning": "43 Sending one kilogram to orbit still costs thousands of dollars...",
+  "bg": "factory",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "carry",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "parcel",
+    "x": 0.6,
+    "y": 0.66,
+    "scale": 0.8
+   },
+   {
+    "kind": "coin",
+    "x": 0.8,
+    "y": 0.34,
+    "scale": 0.8
+   }
+  ],
+  "flash": false,
+  "camera": "pan-left"
+ },
+ {
+  "meaning": "44 and a city on Mars would need many trillions.",
+  "bg": "office",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "sad",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "chartup",
+    "x": 0.62,
+    "y": 0.3,
+    "scale": 0.9
+   },
+   {
+    "kind": "coin",
+    "x": 0.8,
+    "y": 0.4,
+    "scale": 1.0
+   },
+   {
+    "kind": "dome",
+    "x": 0.9,
+    "y": 0.66,
+    "scale": 0.6
+   }
+  ],
+  "flash": false,
+  "camera": "static"
+ },
+ {
+  "meaning": "45 Who could afford such an investment?",
+  "bg": "office",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "think",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "briefcase",
+    "x": 0.62,
+    "y": 0.66,
+    "scale": 0.8
+   },
+   {
+    "kind": "coin",
+    "x": 0.8,
+    "y": 0.34,
+    "scale": 0.7
+   }
+  ],
+  "flash": false,
+  "camera": "push-in"
+ },
+ {
+  "meaning": "46 Rich powerful nations and billionaire corporations.",
+  "bg": "night",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.3,
+    "pose": "point",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "tower",
+    "x": 0.62,
+    "y": 0.66,
+    "scale": 0.9
+   },
+   {
+    "kind": "coin",
+    "x": 0.82,
+    "y": 0.3,
+    "scale": 0.8
+   }
+  ],
+  "flash": false,
+  "camera": "pan-right"
+ },
+ {
+  "meaning": "47 So a worrying future appears...",
+  "bg": "sunset",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "sad",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "rocket",
+    "x": 0.7,
+    "y": 0.66,
+    "scale": 0.8
+   },
+   {
+    "kind": "chartdown",
+    "x": 0.86,
+    "y": 0.3,
+    "scale": 0.7
+   }
+  ],
+  "flash": false,
+  "camera": "pull-out"
+ },
+ {
+  "meaning": "48 While billions stay behind amid climate breakdown, heat and poverty on Earth...",
+  "bg": "farm",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.3,
+    "pose": "sad",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "sun",
+    "x": 0.8,
+    "y": 0.22,
+    "scale": 1.0
+   },
+   {
+    "kind": "thermo",
+    "x": 0.56,
+    "y": 0.34,
+    "scale": 0.8
+   },
+   {
+    "kind": "crowd",
+    "x": 0.84,
+    "y": 0.66,
+    "scale": 0.7
+   }
+  ],
+  "flash": false,
+  "camera": "pan-left",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.3,
+      "pose": "sad",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "sun",
+      "x": 0.8,
+      "y": 0.22,
+      "scale": 1.0
+     },
+     {
+      "kind": "thermo",
+      "x": 0.56,
+      "y": 0.34,
+      "scale": 0.8
+     },
+     {
+      "kind": "crowd",
+      "x": 0.84,
+      "y": 0.66,
+      "scale": 0.7
+     }
+    ],
+    "bg": "farm",
+    "camera": "pan-left"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.3,
+      "pose": "sad",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "crowd",
+      "x": 0.62,
+      "y": 0.66,
+      "scale": 0.7
+     },
+     {
+      "kind": "chartdown",
+      "x": 0.86,
+      "y": 0.3,
+      "scale": 0.6
+     }
+    ],
+    "bg": "street",
+    "camera": "push-in"
+   }
+  ]
+ },
+ {
+  "meaning": "49 would only a rich few ride modern spaceships to the new planet?",
+  "bg": "space",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.46,
+    "pose": "stand",
+    "facing": -1
+   }
+  ],
+  "props": [
+   {
+    "kind": "rocket",
+    "x": 0.7,
+    "y": 0.4,
+    "scale": 1.0
+   },
+   {
+    "kind": "briefcase",
+    "x": 0.62,
+    "y": 0.66,
+    "scale": 0.6
+   },
+   {
+    "kind": "coin",
+    "x": 0.86,
+    "y": 0.36,
+    "scale": 0.6
+   }
+  ],
+  "flash": false,
+  "camera": "static",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.46,
+      "pose": "stand",
+      "facing": -1
+     }
+    ],
+    "props": [
+     {
+      "kind": "rocket",
+      "x": 0.7,
+      "y": 0.4,
+      "scale": 1.0
+     },
+     {
+      "kind": "briefcase",
+      "x": 0.62,
+      "y": 0.66,
+      "scale": 0.6
+     },
+     {
+      "kind": "coin",
+      "x": 0.86,
+      "y": 0.36,
+      "scale": 0.6
+     }
+    ],
+    "bg": "space",
+    "camera": "push-in"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.3,
+      "pose": "sad",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "rocket",
+      "x": 0.66,
+      "y": 0.66,
+      "scale": 0.8
+     },
+     {
+      "kind": "crowd",
+      "x": 0.86,
+      "y": 0.66,
+      "scale": 0.6
+     }
+    ],
+    "bg": "sunset",
+    "camera": "pull-out"
+   }
+  ]
+ },
+ {
+  "meaning": "50 More frightening is the social system inside a Mars colony.",
+  "bg": "colony",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "sad",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "cage",
+    "x": 0.6,
+    "y": 0.66,
+    "scale": 1.3
+   },
+   {
+    "kind": "closed",
+    "x": 0.86,
+    "y": 0.3,
+    "scale": 0.6
+   }
+  ],
+  "flash": false,
+  "camera": "push-in"
+ },
+ {
+  "meaning": "51 On Earth you breathe oxygen for free.",
+  "bg": "sky",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "stretch",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "tree",
+    "x": 0.7,
+    "y": 0.66,
+    "scale": 1.0
+   },
+   {
+    "kind": "leaf",
+    "x": 0.56,
+    "y": 0.3,
+    "scale": 0.7
+   },
+   {
+    "kind": "passpigeon",
+    "x": 0.95,
+    "y": 0.2,
+    "scale": 0.6,
+    "tx": 0.1
+   }
+  ],
+  "flash": false,
+  "camera": "pan-right"
+ },
+ {
+  "meaning": "52 On Mars someone, a company or an authority, would own the air, the water and the domed homes...",
+  "bg": "colony",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "point",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "oxygen",
+    "x": 0.6,
+    "y": 0.66,
+    "scale": 0.9
+   },
+   {
+    "kind": "tag",
+    "x": 0.86,
+    "y": 0.3,
+    "scale": 0.7
+   }
+  ],
+  "flash": false,
+  "camera": "pull-out",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "point",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "oxygen",
+      "x": 0.6,
+      "y": 0.66,
+      "scale": 0.9
+     },
+     {
+      "kind": "tag",
+      "x": 0.86,
+      "y": 0.3,
+      "scale": 0.7
+     }
+    ],
+    "bg": "colony",
+    "camera": "push-in"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "hold",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "cup",
+      "x": 0.58,
+      "y": 0.44,
+      "scale": 0.7
+     },
+     {
+      "kind": "tag",
+      "x": 0.8,
+      "y": 0.34,
+      "scale": 0.7
+     },
+     {
+      "kind": "dome",
+      "x": 0.9,
+      "y": 0.66,
+      "scale": 0.6
+     }
+    ],
+    "bg": "mars",
+    "camera": "pan-right"
+   }
+  ]
+ },
+ {
+  "meaning": "53 If a private company controlled the oxygen machine...",
+  "bg": "factory",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "think",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "oxygen",
+    "x": 0.62,
+    "y": 0.66,
+    "scale": 1.0
+   },
+   {
+    "kind": "briefcase",
+    "x": 0.8,
+    "y": 0.66,
+    "scale": 0.7
+   }
+  ],
+  "flash": false,
+  "camera": "pan-left"
+ },
+ {
+  "meaning": "54 then being fired or protesting could threaten not only a worker's pay but the right to breathe.",
+  "bg": "colony",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "sad",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "mask",
+    "x": 0.6,
+    "y": 0.4,
+    "scale": 0.8
+   },
+   {
+    "kind": "chain",
+    "x": 0.86,
+    "y": 0.32,
+    "scale": 0.7
+   },
+   {
+    "kind": "oxygen",
+    "x": 0.72,
+    "y": 0.66,
+    "scale": 0.6
+   }
+  ],
+  "flash": false,
+  "camera": "static",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "sad",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "mask",
+      "x": 0.6,
+      "y": 0.4,
+      "scale": 0.8
+     },
+     {
+      "kind": "chain",
+      "x": 0.86,
+      "y": 0.32,
+      "scale": 0.7
+     },
+     {
+      "kind": "oxygen",
+      "x": 0.72,
+      "y": 0.66,
+      "scale": 0.6
+     }
+    ],
+    "bg": "colony",
+    "camera": "push-in"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "wave",
+      "facing": 1
+     },
+     {
+      "who": "F",
+      "x": 0.58,
+      "pose": "wave",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "closed",
+      "x": 0.86,
+      "y": 0.3,
+      "scale": 0.6
+     },
+     {
+      "kind": "oxygen",
+      "x": 0.74,
+      "y": 0.66,
+      "scale": 0.6
+     }
+    ],
+    "bg": "factory",
+    "camera": "pan-left"
+   }
+  ]
+ },
+ {
+  "meaning": "55 Here a question appears.",
+  "bg": "classroom",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "think",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "bulb",
+    "x": 0.62,
+    "y": 0.26,
+    "scale": 0.9
+   },
+   {
+    "kind": "redplanet",
+    "x": 0.8,
+    "y": 0.32,
+    "scale": 0.6
+   }
+  ],
+  "flash": false,
+  "camera": "push-in",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "think",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "bulb",
+      "x": 0.62,
+      "y": 0.26,
+      "scale": 0.9
+     },
+     {
+      "kind": "redplanet",
+      "x": 0.8,
+      "y": 0.32,
+      "scale": 0.6
+     }
+    ],
+    "bg": "classroom",
+    "camera": "push-in"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.46,
+      "pose": "point",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "globe",
+      "x": 0.66,
+      "y": 0.3,
+      "scale": 0.8
+     },
+     {
+      "kind": "family",
+      "x": 0.86,
+      "y": 0.66,
+      "scale": 0.7
+     }
+    ],
+    "bg": "space",
+    "camera": "pan-right"
+   }
+  ]
+ },
+ {
+  "meaning": "56 Is a space colony truly the future of all humanity...",
+  "bg": "space",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.46,
+    "pose": "point",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "globe",
+    "x": 0.66,
+    "y": 0.3,
+    "scale": 0.8
+   },
+   {
+    "kind": "family",
+    "x": 0.86,
+    "y": 0.66,
+    "scale": 0.7
+   }
+  ],
+  "flash": false,
+  "camera": "pan-right"
+ },
+ {
+  "meaning": "57 or a future made only for the rich, stretching inequality into space?",
+  "bg": "night",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.3,
+    "pose": "sad",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "scales",
+    "x": 0.56,
+    "y": 0.34,
+    "scale": 0.9
+   },
+   {
+    "kind": "rocket",
+    "x": 0.8,
+    "y": 0.66,
+    "scale": 0.7
+   },
+   {
+    "kind": "coin",
+    "x": 0.92,
+    "y": 0.3,
+    "scale": 0.6
+   }
+  ],
+  "flash": false,
+  "camera": "pull-out"
+ },
+ {
+  "meaning": "58 The third thing to look at is space war and political conflict.",
+  "bg": "office",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "point",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "map",
+    "x": 0.66,
+    "y": 0.3,
+    "scale": 0.9
+   },
+   {
+    "kind": "flag",
+    "x": 0.86,
+    "y": 0.66,
+    "scale": 0.7
+   }
+  ],
+  "flash": false,
+  "camera": "pan-left"
+ },
+ {
+  "meaning": "59 Once people settle on Mars, arguments over who owns key resources will start at once.",
+  "bg": "mars",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.3,
+    "pose": "point",
+    "facing": 1
+   },
+   {
+    "who": "F",
+    "x": 0.7,
+    "pose": "point",
+    "facing": -1
+   }
+  ],
+  "props": [
+   {
+    "kind": "flag",
+    "x": 0.5,
+    "y": 0.66,
+    "scale": 0.8
+   },
+   {
+    "kind": "gauge",
+    "x": 0.88,
+    "y": 0.3,
+    "scale": 0.6
+   }
+  ],
+  "flash": false,
+  "camera": "static",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.3,
+      "pose": "point",
+      "facing": 1
+     },
+     {
+      "who": "F",
+      "x": 0.7,
+      "pose": "point",
+      "facing": -1
+     }
+    ],
+    "props": [
+     {
+      "kind": "flag",
+      "x": 0.5,
+      "y": 0.66,
+      "scale": 0.8
+     },
+     {
+      "kind": "gauge",
+      "x": 0.88,
+      "y": 0.3,
+      "scale": 0.6
+     }
+    ],
+    "bg": "mars",
+    "camera": "push-in"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.3,
+      "pose": "think",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "snowpile",
+      "x": 0.62,
+      "y": 0.66,
+      "scale": 0.8
+     },
+     {
+      "kind": "coin",
+      "x": 0.8,
+      "y": 0.32,
+      "scale": 0.7
+     }
+    ],
+    "bg": "mars",
+    "camera": "pan-left"
+   }
+  ]
+ },
+ {
+  "meaning": "60 Ice-filled valleys, sunny highlands and rare metals in the asteroid belt would be new rivalries between powers.",
+  "bg": "mars",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.3,
+    "pose": "think",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "snowpile",
+    "x": 0.56,
+    "y": 0.66,
+    "scale": 0.8
+   },
+   {
+    "kind": "sun",
+    "x": 0.86,
+    "y": 0.22,
+    "scale": 0.8
+   },
+   {
+    "kind": "coin",
+    "x": 0.7,
+    "y": 0.34,
+    "scale": 0.7
+   }
+  ],
+  "flash": false,
+  "camera": "push-in",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.3,
+      "pose": "think",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "snowpile",
+      "x": 0.56,
+      "y": 0.66,
+      "scale": 0.8
+     },
+     {
+      "kind": "sun",
+      "x": 0.86,
+      "y": 0.22,
+      "scale": 0.8
+     },
+     {
+      "kind": "coin",
+      "x": 0.7,
+      "y": 0.34,
+      "scale": 0.7
+     }
+    ],
+    "bg": "mars",
+    "camera": "pan-right"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "point",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "coin",
+      "x": 0.62,
+      "y": 0.34,
+      "scale": 0.9
+     },
+     {
+      "kind": "rocket",
+      "x": 0.8,
+      "y": 0.4,
+      "scale": 0.6
+     }
+    ],
+    "bg": "space",
+    "camera": "push-in"
+   }
+  ]
+ },
+ {
+  "meaning": "61 History shows what wars and exploitation came when European powers carved up other continents...",
+  "bg": "classroom",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "read",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "map",
+    "x": 0.66,
+    "y": 0.3,
+    "scale": 1.0
+   },
+   {
+    "kind": "book",
+    "x": 0.84,
+    "y": 0.48,
+    "scale": 0.7
+   }
+  ],
+  "flash": false,
+  "camera": "pan-right",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "read",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "map",
+      "x": 0.66,
+      "y": 0.3,
+      "scale": 1.0
+     },
+     {
+      "kind": "book",
+      "x": 0.84,
+      "y": 0.48,
+      "scale": 0.7
+     }
+    ],
+    "bg": "classroom",
+    "camera": "push-in"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.3,
+      "pose": "sad",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "ship",
+      "x": 0.66,
+      "y": 0.66,
+      "scale": 0.8
+     },
+     {
+      "kind": "chain",
+      "x": 0.86,
+      "y": 0.32,
+      "scale": 0.6
+     }
+    ],
+    "bg": "sunset",
+    "camera": "pan-left"
+   }
+  ]
+ },
+ {
+  "meaning": "62 Without a fair international system, flags planted on the red planet could become hostile borders...",
+  "bg": "mars",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.3,
+    "pose": "stand",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "flag",
+    "x": 0.52,
+    "y": 0.66,
+    "scale": 0.9
+   },
+   {
+    "kind": "wall",
+    "x": 0.72,
+    "y": 0.66,
+    "scale": 0.8
+   },
+   {
+    "kind": "flag",
+    "x": 0.9,
+    "y": 0.66,
+    "scale": 0.7
+   }
+  ],
+  "flash": false,
+  "camera": "pull-out",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.3,
+      "pose": "stand",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "flag",
+      "x": 0.52,
+      "y": 0.66,
+      "scale": 0.9
+     },
+     {
+      "kind": "wall",
+      "x": 0.72,
+      "y": 0.66,
+      "scale": 0.8
+     },
+     {
+      "kind": "flag",
+      "x": 0.9,
+      "y": 0.66,
+      "scale": 0.7
+     }
+    ],
+    "bg": "mars",
+    "camera": "push-in"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.3,
+      "pose": "point",
+      "facing": 1
+     },
+     {
+      "who": "F",
+      "x": 0.74,
+      "pose": "point",
+      "facing": -1
+     }
+    ],
+    "props": [
+     {
+      "kind": "flag",
+      "x": 0.52,
+      "y": 0.66,
+      "scale": 0.8
+     },
+     {
+      "kind": "wall",
+      "x": 0.62,
+      "y": 0.66,
+      "scale": 0.6
+     }
+    ],
+    "bg": "mars",
+    "camera": "pan-right"
+   }
+  ]
+ },
+ {
+  "meaning": "63 even space wars targeting supply ships and communication satellites.",
+  "bg": "space",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.46,
+    "pose": "sad",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "satellite",
+    "x": 0.66,
+    "y": 0.3,
+    "scale": 0.8
+   },
+   {
+    "kind": "flame",
+    "x": 0.84,
+    "y": 0.4,
+    "scale": 0.6
+   },
+   {
+    "kind": "rocket",
+    "x": 0.76,
+    "y": 0.56,
+    "scale": 0.5
+   }
+  ],
+  "flash": false,
+  "camera": "pan-left"
+ },
+ {
+  "meaning": "64 Think also of a deeper historical pattern...",
+  "bg": "hall",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "think",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "book",
+    "x": 0.62,
+    "y": 0.48,
+    "scale": 0.8
+   },
+   {
+    "kind": "hourglass",
+    "x": 0.82,
+    "y": 0.34,
+    "scale": 0.7
+   }
+  ],
+  "flash": false,
+  "camera": "static"
+ },
+ {
+  "meaning": "65 When Mars-born generations tire of paying taxes and obeying governments hundreds of millions of km away...",
+  "bg": "colony",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "sad",
+    "facing": 1
+   },
+   {
+    "who": "F",
+    "x": 0.58,
+    "pose": "sad",
+    "facing": -1
+   }
+  ],
+  "props": [
+   {
+    "kind": "coin",
+    "x": 0.86,
+    "y": 0.3,
+    "scale": 0.7
+   },
+   {
+    "kind": "chain",
+    "x": 0.74,
+    "y": 0.36,
+    "scale": 0.6
+   }
+  ],
+  "flash": false,
+  "camera": "push-in",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "sad",
+      "facing": 1
+     },
+     {
+      "who": "F",
+      "x": 0.58,
+      "pose": "sad",
+      "facing": -1
+     }
+    ],
+    "props": [
+     {
+      "kind": "coin",
+      "x": 0.86,
+      "y": 0.3,
+      "scale": 0.7
+     },
+     {
+      "kind": "chain",
+      "x": 0.74,
+      "y": 0.36,
+      "scale": 0.6
+     }
+    ],
+    "bg": "colony",
+    "camera": "push-in"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "read",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "coin",
+      "x": 0.62,
+      "y": 0.34,
+      "scale": 0.8
+     },
+     {
+      "kind": "globe",
+      "x": 0.82,
+      "y": 0.3,
+      "scale": 0.6
+     }
+    ],
+    "bg": "office",
+    "camera": "pan-left"
+   }
+  ]
+ },
+ {
+  "meaning": "66 couldn't interplanetary independence revolutions happen?",
+  "bg": "mars",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.3,
+    "pose": "wave",
+    "facing": 1
+   },
+   {
+    "who": "F",
+    "x": 0.46,
+    "pose": "wave",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "flag",
+    "x": 0.66,
+    "y": 0.66,
+    "scale": 1.0
+   },
+   {
+    "kind": "crowd",
+    "x": 0.86,
+    "y": 0.66,
+    "scale": 0.6
+   }
+  ],
+  "flash": false,
+  "camera": "pan-right",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.3,
+      "pose": "wave",
+      "facing": 1
+     },
+     {
+      "who": "F",
+      "x": 0.46,
+      "pose": "wave",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "flag",
+      "x": 0.66,
+      "y": 0.66,
+      "scale": 1.0
+     },
+     {
+      "kind": "crowd",
+      "x": 0.86,
+      "y": 0.66,
+      "scale": 0.6
+     }
+    ],
+    "bg": "mars",
+    "camera": "push-in"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.3,
+      "pose": "point",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "plastic",
+      "x": 0.56,
+      "y": 0.66,
+      "scale": 0.8
+     },
+     {
+      "kind": "flame",
+      "x": 0.74,
+      "y": 0.66,
+      "scale": 0.7
+     },
+     {
+      "kind": "rocket",
+      "x": 0.9,
+      "y": 0.66,
+      "scale": 0.6
+     },
+     {
+      "kind": "passcar",
+      "x": 0.98,
+      "y": 0.78,
+      "scale": 0.65,
+      "tx": 0.04
+     }
+    ],
+    "bg": "street",
+    "camera": "pan-right"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "sad",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "plastic",
+      "x": 0.58,
+      "y": 0.66,
+      "scale": 0.8
+     },
+     {
+      "kind": "redplanet",
+      "x": 0.84,
+      "y": 0.3,
+      "scale": 0.6
+     }
+    ],
+    "bg": "street",
+    "camera": "pull-out"
+   }
+  ]
+ },
+ {
+  "meaning": "67 And if Earth's leaders fail to repair the damaged planet because 'we have a Mars plan B'...",
+  "bg": "street",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.3,
+    "pose": "point",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "plastic",
+    "x": 0.56,
+    "y": 0.66,
+    "scale": 0.8
+   },
+   {
+    "kind": "flame",
+    "x": 0.74,
+    "y": 0.66,
+    "scale": 0.7
+   },
+   {
+    "kind": "rocket",
+    "x": 0.9,
+    "y": 0.66,
+    "scale": 0.6
+   },
+   {
+    "kind": "passcar",
+    "x": 0.98,
+    "y": 0.78,
+    "scale": 0.65,
+    "tx": 0.04
+   }
+  ],
+  "flash": false,
+  "camera": "pull-out"
+ },
+ {
+  "meaning": "68 is space a real future, or an irresponsible escape hatch?",
+  "bg": "sunset",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "think",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "rocket",
+    "x": 0.66,
+    "y": 0.66,
+    "scale": 0.8
+   },
+   {
+    "kind": "scales",
+    "x": 0.84,
+    "y": 0.34,
+    "scale": 0.7
+   }
+  ],
+  "flash": false,
+  "camera": "pan-left"
+ },
+ {
+  "meaning": "69 But almost every astronaut who has gone to space tells of one experience...",
+  "bg": "space",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.46,
+    "pose": "stand",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "spacesuit",
+    "x": 0.66,
+    "y": 0.66,
+    "scale": 0.9
+   },
+   {
+    "kind": "satellite",
+    "x": 0.84,
+    "y": 0.34,
+    "scale": 0.6
+   }
+  ],
+  "flash": false,
+  "camera": "static",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.46,
+      "pose": "stand",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "spacesuit",
+      "x": 0.66,
+      "y": 0.66,
+      "scale": 0.9
+     },
+     {
+      "kind": "satellite",
+      "x": 0.84,
+      "y": 0.34,
+      "scale": 0.6
+     }
+    ],
+    "bg": "space",
+    "camera": "pan-left"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "point",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "rocket",
+      "x": 0.66,
+      "y": 0.4,
+      "scale": 0.8
+     },
+     {
+      "kind": "globe",
+      "x": 0.84,
+      "y": 0.3,
+      "scale": 0.6
+     }
+    ],
+    "bg": "space",
+    "camera": "push-in"
+   }
+  ]
+ },
+ {
+  "meaning": "70 Looking back at our Earth from the dark void of space...",
+  "bg": "space",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.5,
+    "pose": "point",
+    "facing": -1
+   }
+  ],
+  "props": [
+   {
+    "kind": "rocket",
+    "x": 0.8,
+    "y": 0.4,
+    "scale": 0.7
+   },
+   {
+    "kind": "moon",
+    "x": 0.66,
+    "y": 0.24,
+    "scale": 0.6
+   }
+  ],
+  "flash": false,
+  "camera": "push-in",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.5,
+      "pose": "point",
+      "facing": -1
+     }
+    ],
+    "props": [
+     {
+      "kind": "rocket",
+      "x": 0.8,
+      "y": 0.4,
+      "scale": 0.7
+     },
+     {
+      "kind": "moon",
+      "x": 0.66,
+      "y": 0.24,
+      "scale": 0.6
+     }
+    ],
+    "bg": "space",
+    "camera": "push-in"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.5,
+      "pose": "stand",
+      "facing": -1
+     }
+    ],
+    "props": [
+     {
+      "kind": "satellite",
+      "x": 0.74,
+      "y": 0.3,
+      "scale": 0.7
+     },
+     {
+      "kind": "heart",
+      "x": 0.62,
+      "y": 0.26,
+      "scale": 0.6
+     }
+    ],
+    "bg": "space",
+    "camera": "pull-out"
+   }
+  ]
+ },
+ {
+  "meaning": "71 they see no borders, only a living blue jewel with a thin atmosphere.",
+  "bg": "sky",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "happy",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "globe",
+    "x": 0.64,
+    "y": 0.3,
+    "scale": 1.1
+   },
+   {
+    "kind": "heart",
+    "x": 0.82,
+    "y": 0.3,
+    "scale": 0.7
+   },
+   {
+    "kind": "passpigeon",
+    "x": 0.95,
+    "y": 0.2,
+    "scale": 0.6,
+    "tx": 0.1
+   }
+  ],
+  "flash": false,
+  "camera": "pan-right"
+ },
+ {
+  "meaning": "72 Living on dry silent Mars could teach how irreplaceable Earth's free air, rain, forests and birdsong are.",
+  "bg": "mars",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.3,
+    "pose": "sad",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "tree",
+    "x": 0.6,
+    "y": 0.66,
+    "scale": 0.8
+   },
+   {
+    "kind": "bird",
+    "x": 0.76,
+    "y": 0.32,
+    "scale": 0.7
+   },
+   {
+    "kind": "leaf",
+    "x": 0.88,
+    "y": 0.4,
+    "scale": 0.6
+   }
+  ],
+  "flash": false,
+  "camera": "pull-out",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.3,
+      "pose": "sad",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "tree",
+      "x": 0.6,
+      "y": 0.66,
+      "scale": 0.8
+     },
+     {
+      "kind": "bird",
+      "x": 0.76,
+      "y": 0.32,
+      "scale": 0.7
+     },
+     {
+      "kind": "leaf",
+      "x": 0.88,
+      "y": 0.4,
+      "scale": 0.6
+     }
+    ],
+    "bg": "mars",
+    "camera": "push-in"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "happy",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "tree",
+      "x": 0.66,
+      "y": 0.66,
+      "scale": 1.0
+     },
+     {
+      "kind": "bird",
+      "x": 0.8,
+      "y": 0.3,
+      "scale": 0.7
+     },
+     {
+      "kind": "passpigeon",
+      "x": 0.95,
+      "y": 0.2,
+      "scale": 0.6,
+      "tx": 0.1
+     }
+    ],
+    "bg": "sky",
+    "camera": "pan-right"
+   }
+  ]
+ },
+ {
+  "meaning": "73 On one side, colonies could protect humanity from extinction, advance science and carry our curiosity to the stars.",
+  "bg": "space",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.46,
+    "pose": "happy",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "rocket",
+    "x": 0.7,
+    "y": 0.4,
+    "scale": 0.9
+   },
+   {
+    "kind": "chartup",
+    "x": 0.86,
+    "y": 0.3,
+    "scale": 0.7
+   }
+  ],
+  "flash": false,
+  "camera": "pan-left",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.46,
+      "pose": "happy",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "rocket",
+      "x": 0.7,
+      "y": 0.4,
+      "scale": 0.9
+     },
+     {
+      "kind": "chartup",
+      "x": 0.86,
+      "y": 0.3,
+      "scale": 0.7
+     }
+    ],
+    "bg": "space",
+    "camera": "push-in"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "happy",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "family",
+      "x": 0.62,
+      "y": 0.66,
+      "scale": 0.8
+     },
+     {
+      "kind": "dome",
+      "x": 0.84,
+      "y": 0.66,
+      "scale": 0.8
+     }
+    ],
+    "bg": "mars",
+    "camera": "pan-left"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "point",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "board",
+      "x": 0.66,
+      "y": 0.32,
+      "scale": 0.9
+     },
+     {
+      "kind": "chartup",
+      "x": 0.86,
+      "y": 0.3,
+      "scale": 0.6
+     }
+    ],
+    "bg": "classroom",
+    "camera": "pan-right"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "wave",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "redplanet",
+      "x": 0.66,
+      "y": 0.26,
+      "scale": 0.7
+     },
+     {
+      "kind": "satellite",
+      "x": 0.84,
+      "y": 0.34,
+      "scale": 0.6
+     }
+    ],
+    "bg": "space",
+    "camera": "pull-out"
+   }
+  ]
+ },
+ {
+  "meaning": "74 On the other, deeper inequality, wars over power and resources, and controlled rights.",
+  "bg": "night",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "sad",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "scales",
+    "x": 0.62,
+    "y": 0.34,
+    "scale": 0.9
+   },
+   {
+    "kind": "chain",
+    "x": 0.84,
+    "y": 0.32,
+    "scale": 0.7
+   }
+  ],
+  "flash": false,
+  "camera": "static",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "sad",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "scales",
+      "x": 0.62,
+      "y": 0.34,
+      "scale": 0.9
+     },
+     {
+      "kind": "chain",
+      "x": 0.84,
+      "y": 0.32,
+      "scale": 0.7
+     }
+    ],
+    "bg": "night",
+    "camera": "push-in"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.3,
+      "pose": "sad",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "coin",
+      "x": 0.56,
+      "y": 0.34,
+      "scale": 0.8
+     },
+     {
+      "kind": "crowd",
+      "x": 0.82,
+      "y": 0.66,
+      "scale": 0.6
+     }
+    ],
+    "bg": "street",
+    "camera": "pan-left"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.3,
+      "pose": "point",
+      "facing": 1
+     },
+     {
+      "who": "F",
+      "x": 0.7,
+      "pose": "point",
+      "facing": -1
+     }
+    ],
+    "props": [
+     {
+      "kind": "flag",
+      "x": 0.5,
+      "y": 0.66,
+      "scale": 0.8
+     },
+     {
+      "kind": "oxygen",
+      "x": 0.88,
+      "y": 0.66,
+      "scale": 0.6
+     }
+    ],
+    "bg": "mars",
+    "camera": "pan-right"
+   }
+  ]
+ },
+ {
+  "meaning": "75 So the answer is both.",
+  "bg": "plain",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "point",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "scales",
+    "x": 0.64,
+    "y": 0.34,
+    "scale": 1.0
+   },
+   {
+    "kind": "redplanet",
+    "x": 0.84,
+    "y": 0.3,
+    "scale": 0.6
+   }
+  ],
+  "flash": false,
+  "camera": "push-in",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "point",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "scales",
+      "x": 0.64,
+      "y": 0.34,
+      "scale": 1.0
+     },
+     {
+      "kind": "redplanet",
+      "x": 0.84,
+      "y": 0.3,
+      "scale": 0.6
+     }
+    ],
+    "bg": "plain",
+    "camera": "push-in"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "wave",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "rocket",
+      "x": 0.66,
+      "y": 0.66,
+      "scale": 0.8
+     },
+     {
+      "kind": "book",
+      "x": 0.84,
+      "y": 0.48,
+      "scale": 0.7
+     }
+    ],
+    "bg": "classroom",
+    "camera": "pan-right"
+   }
+  ]
+ },
+ {
+  "meaning": "76 This isn't saying space exploration is bad...",
+  "bg": "classroom",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "wave",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "rocket",
+    "x": 0.66,
+    "y": 0.66,
+    "scale": 0.8
+   },
+   {
+    "kind": "book",
+    "x": 0.84,
+    "y": 0.48,
+    "scale": 0.7
+   }
+  ],
+  "flash": false,
+  "camera": "pan-right"
+ },
+ {
+  "meaning": "77 What matters is less how we launch rockets to Mars...",
+  "bg": "factory",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "point",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "rocket",
+    "x": 0.66,
+    "y": 0.66,
+    "scale": 0.9
+   },
+   {
+    "kind": "gauge",
+    "x": 0.86,
+    "y": 0.3,
+    "scale": 0.6
+   }
+  ],
+  "flash": false,
+  "camera": "pull-out"
+ },
+ {
+  "meaning": "78 than which values, laws and compassion we carry inside them.",
+  "bg": "colony",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "carry",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "heart",
+    "x": 0.6,
+    "y": 0.34,
+    "scale": 0.9
+   },
+   {
+    "kind": "book",
+    "x": 0.86,
+    "y": 0.36,
+    "scale": 0.6
+   }
+  ],
+  "flash": false,
+  "camera": "pan-left"
+ },
+ {
+  "meaning": "79 Changing planets without changing within, we'd repeat old mistakes on a new world.",
+  "bg": "mars",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.3,
+    "pose": "think",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "mirror",
+    "x": 0.56,
+    "y": 0.62,
+    "scale": 0.8
+   },
+   {
+    "kind": "dome",
+    "x": 0.8,
+    "y": 0.66,
+    "scale": 0.9
+   }
+  ],
+  "flash": false,
+  "camera": "static"
+ },
+ {
+  "meaning": "80 Well...",
+  "bg": "colony",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "stand",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "gauge",
+    "x": 0.6,
+    "y": 0.4,
+    "scale": 0.7
+   },
+   {
+    "kind": "clock",
+    "x": 0.86,
+    "y": 0.3,
+    "scale": 0.6
+   }
+  ],
+  "flash": false,
+  "camera": "push-in",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "stand",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "gauge",
+      "x": 0.6,
+      "y": 0.4,
+      "scale": 0.7
+     },
+     {
+      "kind": "clock",
+      "x": 0.86,
+      "y": 0.3,
+      "scale": 0.6
+     }
+    ],
+    "bg": "colony",
+    "camera": "push-in"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.3,
+      "pose": "walk",
+      "facing": 1,
+      "walk_to": 0.44
+     }
+    ],
+    "props": [
+     {
+      "kind": "plant",
+      "x": 0.56,
+      "y": 0.66,
+      "scale": 0.8
+     },
+     {
+      "kind": "bulb",
+      "x": 0.86,
+      "y": 0.3,
+      "scale": 0.6
+     }
+    ],
+    "bg": "colony",
+    "camera": "pan-right"
+   }
+  ]
+ },
+ {
+  "meaning": "81 Let's go back to the domed town's window where you stood at the start.",
+  "bg": "colony",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.3,
+    "pose": "walk",
+    "facing": 1,
+    "walk_to": 0.44
+   }
+  ],
+  "props": [
+   {
+    "kind": "plant",
+    "x": 0.56,
+    "y": 0.66,
+    "scale": 0.8
+   },
+   {
+    "kind": "bulb",
+    "x": 0.86,
+    "y": 0.3,
+    "scale": 0.6
+   }
+  ],
+  "flash": false,
+  "camera": "pan-right"
+ },
+ {
+  "meaning": "82 Outside, the red-brown desert...",
+  "bg": "mars",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.3,
+    "pose": "stand",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "rover",
+    "x": 0.66,
+    "y": 0.66,
+    "scale": 0.8
+   },
+   {
+    "kind": "rocket",
+    "x": 0.88,
+    "y": 0.66,
+    "scale": 0.6
+   }
+  ],
+  "flash": false,
+  "camera": "pull-out",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.3,
+      "pose": "stand",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "rover",
+      "x": 0.66,
+      "y": 0.66,
+      "scale": 0.8
+     },
+     {
+      "kind": "rocket",
+      "x": 0.88,
+      "y": 0.66,
+      "scale": 0.6
+     }
+    ],
+    "bg": "mars",
+    "camera": "pan-left"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "point",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "heart",
+      "x": 0.86,
+      "y": 0.32,
+      "scale": 0.6
+     },
+     {
+      "kind": "globe",
+      "x": 0.74,
+      "y": 0.2,
+      "scale": 0.5
+     }
+    ],
+    "bg": "colony",
+    "camera": "push-in"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "sad",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "globe",
+      "x": 0.74,
+      "y": 0.2,
+      "scale": 0.5
+     },
+     {
+      "kind": "heart",
+      "x": 0.88,
+      "y": 0.3,
+      "scale": 0.6
+     }
+    ],
+    "bg": "colony",
+    "camera": "pull-out"
+   }
+  ]
+ },
+ {
+  "meaning": "83 Picture again the moment you gaze at our Earth twinkling like a star in the pink evening sky.",
+  "bg": "colony",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "point",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "heart",
+    "x": 0.86,
+    "y": 0.32,
+    "scale": 0.6
+   },
+   {
+    "kind": "globe",
+    "x": 0.74,
+    "y": 0.2,
+    "scale": 0.5
+   }
+  ],
+  "flash": false,
+  "camera": "pan-left"
+ },
+ {
+  "meaning": "84 While you still breathe Earth's gentle breeze, ask yourself one question...",
+  "bg": "sky",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "stretch",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "tree",
+    "x": 0.7,
+    "y": 0.66,
+    "scale": 1.0
+   },
+   {
+    "kind": "leaf",
+    "x": 0.56,
+    "y": 0.32,
+    "scale": 0.7
+   },
+   {
+    "kind": "passpigeon",
+    "x": 0.95,
+    "y": 0.2,
+    "scale": 0.6,
+    "tx": 0.1
+   }
+  ],
+  "flash": false,
+  "camera": "static"
+ },
+ {
+  "meaning": "85 If tomorrow morning a ticket to live on Mars landed in your hand...",
+  "bg": "bedroom",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "hold",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "ticket",
+    "x": 0.58,
+    "y": 0.44,
+    "scale": 0.8,
+    "cue": "လက်မှတ်"
+   },
+   {
+    "kind": "suitcase",
+    "x": 0.82,
+    "y": 0.66,
+    "scale": 0.8
+   },
+   {
+    "kind": "clock",
+    "x": 0.86,
+    "y": 0.28,
+    "scale": 0.6
+   }
+  ],
+  "flash": false,
+  "camera": "push-in"
+ },
+ {
+  "meaning": "86 would you leave rain and forests to build a new planet, or stay to protect this Earth?",
+  "bg": "farm",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "think",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "rocket",
+    "x": 0.74,
+    "y": 0.66,
+    "scale": 0.8
+   },
+   {
+    "kind": "tree",
+    "x": 0.22,
+    "y": 0.66,
+    "scale": 0.8
+   },
+   {
+    "kind": "globe",
+    "x": 0.56,
+    "y": 0.3,
+    "scale": 0.6
+   }
+  ],
+  "flash": false,
+  "camera": "pan-right"
+ },
+ {
+  "meaning": "87 And your answer will tell what you value most in life.",
+  "bg": "sunset",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "happy",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "heart",
+    "x": 0.62,
+    "y": 0.32,
+    "scale": 0.9
+   },
+   {
+    "kind": "globe",
+    "x": 0.8,
+    "y": 0.3,
+    "scale": 0.7
+   }
+  ],
+  "flash": false,
+  "camera": "pull-out"
+ }
+]

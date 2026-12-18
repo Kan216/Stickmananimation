@@ -37,6 +37,9 @@ PALETTE = {
   "classroom": {"base": "#efe3c8", "accent": "#2f5d46"},
   "underwater": {"base": "#1d6b93", "accent": "#4fd1a5"},
   "habitat": {"base": "#c9d3da", "accent": "#2f7fb5"},
+  "mars": {"base": "#f0c3b0", "accent": "#c4573a"},
+  "colony": {"base": "#d8d2cc", "accent": "#c77dff"},
+  "space": {"base": "#0b1026", "accent": "#5aa9ee"},
   "sea": {"base": "#bfe0f2", "accent": "#2f7fb5"},
 }
 

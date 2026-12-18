@@ -16,9 +16,9 @@ export const Background: React.FC<{
   // Crisp layers: no blur or vignette, which made the earlier frames look muddy.
   // atmospheric perspective: far layers (factor < 0.5) are veiled with the sky colour so they recede;
   // interiors are left alone, a haze there would wash out the room
-  const haze = kind === "underwater" ? "#1f6f93" : kind === "night" ? "#34405f" : kind === "sunset" ? "#f6c99a" : kind === "snow" ? "#e4eef7" : "#e8f3f9";
+  const haze = kind === "underwater" ? "#1f6f93" : kind === "mars" ? "#e7b6a3" : kind === "space" ? "#0b1026" : kind === "night" ? "#34405f" : kind === "sunset" ? "#f6c99a" : kind === "snow" ? "#e4eef7" : "#e8f3f9";
   // interiors keep their own colours: a haze there would wash out the room
-  const INTERIOR = new Set(["room", "hall", "studio", "bedroom", "kitchen", "plain", "nightroom", "office", "hospital", "factory", "classroom", "habitat"]);
+  const INTERIOR = new Set(["room", "hall", "studio", "bedroom", "kitchen", "plain", "nightroom", "office", "hospital", "factory", "classroom", "habitat", "colony"]);
   const layer = (factor: number, children: React.ReactNode) => (
     <g transform={`translate(${-pan * factor} 0)`}>
       {children}
@@ -46,6 +46,15 @@ export const Background: React.FC<{
             <stop offset="0%" stopColor="#3fa7c9" />
             <stop offset="55%" stopColor="#1d6b93" />
             <stop offset="100%" stopColor="#123f63" />
+          </linearGradient>
+          <linearGradient id="bg-mars-sky" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stopColor="#d9a7b4" />
+            <stop offset="60%" stopColor="#f0c3b0" />
+            <stop offset="100%" stopColor="#f6d6bf" />
+          </linearGradient>
+          <linearGradient id="bg-space" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stopColor="#05081a" />
+            <stop offset="100%" stopColor="#141d3f" />
           </linearGradient>
           <linearGradient id="bg-wood" x1="0" y1="0" x2="0" y2="1">
             <stop offset="0%" stopColor="#f2d2ae" />
@@ -83,6 +92,9 @@ export const Background: React.FC<{
         {kind === "underwater" && <Underwater W={W} H={H} layer={layer} />}
         {kind === "habitat" && <Habitat W={W} H={H} layer={layer} />}
         {kind === "classroom" && <Classroom W={W} H={H} layer={layer} />}
+        {kind === "mars" && <Mars W={W} H={H} layer={layer} />}
+        {kind === "colony" && <Colony W={W} H={H} layer={layer} />}
+        {kind === "space" && <Space W={W} H={H} layer={layer} />}
 
       </svg>
     </AbsoluteFill>
@@ -852,6 +864,157 @@ const Habitat: React.FC<{ W: number; H: number; layer: LayerFn }> = ({ W, H, lay
             <rect key={i} x={-W + i * 120} y={floorY} width={4} height={H - floorY} fill="#4b5560" />
           ))}
           <rect x={-W} y={floorY} width={3 * W} height={H * 0.012} fill="#7a858f" />
+        </>
+      ))}
+    </>
+  );
+};
+
+// Mars: the red desert under a pale pink sky; the Earth as a small blue star high up, far mesas,
+// a far glass-dome colony with a landed rocket, rocks and craters near the front, rust-red ground.
+const MarsEarth: React.FC<{ x: number; y: number }> = ({ x, y }) => (
+  <g>
+    <circle cx={x} cy={y} r={22} fill="#ffffff" opacity={0.25} />
+    <circle cx={x} cy={y} r={9} fill="#5aa9ee" />
+    <circle cx={x - 2} cy={y - 2} r={3} fill="#6fc36a" />
+  </g>
+);
+const Mars: React.FC<{ W: number; H: number; layer: LayerFn }> = ({ W, H, layer }) => {
+  const groundY = H * 0.8;
+  return (
+    <>
+      <rect x={-W} y={0} width={3 * W} height={H} fill="url(#bg-mars-sky)" />
+      {layer(0.05, <MarsEarth x={W * 0.62} y={H * 0.14} />)}
+      {layer(0.15, (
+        <>
+          {[-0.6, -0.1, 0.25, 0.7, 1.2, 1.6].map((fx, i) => (
+            <path key={i} d={`M ${W * fx} ${H * 0.58} l ${W * 0.04} ${-H * (0.09 + (i % 2) * 0.04)} h ${W * 0.12} l ${W * 0.05} ${H * (0.09 + (i % 2) * 0.04)} Z`} fill="#c98a73" />
+          ))}
+          <rect x={-W} y={H * 0.575} width={3 * W} height={H * 0.05} fill="#c47a5e" />
+        </>
+      ))}
+      {layer(0.35, (
+        <>
+          <path d={`M ${W * 0.06} ${H * 0.64} A ${W * 0.08} ${H * 0.1} 0 0 1 ${W * 0.22} ${H * 0.64} Z`} fill="#cfe9f2" opacity={0.6} />
+          {[0.09, 0.12, 0.155, 0.185].map((fx, i) => (
+            <rect key={i} x={W * fx} y={H * (0.585 + (i % 2) * 0.02)} width={W * 0.018} height={H * (0.055 - (i % 2) * 0.02)} fill="#e9e4d8" opacity={0.85} />
+          ))}
+          <path d={`M ${W * 0.06} ${H * 0.64} A ${W * 0.08} ${H * 0.1} 0 0 1 ${W * 0.22} ${H * 0.64}`} fill="none" stroke="#ffffff" strokeWidth={3} />
+          <polygon points={`${W * 0.3},${H * 0.64} ${W * 0.305},${H * 0.55} ${W * 0.31},${H * 0.64}`} fill="#e9e4d8" />
+          <rect x={-W} y={H * 0.635} width={3 * W} height={groundY - H * 0.635} fill="#b8644a" />
+        </>
+      ))}
+      {layer(0.7, (
+        <>
+          {Array.from({ length: 16 }, (_, i) => (
+            <ellipse key={i} cx={-W + i * 230 + (i % 3) * 40} cy={H * (0.7 + (i % 3) * 0.03)} rx={W * (0.03 + (i % 2) * 0.015)} ry={H * 0.012} fill="#9e5139" />
+          ))}
+        </>
+      ))}
+      {layer(1, (
+        <>
+          <rect x={-W} y={groundY} width={3 * W} height={H - groundY} fill="#a9553c" />
+          <rect x={-W} y={groundY} width={3 * W} height={H * 0.012} fill="#c46c4f" />
+          {Array.from({ length: 22 }, (_, i) => (
+            <path key={i} d={`M ${-W + i * 170 + (i % 4) * 30} ${groundY + H * (0.06 + (i % 3) * 0.05)} q 14 -22 30 -6 q 12 -10 18 6 Z`} fill="#7f3b29" />
+          ))}
+        </>
+      ))}
+    </>
+  );
+};
+
+// Colony: inside a Mars dome; a tall curved glass wall looking out on the red desert and the pink sky
+// with the Earth as a blue dot, racks of vegetables under purple grow lights, a pressure panel, a metal floor.
+const Colony: React.FC<{ W: number; H: number; layer: LayerFn }> = ({ W, H, layer }) => {
+  const floorY = H * 0.74;
+  return (
+    <>
+      <rect x={-W} y={0} width={3 * W} height={floorY} fill="#d8d2cc" />
+      {layer(0.35, (
+        <>
+          <path d={`M ${W * 0.3} ${floorY} L ${W * 0.3} ${H * 0.3} Q ${W * 0.62} ${H * -0.08} ${W * 0.94} ${H * 0.3} L ${W * 0.94} ${floorY} Z`} fill="url(#bg-mars-sky)" />
+          <rect x={W * 0.3} y={H * 0.54} width={W * 0.64} height={floorY - H * 0.54} fill="#b8644a" />
+          <path d={`M ${W * 0.3} ${H * 0.56} l ${W * 0.08} ${-H * 0.06} h ${W * 0.1} l ${W * 0.05} ${H * 0.06} Z`} fill="#c98a73" />
+          <path d={`M ${W * 0.7} ${H * 0.56} l ${W * 0.05} ${-H * 0.08} h ${W * 0.08} l ${W * 0.06} ${H * 0.08} Z`} fill="#c98a73" />
+          <MarsEarth x={W * 0.74} y={H * 0.2} />
+          {[0.46, 0.62, 0.78].map((fx, i) => (
+            <line key={i} x1={W * fx} y1={floorY} x2={W * fx} y2={H * (i === 1 ? 0.07 : 0.13)} stroke="#8a96a1" strokeWidth={10} />
+          ))}
+          <path d={`M ${W * 0.3} ${floorY} L ${W * 0.3} ${H * 0.3} Q ${W * 0.62} ${H * -0.08} ${W * 0.94} ${H * 0.3} L ${W * 0.94} ${floorY}`} fill="none" stroke="#8a96a1" strokeWidth={22} />
+          <line x1={W * 0.3} y1={H * 0.42} x2={W * 0.94} y2={H * 0.42} stroke="#8a96a1" strokeWidth={8} />
+          <polygon points={`${W * 0.5},${H * 0.12} ${W * 0.55},${H * 0.1} ${W * 0.42},${floorY} ${W * 0.37},${floorY}`} fill="#ffffff" opacity={0.12} />
+          <rect x={W * 0.04} y={H * 0.12} width={W * 0.2} height={H * 0.035} rx={6} fill="#5d6873" />
+          {[0.07, 0.13, 0.19].map((fx, i) => (
+            <g key={i}>
+              <rect x={W * (fx - 0.025)} y={H * 0.155} width={W * 0.05} height={H * 0.02} fill="#c77dff" />
+              <polygon points={`${W * (fx - 0.025)},${H * 0.175} ${W * (fx + 0.025)},${H * 0.175} ${W * (fx + 0.05)},${H * 0.42} ${W * (fx - 0.05)},${H * 0.42}`} fill="#c77dff" opacity={0.18} />
+            </g>
+          ))}
+          {[0.42, 0.56].map((fy, j) => (
+            <g key={j}>
+              <rect x={W * 0.02} y={H * fy} width={W * 0.23} height={H * 0.018} fill="#8a96a1" />
+              {Array.from({ length: 7 }, (_, i) => (
+                <g key={i} transform={`translate(${W * (0.04 + i * 0.03)} ${H * fy})`}>
+                  <path d="M 0 0 q -14 -20 -4 -34 q 4 14 4 34 q 2 -24 14 -30 q 2 18 -14 30" fill={i % 2 ? "#4fae78" : "#3e9a6a"} />
+                </g>
+              ))}
+            </g>
+          ))}
+        </>
+      ))}
+      {layer(0.7, (
+        <>
+          <rect x={-W} y={H * 0.02} width={3 * W} height={H * 0.03} fill="#9aa5ae" />
+          {Array.from({ length: 8 }, (_, i) => (
+            <rect key={i} x={-W + i * 420} y={H * 0.05} width={W * 0.01} height={floorY - H * 0.05} fill="#b9b1aa" />
+          ))}
+        </>
+      ))}
+      {layer(1, (
+        <>
+          <rect x={-W} y={floorY} width={3 * W} height={H - floorY} fill="#6b6f78" />
+          {Array.from({ length: 30 }, (_, i) => (
+            <rect key={i} x={-W + i * 120} y={floorY} width={4} height={H - floorY} fill="#585c64" />
+          ))}
+          <rect x={-W} y={floorY} width={3 * W} height={H * 0.012} fill="#8a8f98" />
+        </>
+      ))}
+    </>
+  );
+};
+
+// Space: deep navy-black with stars; the blue Earth rising at the lower left, the small red Mars far
+// to the right, and a walkway of an orbiting station along the bottom for the cast to stand on.
+const Space: React.FC<{ W: number; H: number; layer: LayerFn }> = ({ W, H, layer }) => {
+  const groundY = H * 0.8;
+  return (
+    <>
+      <rect x={-W} y={0} width={3 * W} height={H} fill="url(#bg-space)" />
+      {layer(0.05, (
+        <>
+          {Array.from({ length: 90 }, (_, i) => (
+            <circle key={i} cx={-W + ((i * 397) % (3 * W))} cy={(i * 211) % (H * 0.78)} r={1 + (i % 3)} fill="#ffffff" opacity={0.4 + (i % 4) * 0.15} />
+          ))}
+          <circle cx={W * 0.86} cy={H * 0.2} r={26} fill="#c4573a" />
+          <circle cx={W * 0.855} cy={H * 0.19} r={8} fill="#a9462f" />
+        </>
+      ))}
+      {layer(0.15, (
+        <>
+          <circle cx={W * 0.12} cy={H * 0.86} r={H * 0.42} fill="#2f7fb5" />
+          <path d={`M ${W * 0.0} ${H * 0.6} q ${W * 0.06} ${-H * 0.06} ${W * 0.12} ${H * 0.02} q ${W * 0.04} ${H * 0.08} ${-W * 0.03} ${H * 0.12} q ${-W * 0.08} ${H * 0.02} ${-W * 0.09} ${-H * 0.14} Z`} fill="#4f9d69" />
+          <path d={`M ${W * 0.18} ${H * 0.5} q ${W * 0.06} ${H * 0.02} ${W * 0.07} ${H * 0.1} q ${-W * 0.04} ${H * 0.04} ${-W * 0.07} ${-H * 0.02} Z`} fill="#4f9d69" />
+          <circle cx={W * 0.12} cy={H * 0.86} r={H * 0.42 + 10} fill="none" stroke="#8fd0ff" strokeWidth={10} opacity={0.45} />
+        </>
+      ))}
+      {layer(1, (
+        <>
+          <rect x={-W} y={groundY} width={3 * W} height={H - groundY} fill="#3a4152" />
+          <rect x={-W} y={groundY} width={3 * W} height={H * 0.014} fill="#9aa5ae" />
+          {Array.from({ length: 30 }, (_, i) => (
+            <rect key={i} x={-W + i * 120} y={groundY + H * 0.03} width={60} height={H * 0.025} rx={4} fill="#4fd1a5" opacity={0.35} />
+          ))}
         </>
       ))}
     </>

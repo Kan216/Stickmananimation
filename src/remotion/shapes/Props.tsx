@@ -785,6 +785,98 @@ const SHAPES: Record<string, (accent: string) => React.ReactNode> = {
       <rect x={-140} y={-6} width={280} height={14} rx={6} fill="#5d6873" />
     </>
   ),
+  rocket: () => (
+    <>
+      <path d="M -60 40 Q -70 70 -40 110 L -30 110 Q -40 70 -30 40 Z" fill="#f2a33a" />
+      <path d="M 60 40 Q 70 70 40 110 L 30 110 Q 40 70 30 40 Z" fill="#f2a33a" />
+      <path d="M -26 110 Q 0 190 26 110 Z" fill="#ffb02e" />
+      <path d="M -14 110 Q 0 160 14 110 Z" fill="#fff1a8" />
+      <path d="M -36 110 L -36 -60 Q 0 -170 36 -60 L 36 110 Z" fill="#eef1f4" />
+      <path d="M 10 110 L 10 -110 Q 30 -80 36 -60 L 36 110 Z" fill="#cdd5dc" />
+      <path d="M -36 -60 Q 0 -170 36 -60 Q 0 -78 -36 -60 Z" fill="#d1473a" />
+      <circle cx={0} cy={-20} r={16} fill="#5aa9ee" stroke="#5d6873" strokeWidth={6} />
+      <path d="M -36 50 L -66 104 L -36 96 Z" fill="#d1473a" />
+      <path d="M 36 50 L 66 104 L 36 96 Z" fill="#b83a2f" />
+      <rect x={-36} y={40} width={72} height={10} fill="#d1473a" />
+    </>
+  ),
+  rover: () => (
+    <>
+      <rect x={-90} y={-70} width={180} height={44} rx={8} fill="#eef1f4" />
+      <rect x={-90} y={-38} width={180} height={12} fill="#cdd5dc" />
+      <rect x={-70} y={-110} width={110} height={10} fill="#3b6fd6" />
+      <rect x={-70} y={-110} width={110} height={10} fill="none" stroke="#27509e" strokeWidth={3} />
+      <line x1={-15} y1={-100} x2={-15} y2={-70} stroke="#5d6873" strokeWidth={5} />
+      <line x1={60} y1={-70} x2={70} y2={-120} stroke="#5d6873" strokeWidth={5} />
+      <rect x={60} y={-136} width={26} height={18} rx={4} fill="#5d6873" />
+      <circle cx={80} cy={-127} r={5} fill="#9fd3ff" />
+      {[-66, 0, 66].map((x, i) => (
+        <g key={i}>
+          <line x1={x} y1={-26} x2={x} y2={-14} stroke="#5d6873" strokeWidth={6} />
+          <circle cx={x} cy={-18} r={18} fill="#3a3f4a" />
+          <circle cx={x} cy={-18} r={7} fill="#9aa5ae" />
+        </g>
+      ))}
+    </>
+  ),
+  spacesuit: () => (
+    <>
+      <rect x={-6} y={-30} width={12} height={30} fill="#5d6873" />
+      <rect x={-40} y={-6} width={80} height={10} rx={4} fill="#5d6873" />
+      <rect x={-34} y={-160} width={68} height={92} rx={18} fill="#f4f4f0" />
+      <rect x={-34} y={-150} width={68} height={10} fill="#f2a33a" />
+      <rect x={-14} y={-126} width={28} height={20} rx={4} fill="#9aa5ae" />
+      <circle cx={-6} cy={-116} r={3} fill="#d1473a" /><circle cx={6} cy={-116} r={3} fill="#4fd1a5" />
+      <rect x={-56} y={-156} width={20} height={70} rx={10} fill="#e6e6e0" />
+      <rect x={36} y={-156} width={20} height={70} rx={10} fill="#e6e6e0" />
+      <rect x={-30} y={-72} width={26} height={42} rx={8} fill="#e6e6e0" />
+      <rect x={4} y={-72} width={26} height={42} rx={8} fill="#e6e6e0" />
+      <circle cx={0} cy={-196} r={40} fill="#f4f4f0" />
+      <ellipse cx={0} cy={-194} rx={28} ry={24} fill="#f2a33a" />
+      <ellipse cx={-9} cy={-202} rx={8} ry={6} fill="#ffe3a8" opacity={0.8} />
+    </>
+  ),
+  redplanet: () => (
+    <>
+      <circle cx={0} cy={0} r={70} fill="#c4573a" />
+      <path d="M -60 -20 Q -20 -36 30 -24 Q 50 -18 66 -26" stroke="#a9462f" strokeWidth={10} fill="none" />
+      <path d="M -64 16 Q -10 28 40 14" stroke="#d9785a" strokeWidth={8} fill="none" />
+      <circle cx={-24} cy={32} r={10} fill="#a9462f" />
+      <circle cx={30} cy={-46} r={7} fill="#a9462f" />
+      <ellipse cx={0} cy={-64} rx={22} ry={7} fill="#f4efe4" />
+      <circle cx={0} cy={0} r={70} fill="none" stroke="#e7b6a3" strokeWidth={4} opacity={0.6} />
+    </>
+  ),
+  oxygen: () => (
+    <>
+      <rect x={-34} y={-150} width={68} height={150} rx={30} fill="#5aa9ee" />
+      <rect x={-34} y={-110} width={68} height={40} fill="#eef1f4" />
+      <text x={0} y={-80} fontSize={30} fontWeight={900} textAnchor="middle" fill="#27509e" fontFamily="sans-serif">O₂</text>
+      <rect x={-12} y={-176} width={24} height={28} fill="#9aa5ae" />
+      <circle cx={0} cy={-186} r={16} fill="#5d6873" />
+      <path d="M 12 -168 q 40 0 40 40" stroke="#5d6873" strokeWidth={6} fill="none" />
+    </>
+  ),
+  eggbasket: () => (
+    <>
+      {[[-40, -40], [-12, -50], [16, -46], [42, -38], [-26, -26], [4, -28], [30, -24]].map(([x, y], i) => (
+        <ellipse key={i} cx={x} cy={y} rx={17} ry={22} fill={i % 2 ? "#fbf3e2" : "#f4e1c4"} stroke="#c9b08a" strokeWidth={2} />
+      ))}
+      <path d="M -76 -26 L 76 -26 L 60 30 L -60 30 Z" fill="#c68b4e" />
+      {[-12, 4, 18].map((y, i) => <line key={i} x1={-72 + i * 3} y1={y} x2={72 - i * 3} y2={y} stroke="#9a6a3a" strokeWidth={4} />)}
+      <path d="M -70 -26 Q 0 -130 70 -26" stroke="#9a6a3a" strokeWidth={8} fill="none" />
+    </>
+  ),
+  ticket: () => (
+    <>
+      <path d="M -110 -50 H 110 V -16 A 16 16 0 0 0 110 16 V 50 H -110 V 16 A 16 16 0 0 0 -110 -16 Z" fill="#ffe27a" stroke="#c9a23a" strokeWidth={4} />
+      <line x1={50} y1={-46} x2={50} y2={46} stroke="#c9a23a" strokeWidth={4} strokeDasharray="8 7" />
+      <circle cx={-56} cy={0} r={26} fill="#c4573a" />
+      <path d="M -24 -10 h 56 M -24 10 h 40" stroke="#8a6a1e" strokeWidth={7} strokeLinecap="round" />
+      <path d="M 66 14 L 80 -22 L 94 14 Z" fill="#d1473a" />
+      <rect x={76} y={14} width={8} height={12} fill="#f2a33a" />
+    </>
+  ),
   submarine: () => (
     <>
       <ellipse cx={0} cy={0} rx={110} ry={38} fill="#f2c14e" />
@@ -1096,7 +1188,7 @@ export const WaveArcs: React.FC<{ x: number; y: number; scale: number; delay: nu
 
 // Props that stand on the floor. BASE is the distance from the shape's origin down to
 // the floor, so the prop's bottom sits on the ground line instead of hovering.
-export const GROUNDED: Record<string, number> = { house: 80, truck: 50, car: 40, table: 88, lamp: 80, plant: 50, tree: 90, pagoda: 90, chair: 40, dog: 50, cat: 48, cow: 52, pig: 48, chicken: 38, goat: 48, horse: 60, elephant: 56, turtle: 28, bed: 32, cage: 50, tv: 48, wall: 50, tiger: 52, factory: 70, train: 46, robot: 74, mat: 10, hospital: 80, family: 60, stall: 50, bag: 46, desk: 60, briefcase: 40, sofa: 22, whale: 28, tower: 90, lotus: 30, suitcase: 40, shutter: 60, pole: 80, ship: 30, shop: 60, shovel: 46, laptop: 44, fridge: 20, flame: 80, cart: 46, parcel: 40, bookshelf: 20, coral: 0, seaweed: 0, dome: 8 };
+export const GROUNDED: Record<string, number> = { house: 80, truck: 50, car: 40, table: 88, lamp: 80, plant: 50, tree: 90, pagoda: 90, chair: 40, dog: 50, cat: 48, cow: 52, pig: 48, chicken: 38, goat: 48, horse: 60, elephant: 56, turtle: 28, bed: 32, cage: 50, tv: 48, wall: 50, tiger: 52, factory: 70, train: 46, robot: 74, mat: 10, hospital: 80, family: 60, stall: 50, bag: 46, desk: 60, briefcase: 40, sofa: 22, whale: 28, tower: 90, lotus: 30, suitcase: 40, shutter: 60, pole: 80, ship: 30, shop: 60, shovel: 46, laptop: 44, fridge: 20, flame: 80, cart: 46, parcel: 40, bookshelf: 20, coral: 0, seaweed: 0, dome: 8, rocket: 110, rover: 0, spacesuit: 4, oxygen: 0, flag: 20, snowpile: 24, mirror: 66, plastic: 46 };
 
 // Gravity drop with one damped bounce and a squash on impact. Returns a vertical offset
 // (negative = above the floor) and the squash factor for that instant.
