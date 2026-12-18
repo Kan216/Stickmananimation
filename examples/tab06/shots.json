@@ -200,7 +200,7 @@
     "kind": "dome",
     "x": 0.86,
     "y": 0.66,
-    "scale": 0.8
+    "scale": 1.1
    }
   ],
   "flash": false,
@@ -232,7 +232,7 @@
       "kind": "dome",
       "x": 0.86,
       "y": 0.66,
-      "scale": 0.8
+      "scale": 1.1
      }
     ],
     "bg": "mars",
@@ -282,7 +282,7 @@
     "kind": "flag",
     "x": 0.64,
     "y": 0.66,
-    "scale": 0.9,
+    "scale": 1.2,
     "cue": "၁၉၆၉"
    },
    {
@@ -315,7 +315,7 @@
       "kind": "flag",
       "x": 0.64,
       "y": 0.66,
-      "scale": 0.9,
+      "scale": 1.2,
       "cue": "၁၉၆၉"
      },
      {
@@ -599,7 +599,7 @@
     "kind": "flag",
     "x": 0.62,
     "y": 0.66,
-    "scale": 0.9
+    "scale": 1.2
    },
    {
     "kind": "redplanet",
@@ -661,7 +661,7 @@
     "kind": "dome",
     "x": 0.62,
     "y": 0.66,
-    "scale": 1.0
+    "scale": 1.1
    },
    {
     "kind": "family",
@@ -687,7 +687,7 @@
       "kind": "dome",
       "x": 0.62,
       "y": 0.66,
-      "scale": 1.0
+      "scale": 1.1
      },
      {
       "kind": "family",
@@ -1304,7 +1304,7 @@
       "kind": "dome",
       "x": 0.66,
       "y": 0.66,
-      "scale": 1.0
+      "scale": 1.1
      },
      {
       "kind": "gauge",
@@ -1363,11 +1363,11 @@
     "kind": "dome",
     "x": 0.68,
     "y": 0.66,
-    "scale": 1.0
+    "scale": 1.1
    },
    {
     "kind": "crowd",
-    "x": 0.84,
+    "x": 0.76,
     "y": 0.66,
     "scale": 0.7
    }
@@ -1432,7 +1432,7 @@
     "kind": "flag",
     "x": 0.9,
     "y": 0.66,
-    "scale": 0.7
+    "scale": 1.2
    }
   ],
   "flash": false,
@@ -1465,7 +1465,7 @@
       "kind": "flag",
       "x": 0.9,
       "y": 0.66,
-      "scale": 0.7
+      "scale": 1.2
      }
     ],
     "bg": "hall",
@@ -1488,7 +1488,7 @@
       "scale": 0.8
      },
      {
-      "kind": "closed",
+      "kind": "chain",
       "x": 0.8,
       "y": 0.34,
       "scale": 0.7
@@ -1637,7 +1637,7 @@
     "kind": "flag",
     "x": 0.8,
     "y": 0.66,
-    "scale": 0.8
+    "scale": 1.2
    }
   ],
   "flash": false,
@@ -1986,7 +1986,7 @@
       "kind": "dome",
       "x": 0.7,
       "y": 0.66,
-      "scale": 1.0
+      "scale": 1.1
      },
      {
       "kind": "family",
@@ -2222,7 +2222,7 @@
       "kind": "dome",
       "x": 0.74,
       "y": 0.66,
-      "scale": 1.0
+      "scale": 1.1
      },
      {
       "kind": "gradcap",
@@ -2258,7 +2258,7 @@
     "kind": "dome",
     "x": 0.74,
     "y": 0.66,
-    "scale": 1.0
+    "scale": 1.1
    },
    {
     "kind": "gradcap",
@@ -2556,7 +2556,7 @@
     "kind": "flag",
     "x": 0.56,
     "y": 0.66,
-    "scale": 0.9
+    "scale": 1.2
    },
    {
     "kind": "redplanet",
@@ -2569,7 +2569,7 @@
     "kind": "dome",
     "x": 0.9,
     "y": 0.66,
-    "scale": 0.6
+    "scale": 1.1
    }
   ],
   "flash": false,
@@ -2782,7 +2782,7 @@
    },
    {
     "kind": "crowd",
-    "x": 0.84,
+    "x": 0.76,
     "y": 0.66,
     "scale": 0.7
    }
@@ -2814,7 +2814,7 @@
      },
      {
       "kind": "crowd",
-      "x": 0.84,
+      "x": 0.76,
       "y": 0.66,
       "scale": 0.7
      }
@@ -2934,7 +2934,7 @@
      },
      {
       "kind": "crowd",
-      "x": 0.86,
+      "x": 0.76,
       "y": 0.66,
       "scale": 0.6
      }
@@ -3087,7 +3087,7 @@
       "kind": "dome",
       "x": 0.9,
       "y": 0.66,
-      "scale": 0.6
+      "scale": 1.1
      }
     ],
     "bg": "mars",
@@ -3389,7 +3389,7 @@
     "kind": "flag",
     "x": 0.86,
     "y": 0.66,
-    "scale": 0.7
+    "scale": 1.2
    }
   ],
   "flash": false,
@@ -3417,7 +3417,7 @@
     "kind": "flag",
     "x": 0.5,
     "y": 0.66,
-    "scale": 0.8
+    "scale": 1.2
    },
    {
     "kind": "gauge",
@@ -3449,7 +3449,7 @@
       "kind": "flag",
       "x": 0.5,
       "y": 0.66,
-      "scale": 0.8
+      "scale": 1.2
      },
      {
       "kind": "gauge",
@@ -3681,7 +3681,7 @@
     "kind": "flag",
     "x": 0.52,
     "y": 0.66,
-    "scale": 0.9
+    "scale": 1.2
    },
    {
     "kind": "wall",
@@ -3693,7 +3693,7 @@
     "kind": "flag",
     "x": 0.9,
     "y": 0.66,
-    "scale": 0.7
+    "scale": 1.2
    }
   ],
   "flash": false,
@@ -3713,7 +3713,7 @@
       "kind": "flag",
       "x": 0.52,
       "y": 0.66,
-      "scale": 0.9
+      "scale": 1.2
      },
      {
       "kind": "wall",
@@ -3725,7 +3725,7 @@
       "kind": "flag",
       "x": 0.9,
       "y": 0.66,
-      "scale": 0.7
+      "scale": 1.2
      }
     ],
     "bg": "mars",
@@ -3751,7 +3751,7 @@
       "kind": "flag",
       "x": 0.52,
       "y": 0.66,
-      "scale": 0.8
+      "scale": 1.2
      },
      {
       "kind": "wall",
@@ -3943,11 +3943,11 @@
     "kind": "flag",
     "x": 0.66,
     "y": 0.66,
-    "scale": 1.0
+    "scale": 1.2
    },
    {
     "kind": "crowd",
-    "x": 0.86,
+    "x": 0.76,
     "y": 0.66,
     "scale": 0.6
    }
@@ -3975,11 +3975,11 @@
       "kind": "flag",
       "x": 0.66,
       "y": 0.66,
-      "scale": 1.0
+      "scale": 1.2
      },
      {
       "kind": "crowd",
-      "x": 0.86,
+      "x": 0.76,
       "y": 0.66,
       "scale": 0.6
      }
@@ -4497,7 +4497,7 @@
       "kind": "dome",
       "x": 0.84,
       "y": 0.66,
-      "scale": 0.8
+      "scale": 1.1
      }
     ],
     "bg": "mars",
@@ -4629,7 +4629,7 @@
      },
      {
       "kind": "crowd",
-      "x": 0.82,
+      "x": 0.76,
       "y": 0.66,
       "scale": 0.6
      }
@@ -4657,7 +4657,7 @@
       "kind": "flag",
       "x": 0.5,
       "y": 0.66,
-      "scale": 0.8
+      "scale": 1.2
      },
      {
       "kind": "oxygen",
@@ -4859,7 +4859,7 @@
     "kind": "dome",
     "x": 0.8,
     "y": 0.66,
-    "scale": 0.9
+    "scale": 1.1
    }
   ],
   "flash": false,

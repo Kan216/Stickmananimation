@@ -315,7 +315,7 @@ BEATS = {
          B([C("P", 0.30, "sad", 1)], [P("sun", 0.84, 0.20, 1.0), P("rover", 0.66, 0.66, 0.7)], "mars", "push-in"),
          B([C("P", 0.40, "point", 1)], [P("dome", 0.66, 0.66, 1.0), P("gauge", 0.88, 0.30, 0.6)], "mars", "pull-out")],
     23: [R(23, camera="push-in"),
-         B([C("P", 0.40, "point", 1)], [P("moon", 0.62, 0.26, 0.8), P("closed", 0.80, 0.34, 0.7), P("redplanet", 0.90, 0.20, 0.5)], "space", "pan-right")],
+         B([C("P", 0.40, "point", 1)], [P("moon", 0.62, 0.26, 0.8), P("chain", 0.80, 0.34, 0.7), P("redplanet", 0.90, 0.20, 0.5)], "space", "pan-right")],
     24: [R(24, camera="push-in"),
          B([C("P", 0.30, "think", 1)], [P("tower", 0.60, 0.66, 0.8), P("shovel", 0.80, 0.66, 0.8)], "mars", "pan-left")],
     28: [R(28, camera="push-in"),
@@ -390,6 +390,18 @@ def fit_habitat(entry, bg):
             p["x"] = slot.pop(0)
 
 
+def fit_props(entry, bg):
+    """Grid review fixes: the crowd's four figures fit inside the frame, glass domes on the Mars ground
+    stand clear of the caption band, and planted flags are big enough to read."""
+    for p in entry["props"]:
+        if p["kind"] == "crowd":
+            p["x"] = min(p["x"], 0.76)
+        elif p["kind"] == "dome" and bg == "mars":
+            p["scale"] = max(p["scale"], 1.1)
+        elif p["kind"] == "flag":
+            p["scale"] = max(p["scale"], 1.2)
+
+
 def lay_on_furniture(entry, bg):
     """A lying or sleeping figure lies on the bed or sofa in its scene, not on the floor in front of it."""
     for ch in entry["characters"]:
@@ -408,10 +420,12 @@ def lay_on_furniture(entry, bg):
 if __name__ == "__main__":
     for s in SHOTS:
         fit_habitat(s, s["bg"])
+        fit_props(s, s["bg"])
         lay_on_furniture(s, s["bg"])
     for i, bl in BEATS.items():
         for b in bl:
             fit_habitat(b, b.get("bg", SHOTS[i]["bg"]))
+            fit_props(b, b.get("bg", SHOTS[i]["bg"]))
             lay_on_furniture(b, b.get("bg", SHOTS[i]["bg"]))
     for i, s in enumerate(SHOTS):
         s["camera"] = CAMS[i % len(CAMS)]
