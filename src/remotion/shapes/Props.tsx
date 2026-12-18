@@ -66,7 +66,7 @@ const SHAPES: Record<string, (accent: string) => React.ReactNode> = {
       <circle r={42} fill="#f2c14e" />
     </>
   ),
-  moon: (accent) => <path d="M 0 -45 A 45 45 0 1 0 0 45 A 34 34 0 1 1 0 -45 Z" fill={accent} />,
+  moon: (accent) => <path d="M 0 -45 A 45 45 0 1 0 0 45 A 60 60 0 0 1 0 -45 Z" fill={accent} />,
   heart: () => <path d="M 0 40 C -70 -10 -40 -60 0 -25 C 40 -60 70 -10 0 40 Z" fill="#d1473a" />,
   flame: () => <path d="M 0 -60 C 30 -20 40 10 25 40 C 10 60 -25 60 -35 35 C -45 10 -20 -10 0 -60 Z" fill="#f2723d" />,
   truck: () => (
