@@ -38,6 +38,8 @@ const PALETTES: Record<BackgroundKind, { base: string; accent: string }> = {
   camp: { base: "#1c2540", accent: "#f4e7b5" },
   oldtown: { base: "#f3e3c3", accent: "#c9573a" },
   warzone: { base: "#5a4a48", accent: "#f2793a" },
+  market: { base: "#f6e3c0", accent: "#d1473a" },
+  teashop: { base: "#cfe3cf", accent: "#a8763e" },
   sea: { base: "#bfe0f2", accent: "#2f7fb5" },
   classroom: { base: "#efe3c8", accent: "#2f5d46" },
 };

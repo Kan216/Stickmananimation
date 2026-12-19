@@ -1085,6 +1085,110 @@ const SHAPES: Record<string, (accent: string) => React.ReactNode> = {
       <rect x={40} y={-104} width={110} height={14} rx={5} fill="#5a6849" />
     </>
   ),
+  bowl: () => (
+    <>
+      {[-20, 0, 20].map((x, i) => <path key={i} d={`M ${x} -70 q -10 -16 0 -32 q 10 -16 0 -32`} stroke="#cdd5dc" strokeWidth={5} fill="none" opacity={0.7} />)}
+      <path d="M -70 -50 Q -66 10 0 10 Q 66 10 70 -50 Z" fill="#f4f1ea" stroke="#3b6fa8" strokeWidth={4} />
+      <ellipse cx={0} cy={-50} rx={70} ry={14} fill="#e8a64a" />
+      {[-30, 0, 26].map((x, i) => <ellipse key={i} cx={x} cy={-52} rx={12} ry={5} fill={i === 1 ? "#4f9d69" : "#f7e6a6"} />)}
+      <path d="M -60 -30 Q 0 -20 60 -30" stroke="#3b6fa8" strokeWidth={3} fill="none" />
+    </>
+  ),
+  ricepot: () => (
+    <>
+      <rect x={-70} y={-80} width={140} height={80} rx={18} fill="#cdd5dc" stroke="#8a8f98" strokeWidth={4} />
+      <ellipse cx={0} cy={-80} rx={74} ry={14} fill="#b5bcc3" />
+      <rect x={-12} y={-102} width={24} height={14} rx={6} fill="#5d6873" />
+      <rect x={-96} y={-62} width={26} height={10} rx={5} fill="#5d6873" /><rect x={70} y={-62} width={26} height={10} rx={5} fill="#5d6873" />
+      <rect x={-40} y={-40} width={80} height={14} rx={4} fill="#3b6fa8" />
+    </>
+  ),
+  teacup: () => (
+    <>
+      {[-10, 10].map((x, i) => <path key={i} d={`M ${x} -70 q -8 -14 0 -28 q 8 -14 0 -28`} stroke="#cdd5dc" strokeWidth={4} fill="none" opacity={0.7} />)}
+      <ellipse cx={0} cy={4} rx={60} ry={10} fill="#e8e4dc" stroke="#8a8f98" strokeWidth={3} />
+      <path d="M -36 -60 L -28 0 L 28 0 L 36 -60 Z" fill="#ffffff" stroke="#8a8f98" strokeWidth={3} />
+      <path d="M -33 -40 L -29 -4 L 29 -4 L 33 -40 Z" fill="#c98a4a" />
+      <path d="M 34 -48 q 26 0 22 20 q -4 14 -24 10" stroke="#8a8f98" strokeWidth={6} fill="none" />
+    </>
+  ),
+  plate: () => (
+    <>
+      <ellipse cx={0} cy={0} rx={90} ry={22} fill="#f4f1ea" stroke="#8a8f98" strokeWidth={4} />
+      <ellipse cx={-20} cy={-10} rx={40} ry={14} fill="#ffffff" />
+      {Array.from({ length: 10 }, (_, i) => <ellipse key={i} cx={-44 + (i % 5) * 12} cy={-14 + Math.floor(i / 5) * 8} rx={6} ry={3} fill="#efe9dc" />)}
+      <ellipse cx={34} cy={-10} rx={30} ry={11} fill="#c9573a" />
+      <ellipse cx={30} cy={-12} rx={10} ry={4} fill="#4f9d69" />
+    </>
+  ),
+  cell: () => (
+    <>
+      <ellipse cx={0} cy={-70} rx={90} ry={66} fill="#f6c3c8" stroke="#d1737f" strokeWidth={6} />
+      <circle cx={-10} cy={-76} r={24} fill="#9c4a8a" />
+      {[[-56, -50], [40, -100], [50, -40]].map(([x, y], i) => <ellipse key={i} cx={x} cy={y} rx={20} ry={9} fill="#e2793a" transform={`rotate(${i * 40} ${x} ${y})`} />)}
+      <path d="M 52 -118 l -14 26 h 14 l -10 24" stroke="#f2c14e" strokeWidth={6} fill="none" />
+    </>
+  ),
+  sheaf: () => (
+    <>
+      {Array.from({ length: 9 }, (_, i) => {
+        const a = (i - 4) * 7;
+        return <g key={i} transform={`rotate(${a} 0 -40)`}><line x1={0} y1={0} x2={0} y2={-150} stroke="#c9a23a" strokeWidth={4} />{[0, 1, 2, 3].map((k) => <ellipse key={k} cx={k % 2 ? 6 : -6} cy={-120 - k * 10} rx={5} ry={9} fill="#e2b33c" />)}</g>;
+      })}
+      <rect x={-22} y={-56} width={44} height={14} rx={4} fill="#8a5a2e" />
+    </>
+  ),
+  tablet: () => (
+    <>
+      <path d="M -60 -120 Q -66 -60 -58 0 L 58 4 Q 66 -60 60 -118 Z" fill="#c9a27a" stroke="#8a6a4e" strokeWidth={4} />
+      {Array.from({ length: 6 }, (_, r) => Array.from({ length: 5 }, (_, c) => (
+        <path key={`${r}-${c}`} d={`M ${-44 + c * 20} ${-104 + r * 18} l 8 4 l -8 4`} stroke="#6b4a32" strokeWidth={3} fill="none" />
+      )))}
+    </>
+  ),
+  almsbowl: () => (
+    <>
+      <path d="M -60 -50 Q -60 6 0 6 Q 60 6 60 -50 Z" fill="#2c2628" />
+      <ellipse cx={0} cy={-50} rx={60} ry={12} fill="#4a3f40" />
+      <path d="M -50 -90 Q 0 -120 50 -90 L 44 -56 Q 0 -70 -44 -56 Z" fill="#2c2628" />
+      <circle cx={0} cy={-108} r={8} fill="#c99a2e" />
+      <rect x={-70} y={-4} width={140} height={10} rx={5} fill="#b0702e" />
+    </>
+  ),
+  cake: () => (
+    <>
+      <rect x={-80} y={-60} width={160} height={60} rx={8} fill="#f6d6c8" />
+      <rect x={-56} y={-110} width={112} height={50} rx={8} fill="#fbe7de" />
+      <path d="M -80 -50 q 20 14 40 0 q 20 14 40 0 q 20 14 40 0 q 20 14 40 0" stroke="#ffffff" strokeWidth={6} fill="none" />
+      {[-30, 0, 30].map((x, i) => <g key={i}><rect x={x - 4} y={-140} width={8} height={30} fill={["#3b6fa8", "#d1473a", "#4f9d69"][i]} /><path d={`M ${x} -150 q -6 -8 0 -16 q 6 8 0 16`} fill="#f2a33a" /></g>)}
+      <ellipse cx={0} cy={2} rx={96} ry={10} fill="#cdd5dc" />
+    </>
+  ),
+  stove: () => (
+    <>
+      <rect x={-90} y={-60} width={180} height={60} rx={6} fill="#5d6873" />
+      <rect x={-90} y={-66} width={180} height={10} fill="#8a8f98" />
+      {[-44, 44].map((x, i) => <g key={i}><ellipse cx={x} cy={-70} rx={30} ry={8} fill="#2c2628" /><ellipse cx={x} cy={-72} rx={20} ry={5} fill="#3b6fd6" opacity={i ? 0.25 : 0.15} /></g>)}
+      {[-50, 0, 50].map((x, i) => <circle key={`k${i}`} cx={x} cy={-30} r={9} fill="#cdd5dc" />)}
+    </>
+  ),
+  lowtable: () => (
+    <>
+      <ellipse cx={0} cy={-40} rx={130} ry={24} fill="#8a5a2e" />
+      <rect x={-130} y={-40} width={260} height={12} fill="#6b4a32" />
+      <rect x={-90} y={-30} width={14} height={30} fill="#6b4a32" /><rect x={76} y={-30} width={14} height={30} fill="#6b4a32" />
+      {[-70, 0, 70].map((x, i) => <g key={i}><ellipse cx={x} cy={-48} rx={26} ry={7} fill="#f4f1ea" /><ellipse cx={x} cy={-50} rx={16} ry={4} fill={["#c9573a", "#4f9d69", "#e2a53c"][i]} /></g>)}
+    </>
+  ),
+  veg: () => (
+    <>
+      <path d="M -80 -60 L -64 0 L 64 0 L 80 -60 Z" fill="#b0803e" />
+      {[0, 1, 2].map((k) => <line key={k} x1={-74} y1={-44 + k * 16} x2={74} y2={-44 + k * 16} stroke="#8a5a2e" strokeWidth={3} />)}
+      <circle cx={-44} cy={-70} r={20} fill="#d1473a" /><circle cx={-10} cy={-74} r={22} fill="#7aa64a" />
+      <path d="M 20 -64 L 60 -100" stroke="#e2793a" strokeWidth={14} strokeLinecap="round" /><path d="M 60 -100 l 10 -16 M 60 -100 l 16 -6" stroke="#4f9d69" strokeWidth={5} />
+      <ellipse cx={40} cy={-66} rx={20} ry={12} fill="#9c5aa8" />
+    </>
+  ),
   submarine: () => (
     <>
       <ellipse cx={0} cy={0} rx={110} ry={38} fill="#f2c14e" />
@@ -1396,7 +1500,7 @@ export const WaveArcs: React.FC<{ x: number; y: number; scale: number; delay: nu
 
 // Props that stand on the floor. BASE is the distance from the shape's origin down to
 // the floor, so the prop's bottom sits on the ground line instead of hovering.
-export const GROUNDED: Record<string, number> = { house: 80, truck: 50, car: 40, table: 88, lamp: 80, plant: 50, tree: 90, pagoda: 90, chair: 40, dog: 50, cat: 48, cow: 52, pig: 48, chicken: 38, goat: 48, horse: 60, elephant: 56, turtle: 28, bed: 32, cage: 50, tv: 48, wall: 50, tiger: 52, factory: 70, train: 46, robot: 74, mat: 10, hospital: 80, family: 60, stall: 50, bag: 46, desk: 60, briefcase: 40, sofa: 22, whale: 28, tower: 90, lotus: 30, suitcase: 40, shutter: 60, pole: 80, ship: 30, shop: 60, shovel: 46, laptop: 44, fridge: 20, flame: 80, cart: 46, parcel: 40, bookshelf: 20, coral: 0, seaweed: 0, dome: 8, rocket: 110, rover: 0, spacesuit: 4, oxygen: 0, flag: 20, snowpile: 24, mirror: 66, plastic: 46, campfire: 4, tent: 6, chest: 10, torch: 30, solar: 0, cans: 0, chimp: 0, radar: 20, graves: 4, tank: 0, siren: 0, cipher: 0 };
+export const GROUNDED: Record<string, number> = { house: 80, truck: 50, car: 40, table: 88, lamp: 80, plant: 50, tree: 90, pagoda: 90, chair: 40, dog: 50, cat: 48, cow: 52, pig: 48, chicken: 38, goat: 48, horse: 60, elephant: 56, turtle: 28, bed: 32, cage: 50, tv: 48, wall: 50, tiger: 52, factory: 70, train: 46, robot: 74, mat: 10, hospital: 80, family: 60, stall: 50, bag: 46, desk: 60, briefcase: 40, sofa: 22, whale: 28, tower: 90, lotus: 30, suitcase: 40, shutter: 60, pole: 80, ship: 30, shop: 60, shovel: 46, laptop: 44, fridge: 20, flame: 80, cart: 46, parcel: 40, bookshelf: 20, coral: 0, seaweed: 0, dome: 8, rocket: 110, rover: 0, spacesuit: 4, oxygen: 0, flag: 20, snowpile: 24, mirror: 66, plastic: 46, campfire: 4, tent: 6, chest: 10, torch: 30, solar: 0, cans: 0, chimp: 0, radar: 20, graves: 4, tank: 0, siren: 0, cipher: 0, ricepot: 0, stove: 0, lowtable: 0, veg: 0, sheaf: 40, tablet: 0, cake: 0 };
 
 // Gravity drop with one damped bounce and a squash on impact. Returns a vertical offset
 // (negative = above the floor) and the squash factor for that instant.

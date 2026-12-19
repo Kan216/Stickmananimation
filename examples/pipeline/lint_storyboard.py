@@ -14,7 +14,7 @@ _grounded_block = props_src[props_src.index('export const GROUNDED'):]
 GROUNDED = set(re.findall(r'([a-z]+): \d+', _grounded_block[:_grounded_block.index('};')]))
 POSES = {'stand', 'walk', 'point', 'think', 'wave', 'sad', 'happy', 'sit', 'phone', 'type', 'carry', 'read', 'hold', 'lie', 'sleep', 'wide', 'glance', 'stretch'}
 CAMS = {'static', 'push-in', 'pull-out', 'pan-left', 'pan-right'}
-BGS = {'street', 'room', 'sky', 'sunset', 'night', 'plain', 'snow', 'hall', 'studio', 'bedroom', 'kitchen', 'nightroom', 'office', 'hospital', 'factory', 'farm', 'classroom', 'sea', 'underwater', 'habitat', 'mars', 'colony', 'space', 'ruins', 'camp', 'oldtown', 'warzone'}
+BGS = {'street', 'room', 'sky', 'sunset', 'night', 'plain', 'snow', 'hall', 'studio', 'bedroom', 'kitchen', 'nightroom', 'office', 'hospital', 'factory', 'farm', 'classroom', 'sea', 'underwater', 'habitat', 'mars', 'colony', 'space', 'ruins', 'camp', 'oldtown', 'warzone', 'market', 'teashop'}
 
 scenes = SB['scenes']
 prev_end = scenes[0]['start'] if scenes else 0.0  # narration may start a few hundredths in

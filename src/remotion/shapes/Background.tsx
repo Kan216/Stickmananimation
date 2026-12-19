@@ -16,9 +16,9 @@ export const Background: React.FC<{
   // Crisp layers: no blur or vignette, which made the earlier frames look muddy.
   // atmospheric perspective: far layers (factor < 0.5) are veiled with the sky colour so they recede;
   // interiors are left alone, a haze there would wash out the room
-  const haze = kind === "underwater" ? "#1f6f93" : kind === "mars" ? "#e7b6a3" : kind === "space" ? "#0b1026" : kind === "ruins" ? "#e9b98f" : kind === "camp" ? "#1c2540" : kind === "oldtown" ? "#f3e3c3" : kind === "warzone" ? "#5a4a48" : kind === "night" ? "#34405f" : kind === "sunset" ? "#f6c99a" : kind === "snow" ? "#e4eef7" : "#e8f3f9";
+  const haze = kind === "underwater" ? "#1f6f93" : kind === "mars" ? "#e7b6a3" : kind === "space" ? "#0b1026" : kind === "ruins" ? "#e9b98f" : kind === "camp" ? "#1c2540" : kind === "oldtown" ? "#f3e3c3" : kind === "market" ? "#f6e3c0" : kind === "warzone" ? "#5a4a48" : kind === "night" ? "#34405f" : kind === "sunset" ? "#f6c99a" : kind === "snow" ? "#e4eef7" : "#e8f3f9";
   // interiors keep their own colours: a haze there would wash out the room
-  const INTERIOR = new Set(["room", "hall", "studio", "bedroom", "kitchen", "plain", "nightroom", "office", "hospital", "factory", "classroom", "habitat", "colony"]);
+  const INTERIOR = new Set(["room", "hall", "studio", "bedroom", "kitchen", "plain", "nightroom", "office", "hospital", "factory", "classroom", "habitat", "colony", "teashop"]);
   const layer = (factor: number, children: React.ReactNode) => (
     <g transform={`translate(${-pan * factor} 0)`}>
       {children}
@@ -108,6 +108,8 @@ export const Background: React.FC<{
         {kind === "camp" && <Camp W={W} H={H} layer={layer} />}
         {kind === "oldtown" && <OldTown W={W} H={H} layer={layer} />}
         {kind === "warzone" && <WarZone W={W} H={H} layer={layer} />}
+        {kind === "market" && <Market W={W} H={H} layer={layer} />}
+        {kind === "teashop" && <TeaShop W={W} H={H} layer={layer} />}
 
       </svg>
     </AbsoluteFill>
@@ -1279,6 +1281,105 @@ const WarZone: React.FC<{ W: number; H: number; layer: LayerFn }> = ({ W, H, lay
           ))}
           {Array.from({ length: 20 }, (_, i) => (
             <rect key={`r${i}`} x={-W + i * 160 + 50} y={groundY + H * (0.03 + (i % 4) * 0.035)} width={22} height={12} fill="#8a7a68" transform={`rotate(${(i * 23) % 40 - 20} ${-W + i * 160 + 61} ${groundY + H * 0.04})`} />
+          ))}
+        </>
+      ))}
+    </>
+  );
+};
+
+// Market: a busy open-air morning market; warm sky, a row of shophouses behind, stalls under big
+// striped umbrellas piled with vegetables, fruit and fish, hanging bunches of bananas, and the
+// trodden ground of the lane the cast walks on.
+const Market: React.FC<{ W: number; H: number; layer: LayerFn }> = ({ W, H, layer }) => {
+  const groundY = H * 0.8;
+  const umb = ["#d1473a", "#3f7f6a", "#e2a53c", "#3b6fa8"];
+  const goods = ["#4f9d69", "#e2793a", "#d1473a", "#f2c14e", "#7aa64a"];
+  return (
+    <>
+      <rect x={-W} y={0} width={3 * W} height={H} fill="url(#bg-sky-day)" />
+      {layer(0.25, (
+        <>
+          {Array.from({ length: 14 }, (_, i) => (
+            <g key={i}>
+              <rect x={-W + i * 240} y={H * (0.26 + (i % 3) * 0.03)} width={230} height={H * 0.4} fill={["#f1d7a8", "#e9c7c0", "#d9e2c4", "#cfdbe6"][i % 4]} />
+              {[0, 1].map((j) => <rect key={j} x={-W + i * 240 + 40 + j * 90} y={H * (0.32 + (i % 3) * 0.03)} width={50} height={60} fill="#6f8796" />)}
+            </g>
+          ))}
+        </>
+      ))}
+      {layer(0.6, (
+        <>
+          {Array.from({ length: 9 }, (_, i) => {
+            const x = -W + i * 380 + 100;
+            return (
+              <g key={i}>
+                <line x1={x + 110} y1={H * 0.36} x2={x + 110} y2={H * 0.7} stroke="#6b4a32" strokeWidth={6} />
+                <path d={`M ${x - 20} ${H * 0.38} Q ${x + 110} ${H * 0.22} ${x + 240} ${H * 0.38} Z`} fill={umb[i % 4]} />
+                {[0, 1, 2].map((k) => <path key={k} d={`M ${x + 110} ${H * 0.29} L ${x + 20 + k * 90} ${H * 0.38}`} stroke="#ffffff" strokeWidth={3} opacity={0.6} />)}
+                <rect x={x} y={H * 0.6} width={220} height={H * 0.1} fill="#a8763e" />
+                {Array.from({ length: 8 }, (_, k) => (
+                  <circle key={k} cx={x + 18 + k * 26} cy={H * 0.6 - 10 - (k % 2) * 10} r={14} fill={goods[(i + k) % goods.length]} />
+                ))}
+                {i % 2 === 0 && [0, 1, 2].map((k) => <path key={`b${k}`} d={`M ${x + 30 + k * 14} ${H * 0.4} q 6 20 -4 34`} stroke="#f2c94a" strokeWidth={8} strokeLinecap="round" fill="none" />)}
+              </g>
+            );
+          })}
+        </>
+      ))}
+      {layer(1, (
+        <>
+          <rect x={-W} y={H * 0.7} width={3 * W} height={H * 0.3} fill="#c9a77a" />
+          {Array.from({ length: 30 }, (_, i) => (
+            <ellipse key={i} cx={-W + i * 110 + (i % 3) * 20} cy={groundY + H * (0.04 + (i % 3) * 0.05)} rx={18} ry={5} fill="#b18f63" />
+          ))}
+        </>
+      ))}
+    </>
+  );
+};
+
+// TeaShop: a Myanmar teashop inside; a pale green wall with a big clock and a menu board, a counter
+// with a tea urn and glass cabinet of snacks, ceiling fans, and low tables with little stools on a tiled floor.
+const TeaShop: React.FC<{ W: number; H: number; layer: LayerFn }> = ({ W, H, layer }) => {
+  const groundY = H * 0.8;
+  return (
+    <>
+      <rect x={-W} y={0} width={3 * W} height={H} fill="#cfe3cf" />
+      <rect x={-W} y={H * 0.5} width={3 * W} height={H * 0.04} fill="#9fbf9f" />
+      {layer(0.5, (
+        <>
+          {[0.08, 0.55].map((x, i) => (
+            <g key={i} transform={`translate(${W * x} ${H * 0.04})`}>
+              <line x1={0} y1={0} x2={0} y2={40} stroke="#5d6873" strokeWidth={4} />
+              <ellipse cx={0} cy={44} rx={70} ry={8} fill="#8a8f98" />
+            </g>
+          ))}
+          <g transform={`translate(${W * 0.12} ${H * 0.18})`}>
+            <rect x={0} y={0} width={W * 0.16} height={H * 0.2} fill="#3a4a3a" stroke="#a8763e" strokeWidth={6} />
+            {[0, 1, 2, 3].map((k) => <rect key={k} x={16} y={18 + k * 28} width={W * 0.16 - 32} height={8} fill="#e8e4dc" opacity={0.8} />)}
+          </g>
+          <circle cx={W * 0.42} cy={H * 0.2} r={40} fill="#ffffff" stroke="#6b4a32" strokeWidth={6} />
+          <path d={`M ${W * 0.42} ${H * 0.2} v -26 M ${W * 0.42} ${H * 0.2} h 18`} stroke="#2c2628" strokeWidth={4} />
+          <rect x={W * 0.6} y={H * 0.42} width={W * 0.38} height={H * 0.28} fill="#a8763e" />
+          <rect x={W * 0.62} y={H * 0.3} width={W * 0.16} height={H * 0.12} fill="#e8f3f9" stroke="#8a8f98" strokeWidth={4} opacity={0.9} />
+          {[0, 1, 2, 3].map((k) => <circle key={k} cx={W * 0.65 + k * 36} cy={H * 0.38} r={12} fill={k % 2 ? "#e2a53c" : "#c9733a"} />)}
+          <rect x={W * 0.84} y={H * 0.26} width={W * 0.07} height={H * 0.16} rx={14} fill="#b5bcc3" stroke="#5d6873" strokeWidth={4} />
+          <rect x={W * 0.86} y={H * 0.36} width={10} height={20} fill="#5d6873" />
+        </>
+      ))}
+      {layer(1, (
+        <>
+          <rect x={-W} y={H * 0.7} width={3 * W} height={H * 0.3} fill="#e8dcc6" />
+          {Array.from({ length: 30 }, (_, i) => (
+            <line key={i} x1={-W + i * 100} y1={H * 0.7} x2={-W + i * 100 - 60} y2={H} stroke="#d4c6aa" strokeWidth={3} />
+          ))}
+          {[-0.1, 0.18, 0.98].map((x, i) => (
+            <g key={`t${i}`} transform={`translate(${W * x} ${groundY - 4})`}>
+              <rect x={-70} y={-56} width={140} height={10} fill="#6b4a32" />
+              <rect x={-60} y={-46} width={8} height={46} fill="#6b4a32" /><rect x={52} y={-46} width={8} height={46} fill="#6b4a32" />
+              {[-100, 100].map((sx) => <g key={sx}><rect x={sx - 18} y={-30} width={36} height={8} fill="#3b6fa8" /><rect x={sx - 14} y={-22} width={6} height={22} fill="#3b6fa8" /><rect x={sx + 8} y={-22} width={6} height={22} fill="#3b6fa8" /></g>)}
+            </g>
           ))}
         </>
       ))}

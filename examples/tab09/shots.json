@@ -1,0 +1,4138 @@
+[
+ {
+  "meaning": "0 What have you eaten so far today...",
+  "bg": "kitchen",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "think",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "plate",
+    "x": 0.66,
+    "y": 0.56,
+    "scale": 0.9
+   },
+   {
+    "kind": "clock",
+    "x": 0.86,
+    "y": 0.3,
+    "scale": 0.6
+   }
+  ],
+  "flash": false,
+  "camera": "push-in",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "think",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "plate",
+      "x": 0.66,
+      "y": 0.56,
+      "scale": 0.9
+     },
+     {
+      "kind": "clock",
+      "x": 0.86,
+      "y": 0.3,
+      "scale": 0.6
+     }
+    ],
+    "bg": "kitchen",
+    "camera": "push-in"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "happy",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "bowl",
+      "x": 0.64,
+      "y": 0.5,
+      "scale": 0.9
+     },
+     {
+      "kind": "teacup",
+      "x": 0.84,
+      "y": 0.5,
+      "scale": 0.7
+     }
+    ],
+    "bg": "teashop",
+    "camera": "pan-right"
+   }
+  ]
+ },
+ {
+  "meaning": "1 A hot bowl of mohinga for breakfast, rice and curry for lunch, tea and snacks in the evening...",
+  "bg": "teashop",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "happy",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "bowl",
+    "x": 0.64,
+    "y": 0.5,
+    "scale": 0.9
+   },
+   {
+    "kind": "teacup",
+    "x": 0.84,
+    "y": 0.5,
+    "scale": 0.7
+   }
+  ],
+  "flash": false,
+  "camera": "pan-right"
+ },
+ {
+  "meaning": "2 Three times a day on average...",
+  "bg": "room",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "point",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "plate",
+    "x": 0.64,
+    "y": 0.5,
+    "scale": 0.8
+   },
+   {
+    "kind": "clock",
+    "x": 0.84,
+    "y": 0.3,
+    "scale": 0.6
+   }
+  ],
+  "flash": false,
+  "camera": "pull-out",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "point",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "plate",
+      "x": 0.64,
+      "y": 0.5,
+      "scale": 0.8
+     },
+     {
+      "kind": "clock",
+      "x": 0.84,
+      "y": 0.3,
+      "scale": 0.6
+     }
+    ],
+    "bg": "room",
+    "camera": "push-in"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "point",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "calendar",
+      "x": 0.62,
+      "y": 0.3,
+      "scale": 0.9
+     },
+     {
+      "kind": "chartup",
+      "x": 0.84,
+      "y": 0.3,
+      "scale": 0.6
+     }
+    ],
+    "bg": "classroom",
+    "camera": "pan-left"
+   }
+  ]
+ },
+ {
+  "meaning": "3 more than a thousand times a year, and tens of thousands in a lifetime.",
+  "bg": "classroom",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "point",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "calendar",
+    "x": 0.62,
+    "y": 0.3,
+    "scale": 0.9
+   },
+   {
+    "kind": "chartup",
+    "x": 0.84,
+    "y": 0.3,
+    "scale": 0.6
+   }
+  ],
+  "flash": false,
+  "camera": "pan-left"
+ },
+ {
+  "meaning": "4 Time for the market, effort for cooking, money earned each month: nearly all of it turns around food.",
+  "bg": "market",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.3,
+    "pose": "carry",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "veg",
+    "x": 0.62,
+    "y": 0.66,
+    "scale": 0.8
+   },
+   {
+    "kind": "coin",
+    "x": 0.84,
+    "y": 0.36,
+    "scale": 0.6
+   },
+   {
+    "kind": "passwalker",
+    "x": 0.98,
+    "y": 0.78,
+    "scale": 0.65,
+    "tx": 0.06
+   }
+  ],
+  "flash": false,
+  "camera": "static"
+ },
+ {
+  "meaning": "5 Now let's imagine something...",
+  "bg": "plain",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "think",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "bulb",
+    "x": 0.62,
+    "y": 0.28,
+    "scale": 0.9
+   },
+   {
+    "kind": "plate",
+    "x": 0.84,
+    "y": 0.5,
+    "scale": 0.6
+   }
+  ],
+  "flash": false,
+  "camera": "push-in",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "think",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "bulb",
+      "x": 0.62,
+      "y": 0.28,
+      "scale": 0.9
+     },
+     {
+      "kind": "plate",
+      "x": 0.84,
+      "y": 0.5,
+      "scale": 0.6
+     }
+    ],
+    "bg": "plain",
+    "camera": "push-in"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "stretch",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "bed",
+      "x": 0.66,
+      "y": 0.66,
+      "scale": 1.2
+     },
+     {
+      "kind": "sun",
+      "x": 0.86,
+      "y": 0.22,
+      "scale": 0.6
+     }
+    ],
+    "bg": "bedroom",
+    "camera": "pan-right"
+   }
+  ]
+ },
+ {
+  "meaning": "6 Tomorrow morning you wake up and there is no hunger in your stomach at all.",
+  "bg": "bedroom",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "stretch",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "bed",
+    "x": 0.66,
+    "y": 0.66,
+    "scale": 1.2
+   },
+   {
+    "kind": "sun",
+    "x": 0.86,
+    "y": 0.22,
+    "scale": 0.6
+   }
+  ],
+  "flash": false,
+  "camera": "pan-right"
+ },
+ {
+  "meaning": "7 Not because you ate a lot last night, and not because you are ill...",
+  "bg": "room",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "stand",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "plate",
+    "x": 0.62,
+    "y": 0.5,
+    "scale": 0.8
+   },
+   {
+    "kind": "pill",
+    "x": 0.84,
+    "y": 0.4,
+    "scale": 0.6
+   }
+  ],
+  "flash": false,
+  "camera": "pull-out"
+ },
+ {
+  "meaning": "8 your body simply no longer needs calories, vitamins and nutrients from outside.",
+  "bg": "hospital",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "point",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "cell",
+    "x": 0.62,
+    "y": 0.4,
+    "scale": 0.9
+   },
+   {
+    "kind": "pill",
+    "x": 0.84,
+    "y": 0.4,
+    "scale": 0.6
+   }
+  ],
+  "flash": false,
+  "camera": "pan-left"
+ },
+ {
+  "meaning": "9 Stoves go cold, fridges go empty, and no one on earth needs a single bite to live: what happens?",
+  "bg": "kitchen",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "sad",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "stove",
+    "x": 0.62,
+    "y": 0.66,
+    "scale": 0.8
+   },
+   {
+    "kind": "fridge",
+    "x": 0.84,
+    "y": 0.66,
+    "scale": 0.8
+   }
+  ],
+  "flash": false,
+  "camera": "static",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "sad",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "stove",
+      "x": 0.62,
+      "y": 0.66,
+      "scale": 0.8
+     },
+     {
+      "kind": "fridge",
+      "x": 0.84,
+      "y": 0.66,
+      "scale": 0.8
+     }
+    ],
+    "bg": "kitchen",
+    "camera": "push-in"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.3,
+      "pose": "think",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "globe",
+      "x": 0.62,
+      "y": 0.34,
+      "scale": 0.8
+     },
+     {
+      "kind": "cross",
+      "x": 0.84,
+      "y": 0.3,
+      "scale": 0.6
+     }
+    ],
+    "bg": "sky",
+    "camera": "pan-left"
+   }
+  ]
+ },
+ {
+  "meaning": "10 At first it seems hunger disappears, kitchen work eases and we save a lot of money.",
+  "bg": "room",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "happy",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "coin",
+    "x": 0.62,
+    "y": 0.36,
+    "scale": 0.8
+   },
+   {
+    "kind": "heart",
+    "x": 0.84,
+    "y": 0.3,
+    "scale": 0.6
+   }
+  ],
+  "flash": false,
+  "camera": "push-in"
+ },
+ {
+  "meaning": "11 But when we think past the cold rice pot...",
+  "bg": "kitchen",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "think",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "ricepot",
+    "x": 0.64,
+    "y": 0.66,
+    "scale": 0.9
+   },
+   {
+    "kind": "stove",
+    "x": 0.86,
+    "y": 0.66,
+    "scale": 0.6
+   }
+  ],
+  "flash": false,
+  "camera": "pan-right"
+ },
+ {
+  "meaning": "12 if people could live without food, would it free us from poverty and hunger...",
+  "bg": "farm",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.3,
+    "pose": "point",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "family",
+    "x": 0.62,
+    "y": 0.66,
+    "scale": 0.85
+   },
+   {
+    "kind": "chartup",
+    "x": 0.84,
+    "y": 0.3,
+    "scale": 0.6
+   }
+  ],
+  "flash": false,
+  "camera": "pull-out"
+ },
+ {
+  "meaning": "13 or would it hollow out our economy, culture and relationships?",
+  "bg": "street",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.3,
+    "pose": "sad",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "shop",
+    "x": 0.62,
+    "y": 0.66,
+    "scale": 0.8
+   },
+   {
+    "kind": "chartdown",
+    "x": 0.84,
+    "y": 0.3,
+    "scale": 0.6
+   },
+   {
+    "kind": "passcar",
+    "x": 0.98,
+    "y": 0.78,
+    "scale": 0.65,
+    "tx": 0.04
+   }
+  ],
+  "flash": false,
+  "camera": "pan-left"
+ },
+ {
+  "meaning": "14 Today let's sit together at a dining table with no food on it.",
+  "bg": "room",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.3,
+    "pose": "wave",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "lowtable",
+    "x": 0.66,
+    "y": 0.66,
+    "scale": 0.9
+   },
+   {
+    "kind": "lamp",
+    "x": 0.88,
+    "y": 0.66,
+    "scale": 0.6
+   }
+  ],
+  "flash": false,
+  "camera": "static"
+ },
+ {
+  "meaning": "15 Because this question really explores how deep a place food holds in human life.",
+  "bg": "plain",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "think",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "bowl",
+    "x": 0.62,
+    "y": 0.5,
+    "scale": 0.8
+   },
+   {
+    "kind": "heart",
+    "x": 0.84,
+    "y": 0.3,
+    "scale": 0.6
+   }
+  ],
+  "flash": false,
+  "camera": "push-in",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "think",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "bowl",
+      "x": 0.62,
+      "y": 0.5,
+      "scale": 0.8
+     },
+     {
+      "kind": "heart",
+      "x": 0.84,
+      "y": 0.3,
+      "scale": 0.6
+     }
+    ],
+    "bg": "plain",
+    "camera": "push-in"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.3,
+      "pose": "point",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "lowtable",
+      "x": 0.66,
+      "y": 0.66,
+      "scale": 0.9
+     },
+     {
+      "kind": "heart",
+      "x": 0.88,
+      "y": 0.3,
+      "scale": 0.6
+     }
+    ],
+    "bg": "room",
+    "camera": "pan-right"
+   }
+  ]
+ },
+ {
+  "meaning": "16 First, let's see how food has shaped our bodies.",
+  "bg": "classroom",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "point",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "board",
+    "x": 0.66,
+    "y": 0.32,
+    "scale": 0.9
+   },
+   {
+    "kind": "plate",
+    "x": 0.86,
+    "y": 0.5,
+    "scale": 0.6
+   }
+  ],
+  "flash": false,
+  "camera": "pan-right"
+ },
+ {
+  "meaning": "17 Every cell in your body is a tiny factory that always needs energy...",
+  "bg": "hospital",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "point",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "cell",
+    "x": 0.62,
+    "y": 0.4,
+    "scale": 1.0
+   },
+   {
+    "kind": "battery",
+    "x": 0.84,
+    "y": 0.36,
+    "scale": 0.6
+   }
+  ],
+  "flash": false,
+  "camera": "pull-out"
+ },
+ {
+  "meaning": "18 Even the brain, about two percent of your weight, uses a big share of the day's energy.",
+  "bg": "classroom",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "think",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "brain",
+    "x": 0.62,
+    "y": 0.3,
+    "scale": 0.9
+   },
+   {
+    "kind": "battery",
+    "x": 0.84,
+    "y": 0.36,
+    "scale": 0.6
+   }
+  ],
+  "flash": false,
+  "camera": "pan-left"
+ },
+ {
+  "meaning": "19 Our teeth, stomach acid, gut bacteria and taste buds all evolved for food.",
+  "bg": "hospital",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "hold",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "cell",
+    "x": 0.62,
+    "y": 0.4,
+    "scale": 0.8
+   },
+   {
+    "kind": "bowl",
+    "x": 0.84,
+    "y": 0.5,
+    "scale": 0.6
+   }
+  ],
+  "flash": false,
+  "camera": "static",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "hold",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "cell",
+      "x": 0.62,
+      "y": 0.4,
+      "scale": 0.8
+     },
+     {
+      "kind": "bowl",
+      "x": 0.84,
+      "y": 0.5,
+      "scale": 0.6
+     }
+    ],
+    "bg": "hospital",
+    "camera": "push-in"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "point",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "brain",
+      "x": 0.62,
+      "y": 0.3,
+      "scale": 0.8
+     },
+     {
+      "kind": "bowl",
+      "x": 0.84,
+      "y": 0.5,
+      "scale": 0.6
+     }
+    ],
+    "bg": "classroom",
+    "camera": "pan-left"
+   }
+  ]
+ },
+ {
+  "meaning": "20 Human civilisation itself began with hunger...",
+  "bg": "camp",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.3,
+    "pose": "sad",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "campfire",
+    "x": 0.62,
+    "y": 0.66,
+    "scale": 0.8
+   },
+   {
+    "kind": "tent",
+    "x": 0.84,
+    "y": 0.66,
+    "scale": 0.6
+   }
+  ],
+  "flash": false,
+  "camera": "push-in"
+ },
+ {
+  "meaning": "21 Ten to twelve thousand years ago, the farming revolution...",
+  "bg": "farm",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.3,
+    "pose": "carry",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "sheaf",
+    "x": 0.62,
+    "y": 0.66,
+    "scale": 0.9
+   },
+   {
+    "kind": "shovel",
+    "x": 0.84,
+    "y": 0.66,
+    "scale": 0.7
+   }
+  ],
+  "flash": false,
+  "camera": "pan-right",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.3,
+      "pose": "carry",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "sheaf",
+      "x": 0.62,
+      "y": 0.66,
+      "scale": 0.9
+     },
+     {
+      "kind": "shovel",
+      "x": 0.84,
+      "y": 0.66,
+      "scale": 0.7
+     }
+    ],
+    "bg": "farm",
+    "camera": "pan-right"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.3,
+      "pose": "point",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "house",
+      "x": 0.64,
+      "y": 0.66,
+      "scale": 0.8
+     },
+     {
+      "kind": "cow",
+      "x": 0.86,
+      "y": 0.66,
+      "scale": 0.6
+     }
+    ],
+    "bg": "farm",
+    "camera": "push-in"
+   }
+  ]
+ },
+ {
+  "meaning": "22 The earliest human writing, clay tablets from ancient Mesopotamia...",
+  "bg": "classroom",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "read",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "tablet",
+    "x": 0.62,
+    "y": 0.62,
+    "scale": 0.9
+   },
+   {
+    "kind": "book",
+    "x": 0.84,
+    "y": 0.42,
+    "scale": 0.6
+   }
+  ],
+  "flash": false,
+  "camera": "pull-out"
+ },
+ {
+  "meaning": "23 were lists of grain stores and food rations.",
+  "bg": "farm",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.3,
+    "pose": "point",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "tablet",
+    "x": 0.6,
+    "y": 0.62,
+    "scale": 0.8
+   },
+   {
+    "kind": "sheaf",
+    "x": 0.84,
+    "y": 0.66,
+    "scale": 0.8
+   }
+  ],
+  "flash": false,
+  "camera": "pan-left"
+ },
+ {
+  "meaning": "24 States, calendars and trade routes grew up to store and protect food.",
+  "bg": "market",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.3,
+    "pose": "walk",
+    "facing": 1,
+    "walk_to": 0.44
+   }
+  ],
+  "props": [
+   {
+    "kind": "calendar",
+    "x": 0.66,
+    "y": 0.3,
+    "scale": 0.8
+   },
+   {
+    "kind": "cart",
+    "x": 0.86,
+    "y": 0.66,
+    "scale": 0.6
+   }
+  ],
+  "flash": false,
+  "camera": "static",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.3,
+      "pose": "walk",
+      "facing": 1,
+      "walk_to": 0.44
+     }
+    ],
+    "props": [
+     {
+      "kind": "calendar",
+      "x": 0.66,
+      "y": 0.3,
+      "scale": 0.8
+     },
+     {
+      "kind": "cart",
+      "x": 0.86,
+      "y": 0.66,
+      "scale": 0.6
+     }
+    ],
+    "bg": "market",
+    "camera": "push-in"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.3,
+      "pose": "point",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "map",
+      "x": 0.62,
+      "y": 0.3,
+      "scale": 0.8
+     },
+     {
+      "kind": "ship",
+      "x": 0.84,
+      "y": 0.66,
+      "scale": 0.6
+     }
+    ],
+    "bg": "oldtown",
+    "camera": "pan-left"
+   }
+  ]
+ },
+ {
+  "meaning": "25 In real science, people cannot make food from sunlight like plants...",
+  "bg": "sky",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "point",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "sun",
+    "x": 0.66,
+    "y": 0.22,
+    "scale": 0.9
+   },
+   {
+    "kind": "plant",
+    "x": 0.86,
+    "y": 0.66,
+    "scale": 0.8
+   }
+  ],
+  "flash": false,
+  "camera": "push-in"
+ },
+ {
+  "meaning": "26 and without food we can die within a few weeks.",
+  "bg": "hospital",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "sad",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "calendar",
+    "x": 0.62,
+    "y": 0.3,
+    "scale": 0.8
+   },
+   {
+    "kind": "chartdown",
+    "x": 0.84,
+    "y": 0.3,
+    "scale": 0.6
+   }
+  ],
+  "flash": false,
+  "camera": "pan-right"
+ },
+ {
+  "meaning": "27 In today's thought experiment we suppose future biotechnology or changed cells make it possible.",
+  "bg": "hospital",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "think",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "dna",
+    "x": 0.62,
+    "y": 0.36,
+    "scale": 0.9
+   },
+   {
+    "kind": "cell",
+    "x": 0.84,
+    "y": 0.4,
+    "scale": 0.6
+   }
+  ],
+  "flash": false,
+  "camera": "pull-out",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "think",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "dna",
+      "x": 0.62,
+      "y": 0.36,
+      "scale": 0.9
+     },
+     {
+      "kind": "cell",
+      "x": 0.84,
+      "y": 0.4,
+      "scale": 0.6
+     }
+    ],
+    "bg": "hospital",
+    "camera": "push-in"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "point",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "cell",
+      "x": 0.62,
+      "y": 0.4,
+      "scale": 0.9
+     },
+     {
+      "kind": "sun",
+      "x": 0.84,
+      "y": 0.22,
+      "scale": 0.6
+     }
+    ],
+    "bg": "sky",
+    "camera": "pan-right"
+   }
+  ]
+ },
+ {
+  "meaning": "28 As soon as the stomach falls silent, the shock spreads to farming and beyond.",
+  "bg": "farm",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.3,
+    "pose": "stand",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "sheaf",
+    "x": 0.62,
+    "y": 0.66,
+    "scale": 0.9
+   },
+   {
+    "kind": "chartdown",
+    "x": 0.84,
+    "y": 0.3,
+    "scale": 0.6
+   }
+  ],
+  "flash": false,
+  "camera": "pan-left",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.3,
+      "pose": "stand",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "sheaf",
+      "x": 0.62,
+      "y": 0.66,
+      "scale": 0.9
+     },
+     {
+      "kind": "chartdown",
+      "x": 0.84,
+      "y": 0.3,
+      "scale": 0.6
+     }
+    ],
+    "bg": "farm",
+    "camera": "push-in"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.3,
+      "pose": "think",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "truck",
+      "x": 0.66,
+      "y": 0.66,
+      "scale": 0.8
+     },
+     {
+      "kind": "shop",
+      "x": 0.88,
+      "y": 0.66,
+      "scale": 0.6
+     },
+     {
+      "kind": "passcar",
+      "x": 0.98,
+      "y": 0.78,
+      "scale": 0.65,
+      "tx": 0.04
+     }
+    ],
+    "bg": "market",
+    "camera": "pan-left"
+   }
+  ]
+ },
+ {
+  "meaning": "29 First: less farming, and more spare time.",
+  "bg": "classroom",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "point",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "board",
+    "x": 0.66,
+    "y": 0.32,
+    "scale": 0.9
+   },
+   {
+    "kind": "hourglass",
+    "x": 0.86,
+    "y": 0.34,
+    "scale": 0.6
+   }
+  ],
+  "flash": false,
+  "camera": "static"
+ },
+ {
+  "meaning": "30 Nearly half of the earth's habitable land is used for farming.",
+  "bg": "farm",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.3,
+    "pose": "point",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "map",
+    "x": 0.62,
+    "y": 0.3,
+    "scale": 0.8
+   },
+   {
+    "kind": "cow",
+    "x": 0.84,
+    "y": 0.66,
+    "scale": 0.7
+   }
+  ],
+  "flash": false,
+  "camera": "push-in"
+ },
+ {
+  "meaning": "31 And about seventy percent of all fresh water used worldwide goes to farming.",
+  "bg": "farm",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.3,
+    "pose": "think",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "sheaf",
+    "x": 0.62,
+    "y": 0.66,
+    "scale": 0.8
+   },
+   {
+    "kind": "chartup",
+    "x": 0.84,
+    "y": 0.3,
+    "scale": 0.6
+   }
+  ],
+  "flash": false,
+  "camera": "pan-right"
+ },
+ {
+  "meaning": "32 Without the need for food, billions of acres of farmland would turn back into forest and grassland.",
+  "bg": "sky",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.3,
+    "pose": "happy",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "tree",
+    "x": 0.62,
+    "y": 0.66,
+    "scale": 1.0
+   },
+   {
+    "kind": "bird",
+    "x": 0.84,
+    "y": 0.26,
+    "scale": 0.6
+   },
+   {
+    "kind": "passpigeon",
+    "x": 0.95,
+    "y": 0.2,
+    "scale": 0.6,
+    "tx": 0.1
+   }
+  ],
+  "flash": false,
+  "camera": "pull-out",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.3,
+      "pose": "happy",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "tree",
+      "x": 0.62,
+      "y": 0.66,
+      "scale": 1.0
+     },
+     {
+      "kind": "bird",
+      "x": 0.84,
+      "y": 0.26,
+      "scale": 0.6
+     },
+     {
+      "kind": "passpigeon",
+      "x": 0.95,
+      "y": 0.2,
+      "scale": 0.6,
+      "tx": 0.1
+     }
+    ],
+    "bg": "sky",
+    "camera": "push-in"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.3,
+      "pose": "walk",
+      "facing": 1,
+      "walk_to": 0.44
+     }
+    ],
+    "props": [
+     {
+      "kind": "tree",
+      "x": 0.66,
+      "y": 0.66,
+      "scale": 1.0
+     },
+     {
+      "kind": "cow",
+      "x": 0.86,
+      "y": 0.66,
+      "scale": 0.6
+     }
+    ],
+    "bg": "farm",
+    "camera": "pan-right"
+   }
+  ]
+ },
+ {
+  "meaning": "33 In your own daily life too, a huge freedom would arrive.",
+  "bg": "room",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "stretch",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "sofa",
+    "x": 0.66,
+    "y": 0.66,
+    "scale": 0.8
+   },
+   {
+    "kind": "clock",
+    "x": 0.86,
+    "y": 0.3,
+    "scale": 0.6
+   }
+  ],
+  "flash": false,
+  "camera": "pan-left"
+ },
+ {
+  "meaning": "34 An ordinary family spends hours every day shopping, chopping vegetables, cooking and washing up.",
+  "bg": "kitchen",
+  "characters": [
+   {
+    "who": "F",
+    "x": 0.4,
+    "pose": "carry",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "veg",
+    "x": 0.62,
+    "y": 0.66,
+    "scale": 0.8
+   },
+   {
+    "kind": "stove",
+    "x": 0.84,
+    "y": 0.66,
+    "scale": 0.7
+   }
+  ],
+  "flash": false,
+  "camera": "static",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "F",
+      "x": 0.4,
+      "pose": "carry",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "veg",
+      "x": 0.62,
+      "y": 0.66,
+      "scale": 0.8
+     },
+     {
+      "kind": "stove",
+      "x": 0.84,
+      "y": 0.66,
+      "scale": 0.7
+     }
+    ],
+    "bg": "kitchen",
+    "camera": "push-in"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.3,
+      "pose": "carry",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "bag",
+      "x": 0.62,
+      "y": 0.66,
+      "scale": 0.8
+     },
+     {
+      "kind": "veg",
+      "x": 0.84,
+      "y": 0.66,
+      "scale": 0.6
+     }
+    ],
+    "bg": "market",
+    "camera": "pan-left"
+   }
+  ]
+ },
+ {
+  "meaning": "35 In developing countries most families spend thirty to sixty percent of monthly income on food.",
+  "bg": "market",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.3,
+    "pose": "sad",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "coin",
+    "x": 0.62,
+    "y": 0.36,
+    "scale": 0.8
+   },
+   {
+    "kind": "veg",
+    "x": 0.84,
+    "y": 0.66,
+    "scale": 0.7
+   }
+  ],
+  "flash": false,
+  "camera": "push-in",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.3,
+      "pose": "sad",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "coin",
+      "x": 0.62,
+      "y": 0.36,
+      "scale": 0.8
+     },
+     {
+      "kind": "veg",
+      "x": 0.84,
+      "y": 0.66,
+      "scale": 0.7
+     }
+    ],
+    "bg": "market",
+    "camera": "push-in"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "point",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "chartup",
+      "x": 0.62,
+      "y": 0.3,
+      "scale": 0.8
+     },
+     {
+      "kind": "coin",
+      "x": 0.84,
+      "y": 0.36,
+      "scale": 0.6
+     }
+    ],
+    "bg": "office",
+    "camera": "pan-right"
+   }
+  ]
+ },
+ {
+  "meaning": "36 With all that time and money freed, people no longer worry about filling their stomachs.",
+  "bg": "street",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.3,
+    "pose": "happy",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "coin",
+    "x": 0.62,
+    "y": 0.36,
+    "scale": 0.8
+   },
+   {
+    "kind": "book",
+    "x": 0.84,
+    "y": 0.42,
+    "scale": 0.6
+   },
+   {
+    "kind": "passbike",
+    "x": 0.98,
+    "y": 0.78,
+    "scale": 0.65,
+    "tx": 0.04
+   }
+  ],
+  "flash": false,
+  "camera": "pan-right",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.3,
+      "pose": "happy",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "coin",
+      "x": 0.62,
+      "y": 0.36,
+      "scale": 0.8
+     },
+     {
+      "kind": "book",
+      "x": 0.84,
+      "y": 0.42,
+      "scale": 0.6
+     },
+     {
+      "kind": "passbike",
+      "x": 0.98,
+      "y": 0.78,
+      "scale": 0.65,
+      "tx": 0.04
+     }
+    ],
+    "bg": "street",
+    "camera": "push-in"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "read",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "book",
+      "x": 0.6,
+      "y": 0.46,
+      "scale": 0.8
+     },
+     {
+      "kind": "sofa",
+      "x": 0.84,
+      "y": 0.66,
+      "scale": 0.6
+     }
+    ],
+    "bg": "room",
+    "camera": "pan-left"
+   }
+  ]
+ },
+ {
+  "meaning": "37 But looking at the countryside we see a great economic storm.",
+  "bg": "farm",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.3,
+    "pose": "sad",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "sheaf",
+    "x": 0.62,
+    "y": 0.66,
+    "scale": 0.8
+   },
+   {
+    "kind": "chartdown",
+    "x": 0.84,
+    "y": 0.3,
+    "scale": 0.7
+   }
+  ],
+  "flash": false,
+  "camera": "pull-out"
+ },
+ {
+  "meaning": "38 In Myanmar, Asia, Africa and Latin America, more than half the people live from farming.",
+  "bg": "classroom",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "point",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "map",
+    "x": 0.62,
+    "y": 0.3,
+    "scale": 0.9
+   },
+   {
+    "kind": "sheaf",
+    "x": 0.84,
+    "y": 0.66,
+    "scale": 0.7
+   }
+  ],
+  "flash": false,
+  "camera": "pan-left",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "point",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "map",
+      "x": 0.62,
+      "y": 0.3,
+      "scale": 0.9
+     },
+     {
+      "kind": "sheaf",
+      "x": 0.84,
+      "y": 0.66,
+      "scale": 0.7
+     }
+    ],
+    "bg": "classroom",
+    "camera": "push-in"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.3,
+      "pose": "carry",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "sheaf",
+      "x": 0.62,
+      "y": 0.66,
+      "scale": 0.9
+     },
+     {
+      "kind": "cow",
+      "x": 0.84,
+      "y": 0.66,
+      "scale": 0.6
+     }
+    ],
+    "bg": "farm",
+    "camera": "pan-right"
+   }
+  ]
+ },
+ {
+  "meaning": "39 If food buying stopped overnight around the world, farming economies would...",
+  "bg": "market",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.3,
+    "pose": "stand",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "cross",
+    "x": 0.62,
+    "y": 0.3,
+    "scale": 0.8
+   },
+   {
+    "kind": "veg",
+    "x": 0.84,
+    "y": 0.66,
+    "scale": 0.7
+   }
+  ],
+  "flash": false,
+  "camera": "static"
+ },
+ {
+  "meaning": "40 and the jobs and lives of millions of farmers would be hard to replace.",
+  "bg": "farm",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.3,
+    "pose": "sad",
+    "facing": 1
+   },
+   {
+    "who": "F",
+    "x": 0.48,
+    "pose": "stand",
+    "facing": -1
+   }
+  ],
+  "props": [
+   {
+    "kind": "shovel",
+    "x": 0.7,
+    "y": 0.66,
+    "scale": 0.8
+   },
+   {
+    "kind": "cow",
+    "x": 0.88,
+    "y": 0.66,
+    "scale": 0.6
+   }
+  ],
+  "flash": false,
+  "camera": "push-in"
+ },
+ {
+  "meaning": "41 Here a question appears.",
+  "bg": "plain",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "think",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "bulb",
+    "x": 0.62,
+    "y": 0.28,
+    "scale": 0.9
+   },
+   {
+    "kind": "brain",
+    "x": 0.84,
+    "y": 0.3,
+    "scale": 0.6
+   }
+  ],
+  "flash": false,
+  "camera": "pan-right",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "think",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "bulb",
+      "x": 0.62,
+      "y": 0.28,
+      "scale": 0.9
+     },
+     {
+      "kind": "brain",
+      "x": 0.84,
+      "y": 0.3,
+      "scale": 0.6
+     }
+    ],
+    "bg": "plain",
+    "camera": "push-in"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "sad",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "factory",
+      "x": 0.66,
+      "y": 0.66,
+      "scale": 0.8
+     },
+     {
+      "kind": "chartdown",
+      "x": 0.86,
+      "y": 0.3,
+      "scale": 0.6
+     }
+    ],
+    "bg": "factory",
+    "camera": "pan-right"
+   }
+  ]
+ },
+ {
+  "meaning": "42 If farming and the food industry, the base of the economy, disappear...",
+  "bg": "factory",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "sad",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "factory",
+    "x": 0.66,
+    "y": 0.66,
+    "scale": 0.8
+   },
+   {
+    "kind": "chartdown",
+    "x": 0.86,
+    "y": 0.3,
+    "scale": 0.6
+   }
+  ],
+  "flash": false,
+  "camera": "pull-out"
+ },
+ {
+  "meaning": "43 could the time and energy we gain create a better economic system?",
+  "bg": "office",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "point",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "laptop",
+    "x": 0.62,
+    "y": 0.66,
+    "scale": 0.8
+   },
+   {
+    "kind": "chartup",
+    "x": 0.84,
+    "y": 0.3,
+    "scale": 0.6
+   }
+  ],
+  "flash": false,
+  "camera": "pan-left",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "point",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "laptop",
+      "x": 0.62,
+      "y": 0.66,
+      "scale": 0.8
+     },
+     {
+      "kind": "chartup",
+      "x": 0.84,
+      "y": 0.3,
+      "scale": 0.6
+     }
+    ],
+    "bg": "office",
+    "camera": "push-in"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.3,
+      "pose": "happy",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "tower",
+      "x": 0.62,
+      "y": 0.66,
+      "scale": 0.9
+     },
+     {
+      "kind": "bulb",
+      "x": 0.84,
+      "y": 0.28,
+      "scale": 0.6
+     }
+    ],
+    "bg": "street",
+    "camera": "pan-left"
+   }
+  ]
+ },
+ {
+  "meaning": "44 Second: culture and society.",
+  "bg": "classroom",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "point",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "board",
+    "x": 0.66,
+    "y": 0.32,
+    "scale": 0.9
+   },
+   {
+    "kind": "bowl",
+    "x": 0.86,
+    "y": 0.5,
+    "scale": 0.6
+   }
+  ],
+  "flash": false,
+  "camera": "static"
+ },
+ {
+  "meaning": "45 Food is not just fuel to fill the stomach...",
+  "bg": "teashop",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "stand",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "teacup",
+    "x": 0.62,
+    "y": 0.5,
+    "scale": 0.8
+   },
+   {
+    "kind": "heart",
+    "x": 0.84,
+    "y": 0.3,
+    "scale": 0.6
+   }
+  ],
+  "flash": false,
+  "camera": "push-in",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "stand",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "teacup",
+      "x": 0.62,
+      "y": 0.5,
+      "scale": 0.8
+     },
+     {
+      "kind": "heart",
+      "x": 0.84,
+      "y": 0.3,
+      "scale": 0.6
+     }
+    ],
+    "bg": "teashop",
+    "camera": "push-in"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "happy",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "bowl",
+      "x": 0.62,
+      "y": 0.5,
+      "scale": 0.9
+     },
+     {
+      "kind": "plate",
+      "x": 0.84,
+      "y": 0.5,
+      "scale": 0.7
+     }
+    ],
+    "bg": "teashop",
+    "camera": "pan-right"
+   }
+  ]
+ },
+ {
+  "meaning": "46 For someone from Myanmar, a hot bowl of mohinga, Shan noodles, tea-leaf salad...",
+  "bg": "teashop",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "happy",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "bowl",
+    "x": 0.62,
+    "y": 0.5,
+    "scale": 0.9
+   },
+   {
+    "kind": "plate",
+    "x": 0.84,
+    "y": 0.5,
+    "scale": 0.7
+   }
+  ],
+  "flash": false,
+  "camera": "pan-right"
+ },
+ {
+  "meaning": "47 are our identity and our memory of history.",
+  "bg": "oldtown",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.3,
+    "pose": "think",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "pagoda",
+    "x": 0.62,
+    "y": 0.66,
+    "scale": 0.9
+   },
+   {
+    "kind": "bowl",
+    "x": 0.84,
+    "y": 0.5,
+    "scale": 0.6
+   }
+  ],
+  "flash": false,
+  "camera": "pull-out"
+ },
+ {
+  "meaning": "48 Italian pasta, Japanese sushi and Indian spices everywhere in the world all...",
+  "bg": "market",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.3,
+    "pose": "point",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "globe",
+    "x": 0.62,
+    "y": 0.34,
+    "scale": 0.8
+   },
+   {
+    "kind": "plate",
+    "x": 0.84,
+    "y": 0.5,
+    "scale": 0.7
+   }
+  ],
+  "flash": false,
+  "camera": "pan-left"
+ },
+ {
+  "meaning": "49 Deeper still are festivals, religious customs and emotional memories...",
+  "bg": "hall",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "point",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "candles",
+    "x": 0.62,
+    "y": 0.46,
+    "scale": 0.8
+   },
+   {
+    "kind": "cake",
+    "x": 0.84,
+    "y": 0.66,
+    "scale": 0.6
+   }
+  ],
+  "flash": false,
+  "camera": "static"
+ },
+ {
+  "meaning": "50 In Myanmar Buddhist culture, morning alms and feeding everyone...",
+  "bg": "oldtown",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.3,
+    "pose": "hold",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "almsbowl",
+    "x": 0.62,
+    "y": 0.56,
+    "scale": 0.9
+   },
+   {
+    "kind": "pagoda",
+    "x": 0.84,
+    "y": 0.66,
+    "scale": 0.7
+   }
+  ],
+  "flash": false,
+  "camera": "push-in"
+ },
+ {
+  "meaning": "51 Muslims breaking the Ramadan fast in the evening, Christian families at Christmas dinner...",
+  "bg": "nightroom",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "happy",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "lowtable",
+    "x": 0.66,
+    "y": 0.66,
+    "scale": 0.9
+   },
+   {
+    "kind": "moon",
+    "x": 0.86,
+    "y": 0.22,
+    "scale": 0.6
+   }
+  ],
+  "flash": false,
+  "camera": "pan-right",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "happy",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "lowtable",
+      "x": 0.66,
+      "y": 0.66,
+      "scale": 0.9
+     },
+     {
+      "kind": "moon",
+      "x": 0.86,
+      "y": 0.22,
+      "scale": 0.6
+     }
+    ],
+    "bg": "nightroom",
+    "camera": "push-in"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "point",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "cake",
+      "x": 0.62,
+      "y": 0.66,
+      "scale": 0.8
+     },
+     {
+      "kind": "candles",
+      "x": 0.84,
+      "y": 0.46,
+      "scale": 0.6
+     }
+    ],
+    "bg": "hall",
+    "camera": "pan-left"
+   }
+  ]
+ },
+ {
+  "meaning": "52 From weddings to cooking for a funeral house, food is a bridge between people.",
+  "bg": "hall",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "wave",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "cake",
+    "x": 0.62,
+    "y": 0.66,
+    "scale": 0.8
+   },
+   {
+    "kind": "crowd",
+    "x": 0.74,
+    "y": 0.66,
+    "scale": 0.6
+   }
+  ],
+  "flash": false,
+  "camera": "pull-out"
+ },
+ {
+  "meaning": "53 So the question is: would we still want to eat even without needing food?",
+  "bg": "kitchen",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "think",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "plate",
+    "x": 0.62,
+    "y": 0.5,
+    "scale": 0.8
+   },
+   {
+    "kind": "bulb",
+    "x": 0.84,
+    "y": 0.28,
+    "scale": 0.6
+   }
+  ],
+  "flash": false,
+  "camera": "pan-left"
+ },
+ {
+  "meaning": "54 Think about it...",
+  "bg": "plain",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "stand",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "brain",
+    "x": 0.62,
+    "y": 0.3,
+    "scale": 0.8
+   },
+   {
+    "kind": "bowl",
+    "x": 0.84,
+    "y": 0.5,
+    "scale": 0.6
+   }
+  ],
+  "flash": false,
+  "camera": "static",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "stand",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "brain",
+      "x": 0.62,
+      "y": 0.3,
+      "scale": 0.8
+     },
+     {
+      "kind": "bowl",
+      "x": 0.84,
+      "y": 0.5,
+      "scale": 0.6
+     }
+    ],
+    "bg": "plain",
+    "camera": "push-in"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "happy",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "radio",
+      "x": 0.62,
+      "y": 0.4,
+      "scale": 0.8
+     },
+     {
+      "kind": "mic",
+      "x": 0.84,
+      "y": 0.4,
+      "scale": 0.6
+     }
+    ],
+    "bg": "studio",
+    "camera": "pan-right"
+   }
+  ]
+ },
+ {
+  "meaning": "55 We don't die without music yet we listen to songs; we don't die without paintings yet we look at them.",
+  "bg": "studio",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "happy",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "radio",
+    "x": 0.62,
+    "y": 0.4,
+    "scale": 0.8
+   },
+   {
+    "kind": "mic",
+    "x": 0.84,
+    "y": 0.4,
+    "scale": 0.6
+   }
+  ],
+  "flash": false,
+  "camera": "push-in"
+ },
+ {
+  "meaning": "56 If eating stopped being a duty to stay alive and became an art...",
+  "bg": "teashop",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "hold",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "cake",
+    "x": 0.62,
+    "y": 0.66,
+    "scale": 0.8
+   },
+   {
+    "kind": "teacup",
+    "x": 0.84,
+    "y": 0.5,
+    "scale": 0.6
+   }
+  ],
+  "flash": false,
+  "camera": "pan-right",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "hold",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "cake",
+      "x": 0.62,
+      "y": 0.66,
+      "scale": 0.8
+     },
+     {
+      "kind": "teacup",
+      "x": 0.84,
+      "y": 0.5,
+      "scale": 0.6
+     }
+    ],
+    "bg": "teashop",
+    "camera": "push-in"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "point",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "plate",
+      "x": 0.62,
+      "y": 0.5,
+      "scale": 0.9
+     },
+     {
+      "kind": "heart",
+      "x": 0.84,
+      "y": 0.3,
+      "scale": 0.6
+     }
+    ],
+    "bg": "kitchen",
+    "camera": "pan-left"
+   }
+  ]
+ },
+ {
+  "meaning": "57 or, when we are truly never hungry, would the taste of food itself fade away?",
+  "bg": "kitchen",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "sad",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "bowl",
+    "x": 0.62,
+    "y": 0.5,
+    "scale": 0.8
+   },
+   {
+    "kind": "chartdown",
+    "x": 0.84,
+    "y": 0.3,
+    "scale": 0.6
+   }
+  ],
+  "flash": false,
+  "camera": "pull-out"
+ },
+ {
+  "meaning": "58 Third: health and the social gap.",
+  "bg": "classroom",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "point",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "board",
+    "x": 0.66,
+    "y": 0.32,
+    "scale": 0.9
+   },
+   {
+    "kind": "scales",
+    "x": 0.86,
+    "y": 0.4,
+    "scale": 0.6
+   }
+  ],
+  "flash": false,
+  "camera": "pan-left"
+ },
+ {
+  "meaning": "59 For health, this would be the greatest achievement in human history.",
+  "bg": "hospital",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "happy",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "heart",
+    "x": 0.62,
+    "y": 0.3,
+    "scale": 0.9
+   },
+   {
+    "kind": "chartup",
+    "x": 0.84,
+    "y": 0.3,
+    "scale": 0.6
+   }
+  ],
+  "flash": false,
+  "camera": "static"
+ },
+ {
+  "meaning": "60 Children stunted by malnutrition and deaths from famine...",
+  "bg": "farm",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.3,
+    "pose": "sad",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "family",
+    "x": 0.62,
+    "y": 0.66,
+    "scale": 0.85
+   },
+   {
+    "kind": "chartdown",
+    "x": 0.84,
+    "y": 0.3,
+    "scale": 0.6
+   }
+  ],
+  "flash": false,
+  "camera": "push-in"
+ },
+ {
+  "meaning": "61 and food-related obesity, diabetes, high blood pressure and food poisoning would all vanish.",
+  "bg": "hospital",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "point",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "thermo",
+    "x": 0.62,
+    "y": 0.4,
+    "scale": 0.8
+   },
+   {
+    "kind": "pill",
+    "x": 0.84,
+    "y": 0.4,
+    "scale": 0.6
+   }
+  ],
+  "flash": false,
+  "camera": "pan-right"
+ },
+ {
+  "meaning": "62 But step into an ordinary family's home at seven in the evening...",
+  "bg": "nightroom",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.3,
+    "pose": "walk",
+    "facing": 1,
+    "walk_to": 0.42
+   }
+  ],
+  "props": [
+   {
+    "kind": "lowtable",
+    "x": 0.7,
+    "y": 0.66,
+    "scale": 0.9
+   },
+   {
+    "kind": "clock",
+    "x": 0.88,
+    "y": 0.3,
+    "scale": 0.6
+   }
+  ],
+  "flash": false,
+  "camera": "pull-out"
+ },
+ {
+  "meaning": "63 When people in Myanmar meet, they ask 'have you eaten?' before 'are you well?'",
+  "bg": "street",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.3,
+    "pose": "wave",
+    "facing": 1
+   },
+   {
+    "who": "F",
+    "x": 0.52,
+    "pose": "wave",
+    "facing": -1
+   }
+  ],
+  "props": [
+   {
+    "kind": "bowl",
+    "x": 0.74,
+    "y": 0.5,
+    "scale": 0.6
+   },
+   {
+    "kind": "passbike",
+    "x": 0.98,
+    "y": 0.78,
+    "scale": 0.65,
+    "tx": 0.04
+   }
+  ],
+  "flash": false,
+  "camera": "pan-left"
+ },
+ {
+  "meaning": "64 That one little phrase is full of care and affection.",
+  "bg": "oldtown",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.3,
+    "pose": "happy",
+    "facing": 1
+   },
+   {
+    "who": "F",
+    "x": 0.5,
+    "pose": "happy",
+    "facing": -1
+   }
+  ],
+  "props": [
+   {
+    "kind": "heart",
+    "x": 0.7,
+    "y": 0.3,
+    "scale": 0.8
+   },
+   {
+    "kind": "teacup",
+    "x": 0.88,
+    "y": 0.5,
+    "scale": 0.6
+   }
+  ],
+  "flash": false,
+  "camera": "static"
+ },
+ {
+  "meaning": "65 And it brings busy parents and children into one room once a day to eat together.",
+  "bg": "room",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.3,
+    "pose": "stand",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "lowtable",
+    "x": 0.62,
+    "y": 0.66,
+    "scale": 0.9
+   },
+   {
+    "kind": "family",
+    "x": 0.86,
+    "y": 0.66,
+    "scale": 0.85
+   }
+  ],
+  "flash": false,
+  "camera": "push-in"
+ },
+ {
+  "meaning": "66 If family meals disappeared...",
+  "bg": "nightroom",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "sad",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "lowtable",
+    "x": 0.66,
+    "y": 0.66,
+    "scale": 0.9
+   },
+   {
+    "kind": "cross",
+    "x": 0.86,
+    "y": 0.3,
+    "scale": 0.6
+   }
+  ],
+  "flash": false,
+  "camera": "pan-right",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "sad",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "lowtable",
+      "x": 0.66,
+      "y": 0.66,
+      "scale": 0.9
+     },
+     {
+      "kind": "cross",
+      "x": 0.86,
+      "y": 0.3,
+      "scale": 0.6
+     }
+    ],
+    "bg": "nightroom",
+    "camera": "push-in"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "sad",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "teacup",
+      "x": 0.62,
+      "y": 0.5,
+      "scale": 0.8
+     },
+     {
+      "kind": "phone",
+      "x": 0.84,
+      "y": 0.4,
+      "scale": 0.6
+     }
+    ],
+    "bg": "teashop",
+    "camera": "pan-right"
+   }
+  ]
+ },
+ {
+  "meaning": "67 and no one sat with friends at the teashop or went out for snacks, people could grow lonelier.",
+  "bg": "teashop",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "sad",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "teacup",
+    "x": 0.62,
+    "y": 0.5,
+    "scale": 0.8
+   },
+   {
+    "kind": "phone",
+    "x": 0.84,
+    "y": 0.4,
+    "scale": 0.6
+   }
+  ],
+  "flash": false,
+  "camera": "pull-out"
+ },
+ {
+  "meaning": "68 On the other hand, part of the gap between rich and poor that comes from food pressure could shrink.",
+  "bg": "market",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.3,
+    "pose": "think",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "scales",
+    "x": 0.62,
+    "y": 0.4,
+    "scale": 0.8
+   },
+   {
+    "kind": "coin",
+    "x": 0.84,
+    "y": 0.36,
+    "scale": 0.6
+   }
+  ],
+  "flash": false,
+  "camera": "pan-left",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.3,
+      "pose": "think",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "scales",
+      "x": 0.62,
+      "y": 0.4,
+      "scale": 0.8
+     },
+     {
+      "kind": "coin",
+      "x": 0.84,
+      "y": 0.36,
+      "scale": 0.6
+     }
+    ],
+    "bg": "market",
+    "camera": "push-in"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.3,
+      "pose": "happy",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "family",
+      "x": 0.62,
+      "y": 0.66,
+      "scale": 0.85
+     },
+     {
+      "kind": "coin",
+      "x": 0.84,
+      "y": 0.36,
+      "scale": 0.6
+     }
+    ],
+    "bg": "oldtown",
+    "camera": "pan-left"
+   }
+  ]
+ },
+ {
+  "meaning": "69 There is also a deeper philosophical point in not needing food...",
+  "bg": "sunset",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.3,
+    "pose": "think",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "brain",
+    "x": 0.62,
+    "y": 0.3,
+    "scale": 0.8
+   },
+   {
+    "kind": "sun",
+    "x": 0.84,
+    "y": 0.22,
+    "scale": 0.7
+   }
+  ],
+  "flash": false,
+  "camera": "static"
+ },
+ {
+  "meaning": "70 Being hungry three times a day is a quiet teacher of humility.",
+  "bg": "plain",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "stand",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "plate",
+    "x": 0.62,
+    "y": 0.5,
+    "scale": 0.8
+   },
+   {
+    "kind": "clock",
+    "x": 0.84,
+    "y": 0.3,
+    "scale": 0.6
+   }
+  ],
+  "flash": false,
+  "camera": "push-in"
+ },
+ {
+  "meaning": "71 We depend on rain, on rich soil, on farmers and on the people who cook for us.",
+  "bg": "farm",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.3,
+    "pose": "point",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "sheaf",
+    "x": 0.62,
+    "y": 0.66,
+    "scale": 0.9
+   },
+   {
+    "kind": "cow",
+    "x": 0.84,
+    "y": 0.66,
+    "scale": 0.6
+   }
+  ],
+  "flash": false,
+  "camera": "pan-right",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.3,
+      "pose": "point",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "sheaf",
+      "x": 0.62,
+      "y": 0.66,
+      "scale": 0.9
+     },
+     {
+      "kind": "cow",
+      "x": 0.84,
+      "y": 0.66,
+      "scale": 0.6
+     }
+    ],
+    "bg": "farm",
+    "camera": "push-in"
+   },
+   {
+    "characters": [
+     {
+      "who": "F",
+      "x": 0.4,
+      "pose": "carry",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "ricepot",
+      "x": 0.62,
+      "y": 0.66,
+      "scale": 0.8
+     },
+     {
+      "kind": "stove",
+      "x": 0.84,
+      "y": 0.66,
+      "scale": 0.6
+     }
+    ],
+    "bg": "kitchen",
+    "camera": "pan-right"
+   }
+  ]
+ },
+ {
+  "meaning": "72 With no hunger at all, people might forget that gratitude and sharing.",
+  "bg": "room",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "sad",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "heart",
+    "x": 0.62,
+    "y": 0.3,
+    "scale": 0.8
+   },
+   {
+    "kind": "plate",
+    "x": 0.84,
+    "y": 0.5,
+    "scale": 0.6
+   }
+  ],
+  "flash": false,
+  "camera": "pull-out"
+ },
+ {
+  "meaning": "73 Summing up both sides we have looked at...",
+  "bg": "classroom",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "point",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "scales",
+    "x": 0.64,
+    "y": 0.4,
+    "scale": 0.9
+   },
+   {
+    "kind": "board",
+    "x": 0.86,
+    "y": 0.32,
+    "scale": 0.6
+   }
+  ],
+  "flash": false,
+  "camera": "pan-left"
+ },
+ {
+  "meaning": "74 On one side, no more need for food would end world hunger and malnutrition...",
+  "bg": "farm",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.3,
+    "pose": "happy",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "family",
+    "x": 0.62,
+    "y": 0.66,
+    "scale": 0.85
+   },
+   {
+    "kind": "tree",
+    "x": 0.84,
+    "y": 0.66,
+    "scale": 0.8
+   }
+  ],
+  "flash": false,
+  "camera": "static",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.3,
+      "pose": "happy",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "family",
+      "x": 0.62,
+      "y": 0.66,
+      "scale": 0.85
+     },
+     {
+      "kind": "tree",
+      "x": 0.84,
+      "y": 0.66,
+      "scale": 0.8
+     }
+    ],
+    "bg": "farm",
+    "camera": "push-in"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "point",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "heart",
+      "x": 0.62,
+      "y": 0.3,
+      "scale": 0.8
+     },
+     {
+      "kind": "chartup",
+      "x": 0.84,
+      "y": 0.3,
+      "scale": 0.6
+     }
+    ],
+    "bg": "hospital",
+    "camera": "pan-left"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.3,
+      "pose": "walk",
+      "facing": 1,
+      "walk_to": 0.44
+     }
+    ],
+    "props": [
+     {
+      "kind": "tree",
+      "x": 0.66,
+      "y": 0.66,
+      "scale": 0.9
+     },
+     {
+      "kind": "bird",
+      "x": 0.86,
+      "y": 0.26,
+      "scale": 0.6
+     }
+    ],
+    "bg": "sky",
+    "camera": "pull-out"
+   }
+  ]
+ },
+ {
+  "meaning": "75 On the other, farming economies collapse and centuries of food culture and family meals are lost.",
+  "bg": "market",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.3,
+    "pose": "sad",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "veg",
+    "x": 0.62,
+    "y": 0.66,
+    "scale": 0.8
+   },
+   {
+    "kind": "chartdown",
+    "x": 0.84,
+    "y": 0.3,
+    "scale": 0.6
+   }
+  ],
+  "flash": false,
+  "camera": "push-in",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.3,
+      "pose": "sad",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "veg",
+      "x": 0.62,
+      "y": 0.66,
+      "scale": 0.8
+     },
+     {
+      "kind": "chartdown",
+      "x": 0.84,
+      "y": 0.3,
+      "scale": 0.6
+     }
+    ],
+    "bg": "market",
+    "camera": "push-in"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "sad",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "bowl",
+      "x": 0.62,
+      "y": 0.5,
+      "scale": 0.8
+     },
+     {
+      "kind": "pagoda",
+      "x": 0.84,
+      "y": 0.66,
+      "scale": 0.6
+     }
+    ],
+    "bg": "teashop",
+    "camera": "pan-right"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "sad",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "lowtable",
+      "x": 0.66,
+      "y": 0.66,
+      "scale": 0.9
+     },
+     {
+      "kind": "cross",
+      "x": 0.86,
+      "y": 0.3,
+      "scale": 0.6
+     }
+    ],
+    "bg": "nightroom",
+    "camera": "pull-out"
+   }
+  ]
+ },
+ {
+  "meaning": "76 So the answer is both.",
+  "bg": "plain",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "think",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "scales",
+    "x": 0.64,
+    "y": 0.4,
+    "scale": 0.9
+   },
+   {
+    "kind": "heart",
+    "x": 0.84,
+    "y": 0.3,
+    "scale": 0.6
+   }
+  ],
+  "flash": false,
+  "camera": "pan-right",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "think",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "scales",
+      "x": 0.64,
+      "y": 0.4,
+      "scale": 0.9
+     },
+     {
+      "kind": "heart",
+      "x": 0.84,
+      "y": 0.3,
+      "scale": 0.6
+     }
+    ],
+    "bg": "plain",
+    "camera": "push-in"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "stand",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "bowl",
+      "x": 0.62,
+      "y": 0.5,
+      "scale": 0.8
+     },
+     {
+      "kind": "heart",
+      "x": 0.84,
+      "y": 0.3,
+      "scale": 0.6
+     }
+    ],
+    "bg": "kitchen",
+    "camera": "pan-right"
+   }
+  ]
+ },
+ {
+  "meaning": "77 This question isn't saying food is bad...",
+  "bg": "kitchen",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "stand",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "bowl",
+    "x": 0.62,
+    "y": 0.5,
+    "scale": 0.8
+   },
+   {
+    "kind": "heart",
+    "x": 0.84,
+    "y": 0.3,
+    "scale": 0.6
+   }
+  ],
+  "flash": false,
+  "camera": "pull-out"
+ },
+ {
+  "meaning": "78 What it reminds us is that the bite of rice on your plate is not only for a full stomach...",
+  "bg": "room",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "hold",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "plate",
+    "x": 0.62,
+    "y": 0.5,
+    "scale": 0.9
+   },
+   {
+    "kind": "ricepot",
+    "x": 0.84,
+    "y": 0.66,
+    "scale": 0.6
+   }
+  ],
+  "flash": false,
+  "camera": "pan-left"
+ },
+ {
+  "meaning": "79 it holds nature's gift, cultural history, the art of taste and human love.",
+  "bg": "farm",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.3,
+    "pose": "happy",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "sheaf",
+    "x": 0.62,
+    "y": 0.66,
+    "scale": 0.8
+   },
+   {
+    "kind": "heart",
+    "x": 0.84,
+    "y": 0.3,
+    "scale": 0.6
+   }
+  ],
+  "flash": false,
+  "camera": "static"
+ },
+ {
+  "meaning": "80 Well...",
+  "bg": "sunset",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.3,
+    "pose": "stand",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "tree",
+    "x": 0.62,
+    "y": 0.66,
+    "scale": 0.8
+   },
+   {
+    "kind": "sun",
+    "x": 0.84,
+    "y": 0.2,
+    "scale": 0.8
+   }
+  ],
+  "flash": false,
+  "camera": "push-in",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.3,
+      "pose": "stand",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "tree",
+      "x": 0.62,
+      "y": 0.66,
+      "scale": 0.8
+     },
+     {
+      "kind": "sun",
+      "x": 0.84,
+      "y": 0.2,
+      "scale": 0.8
+     }
+    ],
+    "bg": "sunset",
+    "camera": "push-in"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "think",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "bowl",
+      "x": 0.62,
+      "y": 0.5,
+      "scale": 0.8
+     },
+     {
+      "kind": "teacup",
+      "x": 0.84,
+      "y": 0.5,
+      "scale": 0.6
+     }
+    ],
+    "bg": "teashop",
+    "camera": "pan-right"
+   }
+  ]
+ },
+ {
+  "meaning": "81 now the food you ate today...",
+  "bg": "teashop",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "think",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "bowl",
+    "x": 0.62,
+    "y": 0.5,
+    "scale": 0.8
+   },
+   {
+    "kind": "teacup",
+    "x": 0.84,
+    "y": 0.5,
+    "scale": 0.6
+   }
+  ],
+  "flash": false,
+  "camera": "pan-right"
+ },
+ {
+  "meaning": "82 or tonight's table waiting for you: go back to it in your mind.",
+  "bg": "nightroom",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.3,
+    "pose": "walk",
+    "facing": 1,
+    "walk_to": 0.42
+   }
+  ],
+  "props": [
+   {
+    "kind": "lowtable",
+    "x": 0.7,
+    "y": 0.66,
+    "scale": 0.9
+   },
+   {
+    "kind": "lamp",
+    "x": 0.9,
+    "y": 0.66,
+    "scale": 0.6
+   }
+  ],
+  "flash": false,
+  "camera": "pull-out"
+ },
+ {
+  "meaning": "83 Whether it's a plate eaten alone or a table shared with family and friends...",
+  "bg": "room",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.3,
+    "pose": "happy",
+    "facing": 1
+   },
+   {
+    "who": "F",
+    "x": 0.48,
+    "pose": "happy",
+    "facing": -1
+   }
+  ],
+  "props": [
+   {
+    "kind": "lowtable",
+    "x": 0.7,
+    "y": 0.66,
+    "scale": 0.9
+   },
+   {
+    "kind": "family",
+    "x": 0.9,
+    "y": 0.66,
+    "scale": 0.85
+   }
+  ],
+  "flash": false,
+  "camera": "pan-left"
+ },
+ {
+  "meaning": "84 Before your next bite, I want to leave you a question...",
+  "bg": "kitchen",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "point",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "bulb",
+    "x": 0.62,
+    "y": 0.28,
+    "scale": 0.8
+   },
+   {
+    "kind": "plate",
+    "x": 0.84,
+    "y": 0.5,
+    "scale": 0.6
+   }
+  ],
+  "flash": false,
+  "camera": "static"
+ },
+ {
+  "meaning": "85 If people did not need a single drop of food to live...",
+  "bg": "plain",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "think",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "cell",
+    "x": 0.62,
+    "y": 0.4,
+    "scale": 0.8
+   },
+   {
+    "kind": "cross",
+    "x": 0.84,
+    "y": 0.3,
+    "scale": 0.6
+   }
+  ],
+  "flash": false,
+  "camera": "push-in"
+ },
+ {
+  "meaning": "86 what in your kitchen and daily eating could you give up first...",
+  "bg": "kitchen",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "hold",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "stove",
+    "x": 0.62,
+    "y": 0.66,
+    "scale": 0.8
+   },
+   {
+    "kind": "ricepot",
+    "x": 0.84,
+    "y": 0.66,
+    "scale": 0.6
+   }
+  ],
+  "flash": false,
+  "camera": "pan-right"
+ },
+ {
+  "meaning": "87 and which table would you never let go of?",
+  "bg": "room",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.3,
+    "pose": "stand",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "lowtable",
+    "x": 0.64,
+    "y": 0.66,
+    "scale": 0.9
+   },
+   {
+    "kind": "heart",
+    "x": 0.86,
+    "y": 0.3,
+    "scale": 0.6
+   }
+  ],
+  "flash": false,
+  "camera": "pull-out"
+ },
+ {
+  "meaning": "88 And that answer will tell you how you see food and life.",
+  "bg": "sunset",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.3,
+    "pose": "happy",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "bowl",
+    "x": 0.62,
+    "y": 0.5,
+    "scale": 0.8
+   },
+   {
+    "kind": "heart",
+    "x": 0.84,
+    "y": 0.3,
+    "scale": 0.6
+   }
+  ],
+  "flash": false,
+  "camera": "pan-left"
+ }
+]
