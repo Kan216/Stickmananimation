@@ -36,6 +36,8 @@ const PALETTES: Record<BackgroundKind, { base: string; accent: string }> = {
   space: { base: "#0b1026", accent: "#f4e7b5" },
   ruins: { base: "#f5a86e", accent: "#6f8f45" },
   camp: { base: "#1c2540", accent: "#f4e7b5" },
+  oldtown: { base: "#f3e3c3", accent: "#c9573a" },
+  warzone: { base: "#5a4a48", accent: "#f2793a" },
   sea: { base: "#bfe0f2", accent: "#2f7fb5" },
   classroom: { base: "#efe3c8", accent: "#2f5d46" },
 };

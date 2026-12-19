@@ -1,0 +1,4577 @@
+[
+ {
+  "meaning": "0 Around 1940, one morning, a peaceful small town in Europe...",
+  "bg": "oldtown",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.24,
+    "pose": "walk",
+    "facing": 1,
+    "walk_to": 0.4
+   }
+  ],
+  "props": [
+   {
+    "kind": "bird",
+    "x": 0.7,
+    "y": 0.26,
+    "scale": 0.6
+   },
+   {
+    "kind": "tree",
+    "x": 0.88,
+    "y": 0.66,
+    "scale": 0.8
+   },
+   {
+    "kind": "passpigeon",
+    "x": 0.95,
+    "y": 0.2,
+    "scale": 0.6,
+    "tx": 0.1
+   }
+  ],
+  "flash": false,
+  "camera": "push-in"
+ },
+ {
+  "meaning": "1 or imagine you are walking on a calm street in Yangon or Mandalay.",
+  "bg": "oldtown",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.3,
+    "pose": "happy",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "cart",
+    "x": 0.6,
+    "y": 0.66,
+    "scale": 0.6
+   },
+   {
+    "kind": "pagoda",
+    "x": 0.84,
+    "y": 0.66,
+    "scale": 0.8
+   },
+   {
+    "kind": "passbike",
+    "x": 0.98,
+    "y": 0.78,
+    "scale": 0.65,
+    "tx": 0.04
+   }
+  ],
+  "flash": false,
+  "camera": "pan-right"
+ },
+ {
+  "meaning": "2 No air-raid sirens at midnight, no families trembling in shelters, no buildings collapsing in smoke...",
+  "bg": "night",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "think",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "siren",
+    "x": 0.64,
+    "y": 0.66,
+    "scale": 0.8
+   },
+   {
+    "kind": "cross",
+    "x": 0.86,
+    "y": 0.3,
+    "scale": 0.6
+   }
+  ],
+  "flash": false,
+  "camera": "pull-out",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "think",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "siren",
+      "x": 0.64,
+      "y": 0.66,
+      "scale": 0.8
+     },
+     {
+      "kind": "cross",
+      "x": 0.86,
+      "y": 0.3,
+      "scale": 0.6
+     }
+    ],
+    "bg": "night",
+    "camera": "pan-right"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.3,
+      "pose": "sad",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "family",
+      "x": 0.62,
+      "y": 0.66,
+      "scale": 0.8
+     },
+     {
+      "kind": "flame",
+      "x": 0.84,
+      "y": 0.66,
+      "scale": 0.7
+     }
+    ],
+    "bg": "warzone",
+    "camera": "push-in"
+   }
+  ]
+ },
+ {
+  "meaning": "3 and not one grave of twenty-year-olds in rows to the horizon.",
+  "bg": "farm",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.3,
+    "pose": "sad",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "graves",
+    "x": 0.6,
+    "y": 0.66,
+    "scale": 1.0
+   },
+   {
+    "kind": "graves",
+    "x": 0.84,
+    "y": 0.66,
+    "scale": 0.8
+   }
+  ],
+  "flash": false,
+  "camera": "pan-left"
+ },
+ {
+  "meaning": "4 In real history WWII across Europe, Asia and the Pacific killed seventy to eighty-five million people...",
+  "bg": "warzone",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.3,
+    "pose": "sad",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "warplane",
+    "x": 0.66,
+    "y": 0.26,
+    "scale": 0.8
+   },
+   {
+    "kind": "graves",
+    "x": 0.84,
+    "y": 0.66,
+    "scale": 0.8
+   }
+  ],
+  "flash": false,
+  "camera": "static",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.3,
+      "pose": "sad",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "warplane",
+      "x": 0.66,
+      "y": 0.26,
+      "scale": 0.8
+     },
+     {
+      "kind": "graves",
+      "x": 0.84,
+      "y": 0.66,
+      "scale": 0.8
+     }
+    ],
+    "bg": "warzone",
+    "camera": "push-in"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "point",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "map",
+      "x": 0.64,
+      "y": 0.34,
+      "scale": 0.9
+     },
+     {
+      "kind": "chartdown",
+      "x": 0.86,
+      "y": 0.3,
+      "scale": 0.6
+     }
+    ],
+    "bg": "classroom",
+    "camera": "pan-left"
+   }
+  ]
+ },
+ {
+  "meaning": "5 Nearly three percent of the world's people vanished in battles, famine and mass killing.",
+  "bg": "plain",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "stand",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "crowd",
+    "x": 0.62,
+    "y": 0.66,
+    "scale": 0.6
+   },
+   {
+    "kind": "chartdown",
+    "x": 0.86,
+    "y": 0.3,
+    "scale": 0.7
+   }
+  ],
+  "flash": false,
+  "camera": "push-in",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "stand",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "crowd",
+      "x": 0.62,
+      "y": 0.66,
+      "scale": 0.6
+     },
+     {
+      "kind": "chartdown",
+      "x": 0.86,
+      "y": 0.3,
+      "scale": 0.7
+     }
+    ],
+    "bg": "plain",
+    "camera": "push-in"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.3,
+      "pose": "think",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "tank",
+      "x": 0.64,
+      "y": 0.66,
+      "scale": 0.8
+     },
+     {
+      "kind": "flame",
+      "x": 0.88,
+      "y": 0.66,
+      "scale": 0.6
+     }
+    ],
+    "bg": "warzone",
+    "camera": "pan-right"
+   }
+  ]
+ },
+ {
+  "meaning": "6 Now let's erase that nightmare from the pages of history...",
+  "bg": "classroom",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "read",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "book",
+    "x": 0.6,
+    "y": 0.46,
+    "scale": 0.8
+   },
+   {
+    "kind": "cross",
+    "x": 0.82,
+    "y": 0.3,
+    "scale": 0.6
+   }
+  ],
+  "flash": false,
+  "camera": "pan-right"
+ },
+ {
+  "meaning": "7 What would happen if WWII had never happened at all?",
+  "bg": "oldtown",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.3,
+    "pose": "think",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "dove",
+    "x": 0.64,
+    "y": 0.28,
+    "scale": 0.8
+   },
+   {
+    "kind": "globe",
+    "x": 0.86,
+    "y": 0.36,
+    "scale": 0.6
+   }
+  ],
+  "flash": false,
+  "camera": "pull-out"
+ },
+ {
+  "meaning": "8 At first, the cruellest war in history not happening seems pure good news.",
+  "bg": "sky",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "happy",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "dove",
+    "x": 0.64,
+    "y": 0.28,
+    "scale": 0.8
+   },
+   {
+    "kind": "heart",
+    "x": 0.84,
+    "y": 0.3,
+    "scale": 0.6
+   }
+  ],
+  "flash": false,
+  "camera": "pan-left"
+ },
+ {
+  "meaning": "9 But when you look at how every foundation of the modern world rose from that war's ashes...",
+  "bg": "ruins",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.3,
+    "pose": "point",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "tower",
+    "x": 0.62,
+    "y": 0.66,
+    "scale": 0.9
+   },
+   {
+    "kind": "flame",
+    "x": 0.84,
+    "y": 0.66,
+    "scale": 0.7
+   }
+  ],
+  "flash": false,
+  "camera": "static",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.3,
+      "pose": "point",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "tower",
+      "x": 0.62,
+      "y": 0.66,
+      "scale": 0.9
+     },
+     {
+      "kind": "flame",
+      "x": 0.84,
+      "y": 0.66,
+      "scale": 0.7
+     }
+    ],
+    "bg": "ruins",
+    "camera": "push-in"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.3,
+      "pose": "think",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "tower",
+      "x": 0.62,
+      "y": 0.66,
+      "scale": 0.9
+     },
+     {
+      "kind": "phone",
+      "x": 0.84,
+      "y": 0.4,
+      "scale": 0.6
+     },
+     {
+      "kind": "passcar",
+      "x": 0.98,
+      "y": 0.78,
+      "scale": 0.65,
+      "tx": 0.04
+     }
+    ],
+    "bg": "street",
+    "camera": "pan-left"
+   }
+  ]
+ },
+ {
+  "meaning": "10 a hard question appears: how would politics, technology and our societies look today?",
+  "bg": "classroom",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "hold",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "globe",
+    "x": 0.62,
+    "y": 0.36,
+    "scale": 0.8
+   },
+   {
+    "kind": "laptop",
+    "x": 0.84,
+    "y": 0.66,
+    "scale": 0.6
+   }
+  ],
+  "flash": false,
+  "camera": "push-in",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "hold",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "globe",
+      "x": 0.62,
+      "y": 0.36,
+      "scale": 0.8
+     },
+     {
+      "kind": "laptop",
+      "x": 0.84,
+      "y": 0.66,
+      "scale": 0.6
+     }
+    ],
+    "bg": "classroom",
+    "camera": "push-in"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "point",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "crowd",
+      "x": 0.62,
+      "y": 0.66,
+      "scale": 0.6
+     },
+     {
+      "kind": "mic",
+      "x": 0.86,
+      "y": 0.4,
+      "scale": 0.6
+     }
+    ],
+    "bg": "hall",
+    "camera": "pan-right"
+   }
+  ]
+ },
+ {
+  "meaning": "11 Today let's step together into that war-free timeline.",
+  "bg": "oldtown",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.24,
+    "pose": "walk",
+    "facing": 1,
+    "walk_to": 0.42
+   }
+  ],
+  "props": [
+   {
+    "kind": "dove",
+    "x": 0.7,
+    "y": 0.28,
+    "scale": 0.7
+   },
+   {
+    "kind": "passwalker",
+    "x": 0.98,
+    "y": 0.78,
+    "scale": 0.65,
+    "tx": 0.06
+   }
+  ],
+  "flash": false,
+  "camera": "pan-right"
+ },
+ {
+  "meaning": "12 Not to say wars are good...",
+  "bg": "plain",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "stand",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "cross",
+    "x": 0.62,
+    "y": 0.3,
+    "scale": 0.8
+   },
+   {
+    "kind": "tank",
+    "x": 0.82,
+    "y": 0.66,
+    "scale": 0.7
+   }
+  ],
+  "flash": false,
+  "camera": "pull-out"
+ },
+ {
+  "meaning": "13 but to understand how human tragedies and turns of history are linked.",
+  "bg": "classroom",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "point",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "book",
+    "x": 0.6,
+    "y": 0.46,
+    "scale": 0.8
+   },
+   {
+    "kind": "hourglass",
+    "x": 0.82,
+    "y": 0.34,
+    "scale": 0.8
+   }
+  ],
+  "flash": false,
+  "camera": "pan-left"
+ },
+ {
+  "meaning": "14 To imagine it, we must go back to the 1920s and 1930s.",
+  "bg": "street",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.3,
+    "pose": "walk",
+    "facing": 1,
+    "walk_to": 0.44
+   }
+  ],
+  "props": [
+   {
+    "kind": "calendar",
+    "x": 0.66,
+    "y": 0.3,
+    "scale": 0.8
+   },
+   {
+    "kind": "radio",
+    "x": 0.86,
+    "y": 0.4,
+    "scale": 0.6
+   },
+   {
+    "kind": "passcar",
+    "x": 0.98,
+    "y": 0.78,
+    "scale": 0.65,
+    "tx": 0.04
+   }
+  ],
+  "flash": false,
+  "camera": "static"
+ },
+ {
+  "meaning": "15 This war did not suddenly fall out of the sky...",
+  "bg": "sky",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "think",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "warplane",
+    "x": 0.66,
+    "y": 0.26,
+    "scale": 0.8
+   },
+   {
+    "kind": "bomb",
+    "x": 0.84,
+    "y": 0.36,
+    "scale": 0.6
+   }
+  ],
+  "flash": false,
+  "camera": "push-in"
+ },
+ {
+  "meaning": "16 It was born from Versailles, the 1929 crash, extremism and militarism, and the League's failure.",
+  "bg": "office",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "read",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "newspaper",
+    "x": 0.62,
+    "y": 0.4,
+    "scale": 0.9
+   },
+   {
+    "kind": "chartdown",
+    "x": 0.84,
+    "y": 0.3,
+    "scale": 0.7
+   }
+  ],
+  "flash": false,
+  "camera": "pan-right",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "read",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "newspaper",
+      "x": 0.62,
+      "y": 0.4,
+      "scale": 0.9
+     },
+     {
+      "kind": "chartdown",
+      "x": 0.84,
+      "y": 0.3,
+      "scale": 0.7
+     }
+    ],
+    "bg": "office",
+    "camera": "push-in"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.3,
+      "pose": "sad",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "flag",
+      "x": 0.62,
+      "y": 0.66,
+      "scale": 1.2
+     },
+     {
+      "kind": "tank",
+      "x": 0.84,
+      "y": 0.66,
+      "scale": 0.7
+     }
+    ],
+    "bg": "warzone",
+    "camera": "pan-left"
+   }
+  ]
+ },
+ {
+  "meaning": "17 If leaders had solved the crisis together and stopped aggression early...",
+  "bg": "hall",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "point",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "scales",
+    "x": 0.64,
+    "y": 0.4,
+    "scale": 0.8
+   },
+   {
+    "kind": "dove",
+    "x": 0.86,
+    "y": 0.28,
+    "scale": 0.6
+   }
+  ],
+  "flash": false,
+  "camera": "pull-out",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "point",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "scales",
+      "x": 0.64,
+      "y": 0.4,
+      "scale": 0.8
+     },
+     {
+      "kind": "dove",
+      "x": 0.86,
+      "y": 0.28,
+      "scale": 0.6
+     }
+    ],
+    "bg": "hall",
+    "camera": "push-in"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.3,
+      "pose": "happy",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "family",
+      "x": 0.62,
+      "y": 0.66,
+      "scale": 0.8
+     },
+     {
+      "kind": "heart",
+      "x": 0.84,
+      "y": 0.3,
+      "scale": 0.6
+     }
+    ],
+    "bg": "farm",
+    "camera": "pan-right"
+   }
+  ]
+ },
+ {
+  "meaning": "18 more than seventy million lives would go on.",
+  "bg": "farm",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.3,
+    "pose": "happy",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "family",
+    "x": 0.62,
+    "y": 0.66,
+    "scale": 0.8
+   },
+   {
+    "kind": "heart",
+    "x": 0.84,
+    "y": 0.3,
+    "scale": 0.6
+   }
+  ],
+  "flash": false,
+  "camera": "pan-left"
+ },
+ {
+  "meaning": "19 First, think about survival and the economy.",
+  "bg": "classroom",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "think",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "board",
+    "x": 0.66,
+    "y": 0.32,
+    "scale": 0.9
+   },
+   {
+    "kind": "coin",
+    "x": 0.86,
+    "y": 0.36,
+    "scale": 0.6
+   }
+  ],
+  "flash": false,
+  "camera": "static"
+ },
+ {
+  "meaning": "20 Imagine a whole young generation across Europe, Russia, China, Japan and Southeast Asia living to old age...",
+  "bg": "oldtown",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.24,
+    "pose": "walk",
+    "facing": 1,
+    "walk_to": 0.4
+   }
+  ],
+  "props": [
+   {
+    "kind": "family",
+    "x": 0.64,
+    "y": 0.66,
+    "scale": 0.8
+   },
+   {
+    "kind": "bird",
+    "x": 0.84,
+    "y": 0.26,
+    "scale": 0.6
+   }
+  ],
+  "flash": false,
+  "camera": "push-in",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.24,
+      "pose": "walk",
+      "facing": 1,
+      "walk_to": 0.4
+     }
+    ],
+    "props": [
+     {
+      "kind": "family",
+      "x": 0.64,
+      "y": 0.66,
+      "scale": 0.8
+     },
+     {
+      "kind": "bird",
+      "x": 0.84,
+      "y": 0.26,
+      "scale": 0.6
+     }
+    ],
+    "bg": "oldtown",
+    "camera": "pan-right"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "stretch",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "family",
+      "x": 0.62,
+      "y": 0.66,
+      "scale": 0.8
+     },
+     {
+      "kind": "tree",
+      "x": 0.84,
+      "y": 0.66,
+      "scale": 0.9
+     }
+    ],
+    "bg": "farm",
+    "camera": "push-in"
+   }
+  ]
+ },
+ {
+  "meaning": "21 How many of them would become doctors, poets, engineers, mothers and fathers?",
+  "bg": "hospital",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "think",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "gradcap",
+    "x": 0.62,
+    "y": 0.34,
+    "scale": 0.8
+   },
+   {
+    "kind": "book",
+    "x": 0.82,
+    "y": 0.42,
+    "scale": 0.7
+   }
+  ],
+  "flash": false,
+  "camera": "pan-right"
+ },
+ {
+  "meaning": "22 Their hundreds of millions of descendants would fill the world map with different family lines.",
+  "bg": "classroom",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "point",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "map",
+    "x": 0.62,
+    "y": 0.3,
+    "scale": 0.8
+   },
+   {
+    "kind": "crowd",
+    "x": 0.72,
+    "y": 0.66,
+    "scale": 0.6
+   }
+  ],
+  "flash": false,
+  "camera": "pull-out"
+ },
+ {
+  "meaning": "23 From the side of cities and the economy too, the difference is striking.",
+  "bg": "street",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.3,
+    "pose": "stand",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "tower",
+    "x": 0.62,
+    "y": 0.66,
+    "scale": 0.9
+   },
+   {
+    "kind": "chartup",
+    "x": 0.84,
+    "y": 0.3,
+    "scale": 0.7
+   },
+   {
+    "kind": "passcar",
+    "x": 0.98,
+    "y": 0.78,
+    "scale": 0.65,
+    "tx": 0.04
+   }
+  ],
+  "flash": false,
+  "camera": "pan-left"
+ },
+ {
+  "meaning": "24 Berlin, Warsaw, London, Tokyo, Nanjing, Manila and Mandalay would not be bombed...",
+  "bg": "oldtown",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.3,
+    "pose": "happy",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "house",
+    "x": 0.62,
+    "y": 0.66,
+    "scale": 0.8
+   },
+   {
+    "kind": "pagoda",
+    "x": 0.84,
+    "y": 0.66,
+    "scale": 0.7
+   }
+  ],
+  "flash": false,
+  "camera": "static"
+ },
+ {
+  "meaning": "25 Old libraries, palaces, temples, bridges and factories would stand, and cities would keep growing instead of clearing rubble.",
+  "bg": "hall",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "point",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "bookshelf",
+    "x": 0.62,
+    "y": 0.66,
+    "scale": 0.8
+   },
+   {
+    "kind": "pagoda",
+    "x": 0.84,
+    "y": 0.66,
+    "scale": 0.7
+   }
+  ],
+  "flash": false,
+  "camera": "push-in",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "point",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "bookshelf",
+      "x": 0.62,
+      "y": 0.66,
+      "scale": 0.8
+     },
+     {
+      "kind": "pagoda",
+      "x": 0.84,
+      "y": 0.66,
+      "scale": 0.7
+     }
+    ],
+    "bg": "hall",
+    "camera": "push-in"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.3,
+      "pose": "walk",
+      "facing": 1,
+      "walk_to": 0.44
+     }
+    ],
+    "props": [
+     {
+      "kind": "factory",
+      "x": 0.66,
+      "y": 0.66,
+      "scale": 0.8
+     },
+     {
+      "kind": "tower",
+      "x": 0.88,
+      "y": 0.66,
+      "scale": 0.7
+     },
+     {
+      "kind": "passcar",
+      "x": 0.98,
+      "y": 0.78,
+      "scale": 0.65,
+      "tx": 0.04
+     }
+    ],
+    "bg": "street",
+    "camera": "pan-right"
+   }
+  ]
+ },
+ {
+  "meaning": "26 But economic history has a strange other side.",
+  "bg": "office",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "think",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "chartup",
+    "x": 0.62,
+    "y": 0.3,
+    "scale": 0.8
+   },
+   {
+    "kind": "chartdown",
+    "x": 0.84,
+    "y": 0.3,
+    "scale": 0.7
+   }
+  ],
+  "flash": false,
+  "camera": "pan-right"
+ },
+ {
+  "meaning": "27 Economists point out...",
+  "bg": "classroom",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "read",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "chartdown",
+    "x": 0.62,
+    "y": 0.3,
+    "scale": 0.8
+   },
+   {
+    "kind": "book",
+    "x": 0.84,
+    "y": 0.46,
+    "scale": 0.6
+   }
+  ],
+  "flash": false,
+  "camera": "pull-out",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "read",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "chartdown",
+      "x": 0.62,
+      "y": 0.3,
+      "scale": 0.8
+     },
+     {
+      "kind": "book",
+      "x": 0.84,
+      "y": 0.46,
+      "scale": 0.6
+     }
+    ],
+    "bg": "classroom",
+    "camera": "push-in"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "point",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "tank",
+      "x": 0.64,
+      "y": 0.66,
+      "scale": 0.8
+     },
+     {
+      "kind": "bomb",
+      "x": 0.86,
+      "y": 0.4,
+      "scale": 0.6
+     }
+    ],
+    "bg": "factory",
+    "camera": "pan-right"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "stand",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "parcel",
+      "x": 0.62,
+      "y": 0.66,
+      "scale": 0.8
+     },
+     {
+      "kind": "truck",
+      "x": 0.84,
+      "y": 0.66,
+      "scale": 0.6
+     }
+    ],
+    "bg": "factory",
+    "camera": "pull-out"
+   }
+  ]
+ },
+ {
+  "meaning": "28 America and world industry escaped the 1930s depression partly through huge war production...",
+  "bg": "factory",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "point",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "tank",
+    "x": 0.64,
+    "y": 0.66,
+    "scale": 0.8
+   },
+   {
+    "kind": "bomb",
+    "x": 0.86,
+    "y": 0.4,
+    "scale": 0.6
+   }
+  ],
+  "flash": false,
+  "camera": "pan-left"
+ },
+ {
+  "meaning": "29 and while men went to war, women went into the factories and social roles changed.",
+  "bg": "factory",
+  "characters": [
+   {
+    "who": "F",
+    "x": 0.4,
+    "pose": "carry",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "parcel",
+    "x": 0.62,
+    "y": 0.66,
+    "scale": 0.8
+   },
+   {
+    "kind": "truck",
+    "x": 0.84,
+    "y": 0.66,
+    "scale": 0.6
+   }
+  ],
+  "flash": false,
+  "camera": "static"
+ },
+ {
+  "meaning": "30 Without the war, recovery could be slower and old social structures could last longer.",
+  "bg": "oldtown",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.3,
+    "pose": "think",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "hourglass",
+    "x": 0.62,
+    "y": 0.34,
+    "scale": 0.8
+   },
+   {
+    "kind": "chartdown",
+    "x": 0.84,
+    "y": 0.3,
+    "scale": 0.7
+   }
+  ],
+  "flash": false,
+  "camera": "push-in"
+ },
+ {
+  "meaning": "31 Second: technology arriving late.",
+  "bg": "classroom",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "point",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "board",
+    "x": 0.66,
+    "y": 0.32,
+    "scale": 0.9
+   },
+   {
+    "kind": "hourglass",
+    "x": 0.86,
+    "y": 0.34,
+    "scale": 0.6
+   }
+  ],
+  "flash": false,
+  "camera": "pan-right"
+ },
+ {
+  "meaning": "32 A paradox: much technology, from the phone in your hand to the jet in the sky, leapt ahead because of WWII...",
+  "bg": "sky",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "phone",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "airplane",
+    "x": 0.66,
+    "y": 0.26,
+    "scale": 0.9
+   },
+   {
+    "kind": "satellite",
+    "x": 0.86,
+    "y": 0.24,
+    "scale": 0.6
+   }
+  ],
+  "flash": false,
+  "camera": "pull-out",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "phone",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "airplane",
+      "x": 0.66,
+      "y": 0.26,
+      "scale": 0.9
+     },
+     {
+      "kind": "satellite",
+      "x": 0.86,
+      "y": 0.24,
+      "scale": 0.6
+     }
+    ],
+    "bg": "sky",
+    "camera": "push-in"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.3,
+      "pose": "point",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "radar",
+      "x": 0.62,
+      "y": 0.66,
+      "scale": 0.9
+     },
+     {
+      "kind": "warplane",
+      "x": 0.84,
+      "y": 0.26,
+      "scale": 0.6
+     }
+    ],
+    "bg": "warzone",
+    "camera": "pan-left"
+   }
+  ]
+ },
+ {
+  "meaning": "33 Radar was rushed to spot enemy planes, penicillin was mass-produced for the wounded, and jets and rockets jumped two decades.",
+  "bg": "night",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.3,
+    "pose": "point",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "radar",
+    "x": 0.62,
+    "y": 0.66,
+    "scale": 0.9
+   },
+   {
+    "kind": "warplane",
+    "x": 0.84,
+    "y": 0.26,
+    "scale": 0.6
+   }
+  ],
+  "flash": false,
+  "camera": "pan-left",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.3,
+      "pose": "point",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "radar",
+      "x": 0.62,
+      "y": 0.66,
+      "scale": 0.9
+     },
+     {
+      "kind": "warplane",
+      "x": 0.84,
+      "y": 0.26,
+      "scale": 0.6
+     }
+    ],
+    "bg": "night",
+    "camera": "push-in"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "hold",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "vial",
+      "x": 0.62,
+      "y": 0.4,
+      "scale": 0.9
+     },
+     {
+      "kind": "pill",
+      "x": 0.84,
+      "y": 0.4,
+      "scale": 0.6
+     }
+    ],
+    "bg": "hospital",
+    "camera": "pan-right"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.3,
+      "pose": "point",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "rocket",
+      "x": 0.66,
+      "y": 0.66,
+      "scale": 0.8
+     },
+     {
+      "kind": "airplane",
+      "x": 0.86,
+      "y": 0.24,
+      "scale": 0.6
+     }
+    ],
+    "bg": "sky",
+    "camera": "pull-out"
+   }
+  ]
+ },
+ {
+  "meaning": "34 Look at the history of computers and space...",
+  "bg": "office",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "point",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "laptop",
+    "x": 0.62,
+    "y": 0.66,
+    "scale": 0.8
+   },
+   {
+    "kind": "rocket",
+    "x": 0.84,
+    "y": 0.66,
+    "scale": 0.6
+   }
+  ],
+  "flash": false,
+  "camera": "static"
+ },
+ {
+  "meaning": "35 Code-breaking machines by mathematicians like Alan Turing and electronic computers became the ancestors of today's internet.",
+  "bg": "classroom",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "think",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "cipher",
+    "x": 0.62,
+    "y": 0.52,
+    "scale": 0.9
+   },
+   {
+    "kind": "laptop",
+    "x": 0.84,
+    "y": 0.66,
+    "scale": 0.6
+   }
+  ],
+  "flash": false,
+  "camera": "push-in",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "think",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "cipher",
+      "x": 0.62,
+      "y": 0.52,
+      "scale": 0.9
+     },
+     {
+      "kind": "laptop",
+      "x": 0.84,
+      "y": 0.66,
+      "scale": 0.6
+     }
+    ],
+    "bg": "classroom",
+    "camera": "push-in"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "point",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "laptop",
+      "x": 0.62,
+      "y": 0.66,
+      "scale": 0.8
+     },
+     {
+      "kind": "router",
+      "x": 0.84,
+      "y": 0.4,
+      "scale": 0.6
+     }
+    ],
+    "bg": "room",
+    "camera": "pan-left"
+   }
+  ]
+ },
+ {
+  "meaning": "36 Atomic energy, only theory in a lab in 1938, became a real bomb within a few years through the Manhattan Project.",
+  "bg": "plain",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "point",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "atom",
+    "x": 0.62,
+    "y": 0.4,
+    "scale": 0.9
+   },
+   {
+    "kind": "bomb",
+    "x": 0.84,
+    "y": 0.4,
+    "scale": 0.6
+   }
+  ],
+  "flash": false,
+  "camera": "pan-right",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "point",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "atom",
+      "x": 0.62,
+      "y": 0.4,
+      "scale": 0.9
+     },
+     {
+      "kind": "bomb",
+      "x": 0.84,
+      "y": 0.4,
+      "scale": 0.6
+     }
+    ],
+    "bg": "plain",
+    "camera": "push-in"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.3,
+      "pose": "sad",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "flame",
+      "x": 0.62,
+      "y": 0.66,
+      "scale": 0.8
+     },
+     {
+      "kind": "bomb",
+      "x": 0.84,
+      "y": 0.36,
+      "scale": 0.6
+     }
+    ],
+    "bg": "warzone",
+    "camera": "pan-right"
+   }
+  ]
+ },
+ {
+  "meaning": "37 But without the war, would those inventions never appear? No...",
+  "bg": "classroom",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "think",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "bulb",
+    "x": 0.62,
+    "y": 0.28,
+    "scale": 0.9
+   },
+   {
+    "kind": "cross",
+    "x": 0.84,
+    "y": 0.3,
+    "scale": 0.6
+   }
+  ],
+  "flash": false,
+  "camera": "pull-out"
+ },
+ {
+  "meaning": "38 Fleming found penicillin in 1928, and Turing wrote his computer theory in 1936.",
+  "bg": "hospital",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "hold",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "vial",
+    "x": 0.62,
+    "y": 0.4,
+    "scale": 0.9
+   },
+   {
+    "kind": "calendar",
+    "x": 0.84,
+    "y": 0.3,
+    "scale": 0.6
+   }
+  ],
+  "flash": false,
+  "camera": "pan-left",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "hold",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "vial",
+      "x": 0.62,
+      "y": 0.4,
+      "scale": 0.9
+     },
+     {
+      "kind": "calendar",
+      "x": 0.84,
+      "y": 0.3,
+      "scale": 0.6
+     }
+    ],
+    "bg": "hospital",
+    "camera": "push-in"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "read",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "book",
+      "x": 0.6,
+      "y": 0.46,
+      "scale": 0.8
+     },
+     {
+      "kind": "laptop",
+      "x": 0.84,
+      "y": 0.66,
+      "scale": 0.6
+     }
+    ],
+    "bg": "classroom",
+    "camera": "pan-left"
+   }
+  ]
+ },
+ {
+  "meaning": "39 Ideas for the jet engine existed before the war too.",
+  "bg": "sky",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "point",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "airplane",
+    "x": 0.66,
+    "y": 0.26,
+    "scale": 0.9
+   },
+   {
+    "kind": "bulb",
+    "x": 0.86,
+    "y": 0.3,
+    "scale": 0.6
+   },
+   {
+    "kind": "passpigeon",
+    "x": 0.95,
+    "y": 0.2,
+    "scale": 0.6,
+    "tx": 0.1
+   }
+  ],
+  "flash": false,
+  "camera": "static"
+ },
+ {
+  "meaning": "40 Without the war, they would still come through peaceful trade and science, but...",
+  "bg": "street",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.3,
+    "pose": "walk",
+    "facing": 1,
+    "walk_to": 0.44
+   }
+  ],
+  "props": [
+   {
+    "kind": "truck",
+    "x": 0.66,
+    "y": 0.66,
+    "scale": 0.8
+   },
+   {
+    "kind": "book",
+    "x": 0.86,
+    "y": 0.42,
+    "scale": 0.6
+   }
+  ],
+  "flash": false,
+  "camera": "push-in",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.3,
+      "pose": "walk",
+      "facing": 1,
+      "walk_to": 0.44
+     }
+    ],
+    "props": [
+     {
+      "kind": "truck",
+      "x": 0.66,
+      "y": 0.66,
+      "scale": 0.8
+     },
+     {
+      "kind": "book",
+      "x": 0.86,
+      "y": 0.42,
+      "scale": 0.6
+     }
+    ],
+    "bg": "street",
+    "camera": "pan-right"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "think",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "vial",
+      "x": 0.62,
+      "y": 0.4,
+      "scale": 0.8
+     },
+     {
+      "kind": "book",
+      "x": 0.84,
+      "y": 0.42,
+      "scale": 0.6
+     }
+    ],
+    "bg": "hospital",
+    "camera": "push-in"
+   }
+  ]
+ },
+ {
+  "meaning": "41 without emergency war budgets, they could arrive twenty or thirty years later.",
+  "bg": "office",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "sad",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "coin",
+    "x": 0.62,
+    "y": 0.36,
+    "scale": 0.8
+   },
+   {
+    "kind": "hourglass",
+    "x": 0.84,
+    "y": 0.34,
+    "scale": 0.7
+   }
+  ],
+  "flash": false,
+  "camera": "pan-right"
+ },
+ {
+  "meaning": "42 Yet that delay brings one big benefit...",
+  "bg": "sky",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "happy",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "dove",
+    "x": 0.64,
+    "y": 0.28,
+    "scale": 0.8
+   },
+   {
+    "kind": "heart",
+    "x": 0.84,
+    "y": 0.3,
+    "scale": 0.6
+   }
+  ],
+  "flash": false,
+  "camera": "pull-out"
+ },
+ {
+  "meaning": "43 Without WWII, the atomic bombing of Hiroshima and Nagasaki in 1945 would not happen...",
+  "bg": "warzone",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.3,
+    "pose": "sad",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "bomb",
+    "x": 0.62,
+    "y": 0.36,
+    "scale": 0.8
+   },
+   {
+    "kind": "cross",
+    "x": 0.84,
+    "y": 0.3,
+    "scale": 0.7
+   }
+  ],
+  "flash": false,
+  "camera": "pan-left"
+ },
+ {
+  "meaning": "44 and humanity might get more time to grow wise before ever using nuclear weapons in war.",
+  "bg": "plain",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "think",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "atom",
+    "x": 0.62,
+    "y": 0.4,
+    "scale": 0.8
+   },
+   {
+    "kind": "hourglass",
+    "x": 0.84,
+    "y": 0.34,
+    "scale": 0.7
+   }
+  ],
+  "flash": false,
+  "camera": "static"
+ },
+ {
+  "meaning": "45 So was faster technology worth the millions of lives it cost?",
+  "bg": "farm",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.3,
+    "pose": "stand",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "scales",
+    "x": 0.62,
+    "y": 0.4,
+    "scale": 0.8
+   },
+   {
+    "kind": "graves",
+    "x": 0.84,
+    "y": 0.66,
+    "scale": 0.7
+   }
+  ],
+  "flash": false,
+  "camera": "push-in"
+ },
+ {
+  "meaning": "46 Third: colonialism and the fate of Asia and Africa, Myanmar included.",
+  "bg": "classroom",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "point",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "map",
+    "x": 0.64,
+    "y": 0.34,
+    "scale": 0.9
+   },
+   {
+    "kind": "crown",
+    "x": 0.86,
+    "y": 0.34,
+    "scale": 0.6
+   }
+  ],
+  "flash": false,
+  "camera": "pan-right"
+ },
+ {
+  "meaning": "47 In 1939 a few European empires, Britain, France, the Netherlands, ruled most of Asia and Africa as colonies.",
+  "bg": "office",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "point",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "map",
+    "x": 0.62,
+    "y": 0.34,
+    "scale": 0.9
+   },
+   {
+    "kind": "flag",
+    "x": 0.84,
+    "y": 0.66,
+    "scale": 1.2
+   }
+  ],
+  "flash": false,
+  "camera": "pull-out",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "point",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "map",
+      "x": 0.62,
+      "y": 0.34,
+      "scale": 0.9
+     },
+     {
+      "kind": "flag",
+      "x": 0.84,
+      "y": 0.66,
+      "scale": 1.2
+     }
+    ],
+    "bg": "office",
+    "camera": "push-in"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.3,
+      "pose": "sad",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "crown",
+      "x": 0.62,
+      "y": 0.34,
+      "scale": 0.8
+     },
+     {
+      "kind": "flag",
+      "x": 0.84,
+      "y": 0.66,
+      "scale": 1.2
+     }
+    ],
+    "bg": "oldtown",
+    "camera": "pan-right"
+   }
+  ]
+ },
+ {
+  "meaning": "48 Back then those empires looked unbeatable.",
+  "bg": "hall",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "stand",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "crown",
+    "x": 0.62,
+    "y": 0.34,
+    "scale": 0.9
+   },
+   {
+    "kind": "tank",
+    "x": 0.84,
+    "y": 0.66,
+    "scale": 0.7
+   }
+  ],
+  "flash": false,
+  "camera": "pan-left"
+ },
+ {
+  "meaning": "49 But WWII broke that belief overnight...",
+  "bg": "warzone",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.3,
+    "pose": "point",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "crown",
+    "x": 0.62,
+    "y": 0.34,
+    "scale": 0.8
+   },
+   {
+    "kind": "flame",
+    "x": 0.84,
+    "y": 0.66,
+    "scale": 0.8
+   }
+  ],
+  "flash": false,
+  "camera": "static"
+ },
+ {
+  "meaning": "50 In 1941-42 Japan's army quickly drove out the Western colonial forces, and Asians saw Europeans could lose...",
+  "bg": "sky",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "point",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "warplane",
+    "x": 0.66,
+    "y": 0.26,
+    "scale": 0.8
+   },
+   {
+    "kind": "map",
+    "x": 0.86,
+    "y": 0.36,
+    "scale": 0.6
+   }
+  ],
+  "flash": false,
+  "camera": "push-in",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "point",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "warplane",
+      "x": 0.66,
+      "y": 0.26,
+      "scale": 0.8
+     },
+     {
+      "kind": "map",
+      "x": 0.86,
+      "y": 0.36,
+      "scale": 0.6
+     }
+    ],
+    "bg": "sky",
+    "camera": "push-in"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.3,
+      "pose": "stand",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "tank",
+      "x": 0.62,
+      "y": 0.66,
+      "scale": 0.8
+     },
+     {
+      "kind": "flag",
+      "x": 0.86,
+      "y": 0.66,
+      "scale": 1.2
+     }
+    ],
+    "bg": "warzone",
+    "camera": "pan-left"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.3,
+      "pose": "think",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "crowd",
+      "x": 0.62,
+      "y": 0.66,
+      "scale": 0.6
+     },
+     {
+      "kind": "crown",
+      "x": 0.86,
+      "y": 0.3,
+      "scale": 0.5
+     }
+    ],
+    "bg": "oldtown",
+    "camera": "pull-out"
+   }
+  ]
+ },
+ {
+  "meaning": "51 By 1945 Britain and France were worn out and could not hold distant colonies by force.",
+  "bg": "office",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "sad",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "chartdown",
+    "x": 0.62,
+    "y": 0.3,
+    "scale": 0.8
+   },
+   {
+    "kind": "coin",
+    "x": 0.84,
+    "y": 0.36,
+    "scale": 0.6
+   }
+  ],
+  "flash": false,
+  "camera": "pan-right",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "sad",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "chartdown",
+      "x": 0.62,
+      "y": 0.3,
+      "scale": 0.8
+     },
+     {
+      "kind": "coin",
+      "x": 0.84,
+      "y": 0.36,
+      "scale": 0.6
+     }
+    ],
+    "bg": "office",
+    "camera": "push-in"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "think",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "crown",
+      "x": 0.62,
+      "y": 0.34,
+      "scale": 0.8
+     },
+     {
+      "kind": "map",
+      "x": 0.84,
+      "y": 0.34,
+      "scale": 0.6
+     }
+    ],
+    "bg": "hall",
+    "camera": "pan-right"
+   }
+  ]
+ },
+ {
+  "meaning": "52 So within a few years India, Myanmar, Indonesia and many African countries won independence.",
+  "bg": "oldtown",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.3,
+    "pose": "happy",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "flag",
+    "x": 0.66,
+    "y": 0.66,
+    "scale": 1.2
+   },
+   {
+    "kind": "family",
+    "x": 0.86,
+    "y": 0.66,
+    "scale": 0.6
+   }
+  ],
+  "flash": false,
+  "camera": "pull-out"
+ },
+ {
+  "meaning": "53 If WWII had not happened, what then?",
+  "bg": "plain",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "think",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "globe",
+    "x": 0.64,
+    "y": 0.34,
+    "scale": 0.8
+   },
+   {
+    "kind": "hourglass",
+    "x": 0.84,
+    "y": 0.34,
+    "scale": 0.6
+   }
+  ],
+  "flash": false,
+  "camera": "pan-left",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "think",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "globe",
+      "x": 0.64,
+      "y": 0.34,
+      "scale": 0.8
+     },
+     {
+      "kind": "hourglass",
+      "x": 0.84,
+      "y": 0.34,
+      "scale": 0.6
+     }
+    ],
+    "bg": "plain",
+    "camera": "push-in"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "point",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "crown",
+      "x": 0.62,
+      "y": 0.34,
+      "scale": 0.9
+     },
+     {
+      "kind": "coin",
+      "x": 0.84,
+      "y": 0.36,
+      "scale": 0.6
+     }
+    ],
+    "bg": "hall",
+    "camera": "pan-right"
+   }
+  ]
+ },
+ {
+  "meaning": "54 Britain and France would keep their full military and money power through the 1940s and 1950s...",
+  "bg": "hall",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "point",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "crown",
+    "x": 0.62,
+    "y": 0.34,
+    "scale": 0.9
+   },
+   {
+    "kind": "coin",
+    "x": 0.84,
+    "y": 0.36,
+    "scale": 0.6
+   }
+  ],
+  "flash": false,
+  "camera": "static"
+ },
+ {
+  "meaning": "55 Independence movements would keep pushing, but...",
+  "bg": "street",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.3,
+    "pose": "wave",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "crowd",
+    "x": 0.62,
+    "y": 0.66,
+    "scale": 0.6
+   },
+   {
+    "kind": "flag",
+    "x": 0.86,
+    "y": 0.66,
+    "scale": 1.2
+   }
+  ],
+  "flash": false,
+  "camera": "push-in"
+ },
+ {
+  "meaning": "56 strong empires would not let go easily, and independence could come decades later...",
+  "bg": "office",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "sad",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "crown",
+    "x": 0.62,
+    "y": 0.34,
+    "scale": 0.8
+   },
+   {
+    "kind": "hourglass",
+    "x": 0.84,
+    "y": 0.34,
+    "scale": 0.7
+   }
+  ],
+  "flash": false,
+  "camera": "pan-right",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "sad",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "crown",
+      "x": 0.62,
+      "y": 0.34,
+      "scale": 0.8
+     },
+     {
+      "kind": "hourglass",
+      "x": 0.84,
+      "y": 0.34,
+      "scale": 0.7
+     }
+    ],
+    "bg": "office",
+    "camera": "push-in"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.3,
+      "pose": "stand",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "chain",
+      "x": 0.62,
+      "y": 0.36,
+      "scale": 0.8
+     },
+     {
+      "kind": "flag",
+      "x": 0.84,
+      "y": 0.66,
+      "scale": 1.2
+     }
+    ],
+    "bg": "oldtown",
+    "camera": "pan-left"
+   }
+  ]
+ },
+ {
+  "meaning": "57 Some countries could stay under colonial rule into the 1970s or 1980s.",
+  "bg": "classroom",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "point",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "calendar",
+    "x": 0.62,
+    "y": 0.3,
+    "scale": 0.9
+   },
+   {
+    "kind": "crown",
+    "x": 0.84,
+    "y": 0.34,
+    "scale": 0.6
+   }
+  ],
+  "flash": false,
+  "camera": "pull-out"
+ },
+ {
+  "meaning": "58 Here we need to look closely at Myanmar's own history.",
+  "bg": "oldtown",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.3,
+    "pose": "stand",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "pagoda",
+    "x": 0.62,
+    "y": 0.66,
+    "scale": 0.9
+   },
+   {
+    "kind": "book",
+    "x": 0.84,
+    "y": 0.42,
+    "scale": 0.6
+   }
+  ],
+  "flash": false,
+  "camera": "pan-left"
+ },
+ {
+  "meaning": "59 Before the war Myanmar already had the GCBA, the Thakins, student strikes and the oilfield strikes of the 1300 revolution...",
+  "bg": "street",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.3,
+    "pose": "point",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "crowd",
+    "x": 0.62,
+    "y": 0.66,
+    "scale": 0.6
+   },
+   {
+    "kind": "flag",
+    "x": 0.86,
+    "y": 0.66,
+    "scale": 1.2
+   }
+  ],
+  "flash": false,
+  "camera": "static",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.3,
+      "pose": "point",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "crowd",
+      "x": 0.62,
+      "y": 0.66,
+      "scale": 0.6
+     },
+     {
+      "kind": "flag",
+      "x": 0.86,
+      "y": 0.66,
+      "scale": 1.2
+     }
+    ],
+    "bg": "street",
+    "camera": "push-in"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "read",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "book",
+      "x": 0.6,
+      "y": 0.46,
+      "scale": 0.8
+     },
+     {
+      "kind": "board",
+      "x": 0.82,
+      "y": 0.32,
+      "scale": 0.7
+     }
+    ],
+    "bg": "classroom",
+    "camera": "pan-right"
+   }
+  ]
+ },
+ {
+  "meaning": "60 The war brought the Thirty Comrades, bombing from Yangon to Mandalay, the Death Railway, the anti-fascist revolution, and independence on 4 January 1948.",
+  "bg": "camp",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.3,
+    "pose": "stand",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "crowd",
+    "x": 0.66,
+    "y": 0.66,
+    "scale": 0.6
+   },
+   {
+    "kind": "campfire",
+    "x": 0.9,
+    "y": 0.66,
+    "scale": 0.6
+   }
+  ],
+  "flash": false,
+  "camera": "push-in",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.3,
+      "pose": "stand",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "crowd",
+      "x": 0.66,
+      "y": 0.66,
+      "scale": 0.6
+     },
+     {
+      "kind": "campfire",
+      "x": 0.9,
+      "y": 0.66,
+      "scale": 0.6
+     }
+    ],
+    "bg": "camp",
+    "camera": "push-in"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.3,
+      "pose": "sad",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "warplane",
+      "x": 0.62,
+      "y": 0.26,
+      "scale": 0.8
+     },
+     {
+      "kind": "flame",
+      "x": 0.84,
+      "y": 0.66,
+      "scale": 0.7
+     }
+    ],
+    "bg": "warzone",
+    "camera": "pan-left"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.3,
+      "pose": "sad",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "train",
+      "x": 0.66,
+      "y": 0.66,
+      "scale": 0.8
+     },
+     {
+      "kind": "graves",
+      "x": 0.88,
+      "y": 0.66,
+      "scale": 0.6
+     }
+    ],
+    "bg": "farm",
+    "camera": "pan-right"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.3,
+      "pose": "happy",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "flag",
+      "x": 0.62,
+      "y": 0.66,
+      "scale": 1.2
+     },
+     {
+      "kind": "calendar",
+      "x": 0.84,
+      "y": 0.3,
+      "scale": 0.6
+     }
+    ],
+    "bg": "oldtown",
+    "camera": "pull-out"
+   }
+  ]
+ },
+ {
+  "meaning": "61 Without WWII, Myanmar's cities, palaces and heritage would escape the bombs, and tens of thousands would be spared...",
+  "bg": "sunset",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.3,
+    "pose": "happy",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "pagoda",
+    "x": 0.62,
+    "y": 0.66,
+    "scale": 0.9
+   },
+   {
+    "kind": "house",
+    "x": 0.84,
+    "y": 0.66,
+    "scale": 0.7
+   }
+  ],
+  "flash": false,
+  "camera": "pan-right",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.3,
+      "pose": "happy",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "pagoda",
+      "x": 0.62,
+      "y": 0.66,
+      "scale": 0.9
+     },
+     {
+      "kind": "house",
+      "x": 0.84,
+      "y": 0.66,
+      "scale": 0.7
+     }
+    ],
+    "bg": "sunset",
+    "camera": "push-in"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.3,
+      "pose": "walk",
+      "facing": 1,
+      "walk_to": 0.44
+     }
+    ],
+    "props": [
+     {
+      "kind": "family",
+      "x": 0.66,
+      "y": 0.66,
+      "scale": 0.7
+     },
+     {
+      "kind": "shop",
+      "x": 0.88,
+      "y": 0.66,
+      "scale": 0.6
+     },
+     {
+      "kind": "passcar",
+      "x": 0.98,
+      "y": 0.78,
+      "scale": 0.65,
+      "tx": 0.04
+     }
+    ],
+    "bg": "street",
+    "camera": "pan-left"
+   }
+  ]
+ },
+ {
+  "meaning": "62 But British rule could last longer, so the year of independence, the politics and ethnic unity could all take another road.",
+  "bg": "office",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "think",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "crown",
+    "x": 0.62,
+    "y": 0.34,
+    "scale": 0.8
+   },
+   {
+    "kind": "calendar",
+    "x": 0.84,
+    "y": 0.3,
+    "scale": 0.6
+   }
+  ],
+  "flash": false,
+  "camera": "pull-out",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "think",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "crown",
+      "x": 0.62,
+      "y": 0.34,
+      "scale": 0.8
+     },
+     {
+      "kind": "calendar",
+      "x": 0.84,
+      "y": 0.3,
+      "scale": 0.6
+     }
+    ],
+    "bg": "office",
+    "camera": "push-in"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "point",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "map",
+      "x": 0.62,
+      "y": 0.34,
+      "scale": 0.8
+     },
+     {
+      "kind": "flag",
+      "x": 0.84,
+      "y": 0.66,
+      "scale": 1.2
+     }
+    ],
+    "bg": "hall",
+    "camera": "pan-right"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.3,
+      "pose": "stand",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "crowd",
+      "x": 0.62,
+      "y": 0.66,
+      "scale": 0.6
+     },
+     {
+      "kind": "scales",
+      "x": 0.86,
+      "y": 0.4,
+      "scale": 0.6
+     }
+    ],
+    "bg": "oldtown",
+    "camera": "pull-out"
+   }
+  ]
+ },
+ {
+  "meaning": "63 No United Nations in 1945, and the 1948 human rights declaration would hardly come in the same form.",
+  "bg": "hall",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "point",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "globe",
+    "x": 0.62,
+    "y": 0.36,
+    "scale": 0.8
+   },
+   {
+    "kind": "book",
+    "x": 0.84,
+    "y": 0.42,
+    "scale": 0.6
+   }
+  ],
+  "flash": false,
+  "camera": "pan-left",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "point",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "globe",
+      "x": 0.62,
+      "y": 0.36,
+      "scale": 0.8
+     },
+     {
+      "kind": "book",
+      "x": 0.84,
+      "y": 0.42,
+      "scale": 0.6
+     }
+    ],
+    "bg": "hall",
+    "camera": "push-in"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "read",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "book",
+      "x": 0.6,
+      "y": 0.46,
+      "scale": 0.8
+     },
+     {
+      "kind": "scales",
+      "x": 0.84,
+      "y": 0.4,
+      "scale": 0.6
+     }
+    ],
+    "bg": "classroom",
+    "camera": "pan-left"
+   }
+  ]
+ },
+ {
+  "meaning": "64 And the Cold War between America and the Soviets would not happen as we know it...",
+  "bg": "plain",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "think",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "flag",
+    "x": 0.62,
+    "y": 0.66,
+    "scale": 1.2
+   },
+   {
+    "kind": "rocket",
+    "x": 0.84,
+    "y": 0.66,
+    "scale": 0.6
+   }
+  ],
+  "flash": false,
+  "camera": "static"
+ },
+ {
+  "meaning": "65 But no war alone would not make human ego and power struggles disappear...",
+  "bg": "hall",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "sad",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "crown",
+    "x": 0.62,
+    "y": 0.34,
+    "scale": 0.8
+   },
+   {
+    "kind": "scales",
+    "x": 0.84,
+    "y": 0.4,
+    "scale": 0.6
+   }
+  ],
+  "flash": false,
+  "camera": "push-in"
+ },
+ {
+  "meaning": "66 No one can promise that another great conflict would not break out in the 1950s.",
+  "bg": "warzone",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.3,
+    "pose": "think",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "tank",
+    "x": 0.62,
+    "y": 0.66,
+    "scale": 0.7
+   },
+   {
+    "kind": "calendar",
+    "x": 0.84,
+    "y": 0.3,
+    "scale": 0.6
+   }
+  ],
+  "flash": false,
+  "camera": "pan-right"
+ },
+ {
+  "meaning": "67 Imagining this teaches us humility about history.",
+  "bg": "classroom",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "read",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "book",
+    "x": 0.6,
+    "y": 0.46,
+    "scale": 0.8
+   },
+   {
+    "kind": "hourglass",
+    "x": 0.84,
+    "y": 0.34,
+    "scale": 0.6
+   }
+  ],
+  "flash": false,
+  "camera": "pull-out"
+ },
+ {
+  "meaning": "68 History isn't a maths problem that works out when you change one number...",
+  "bg": "classroom",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "point",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "board",
+    "x": 0.66,
+    "y": 0.32,
+    "scale": 0.9
+   },
+   {
+    "kind": "cross",
+    "x": 0.86,
+    "y": 0.3,
+    "scale": 0.6
+   }
+  ],
+  "flash": false,
+  "camera": "pan-left"
+ },
+ {
+  "meaning": "69 Avoiding one tragic war can create new hard questions and challenges...",
+  "bg": "plain",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "think",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "brain",
+    "x": 0.62,
+    "y": 0.3,
+    "scale": 0.8
+   },
+   {
+    "kind": "globe",
+    "x": 0.84,
+    "y": 0.36,
+    "scale": 0.6
+   }
+  ],
+  "flash": false,
+  "camera": "static"
+ },
+ {
+  "meaning": "70 and human wisdom often learns the value of peace only after great suffering.",
+  "bg": "sunset",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.3,
+    "pose": "sad",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "dove",
+    "x": 0.62,
+    "y": 0.28,
+    "scale": 0.8
+   },
+   {
+    "kind": "graves",
+    "x": 0.84,
+    "y": 0.66,
+    "scale": 0.7
+   }
+  ],
+  "flash": false,
+  "camera": "push-in"
+ },
+ {
+  "meaning": "71 The terrible memory of WWII is still a moral warning bell for humanity.",
+  "bg": "hall",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "stand",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "candles",
+    "x": 0.62,
+    "y": 0.46,
+    "scale": 0.8
+   },
+   {
+    "kind": "heart",
+    "x": 0.84,
+    "y": 0.3,
+    "scale": 0.6
+   }
+  ],
+  "flash": false,
+  "camera": "pan-right"
+ },
+ {
+  "meaning": "72 History has painfully shown how racial hatred, dictatorship and lack of compassion become a hell if not stopped in time.",
+  "bg": "warzone",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.3,
+    "pose": "sad",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "flame",
+    "x": 0.62,
+    "y": 0.66,
+    "scale": 0.8
+   },
+   {
+    "kind": "chain",
+    "x": 0.84,
+    "y": 0.36,
+    "scale": 0.6
+   }
+  ],
+  "flash": false,
+  "camera": "pull-out",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.3,
+      "pose": "sad",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "flame",
+      "x": 0.62,
+      "y": 0.66,
+      "scale": 0.8
+     },
+     {
+      "kind": "chain",
+      "x": 0.84,
+      "y": 0.36,
+      "scale": 0.6
+     }
+    ],
+    "bg": "warzone",
+    "camera": "push-in"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "point",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "crowd",
+      "x": 0.62,
+      "y": 0.66,
+      "scale": 0.6
+     },
+     {
+      "kind": "mic",
+      "x": 0.86,
+      "y": 0.4,
+      "scale": 0.6
+     }
+    ],
+    "bg": "hall",
+    "camera": "pan-right"
+   }
+  ]
+ },
+ {
+  "meaning": "73 Summing up both sides we have looked at...",
+  "bg": "classroom",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "point",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "scales",
+    "x": 0.64,
+    "y": 0.4,
+    "scale": 0.9
+   },
+   {
+    "kind": "board",
+    "x": 0.86,
+    "y": 0.32,
+    "scale": 0.6
+   }
+  ],
+  "flash": false,
+  "camera": "pan-left"
+ },
+ {
+  "meaning": "74 On one side: seventy million lives, heritage kept, no atomic disaster, peaceful progress.",
+  "bg": "farm",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.3,
+    "pose": "happy",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "family",
+    "x": 0.62,
+    "y": 0.66,
+    "scale": 0.8
+   },
+   {
+    "kind": "heart",
+    "x": 0.84,
+    "y": 0.3,
+    "scale": 0.6
+   }
+  ],
+  "flash": false,
+  "camera": "static",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.3,
+      "pose": "happy",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "family",
+      "x": 0.62,
+      "y": 0.66,
+      "scale": 0.8
+     },
+     {
+      "kind": "heart",
+      "x": 0.84,
+      "y": 0.3,
+      "scale": 0.6
+     }
+    ],
+    "bg": "farm",
+    "camera": "push-in"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.3,
+      "pose": "walk",
+      "facing": 1,
+      "walk_to": 0.44
+     }
+    ],
+    "props": [
+     {
+      "kind": "pagoda",
+      "x": 0.66,
+      "y": 0.66,
+      "scale": 0.8
+     },
+     {
+      "kind": "house",
+      "x": 0.88,
+      "y": 0.66,
+      "scale": 0.6
+     }
+    ],
+    "bg": "oldtown",
+    "camera": "pan-left"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "stretch",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "dove",
+      "x": 0.62,
+      "y": 0.28,
+      "scale": 0.8
+     },
+     {
+      "kind": "sun",
+      "x": 0.84,
+      "y": 0.2,
+      "scale": 0.7
+     }
+    ],
+    "bg": "sky",
+    "camera": "pull-out"
+   }
+  ]
+ },
+ {
+  "meaning": "75 On the other: computers, radar, jets and medicine decades late, slower decolonisation, a different shape for world peace bodies.",
+  "bg": "office",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "think",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "laptop",
+    "x": 0.62,
+    "y": 0.66,
+    "scale": 0.8
+   },
+   {
+    "kind": "radar",
+    "x": 0.84,
+    "y": 0.66,
+    "scale": 0.7
+   }
+  ],
+  "flash": false,
+  "camera": "push-in",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "think",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "laptop",
+      "x": 0.62,
+      "y": 0.66,
+      "scale": 0.8
+     },
+     {
+      "kind": "radar",
+      "x": 0.84,
+      "y": 0.66,
+      "scale": 0.7
+     }
+    ],
+    "bg": "office",
+    "camera": "push-in"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "point",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "airplane",
+      "x": 0.66,
+      "y": 0.26,
+      "scale": 0.9
+     },
+     {
+      "kind": "rocket",
+      "x": 0.86,
+      "y": 0.66,
+      "scale": 0.6
+     }
+    ],
+    "bg": "sky",
+    "camera": "pan-right"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "sad",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "map",
+      "x": 0.62,
+      "y": 0.34,
+      "scale": 0.8
+     },
+     {
+      "kind": "crown",
+      "x": 0.84,
+      "y": 0.34,
+      "scale": 0.6
+     }
+    ],
+    "bg": "classroom",
+    "camera": "pan-left"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "point",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "globe",
+      "x": 0.62,
+      "y": 0.36,
+      "scale": 0.8
+     },
+     {
+      "kind": "dove",
+      "x": 0.84,
+      "y": 0.28,
+      "scale": 0.6
+     }
+    ],
+    "bg": "hall",
+    "camera": "pull-out"
+   }
+  ]
+ },
+ {
+  "meaning": "76 So the answer is both.",
+  "bg": "plain",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "think",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "scales",
+    "x": 0.64,
+    "y": 0.4,
+    "scale": 0.9
+   },
+   {
+    "kind": "heart",
+    "x": 0.84,
+    "y": 0.3,
+    "scale": 0.6
+   }
+  ],
+  "flash": false,
+  "camera": "pan-right",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "think",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "scales",
+      "x": 0.64,
+      "y": 0.4,
+      "scale": 0.9
+     },
+     {
+      "kind": "heart",
+      "x": 0.84,
+      "y": 0.3,
+      "scale": 0.6
+     }
+    ],
+    "bg": "plain",
+    "camera": "push-in"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.3,
+      "pose": "stand",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "cross",
+      "x": 0.62,
+      "y": 0.3,
+      "scale": 0.8
+     },
+     {
+      "kind": "tank",
+      "x": 0.82,
+      "y": 0.66,
+      "scale": 0.7
+     }
+    ],
+    "bg": "warzone",
+    "camera": "pan-right"
+   }
+  ]
+ },
+ {
+  "meaning": "77 This question is not at all saying war is good...",
+  "bg": "warzone",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.3,
+    "pose": "stand",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "cross",
+    "x": 0.62,
+    "y": 0.3,
+    "scale": 0.8
+   },
+   {
+    "kind": "tank",
+    "x": 0.82,
+    "y": 0.66,
+    "scale": 0.7
+   }
+  ],
+  "flash": false,
+  "camera": "pull-out"
+ },
+ {
+  "meaning": "78 No heart longs for progress built on the bodies of seventy million people.",
+  "bg": "farm",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.3,
+    "pose": "sad",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "graves",
+    "x": 0.62,
+    "y": 0.66,
+    "scale": 0.9
+   },
+   {
+    "kind": "heart",
+    "x": 0.84,
+    "y": 0.3,
+    "scale": 0.6
+   }
+  ],
+  "flash": false,
+  "camera": "pan-left"
+ },
+ {
+  "meaning": "79 What we should really learn from history is...",
+  "bg": "classroom",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "think",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "book",
+    "x": 0.62,
+    "y": 0.42,
+    "scale": 0.8
+   },
+   {
+    "kind": "brain",
+    "x": 0.84,
+    "y": 0.3,
+    "scale": 0.6
+   }
+  ],
+  "flash": false,
+  "camera": "static",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "think",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "book",
+      "x": 0.62,
+      "y": 0.42,
+      "scale": 0.8
+     },
+     {
+      "kind": "brain",
+      "x": 0.84,
+      "y": 0.3,
+      "scale": 0.6
+     }
+    ],
+    "bg": "classroom",
+    "camera": "push-in"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.3,
+      "pose": "point",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "dove",
+      "x": 0.62,
+      "y": 0.28,
+      "scale": 0.8
+     },
+     {
+      "kind": "bulb",
+      "x": 0.84,
+      "y": 0.28,
+      "scale": 0.6
+     }
+    ],
+    "bg": "oldtown",
+    "camera": "pan-right"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "hold",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "vial",
+      "x": 0.62,
+      "y": 0.4,
+      "scale": 0.8
+     },
+     {
+      "kind": "heart",
+      "x": 0.84,
+      "y": 0.3,
+      "scale": 0.6
+     }
+    ],
+    "bg": "hospital",
+    "camera": "pull-out"
+   }
+  ]
+ },
+ {
+  "meaning": "80 why, though we can build empathy, justice and science in peacetime, we only remember to change after disasters.",
+  "bg": "oldtown",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.3,
+    "pose": "point",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "dove",
+    "x": 0.62,
+    "y": 0.28,
+    "scale": 0.8
+   },
+   {
+    "kind": "bulb",
+    "x": 0.84,
+    "y": 0.28,
+    "scale": 0.6
+   }
+  ],
+  "flash": false,
+  "camera": "push-in"
+ },
+ {
+  "meaning": "81 Well...",
+  "bg": "sunset",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.3,
+    "pose": "stand",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "tree",
+    "x": 0.62,
+    "y": 0.66,
+    "scale": 0.8
+   },
+   {
+    "kind": "sun",
+    "x": 0.84,
+    "y": 0.2,
+    "scale": 0.8
+   }
+  ],
+  "flash": false,
+  "camera": "pan-right",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.3,
+      "pose": "stand",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "tree",
+      "x": 0.62,
+      "y": 0.66,
+      "scale": 0.8
+     },
+     {
+      "kind": "sun",
+      "x": 0.84,
+      "y": 0.2,
+      "scale": 0.8
+     }
+    ],
+    "bg": "sunset",
+    "camera": "push-in"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.24,
+      "pose": "walk",
+      "facing": 1,
+      "walk_to": 0.44
+     }
+    ],
+    "props": [
+     {
+      "kind": "pagoda",
+      "x": 0.8,
+      "y": 0.66,
+      "scale": 0.8
+     },
+     {
+      "kind": "passbike",
+      "x": 0.98,
+      "y": 0.78,
+      "scale": 0.65,
+      "tx": 0.04
+     }
+    ],
+    "bg": "oldtown",
+    "camera": "pan-right"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.3,
+      "pose": "wave",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "cart",
+      "x": 0.62,
+      "y": 0.66,
+      "scale": 0.6
+     },
+     {
+      "kind": "bird",
+      "x": 0.84,
+      "y": 0.26,
+      "scale": 0.6
+     }
+    ],
+    "bg": "oldtown",
+    "camera": "pull-out"
+   }
+  ]
+ },
+ {
+  "meaning": "82 Now let's go back to the peaceful 1940s street in Mandalay and Yangon where you walked at the start.",
+  "bg": "oldtown",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.24,
+    "pose": "walk",
+    "facing": 1,
+    "walk_to": 0.44
+   }
+  ],
+  "props": [
+   {
+    "kind": "pagoda",
+    "x": 0.8,
+    "y": 0.66,
+    "scale": 0.8
+   },
+   {
+    "kind": "passbike",
+    "x": 0.98,
+    "y": 0.78,
+    "scale": 0.65,
+    "tx": 0.04
+   }
+  ],
+  "flash": false,
+  "camera": "pull-out"
+ },
+ {
+  "meaning": "83 Picture again that quiet world going on naturally, with no fire of war.",
+  "bg": "sky",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "think",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "tree",
+    "x": 0.62,
+    "y": 0.66,
+    "scale": 0.9
+   },
+   {
+    "kind": "dove",
+    "x": 0.84,
+    "y": 0.28,
+    "scale": 0.6
+   }
+  ],
+  "flash": false,
+  "camera": "pan-left"
+ },
+ {
+  "meaning": "84 Before we return to our real world, I want to leave you one question...",
+  "bg": "room",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "point",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "bulb",
+    "x": 0.62,
+    "y": 0.28,
+    "scale": 0.8
+   },
+   {
+    "kind": "clock",
+    "x": 0.84,
+    "y": 0.3,
+    "scale": 0.6
+   }
+  ],
+  "flash": false,
+  "camera": "static"
+ },
+ {
+  "meaning": "85 If WWII had never happened, what do you think Myanmar would look like today...",
+  "bg": "oldtown",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.3,
+    "pose": "think",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "pagoda",
+    "x": 0.62,
+    "y": 0.66,
+    "scale": 0.9
+   },
+   {
+    "kind": "globe",
+    "x": 0.84,
+    "y": 0.3,
+    "scale": 0.6
+   }
+  ],
+  "flash": false,
+  "camera": "push-in",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.3,
+      "pose": "think",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "pagoda",
+      "x": 0.62,
+      "y": 0.66,
+      "scale": 0.9
+     },
+     {
+      "kind": "globe",
+      "x": 0.84,
+      "y": 0.3,
+      "scale": 0.6
+     }
+    ],
+    "bg": "oldtown",
+    "camera": "push-in"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.3,
+      "pose": "happy",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "tower",
+      "x": 0.62,
+      "y": 0.66,
+      "scale": 0.9
+     },
+     {
+      "kind": "pagoda",
+      "x": 0.84,
+      "y": 0.66,
+      "scale": 0.6
+     }
+    ],
+    "bg": "street",
+    "camera": "pan-left"
+   }
+  ]
+ },
+ {
+  "meaning": "86 And what does that thought warn us to protect before peace is lost?",
+  "bg": "sunset",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.3,
+    "pose": "stand",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "dove",
+    "x": 0.62,
+    "y": 0.28,
+    "scale": 0.8
+   },
+   {
+    "kind": "heart",
+    "x": 0.84,
+    "y": 0.3,
+    "scale": 0.6
+   }
+  ],
+  "flash": false,
+  "camera": "pan-right"
+ }
+]

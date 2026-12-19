@@ -16,7 +16,7 @@ export const Background: React.FC<{
   // Crisp layers: no blur or vignette, which made the earlier frames look muddy.
   // atmospheric perspective: far layers (factor < 0.5) are veiled with the sky colour so they recede;
   // interiors are left alone, a haze there would wash out the room
-  const haze = kind === "underwater" ? "#1f6f93" : kind === "mars" ? "#e7b6a3" : kind === "space" ? "#0b1026" : kind === "ruins" ? "#e9b98f" : kind === "camp" ? "#1c2540" : kind === "night" ? "#34405f" : kind === "sunset" ? "#f6c99a" : kind === "snow" ? "#e4eef7" : "#e8f3f9";
+  const haze = kind === "underwater" ? "#1f6f93" : kind === "mars" ? "#e7b6a3" : kind === "space" ? "#0b1026" : kind === "ruins" ? "#e9b98f" : kind === "camp" ? "#1c2540" : kind === "oldtown" ? "#f3e3c3" : kind === "warzone" ? "#5a4a48" : kind === "night" ? "#34405f" : kind === "sunset" ? "#f6c99a" : kind === "snow" ? "#e4eef7" : "#e8f3f9";
   // interiors keep their own colours: a haze there would wash out the room
   const INTERIOR = new Set(["room", "hall", "studio", "bedroom", "kitchen", "plain", "nightroom", "office", "hospital", "factory", "classroom", "habitat", "colony"]);
   const layer = (factor: number, children: React.ReactNode) => (
@@ -55,6 +55,15 @@ export const Background: React.FC<{
           <linearGradient id="bg-space" x1="0" y1="0" x2="0" y2="1">
             <stop offset="0%" stopColor="#05081a" />
             <stop offset="100%" stopColor="#141d3f" />
+          </linearGradient>
+          <linearGradient id="bg-oldtown" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stopColor="#bfe0f2" />
+            <stop offset="1" stopColor="#f7e6c4" />
+          </linearGradient>
+          <linearGradient id="bg-war" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stopColor="#3b3438" />
+            <stop offset="0.6" stopColor="#8a5a44" />
+            <stop offset="1" stopColor="#c9773f" />
           </linearGradient>
           <linearGradient id="bg-wood" x1="0" y1="0" x2="0" y2="1">
             <stop offset="0%" stopColor="#f2d2ae" />
@@ -97,6 +106,8 @@ export const Background: React.FC<{
         {kind === "space" && <Space W={W} H={H} layer={layer} />}
         {kind === "ruins" && <Ruins W={W} H={H} layer={layer} />}
         {kind === "camp" && <Camp W={W} H={H} layer={layer} />}
+        {kind === "oldtown" && <OldTown W={W} H={H} layer={layer} />}
+        {kind === "warzone" && <WarZone W={W} H={H} layer={layer} />}
 
       </svg>
     </AbsoluteFill>
@@ -1117,6 +1128,157 @@ const Camp: React.FC<{ W: number; H: number; layer: LayerFn }> = ({ W, H, layer 
           <ellipse cx={W * 0.5} cy={groundY} rx={W * 0.6} ry={H * 0.12} fill="#f2a33a" opacity={0.18} />
           {Array.from({ length: 24 }, (_, i) => (
             <ellipse key={i} cx={-W + i * 140 + (i % 3) * 30} cy={groundY + H * (0.06 + (i % 3) * 0.04)} rx={12} ry={5} fill="#3a3224" />
+          ))}
+        </>
+      ))}
+    </>
+  );
+};
+
+// OldTown: a calm town street around 1940 on a clear morning; a gold pagoda spire and hills far off,
+// a row of two-storey colonial shophouses with arched windows, balconies and striped awnings, a lamp
+// post and a tram wire, and the paved street the cast walks on.
+const OldTown: React.FC<{ W: number; H: number; layer: LayerFn }> = ({ W, H, layer }) => {
+  const groundY = H * 0.8;
+  const walls = ["#f1d7a8", "#e9c7c0", "#d9e2c4", "#f3e6cf", "#cfdbe6"];
+  const awn = ["#c9573a", "#3f7f6a", "#c99a2e", "#3b6fa8"];
+  return (
+    <>
+      <rect x={-W} y={0} width={3 * W} height={H} fill="url(#bg-oldtown)" />
+      {layer(0.1, (
+        <>
+          <circle cx={W * 0.82} cy={H * 0.16} r={46} fill="#fff3c4" />
+          {Array.from({ length: 8 }, (_, i) => (
+            <ellipse key={i} cx={-W + i * 460} cy={H * 0.5} rx={300} ry={H * 0.16} fill="#a9c6a0" />
+          ))}
+          <g transform={`translate(${W * 0.62} ${H * 0.42})`}>
+            <path d="M -70 0 Q -50 -30 -36 -60 L -14 -150 L 0 -200 L 14 -150 L 36 -60 Q 50 -30 70 0 Z" fill="#e2b33c" />
+            <rect x={-90} y={0} width={180} height={18} fill="#d19f2e" />
+            <line x1={0} y1={-200} x2={0} y2={-226} stroke="#e2b33c" strokeWidth={5} />
+          </g>
+        </>
+      ))}
+      {layer(0.45, (
+        <>
+          {Array.from({ length: 12 }, (_, i) => {
+            const x = -W + i * 290;
+            const top = H * (0.3 + (i % 3) * 0.03);
+            return (
+              <g key={i}>
+                <rect x={x} y={top} width={280} height={H * 0.68 - top} fill={walls[i % walls.length]} />
+                <rect x={x - 6} y={top - 14} width={292} height={16} fill="#b98a5e" />
+                {[0, 1, 2].map((j) => (
+                  <g key={j}>
+                    <path d={`M ${x + 30 + j * 82} ${top + 90} v -40 a 22 22 0 0 1 44 0 v 40 Z`} fill="#5a6f7a" />
+                    <rect x={x + 26 + j * 82} y={top + 88} width={52} height={6} fill="#ffffff" opacity={0.8} />
+                  </g>
+                ))}
+                <rect x={x + 10} y={top + 104} width={260} height={8} fill="#8a6a4e" />
+                {Array.from({ length: 13 }, (_, k) => (
+                  <rect key={k} x={x + 14 + k * 20} y={top + 112} width={4} height={22} fill="#8a6a4e" />
+                ))}
+                <polygon points={`${x + 6},${H * 0.68 - 120} ${x + 274},${H * 0.68 - 120} ${x + 290},${H * 0.68 - 80} ${x - 10},${H * 0.68 - 80}`} fill={awn[i % awn.length]} />
+                {Array.from({ length: 7 }, (_, k) => (
+                  <polygon key={k} points={`${x + 6 + k * 40},${H * 0.68 - 120} ${x + 26 + k * 40},${H * 0.68 - 120} ${x + 22 + k * 42},${H * 0.68 - 80} ${x + k * 42},${H * 0.68 - 80}`} fill="#ffffff" opacity={0.35} />
+                ))}
+                <rect x={x + 30} y={H * 0.68 - 76} width={90} height={76} fill="#6b4a32" />
+                <rect x={x + 150} y={H * 0.68 - 70} width={100} height={50} fill="#9fc3e6" opacity={0.8} />
+              </g>
+            );
+          })}
+          <line x1={-W} y1={H * 0.2} x2={2 * W} y2={H * 0.22} stroke="#4a4a4a" strokeWidth={2} />
+        </>
+      ))}
+      {layer(0.8, (
+        <>
+          <rect x={-W} y={H * 0.68} width={3 * W} height={H * 0.04} fill="#c9b79a" />
+          <rect x={-W} y={H * 0.715} width={3 * W} height={5} fill="#9a8a70" />
+          {Array.from({ length: 6 }, (_, i) => (
+            <g key={i} transform={`translate(${-W + i * 640 + 120} ${H * 0.715})`}>
+              <rect x={-5} y={-230} width={10} height={230} fill="#3f4a44" />
+              <path d="M 0 -230 q 30 0 40 20" stroke="#3f4a44" strokeWidth={6} fill="none" />
+              <rect x={30} y={-214} width={22} height={28} rx={4} fill="#ffe9a6" stroke="#3f4a44" strokeWidth={4} />
+            </g>
+          ))}
+        </>
+      ))}
+      {layer(1, (
+        <>
+          <rect x={-W} y={H * 0.72} width={3 * W} height={H * 0.28} fill="#b5a68e" />
+          {Array.from({ length: 40 }, (_, i) => (
+            <rect key={i} x={-W + i * 80 + ((i * 3) % 2) * 40} y={groundY + H * (0.03 + (i % 3) * 0.05)} width={56} height={8} rx={3} fill="#a3947c" />
+          ))}
+          <line x1={-W} y1={H * 0.9} x2={2 * W} y2={H * 0.9} stroke="#8d806b" strokeWidth={6} />
+        </>
+      ))}
+    </>
+  );
+};
+
+// WarZone: a bombed town street in wartime; a smoky orange-grey sky with searchlight beams, broken
+// building shells with fire glowing in the gaps, sandbags and barbed wire, and cratered mud in front.
+const WarZone: React.FC<{ W: number; H: number; layer: LayerFn }> = ({ W, H, layer }) => {
+  const groundY = H * 0.8;
+  return (
+    <>
+      <rect x={-W} y={0} width={3 * W} height={H} fill="url(#bg-war)" />
+      {layer(0.08, (
+        <>
+          {[-0.4, 0.3, 1.1].map((x, i) => (
+            <polygon key={i} points={`${W * x},${H * 0.62} ${W * x - 40 + i * 120},0 ${W * x + 60 + i * 120},0`} fill="#f7ecc4" opacity={0.14} />
+          ))}
+          {Array.from({ length: 9 }, (_, i) => (
+            <ellipse key={`s${i}`} cx={-W + i * 380} cy={H * (0.18 + (i % 3) * 0.06)} rx={220} ry={60} fill="#2c2628" opacity={0.45} />
+          ))}
+        </>
+      ))}
+      {layer(0.3, (
+        <>
+          {Array.from({ length: 14 }, (_, i) => {
+            const x = -W + i * 230;
+            const h = H * (0.2 + ((i * 7) % 4) * 0.06);
+            const y = H * 0.66 - h;
+            return (
+              <g key={i}>
+                <path d={`M ${x} ${H * 0.66} V ${y + 30} L ${x + 40} ${y} L ${x + 80} ${y + 40} L ${x + 120} ${y + 10} L ${x + 180} ${y + 60} V ${H * 0.66} Z`} fill={i % 2 ? "#3e3537" : "#4a3f40"} />
+                {[0, 1].map((j) => (
+                  <rect key={j} x={x + 30 + j * 70} y={y + 80} width={34} height={40} fill={(i + j) % 3 === 0 ? "#f2793a" : "#231d1f"} opacity={(i + j) % 3 === 0 ? 0.85 : 1} />
+                ))}
+              </g>
+            );
+          })}
+          {Array.from({ length: 5 }, (_, i) => (
+            <path key={`f${i}`} d={`M ${-W + i * 700 + 300} ${H * 0.66} q -30 -60 0 -100 q 10 40 30 40 q 10 -40 30 -60 q 20 60 -10 120 Z`} fill="#f2793a" opacity={0.85} />
+          ))}
+        </>
+      ))}
+      {layer(0.7, (
+        <>
+          <rect x={-W} y={H * 0.66} width={3 * W} height={groundY - H * 0.66} fill="#5b4a3e" />
+          {Array.from({ length: 8 }, (_, i) => (
+            <g key={i} transform={`translate(${-W + i * 420 + 80} ${H * 0.72})`}>
+              {[0, 1, 2].map((r) => Array.from({ length: 4 - r }, (_, k) => (
+                <ellipse key={`${r}-${k}`} cx={k * 34 + r * 17} cy={-r * 16} rx={18} ry={9} fill="#a38b62" stroke="#7a6545" strokeWidth={2} />
+              )))}
+            </g>
+          ))}
+          <line x1={-W} y1={H * 0.7} x2={2 * W} y2={H * 0.7} stroke="#2c2628" strokeWidth={2} />
+          {Array.from({ length: 30 }, (_, i) => (
+            <path key={`w${i}`} d={`M ${-W + i * 110} ${H * 0.7} l 8 -8 m -8 0 l 8 8`} stroke="#2c2628" strokeWidth={2} />
+          ))}
+          {Array.from({ length: 10 }, (_, i) => (
+            <rect key={`p${i}`} x={-W + i * 330} y={H * 0.68} width={6} height={30} fill="#3a2d24" />
+          ))}
+        </>
+      ))}
+      {layer(1, (
+        <>
+          <rect x={-W} y={groundY - 4} width={3 * W} height={H - groundY + 4} fill="#6a5644" />
+          {Array.from({ length: 9 }, (_, i) => (
+            <ellipse key={i} cx={-W + i * 380 + 160} cy={groundY + H * (0.07 + (i % 2) * 0.06)} rx={90} ry={18} fill="#4a3c30" />
+          ))}
+          {Array.from({ length: 20 }, (_, i) => (
+            <rect key={`r${i}`} x={-W + i * 160 + 50} y={groundY + H * (0.03 + (i % 4) * 0.035)} width={22} height={12} fill="#8a7a68" transform={`rotate(${(i * 23) % 40 - 20} ${-W + i * 160 + 61} ${groundY + H * 0.04})`} />
           ))}
         </>
       ))}

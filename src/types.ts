@@ -32,7 +32,7 @@ export type Transition = "fade" | "slide-left" | "slide-up" | "cut" | "black" | 
 // sunset = dusk sky with a golden pagoda and river (Yangon/Bagan look)
 // sky    = open outdoor park with trees and grass
 // plain  = flat colour only
-export type BackgroundKind = "sky" | "night" | "room" | "street" | "sunset" | "plain" | "snow" | "hall" | "studio" | "bedroom" | "kitchen" | "nightroom" | "office" | "hospital" | "factory" | "farm" | "classroom" | "sea" | "underwater" | "habitat" | "mars" | "colony" | "space" | "ruins" | "camp";
+export type BackgroundKind = "sky" | "night" | "room" | "street" | "sunset" | "plain" | "snow" | "hall" | "studio" | "bedroom" | "kitchen" | "nightroom" | "office" | "hospital" | "factory" | "farm" | "classroom" | "sea" | "underwater" | "habitat" | "mars" | "colony" | "space" | "ruins" | "camp" | "oldtown" | "warzone";
 
 export interface PropPlacement {
   kind: string; // key into the prop library (house, tree, coin, phone, ...)
