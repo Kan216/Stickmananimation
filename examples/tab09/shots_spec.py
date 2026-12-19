@@ -359,6 +359,10 @@ def fit_habitat(entry, bg):
             p["x"] = slot.pop(0)
 
 
+# Grid review: food and the dining table read too small at their first sizes.
+FOOD_MIN = {"plate": 1.2, "bowl": 1.2, "teacup": 1.2, "lowtable": 1.6, "ricepot": 1.3, "stove": 1.3, "tablet": 1.4, "veg": 1.2, "family": 1.0}
+
+
 def fit_props(entry, bg):
     """Grid review fixes: the crowd's four figures fit inside the frame, glass domes on the Mars ground
     stand clear of the caption band, and planted flags and families are big enough to read."""
@@ -373,6 +377,8 @@ def fit_props(entry, bg):
             p["scale"] = max(p["scale"], 0.85)
         elif p["kind"] in ("tank", "train"):
             p["scale"] = max(p["scale"], 1.0)
+        elif p["kind"] in FOOD_MIN:
+            p["scale"] = max(p["scale"], FOOD_MIN[p["kind"]])
 
 
 def lay_on_furniture(entry, bg):
