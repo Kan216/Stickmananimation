@@ -363,7 +363,7 @@ BEATS = {
 }
 
 
-GROUNDED_KINDS = {"bed", "cage", "chair", "sofa", "family", "dome", "coral", "seaweed", "laptop", "suitcase", "robot", "factory", "rocket", "rover", "spacesuit", "oxygen", "plant", "tree", "flag", "wall", "suitcase", "briefcase", "parcel", "tower", "shop", "crowd", "snowpile", "flame", "mirror", "plastic", "campfire", "tent", "chest", "torch", "solar", "cans", "chimp", "house", "factory", "car", "tv", "pagoda", "candles", "bookshelf", "cart", "bag", "tiger", "radar", "graves", "tank", "siren"}
+GROUNDED_KINDS = {"bed", "cage", "chair", "sofa", "family", "dome", "coral", "seaweed", "laptop", "suitcase", "robot", "factory", "rocket", "rover", "spacesuit", "oxygen", "plant", "tree", "flag", "wall", "suitcase", "briefcase", "parcel", "tower", "shop", "crowd", "snowpile", "flame", "mirror", "plastic", "campfire", "tent", "chest", "torch", "solar", "cans", "chimp", "house", "factory", "car", "tv", "pagoda", "candles", "bookshelf", "cart", "bag", "tiger", "radar", "graves", "tank", "siren", "cipher"}
 
 
 def fit_habitat(entry, bg):
@@ -391,6 +391,8 @@ def fit_props(entry, bg):
             p["scale"] = max(p["scale"], 1.2)
         elif p["kind"] == "family":
             p["scale"] = max(p["scale"], 0.85)
+        elif p["kind"] in ("tank", "train"):
+            p["scale"] = max(p["scale"], 1.0)
 
 
 def lay_on_furniture(entry, bg):

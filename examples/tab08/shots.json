@@ -138,7 +138,7 @@
       "kind": "family",
       "x": 0.62,
       "y": 0.66,
-      "scale": 0.8
+      "scale": 0.85
      },
      {
       "kind": "flame",
@@ -330,7 +330,7 @@
       "kind": "tank",
       "x": 0.64,
       "y": 0.66,
-      "scale": 0.8
+      "scale": 1.0
      },
      {
       "kind": "flame",
@@ -651,7 +651,7 @@
     "kind": "tank",
     "x": 0.82,
     "y": 0.66,
-    "scale": 0.7
+    "scale": 1.0
    }
   ],
   "flash": false,
@@ -823,7 +823,7 @@
       "kind": "tank",
       "x": 0.84,
       "y": 0.66,
-      "scale": 0.7
+      "scale": 1.0
      }
     ],
     "bg": "warzone",
@@ -899,7 +899,7 @@
       "kind": "family",
       "x": 0.62,
       "y": 0.66,
-      "scale": 0.8
+      "scale": 0.85
      },
      {
       "kind": "heart",
@@ -929,7 +929,7 @@
     "kind": "family",
     "x": 0.62,
     "y": 0.66,
-    "scale": 0.8
+    "scale": 0.85
    },
    {
     "kind": "heart",
@@ -986,7 +986,7 @@
     "kind": "family",
     "x": 0.64,
     "y": 0.66,
-    "scale": 0.8
+    "scale": 0.85
    },
    {
     "kind": "bird",
@@ -1013,7 +1013,7 @@
       "kind": "family",
       "x": 0.64,
       "y": 0.66,
-      "scale": 0.8
+      "scale": 0.85
      },
      {
       "kind": "bird",
@@ -1039,7 +1039,7 @@
       "kind": "family",
       "x": 0.62,
       "y": 0.66,
-      "scale": 0.8
+      "scale": 0.85
      },
      {
       "kind": "tree",
@@ -1358,7 +1358,7 @@
       "kind": "tank",
       "x": 0.64,
       "y": 0.66,
-      "scale": 0.8
+      "scale": 1.0
      },
      {
       "kind": "bomb",
@@ -1414,7 +1414,7 @@
     "kind": "tank",
     "x": 0.64,
     "y": 0.66,
-    "scale": 0.8
+    "scale": 1.0
    },
    {
     "kind": "bomb",
@@ -2393,7 +2393,7 @@
     "kind": "tank",
     "x": 0.84,
     "y": 0.66,
-    "scale": 0.7
+    "scale": 1.0
    }
   ],
   "flash": false,
@@ -2495,7 +2495,7 @@
       "kind": "tank",
       "x": 0.62,
       "y": 0.66,
-      "scale": 0.8
+      "scale": 1.0
      },
      {
       "kind": "flag",
@@ -2639,7 +2639,7 @@
     "kind": "family",
     "x": 0.86,
     "y": 0.66,
-    "scale": 0.6
+    "scale": 0.85
    }
   ],
   "flash": false,
@@ -3097,7 +3097,7 @@
       "kind": "train",
       "x": 0.66,
       "y": 0.66,
-      "scale": 0.8
+      "scale": 1.0
      },
      {
       "kind": "graves",
@@ -3206,7 +3206,7 @@
       "kind": "family",
       "x": 0.66,
       "y": 0.66,
-      "scale": 0.7
+      "scale": 0.85
      },
      {
       "kind": "shop",
@@ -3489,7 +3489,7 @@
     "kind": "tank",
     "x": 0.62,
     "y": 0.66,
-    "scale": 0.7
+    "scale": 1.0
    },
    {
     "kind": "calendar",
@@ -3767,7 +3767,7 @@
     "kind": "family",
     "x": 0.62,
     "y": 0.66,
-    "scale": 0.8
+    "scale": 0.85
    },
    {
     "kind": "heart",
@@ -3793,7 +3793,7 @@
       "kind": "family",
       "x": 0.62,
       "y": 0.66,
-      "scale": 0.8
+      "scale": 0.85
      },
      {
       "kind": "heart",
@@ -4068,7 +4068,7 @@
       "kind": "tank",
       "x": 0.82,
       "y": 0.66,
-      "scale": 0.7
+      "scale": 1.0
      }
     ],
     "bg": "warzone",
@@ -4098,7 +4098,7 @@
     "kind": "tank",
     "x": 0.82,
     "y": 0.66,
-    "scale": 0.7
+    "scale": 1.0
    }
   ],
   "flash": false,
