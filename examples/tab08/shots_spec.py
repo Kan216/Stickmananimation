@@ -381,7 +381,7 @@ def fit_habitat(entry, bg):
 
 def fit_props(entry, bg):
     """Grid review fixes: the crowd's four figures fit inside the frame, glass domes on the Mars ground
-    stand clear of the caption band, and planted flags are big enough to read."""
+    stand clear of the caption band, and planted flags and families are big enough to read."""
     for p in entry["props"]:
         if p["kind"] == "crowd":
             p["x"] = min(p["x"], 0.76)
@@ -389,6 +389,8 @@ def fit_props(entry, bg):
             p["scale"] = max(p["scale"], 1.1)
         elif p["kind"] == "flag":
             p["scale"] = max(p["scale"], 1.2)
+        elif p["kind"] == "family":
+            p["scale"] = max(p["scale"], 0.85)
 
 
 def lay_on_furniture(entry, bg):
