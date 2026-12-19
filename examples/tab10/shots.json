@@ -528,9 +528,9 @@
     "scale": 1.0
    },
    {
-    "kind": "lamp",
+    "kind": "bulb",
     "x": 0.86,
-    "y": 0.66,
+    "y": 0.28,
     "scale": 0.7
    }
   ],
@@ -614,7 +614,7 @@
   ],
   "props": [
    {
-    "kind": "pagoda",
+    "kind": "pylon",
     "x": 0.7,
     "y": 0.66,
     "scale": 0.8
@@ -1636,10 +1636,10 @@
     ],
     "props": [
      {
-      "kind": "lamp",
+      "kind": "bulb",
       "x": 0.64,
-      "y": 0.66,
-      "scale": 0.9
+      "y": 0.28,
+      "scale": 0.8
      },
      {
       "kind": "book",
@@ -2238,7 +2238,7 @@
     "scale": 0.8
    },
    {
-    "kind": "pagoda",
+    "kind": "pylon",
     "x": 0.84,
     "y": 0.66,
     "scale": 0.7
@@ -3891,7 +3891,7 @@
   ],
   "props": [
    {
-    "kind": "pagoda",
+    "kind": "pylon",
     "x": 0.64,
     "y": 0.66,
     "scale": 0.8
@@ -4247,10 +4247,10 @@
     "scale": 0.9
    },
    {
-    "kind": "lamp",
+    "kind": "bulb",
     "x": 0.84,
-    "y": 0.66,
-    "scale": 0.8
+    "y": 0.28,
+    "scale": 0.7
    }
   ],
   "flash": false,
@@ -4275,7 +4275,7 @@
     "scale": 0.8
    },
    {
-    "kind": "pagoda",
+    "kind": "pylon",
     "x": 0.84,
     "y": 0.66,
     "scale": 0.7

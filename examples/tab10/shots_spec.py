@@ -73,7 +73,7 @@ G("8 365 days, 24 hours a day, power across all of Myanmar.", "powerplant",
 G("9 At first, power around the clock seems the answer to every problem we face.", "room",
   [C("P", 0.40, "stretch", 1)], [P("bulb", 0.62, 0.28, 0.9), P("heart", 0.84, 0.30, 0.6)])
 G("10 But when we think past the socket on the wall...", "room",
-  [C("P", 0.40, "think", 1)], [P("plug", 0.64, 0.40, 1.0), P("lamp", 0.86, 0.66, 0.7)])
+  [C("P", 0.40, "think", 1)], [P("plug", 0.64, 0.40, 1.0), P("bulb", 0.86, 0.28, 0.7)])
 G("11 how would the economy, education and daily life change if Myanmar had power all day?", "street",
   [C("P", 0.30, "point", 1)], [P("factory", 0.64, 0.66, 0.8), P("gradcap", 0.86, 0.34, 0.6), M("passcar", 0.98, 0.04)])
 G("12 And what would we pay to keep those lights always on?", "night",
@@ -81,7 +81,7 @@ G("12 And what would we pay to keep those lights always on?", "night",
 
 # ---- P3 (13-14): stepping in ----
 G("13 Today let's look together at a Myanmar where the power never goes off.", "oldtown",
-  [C("P", 0.24, "walk", 1, None, 0.42)], [P("pagoda", 0.70, 0.66, 0.8), P("bulb", 0.88, 0.28, 0.6)])
+  [C("P", 0.24, "walk", 1, None, 0.42)], [P("pylon", 0.70, 0.66, 0.8), P("bulb", 0.88, 0.28, 0.6)])
 G("14 Because asking what changes with constant power shows what real development needs.", "classroom",
   [C("P", 0.40, "point", 1)], [P("board", 0.66, 0.32, 0.9), P("chartup", 0.86, 0.30, 0.6)])
 
@@ -163,7 +163,7 @@ G("43 When something becomes plentiful and reliable, people start using much mor
 
 # ---- P13 (44-46): air-conditioners and night shifts ----
 G("44 If Myanmar got power around the clock...", "oldtown",
-  [C("P", 0.30, "stand", 1)], [P("bulb", 0.64, 0.28, 0.8), P("pagoda", 0.84, 0.66, 0.7)])
+  [C("P", 0.30, "stand", 1)], [P("bulb", 0.64, 0.28, 0.8), P("pylon", 0.84, 0.66, 0.7)])
 G("45 homes that used only hand fans and electric fans would put an air-conditioner in every bedroom...", "bedroom",
   [C("P", 0.40, "happy", 1)], [P("aircon", 0.64, 0.30, 0.9), P("bed", 0.86, 0.66, 1.2)])
 G("46 and factories would add night shifts as well as day shifts, so demand would soar.", "factory",
@@ -239,7 +239,7 @@ G("71 So the answer is both.", "plain",
 G("72 This thought experiment isn't just saying electricity is good...", "room",
   [C("P", 0.40, "stand", 1)], [P("plug", 0.62, 0.40, 0.9), P("heart", 0.84, 0.30, 0.6)])
 G("73 It wants us to think about what Myanmar really needs to develop...", "oldtown",
-  [C("P", 0.30, "point", 1)], [P("pagoda", 0.64, 0.66, 0.8), P("chartup", 0.86, 0.30, 0.6)])
+  [C("P", 0.30, "point", 1)], [P("pylon", 0.64, 0.66, 0.8), P("chartup", 0.86, 0.30, 0.6)])
 G("74 clean energy in harmony with nature, careful use, and power shared fairly.", "farm",
   [C("P", 0.30, "happy", 1)], [P("solar", 0.62, 0.66, 1.0), P("tree", 0.84, 0.66, 0.8)])
 
@@ -253,11 +253,11 @@ G("77 No sudden blackout this time...", "nightroom",
 G("78 the family eats peacefully under the cool breeze of the fan.", "room",
   [C("P", 0.30, "happy", 1), C("F", 0.46, "happy", -1)], [P("lowtable", 0.68, 0.66, 1.6), P("fan", 0.90, 0.66, 0.8)])
 G("79 and clear light falls on the book of the student in the next room.", "bedroom",
-  [C("P", 0.40, "read", 1)], [P("book", 0.60, 0.46, 0.9), P("lamp", 0.84, 0.66, 0.8)])
+  [C("P", 0.40, "read", 1)], [P("book", 0.60, 0.46, 0.9), P("bulb", 0.84, 0.28, 0.7)])
 
 # ---- P25 (80-82): a question for you ----
 G("80 If from tomorrow all of Myanmar had power 24 hours a day...", "oldtown",
-  [C("P", 0.30, "think", 1)], [P("bulb", 0.64, 0.28, 0.8), P("pagoda", 0.84, 0.66, 0.7)])
+  [C("P", 0.30, "think", 1)], [P("bulb", 0.64, 0.28, 0.8), P("pylon", 0.84, 0.66, 0.7)])
 G("81 what would you start doing first in your life...", "room",
   [C("P", 0.40, "point", 1)], [P("laptop", 0.62, 0.66, 0.8), P("book", 0.84, 0.42, 0.6)])
 G("82 and that first answer shows what matters most in your life today.", "sunset",
@@ -308,7 +308,7 @@ BEATS = {
     29: [R(29, camera="push-in"),
          B([C("P", 0.40, "hold", 1)], [P("vial", 0.62, 0.40, 0.9), P("fridge", 0.84, 0.66, 0.7)], "hospital", "pan-left")],
     31: [R(31, camera="push-in"),
-         B([C("P", 0.40, "happy", 1)], [P("lamp", 0.64, 0.66, 0.9), P("book", 0.84, 0.46, 0.6)], "bedroom", "pan-right")],
+         B([C("P", 0.40, "happy", 1)], [P("bulb", 0.64, 0.28, 0.8), P("book", 0.84, 0.46, 0.6)], "bedroom", "pan-right")],
     36: [R(36, camera="push-in"),
          B([C("P", 0.30, "sad", 1)], [P("house", 0.64, 0.66, 0.8), P("family", 0.86, 0.66, 1.0)], "village", "pan-left")],
     37: [R(37, camera="push-in"),
