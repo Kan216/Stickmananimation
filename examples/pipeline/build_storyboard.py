@@ -46,6 +46,8 @@ PALETTE = {
   "warzone": {"base": "#5a4a48", "accent": "#f2793a"},
   "market": {"base": "#f6e3c0", "accent": "#d1473a"},
   "teashop": {"base": "#cfe3cf", "accent": "#a8763e"},
+  "village": {"base": "#f2b98a", "accent": "#4f6b3a"},
+  "powerplant": {"base": "#dfe8ef", "accent": "#f2c14e"},
   "sea": {"base": "#bfe0f2", "accent": "#2f7fb5"},
 }
 

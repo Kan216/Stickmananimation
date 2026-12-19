@@ -1,0 +1,4343 @@
+[
+ {
+  "meaning": "0 One hot summer evening you sit down to dinner with your family...",
+  "bg": "room",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.3,
+    "pose": "happy",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "lowtable",
+    "x": 0.66,
+    "y": 0.66,
+    "scale": 1.6
+   },
+   {
+    "kind": "fan",
+    "x": 0.88,
+    "y": 0.66,
+    "scale": 0.8
+   }
+  ],
+  "flash": false,
+  "camera": "push-in"
+ },
+ {
+  "meaning": "1 or you are finishing important work at the computer...",
+  "bg": "office",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "point",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "laptop",
+    "x": 0.62,
+    "y": 0.66,
+    "scale": 0.9
+   },
+   {
+    "kind": "clock",
+    "x": 0.84,
+    "y": 0.3,
+    "scale": 0.6
+   }
+  ],
+  "flash": false,
+  "camera": "pan-right"
+ },
+ {
+  "meaning": "2 or a student is studying for exams when suddenly, click...",
+  "bg": "bedroom",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "read",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "book",
+    "x": 0.6,
+    "y": 0.46,
+    "scale": 0.8
+   },
+   {
+    "kind": "bulb",
+    "x": 0.82,
+    "y": 0.28,
+    "scale": 0.7
+   }
+  ],
+  "flash": false,
+  "camera": "pull-out"
+ },
+ {
+  "meaning": "3 the ceiling fan slowly stops, the wifi light goes out...",
+  "bg": "nightroom",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "sad",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "fan",
+    "x": 0.64,
+    "y": 0.66,
+    "scale": 0.9
+   },
+   {
+    "kind": "wifi",
+    "x": 0.86,
+    "y": 0.3,
+    "scale": 0.6
+   }
+  ],
+  "flash": false,
+  "camera": "pan-left",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "sad",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "fan",
+      "x": 0.64,
+      "y": 0.66,
+      "scale": 0.9
+     },
+     {
+      "kind": "wifi",
+      "x": 0.86,
+      "y": 0.3,
+      "scale": 0.6
+     }
+    ],
+    "bg": "nightroom",
+    "camera": "push-in"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "think",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "candle",
+      "x": 0.64,
+      "y": 0.66,
+      "scale": 1.0
+     },
+     {
+      "kind": "phone",
+      "x": 0.84,
+      "y": 0.4,
+      "scale": 0.6
+     }
+    ],
+    "bg": "nightroom",
+    "camera": "pan-right"
+   }
+  ]
+ },
+ {
+  "meaning": "4 For anyone who has lived in Myanmar, power-cut schedules are part of life.",
+  "bg": "street",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.3,
+    "pose": "phone",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "calendar",
+    "x": 0.64,
+    "y": 0.3,
+    "scale": 0.8
+   },
+   {
+    "kind": "pole",
+    "x": 0.84,
+    "y": 0.66,
+    "scale": 0.8
+   },
+   {
+    "kind": "passbike",
+    "x": 0.98,
+    "y": 0.78,
+    "scale": 0.65,
+    "tx": 0.04
+   }
+  ],
+  "flash": false,
+  "camera": "static",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.3,
+      "pose": "phone",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "calendar",
+      "x": 0.64,
+      "y": 0.3,
+      "scale": 0.8
+     },
+     {
+      "kind": "pole",
+      "x": 0.84,
+      "y": 0.66,
+      "scale": 0.8
+     },
+     {
+      "kind": "passbike",
+      "x": 0.98,
+      "y": 0.78,
+      "scale": 0.65,
+      "tx": 0.04
+     }
+    ],
+    "bg": "street",
+    "camera": "push-in"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "read",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "newspaper",
+      "x": 0.62,
+      "y": 0.4,
+      "scale": 0.9
+     },
+     {
+      "kind": "clock",
+      "x": 0.84,
+      "y": 0.3,
+      "scale": 0.6
+     }
+    ],
+    "bg": "room",
+    "camera": "pan-left"
+   }
+  ]
+ },
+ {
+  "meaning": "5 Now let's imagine something...",
+  "bg": "plain",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "think",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "bulb",
+    "x": 0.62,
+    "y": 0.28,
+    "scale": 0.9
+   },
+   {
+    "kind": "plug",
+    "x": 0.84,
+    "y": 0.4,
+    "scale": 0.6
+   }
+  ],
+  "flash": false,
+  "camera": "push-in",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "think",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "bulb",
+      "x": 0.62,
+      "y": 0.28,
+      "scale": 0.9
+     },
+     {
+      "kind": "plug",
+      "x": 0.84,
+      "y": 0.4,
+      "scale": 0.6
+     }
+    ],
+    "bg": "plain",
+    "camera": "push-in"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "point",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "calendar",
+      "x": 0.62,
+      "y": 0.3,
+      "scale": 0.9
+     },
+     {
+      "kind": "cross",
+      "x": 0.84,
+      "y": 0.3,
+      "scale": 0.6
+     }
+    ],
+    "bg": "classroom",
+    "camera": "pan-right"
+   }
+  ]
+ },
+ {
+  "meaning": "6 From tomorrow, there are no power-cut schedules at all.",
+  "bg": "classroom",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "point",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "calendar",
+    "x": 0.62,
+    "y": 0.3,
+    "scale": 0.9
+   },
+   {
+    "kind": "cross",
+    "x": 0.84,
+    "y": 0.3,
+    "scale": 0.6
+   }
+  ],
+  "flash": false,
+  "camera": "pan-right"
+ },
+ {
+  "meaning": "7 Not just for a week in the rainy season, but all year round...",
+  "bg": "sky",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "happy",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "calendar",
+    "x": 0.64,
+    "y": 0.3,
+    "scale": 0.8
+   },
+   {
+    "kind": "sun",
+    "x": 0.86,
+    "y": 0.22,
+    "scale": 0.6
+   }
+  ],
+  "flash": false,
+  "camera": "pull-out"
+ },
+ {
+  "meaning": "8 365 days, 24 hours a day, power across all of Myanmar.",
+  "bg": "powerplant",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.3,
+    "pose": "point",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "pylon",
+    "x": 0.64,
+    "y": 0.66,
+    "scale": 1.0
+   },
+   {
+    "kind": "clock",
+    "x": 0.86,
+    "y": 0.3,
+    "scale": 0.6
+   }
+  ],
+  "flash": false,
+  "camera": "pan-left"
+ },
+ {
+  "meaning": "9 At first, power around the clock seems the answer to every problem we face.",
+  "bg": "room",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "stretch",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "bulb",
+    "x": 0.62,
+    "y": 0.28,
+    "scale": 0.9
+   },
+   {
+    "kind": "heart",
+    "x": 0.84,
+    "y": 0.3,
+    "scale": 0.6
+   }
+  ],
+  "flash": false,
+  "camera": "static",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "stretch",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "bulb",
+      "x": 0.62,
+      "y": 0.28,
+      "scale": 0.9
+     },
+     {
+      "kind": "heart",
+      "x": 0.84,
+      "y": 0.3,
+      "scale": 0.6
+     }
+    ],
+    "bg": "room",
+    "camera": "push-in"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.3,
+      "pose": "happy",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "bulb",
+      "x": 0.64,
+      "y": 0.28,
+      "scale": 0.8
+     },
+     {
+      "kind": "pylon",
+      "x": 0.86,
+      "y": 0.66,
+      "scale": 0.7
+     }
+    ],
+    "bg": "village",
+    "camera": "pan-left"
+   }
+  ]
+ },
+ {
+  "meaning": "10 But when we think past the socket on the wall...",
+  "bg": "room",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "think",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "plug",
+    "x": 0.64,
+    "y": 0.4,
+    "scale": 1.0
+   },
+   {
+    "kind": "lamp",
+    "x": 0.86,
+    "y": 0.66,
+    "scale": 0.7
+   }
+  ],
+  "flash": false,
+  "camera": "push-in"
+ },
+ {
+  "meaning": "11 how would the economy, education and daily life change if Myanmar had power all day?",
+  "bg": "street",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.3,
+    "pose": "point",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "factory",
+    "x": 0.64,
+    "y": 0.66,
+    "scale": 0.8
+   },
+   {
+    "kind": "gradcap",
+    "x": 0.86,
+    "y": 0.34,
+    "scale": 0.6
+   },
+   {
+    "kind": "passcar",
+    "x": 0.98,
+    "y": 0.78,
+    "scale": 0.65,
+    "tx": 0.04
+   }
+  ],
+  "flash": false,
+  "camera": "pan-right"
+ },
+ {
+  "meaning": "12 And what would we pay to keep those lights always on?",
+  "bg": "night",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "sad",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "bulb",
+    "x": 0.62,
+    "y": 0.28,
+    "scale": 0.8
+   },
+   {
+    "kind": "coin",
+    "x": 0.84,
+    "y": 0.36,
+    "scale": 0.6
+   }
+  ],
+  "flash": false,
+  "camera": "pull-out"
+ },
+ {
+  "meaning": "13 Today let's look together at a Myanmar where the power never goes off.",
+  "bg": "oldtown",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.24,
+    "pose": "walk",
+    "facing": 1,
+    "walk_to": 0.42
+   }
+  ],
+  "props": [
+   {
+    "kind": "pagoda",
+    "x": 0.7,
+    "y": 0.66,
+    "scale": 0.8
+   },
+   {
+    "kind": "bulb",
+    "x": 0.88,
+    "y": 0.28,
+    "scale": 0.6
+   }
+  ],
+  "flash": false,
+  "camera": "pan-left"
+ },
+ {
+  "meaning": "14 Because asking what changes with constant power shows what real development needs.",
+  "bg": "classroom",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "point",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "board",
+    "x": 0.66,
+    "y": 0.32,
+    "scale": 0.9
+   },
+   {
+    "kind": "chartup",
+    "x": 0.86,
+    "y": 0.3,
+    "scale": 0.6
+   }
+  ],
+  "flash": false,
+  "camera": "static",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "point",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "board",
+      "x": 0.66,
+      "y": 0.32,
+      "scale": 0.9
+     },
+     {
+      "kind": "chartup",
+      "x": 0.86,
+      "y": 0.3,
+      "scale": 0.6
+     }
+    ],
+    "bg": "classroom",
+    "camera": "push-in"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.3,
+      "pose": "walk",
+      "facing": 1,
+      "walk_to": 0.44
+     }
+    ],
+    "props": [
+     {
+      "kind": "factory",
+      "x": 0.66,
+      "y": 0.66,
+      "scale": 0.8
+     },
+     {
+      "kind": "bulb",
+      "x": 0.86,
+      "y": 0.28,
+      "scale": 0.6
+     },
+     {
+      "kind": "passcar",
+      "x": 0.98,
+      "y": 0.78,
+      "scale": 0.65,
+      "tx": 0.04
+     }
+    ],
+    "bg": "street",
+    "camera": "pan-right"
+   }
+  ]
+ },
+ {
+  "meaning": "15 To understand the value of 24-hour power, we need to look at our country's power story.",
+  "bg": "classroom",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "read",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "book",
+    "x": 0.6,
+    "y": 0.46,
+    "scale": 0.8
+   },
+   {
+    "kind": "map",
+    "x": 0.84,
+    "y": 0.32,
+    "scale": 0.6
+   }
+  ],
+  "flash": false,
+  "camera": "push-in"
+ },
+ {
+  "meaning": "16 For decades, Myanmar's power has depended on rain falling on its dams.",
+  "bg": "sky",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.3,
+    "pose": "point",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "dam",
+    "x": 0.64,
+    "y": 0.66,
+    "scale": 0.9
+   },
+   {
+    "kind": "pylon",
+    "x": 0.88,
+    "y": 0.66,
+    "scale": 0.6
+   }
+  ],
+  "flash": false,
+  "camera": "pan-right",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.3,
+      "pose": "point",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "dam",
+      "x": 0.64,
+      "y": 0.66,
+      "scale": 0.9
+     },
+     {
+      "kind": "pylon",
+      "x": 0.88,
+      "y": 0.66,
+      "scale": 0.6
+     }
+    ],
+    "bg": "sky",
+    "camera": "push-in"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "point",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "chartup",
+      "x": 0.62,
+      "y": 0.3,
+      "scale": 0.8
+     },
+     {
+      "kind": "dam",
+      "x": 0.84,
+      "y": 0.66,
+      "scale": 0.7
+     }
+    ],
+    "bg": "classroom",
+    "camera": "pan-left"
+   }
+  ]
+ },
+ {
+  "meaning": "17 From March to May the heat rises and everyone wants more power, just when the reservoirs run low.",
+  "bg": "sunset",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.3,
+    "pose": "sad",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "thermo",
+    "x": 0.62,
+    "y": 0.4,
+    "scale": 0.9
+   },
+   {
+    "kind": "chartdown",
+    "x": 0.84,
+    "y": 0.3,
+    "scale": 0.6
+   }
+  ],
+  "flash": false,
+  "camera": "pull-out",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.3,
+      "pose": "sad",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "thermo",
+      "x": 0.62,
+      "y": 0.4,
+      "scale": 0.9
+     },
+     {
+      "kind": "chartdown",
+      "x": 0.84,
+      "y": 0.3,
+      "scale": 0.6
+     }
+    ],
+    "bg": "sunset",
+    "camera": "push-in"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.3,
+      "pose": "sad",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "dam",
+      "x": 0.64,
+      "y": 0.66,
+      "scale": 0.9
+     },
+     {
+      "kind": "chartdown",
+      "x": 0.86,
+      "y": 0.3,
+      "scale": 0.6
+     }
+    ],
+    "bg": "sky",
+    "camera": "pan-right"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "sad",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "candle",
+      "x": 0.64,
+      "y": 0.66,
+      "scale": 1.0
+     },
+     {
+      "kind": "fan",
+      "x": 0.86,
+      "y": 0.66,
+      "scale": 0.7
+     }
+    ],
+    "bg": "nightroom",
+    "camera": "pull-out"
+   }
+  ]
+ },
+ {
+  "meaning": "18 The costs people quietly pay for blackouts are not small.",
+  "bg": "street",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.3,
+    "pose": "sad",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "coin",
+    "x": 0.62,
+    "y": 0.36,
+    "scale": 0.8
+   },
+   {
+    "kind": "generator",
+    "x": 0.84,
+    "y": 0.66,
+    "scale": 0.6
+   }
+  ],
+  "flash": false,
+  "camera": "pan-left"
+ },
+ {
+  "meaning": "19 Almost every family buys inverters, batteries, solar panels and generators...",
+  "bg": "room",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.3,
+    "pose": "carry",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "battery",
+    "x": 0.6,
+    "y": 0.36,
+    "scale": 0.8
+   },
+   {
+    "kind": "solar",
+    "x": 0.8,
+    "y": 0.66,
+    "scale": 0.8
+   }
+  ],
+  "flash": false,
+  "camera": "static"
+ },
+ {
+  "meaning": "20 Teashops, clinics and factories run on expensive diesel generators.",
+  "bg": "teashop",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "point",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "generator",
+    "x": 0.64,
+    "y": 0.66,
+    "scale": 1.0
+   },
+   {
+    "kind": "teacup",
+    "x": 0.86,
+    "y": 0.5,
+    "scale": 1.2
+   }
+  ],
+  "flash": false,
+  "camera": "push-in"
+ },
+ {
+  "meaning": "21 Counted up, each unit of power costs people far more because it is unreliable.",
+  "bg": "office",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "think",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "meter",
+    "x": 0.62,
+    "y": 0.4,
+    "scale": 0.9
+   },
+   {
+    "kind": "chartup",
+    "x": 0.84,
+    "y": 0.3,
+    "scale": 0.6
+   }
+  ],
+  "flash": false,
+  "camera": "pan-right",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "think",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "meter",
+      "x": 0.62,
+      "y": 0.4,
+      "scale": 0.9
+     },
+     {
+      "kind": "chartup",
+      "x": 0.84,
+      "y": 0.3,
+      "scale": 0.6
+     }
+    ],
+    "bg": "office",
+    "camera": "push-in"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "sad",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "coin",
+      "x": 0.62,
+      "y": 0.36,
+      "scale": 0.8
+     },
+     {
+      "kind": "generator",
+      "x": 0.84,
+      "y": 0.66,
+      "scale": 0.7
+     }
+    ],
+    "bg": "room",
+    "camera": "pan-left"
+   }
+  ]
+ },
+ {
+  "meaning": "22 Stable power is not just a bulb glowing at night.",
+  "bg": "night",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "stand",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "bulb",
+    "x": 0.62,
+    "y": 0.28,
+    "scale": 0.9
+   },
+   {
+    "kind": "cross",
+    "x": 0.84,
+    "y": 0.3,
+    "scale": 0.6
+   }
+  ],
+  "flash": false,
+  "camera": "pull-out"
+ },
+ {
+  "meaning": "23 In modern economics, electricity is the base of industry, cold storage and digital services.",
+  "bg": "factory",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "point",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "fridge",
+    "x": 0.64,
+    "y": 0.66,
+    "scale": 0.9
+   },
+   {
+    "kind": "laptop",
+    "x": 0.86,
+    "y": 0.66,
+    "scale": 0.6
+   }
+  ],
+  "flash": false,
+  "camera": "pan-left",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "point",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "fridge",
+      "x": 0.64,
+      "y": 0.66,
+      "scale": 0.9
+     },
+     {
+      "kind": "laptop",
+      "x": 0.86,
+      "y": 0.66,
+      "scale": 0.6
+     }
+    ],
+    "bg": "factory",
+    "camera": "push-in"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "point",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "laptop",
+      "x": 0.62,
+      "y": 0.66,
+      "scale": 0.8
+     },
+     {
+      "kind": "wifi",
+      "x": 0.84,
+      "y": 0.3,
+      "scale": 0.6
+     }
+    ],
+    "bg": "office",
+    "camera": "pan-right"
+   }
+  ]
+ },
+ {
+  "meaning": "24 So suppose from tomorrow Myanmar has power 24 hours without a cut...",
+  "bg": "powerplant",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.3,
+    "pose": "happy",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "pylon",
+    "x": 0.64,
+    "y": 0.66,
+    "scale": 1.0
+   },
+   {
+    "kind": "bulb",
+    "x": 0.86,
+    "y": 0.28,
+    "scale": 0.6
+   }
+  ],
+  "flash": false,
+  "camera": "static"
+ },
+ {
+  "meaning": "25 We'll look at productivity, energy choices, rising use and the gap between regions.",
+  "bg": "classroom",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "point",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "board",
+    "x": 0.66,
+    "y": 0.32,
+    "scale": 0.9
+   },
+   {
+    "kind": "scales",
+    "x": 0.86,
+    "y": 0.4,
+    "scale": 0.6
+   }
+  ],
+  "flash": false,
+  "camera": "push-in"
+ },
+ {
+  "meaning": "26 First: productivity, health and education.",
+  "bg": "plain",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "point",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "factory",
+    "x": 0.62,
+    "y": 0.66,
+    "scale": 0.8
+   },
+   {
+    "kind": "gradcap",
+    "x": 0.84,
+    "y": 0.34,
+    "scale": 0.6
+   }
+  ],
+  "flash": false,
+  "camera": "pan-right"
+ },
+ {
+  "meaning": "27 With constant power, garment and food factories could run full shifts.",
+  "bg": "factory",
+  "characters": [
+   {
+    "who": "F",
+    "x": 0.4,
+    "pose": "carry",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "parcel",
+    "x": 0.62,
+    "y": 0.66,
+    "scale": 0.8
+   },
+   {
+    "kind": "truck",
+    "x": 0.84,
+    "y": 0.66,
+    "scale": 0.7
+   }
+  ],
+  "flash": false,
+  "camera": "pull-out",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "F",
+      "x": 0.4,
+      "pose": "carry",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "parcel",
+      "x": 0.62,
+      "y": 0.66,
+      "scale": 0.8
+     },
+     {
+      "kind": "truck",
+      "x": 0.84,
+      "y": 0.66,
+      "scale": 0.7
+     }
+    ],
+    "bg": "factory",
+    "camera": "push-in"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "point",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "bowl",
+      "x": 0.62,
+      "y": 0.5,
+      "scale": 1.2
+     },
+     {
+      "kind": "moon",
+      "x": 0.84,
+      "y": 0.22,
+      "scale": 0.6
+     }
+    ],
+    "bg": "factory",
+    "camera": "pan-left"
+   }
+  ]
+ },
+ {
+  "meaning": "28 Without paying for generator fuel, the cost of making goods would fall.",
+  "bg": "factory",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "happy",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "generator",
+    "x": 0.62,
+    "y": 0.66,
+    "scale": 0.9
+   },
+   {
+    "kind": "chartdown",
+    "x": 0.84,
+    "y": 0.3,
+    "scale": 0.6
+   }
+  ],
+  "flash": false,
+  "camera": "pan-left",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "happy",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "generator",
+      "x": 0.62,
+      "y": 0.66,
+      "scale": 0.9
+     },
+     {
+      "kind": "chartdown",
+      "x": 0.84,
+      "y": 0.3,
+      "scale": 0.6
+     }
+    ],
+    "bg": "factory",
+    "camera": "push-in"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.3,
+      "pose": "carry",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "shop",
+      "x": 0.64,
+      "y": 0.66,
+      "scale": 0.8
+     },
+     {
+      "kind": "coin",
+      "x": 0.86,
+      "y": 0.36,
+      "scale": 0.6
+     }
+    ],
+    "bg": "market",
+    "camera": "pan-right"
+   }
+  ]
+ },
+ {
+  "meaning": "29 And hospitals could run operating rooms, oxygen machines and blood banks without fear.",
+  "bg": "hospital",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "point",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "oxygen",
+    "x": 0.64,
+    "y": 0.66,
+    "scale": 0.9
+   },
+   {
+    "kind": "heart",
+    "x": 0.84,
+    "y": 0.3,
+    "scale": 0.6
+   }
+  ],
+  "flash": false,
+  "camera": "static",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "point",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "oxygen",
+      "x": 0.64,
+      "y": 0.66,
+      "scale": 0.9
+     },
+     {
+      "kind": "heart",
+      "x": 0.84,
+      "y": 0.3,
+      "scale": 0.6
+     }
+    ],
+    "bg": "hospital",
+    "camera": "push-in"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "hold",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "vial",
+      "x": 0.62,
+      "y": 0.4,
+      "scale": 0.9
+     },
+     {
+      "kind": "fridge",
+      "x": 0.84,
+      "y": 0.66,
+      "scale": 0.7
+     }
+    ],
+    "bg": "hospital",
+    "camera": "pan-left"
+   }
+  ]
+ },
+ {
+  "meaning": "30 Education would change visibly too.",
+  "bg": "classroom",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "read",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "book",
+    "x": 0.6,
+    "y": 0.46,
+    "scale": 0.8
+   },
+   {
+    "kind": "bulb",
+    "x": 0.84,
+    "y": 0.28,
+    "scale": 0.6
+   }
+  ],
+  "flash": false,
+  "camera": "push-in"
+ },
+ {
+  "meaning": "31 No more sweating through evenings studying by candle or a rechargeable lamp...",
+  "bg": "nightroom",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "read",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "candle",
+    "x": 0.64,
+    "y": 0.66,
+    "scale": 1.0
+   },
+   {
+    "kind": "book",
+    "x": 0.84,
+    "y": 0.46,
+    "scale": 0.6
+   }
+  ],
+  "flash": false,
+  "camera": "pan-right",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "read",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "candle",
+      "x": 0.64,
+      "y": 0.66,
+      "scale": 1.0
+     },
+     {
+      "kind": "book",
+      "x": 0.84,
+      "y": 0.46,
+      "scale": 0.6
+     }
+    ],
+    "bg": "nightroom",
+    "camera": "push-in"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "happy",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "lamp",
+      "x": 0.64,
+      "y": 0.66,
+      "scale": 0.9
+     },
+     {
+      "kind": "book",
+      "x": 0.84,
+      "y": 0.46,
+      "scale": 0.6
+     }
+    ],
+    "bg": "bedroom",
+    "camera": "pan-right"
+   }
+  ]
+ },
+ {
+  "meaning": "32 With wifi that never drops, online courses and distance learning open up.",
+  "bg": "room",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "phone",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "wifi",
+    "x": 0.62,
+    "y": 0.3,
+    "scale": 0.9
+   },
+   {
+    "kind": "laptop",
+    "x": 0.84,
+    "y": 0.66,
+    "scale": 0.7
+   }
+  ],
+  "flash": false,
+  "camera": "pull-out"
+ },
+ {
+  "meaning": "33 But here a very hard engineering and environmental question appears.",
+  "bg": "powerplant",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.3,
+    "pose": "think",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "pylon",
+    "x": 0.64,
+    "y": 0.66,
+    "scale": 0.9
+   },
+   {
+    "kind": "leaf",
+    "x": 0.86,
+    "y": 0.34,
+    "scale": 0.6
+   }
+  ],
+  "flash": false,
+  "camera": "pan-left"
+ },
+ {
+  "meaning": "34 How do we give more than fifty million people full power around the clock?",
+  "bg": "classroom",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "point",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "map",
+    "x": 0.62,
+    "y": 0.3,
+    "scale": 0.9
+   },
+   {
+    "kind": "crowd",
+    "x": 0.74,
+    "y": 0.66,
+    "scale": 0.6
+   }
+  ],
+  "flash": false,
+  "camera": "static"
+ },
+ {
+  "meaning": "35 Coal plants are steady and cheap, but they pollute the air...",
+  "bg": "powerplant",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.3,
+    "pose": "sad",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "factory",
+    "x": 0.64,
+    "y": 0.66,
+    "scale": 0.9
+   },
+   {
+    "kind": "mask",
+    "x": 0.86,
+    "y": 0.36,
+    "scale": 0.6
+   }
+  ],
+  "flash": false,
+  "camera": "push-in"
+ },
+ {
+  "meaning": "36 Big dams on great rivers make hydropower, but flood land and move people...",
+  "bg": "sky",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.3,
+    "pose": "point",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "dam",
+    "x": 0.64,
+    "y": 0.66,
+    "scale": 1.0
+   },
+   {
+    "kind": "house",
+    "x": 0.88,
+    "y": 0.66,
+    "scale": 0.6
+   }
+  ],
+  "flash": false,
+  "camera": "pan-right",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.3,
+      "pose": "point",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "dam",
+      "x": 0.64,
+      "y": 0.66,
+      "scale": 1.0
+     },
+     {
+      "kind": "house",
+      "x": 0.88,
+      "y": 0.66,
+      "scale": 0.6
+     }
+    ],
+    "bg": "sky",
+    "camera": "push-in"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.3,
+      "pose": "sad",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "house",
+      "x": 0.64,
+      "y": 0.66,
+      "scale": 0.8
+     },
+     {
+      "kind": "family",
+      "x": 0.86,
+      "y": 0.66,
+      "scale": 1.0
+     }
+    ],
+    "bg": "village",
+    "camera": "pan-left"
+   }
+  ]
+ },
+ {
+  "meaning": "37 Natural gas is cleaner, but home reserves are shrinking and prices swing.",
+  "bg": "office",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "think",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "flame",
+    "x": 0.62,
+    "y": 0.66,
+    "scale": 0.8
+   },
+   {
+    "kind": "chartdown",
+    "x": 0.84,
+    "y": 0.3,
+    "scale": 0.6
+   }
+  ],
+  "flash": false,
+  "camera": "pull-out",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "think",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "flame",
+      "x": 0.62,
+      "y": 0.66,
+      "scale": 0.8
+     },
+     {
+      "kind": "chartdown",
+      "x": 0.84,
+      "y": 0.3,
+      "scale": 0.6
+     }
+    ],
+    "bg": "office",
+    "camera": "push-in"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.3,
+      "pose": "point",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "factory",
+      "x": 0.64,
+      "y": 0.66,
+      "scale": 0.8
+     },
+     {
+      "kind": "coin",
+      "x": 0.86,
+      "y": 0.36,
+      "scale": 0.6
+     }
+    ],
+    "bg": "powerplant",
+    "camera": "pan-right"
+   }
+  ]
+ },
+ {
+  "meaning": "38 The dry central zone has great promise for solar power.",
+  "bg": "farm",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.3,
+    "pose": "happy",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "solar",
+    "x": 0.62,
+    "y": 0.66,
+    "scale": 1.0
+   },
+   {
+    "kind": "sun",
+    "x": 0.84,
+    "y": 0.22,
+    "scale": 0.7
+   }
+  ],
+  "flash": false,
+  "camera": "pan-left",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.3,
+      "pose": "happy",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "solar",
+      "x": 0.62,
+      "y": 0.66,
+      "scale": 1.0
+     },
+     {
+      "kind": "sun",
+      "x": 0.84,
+      "y": 0.22,
+      "scale": 0.7
+     }
+    ],
+    "bg": "farm",
+    "camera": "push-in"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.3,
+      "pose": "point",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "solar",
+      "x": 0.64,
+      "y": 0.66,
+      "scale": 1.0
+     },
+     {
+      "kind": "house",
+      "x": 0.86,
+      "y": 0.66,
+      "scale": 0.6
+     }
+    ],
+    "bg": "village",
+    "camera": "pan-left"
+   }
+  ]
+ },
+ {
+  "meaning": "39 So 24-hour power is not something you finish by flicking one switch...",
+  "bg": "room",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "point",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "plug",
+    "x": 0.62,
+    "y": 0.4,
+    "scale": 0.9
+   },
+   {
+    "kind": "cross",
+    "x": 0.84,
+    "y": 0.3,
+    "scale": 0.6
+   }
+  ],
+  "flash": false,
+  "camera": "static"
+ },
+ {
+  "meaning": "40 it means balancing cost, the environment and the rights of local people.",
+  "bg": "hall",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "stand",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "scales",
+    "x": 0.62,
+    "y": 0.4,
+    "scale": 0.9
+   },
+   {
+    "kind": "leaf",
+    "x": 0.84,
+    "y": 0.34,
+    "scale": 0.6
+   }
+  ],
+  "flash": false,
+  "camera": "push-in"
+ },
+ {
+  "meaning": "41 Second: rising electricity use.",
+  "bg": "classroom",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "point",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "board",
+    "x": 0.66,
+    "y": 0.32,
+    "scale": 0.9
+   },
+   {
+    "kind": "chartup",
+    "x": 0.86,
+    "y": 0.3,
+    "scale": 0.6
+   }
+  ],
+  "flash": false,
+  "camera": "pan-right"
+ },
+ {
+  "meaning": "42 Economists have found an interesting principle...",
+  "bg": "office",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "read",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "book",
+    "x": 0.6,
+    "y": 0.46,
+    "scale": 0.8
+   },
+   {
+    "kind": "chartup",
+    "x": 0.84,
+    "y": 0.3,
+    "scale": 0.6
+   }
+  ],
+  "flash": false,
+  "camera": "pull-out"
+ },
+ {
+  "meaning": "43 When something becomes plentiful and reliable, people start using much more of it than before.",
+  "bg": "street",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.3,
+    "pose": "think",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "bulb",
+    "x": 0.62,
+    "y": 0.28,
+    "scale": 0.8
+   },
+   {
+    "kind": "chartup",
+    "x": 0.84,
+    "y": 0.3,
+    "scale": 0.7
+   },
+   {
+    "kind": "passcar",
+    "x": 0.98,
+    "y": 0.78,
+    "scale": 0.65,
+    "tx": 0.04
+   }
+  ],
+  "flash": false,
+  "camera": "pan-left",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.3,
+      "pose": "think",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "bulb",
+      "x": 0.62,
+      "y": 0.28,
+      "scale": 0.8
+     },
+     {
+      "kind": "chartup",
+      "x": 0.84,
+      "y": 0.3,
+      "scale": 0.7
+     },
+     {
+      "kind": "passcar",
+      "x": 0.98,
+      "y": 0.78,
+      "scale": 0.65,
+      "tx": 0.04
+     }
+    ],
+    "bg": "street",
+    "camera": "push-in"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "point",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "chartup",
+      "x": 0.62,
+      "y": 0.3,
+      "scale": 0.9
+     },
+     {
+      "kind": "meter",
+      "x": 0.84,
+      "y": 0.4,
+      "scale": 0.6
+     }
+    ],
+    "bg": "office",
+    "camera": "pan-right"
+   }
+  ]
+ },
+ {
+  "meaning": "44 If Myanmar got power around the clock...",
+  "bg": "oldtown",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.3,
+    "pose": "stand",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "bulb",
+    "x": 0.64,
+    "y": 0.28,
+    "scale": 0.8
+   },
+   {
+    "kind": "pagoda",
+    "x": 0.84,
+    "y": 0.66,
+    "scale": 0.7
+   }
+  ],
+  "flash": false,
+  "camera": "static"
+ },
+ {
+  "meaning": "45 homes that used only hand fans and electric fans would put an air-conditioner in every bedroom...",
+  "bg": "bedroom",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "happy",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "aircon",
+    "x": 0.64,
+    "y": 0.3,
+    "scale": 0.9
+   },
+   {
+    "kind": "bed",
+    "x": 0.86,
+    "y": 0.66,
+    "scale": 1.2
+   }
+  ],
+  "flash": false,
+  "camera": "push-in",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "happy",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "aircon",
+      "x": 0.64,
+      "y": 0.3,
+      "scale": 0.9
+     },
+     {
+      "kind": "bed",
+      "x": 0.86,
+      "y": 0.66,
+      "scale": 1.2
+     }
+    ],
+    "bg": "bedroom",
+    "camera": "push-in"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "stretch",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "aircon",
+      "x": 0.64,
+      "y": 0.3,
+      "scale": 0.9
+     },
+     {
+      "kind": "sofa",
+      "x": 0.86,
+      "y": 0.66,
+      "scale": 0.8
+     }
+    ],
+    "bg": "room",
+    "camera": "pan-left"
+   }
+  ]
+ },
+ {
+  "meaning": "46 and factories would add night shifts as well as day shifts, so demand would soar.",
+  "bg": "factory",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "point",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "moon",
+    "x": 0.62,
+    "y": 0.22,
+    "scale": 0.7
+   },
+   {
+    "kind": "chartup",
+    "x": 0.84,
+    "y": 0.3,
+    "scale": 0.7
+   }
+  ],
+  "flash": false,
+  "camera": "pan-right",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "point",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "moon",
+      "x": 0.62,
+      "y": 0.22,
+      "scale": 0.7
+     },
+     {
+      "kind": "chartup",
+      "x": 0.84,
+      "y": 0.3,
+      "scale": 0.7
+     }
+    ],
+    "bg": "factory",
+    "camera": "push-in"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.3,
+      "pose": "sad",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "pylon",
+      "x": 0.64,
+      "y": 0.66,
+      "scale": 1.0
+     },
+     {
+      "kind": "chartup",
+      "x": 0.86,
+      "y": 0.3,
+      "scale": 0.6
+     }
+    ],
+    "bg": "powerplant",
+    "camera": "pan-right"
+   }
+  ]
+ },
+ {
+  "meaning": "47 Without energy-saving habits and good metering...",
+  "bg": "room",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "sad",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "meter",
+    "x": 0.62,
+    "y": 0.4,
+    "scale": 0.9
+   },
+   {
+    "kind": "aircon",
+    "x": 0.84,
+    "y": 0.3,
+    "scale": 0.6
+   }
+  ],
+  "flash": false,
+  "camera": "pull-out",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "sad",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "meter",
+      "x": 0.62,
+      "y": 0.4,
+      "scale": 0.9
+     },
+     {
+      "kind": "aircon",
+      "x": 0.84,
+      "y": 0.3,
+      "scale": 0.6
+     }
+    ],
+    "bg": "room",
+    "camera": "push-in"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "think",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "bulb",
+      "x": 0.62,
+      "y": 0.28,
+      "scale": 0.8
+     },
+     {
+      "kind": "leaf",
+      "x": 0.84,
+      "y": 0.34,
+      "scale": 0.6
+     }
+    ],
+    "bg": "classroom",
+    "camera": "pan-left"
+   }
+  ]
+ },
+ {
+  "meaning": "48 we would burn ever more natural resources to meet that growing demand.",
+  "bg": "powerplant",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.3,
+    "pose": "sad",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "flame",
+    "x": 0.64,
+    "y": 0.66,
+    "scale": 0.8
+   },
+   {
+    "kind": "chartup",
+    "x": 0.84,
+    "y": 0.3,
+    "scale": 0.6
+   }
+  ],
+  "flash": false,
+  "camera": "pan-left",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.3,
+      "pose": "sad",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "flame",
+      "x": 0.64,
+      "y": 0.66,
+      "scale": 0.8
+     },
+     {
+      "kind": "chartup",
+      "x": 0.84,
+      "y": 0.3,
+      "scale": 0.6
+     }
+    ],
+    "bg": "powerplant",
+    "camera": "push-in"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.3,
+      "pose": "sad",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "dam",
+      "x": 0.64,
+      "y": 0.66,
+      "scale": 0.9
+     },
+     {
+      "kind": "tree",
+      "x": 0.86,
+      "y": 0.66,
+      "scale": 0.7
+     }
+    ],
+    "bg": "sky",
+    "camera": "pan-right"
+   }
+  ]
+ },
+ {
+  "meaning": "49 Here a question appears.",
+  "bg": "plain",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "think",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "bulb",
+    "x": 0.62,
+    "y": 0.28,
+    "scale": 0.9
+   },
+   {
+    "kind": "brain",
+    "x": 0.84,
+    "y": 0.3,
+    "scale": 0.6
+   }
+  ],
+  "flash": false,
+  "camera": "static",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "think",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "bulb",
+      "x": 0.62,
+      "y": 0.28,
+      "scale": 0.9
+     },
+     {
+      "kind": "brain",
+      "x": 0.84,
+      "y": 0.3,
+      "scale": 0.6
+     }
+    ],
+    "bg": "plain",
+    "camera": "push-in"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "point",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "meter",
+      "x": 0.62,
+      "y": 0.4,
+      "scale": 0.8
+     },
+     {
+      "kind": "leaf",
+      "x": 0.84,
+      "y": 0.34,
+      "scale": 0.6
+     }
+    ],
+    "bg": "room",
+    "camera": "pan-right"
+   }
+  ]
+ },
+ {
+  "meaning": "50 With power all day, would we use energy more wisely...",
+  "bg": "room",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "point",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "meter",
+    "x": 0.62,
+    "y": 0.4,
+    "scale": 0.8
+   },
+   {
+    "kind": "leaf",
+    "x": 0.84,
+    "y": 0.34,
+    "scale": 0.6
+   }
+  ],
+  "flash": false,
+  "camera": "push-in"
+ },
+ {
+  "meaning": "51 or sink into using it without limit until our resources run out?",
+  "bg": "night",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "sad",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "battery",
+    "x": 0.62,
+    "y": 0.36,
+    "scale": 0.8
+   },
+   {
+    "kind": "chartdown",
+    "x": 0.84,
+    "y": 0.3,
+    "scale": 0.6
+   }
+  ],
+  "flash": false,
+  "camera": "pan-right"
+ },
+ {
+  "meaning": "52 Third: the gap between regions and living standards.",
+  "bg": "classroom",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "point",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "map",
+    "x": 0.62,
+    "y": 0.3,
+    "scale": 0.9
+   },
+   {
+    "kind": "scales",
+    "x": 0.84,
+    "y": 0.4,
+    "scale": 0.6
+   }
+  ],
+  "flash": false,
+  "camera": "pull-out"
+ },
+ {
+  "meaning": "53 Historically, Myanmar's national grid has centred on Yangon and Mandalay...",
+  "bg": "street",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.3,
+    "pose": "point",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "tower",
+    "x": 0.62,
+    "y": 0.66,
+    "scale": 0.9
+   },
+   {
+    "kind": "pylon",
+    "x": 0.84,
+    "y": 0.66,
+    "scale": 0.7
+   },
+   {
+    "kind": "passcar",
+    "x": 0.98,
+    "y": 0.78,
+    "scale": 0.65,
+    "tx": 0.04
+   }
+  ],
+  "flash": false,
+  "camera": "pan-left"
+ },
+ {
+  "meaning": "54 but many rural areas and remote ethnic states are still far from it.",
+  "bg": "village",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.3,
+    "pose": "sad",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "map",
+    "x": 0.62,
+    "y": 0.3,
+    "scale": 0.8
+   },
+   {
+    "kind": "cross",
+    "x": 0.84,
+    "y": 0.3,
+    "scale": 0.6
+   }
+  ],
+  "flash": false,
+  "camera": "static"
+ },
+ {
+  "meaning": "55 The solar lamps most villages use light one bulb at night and charge a phone.",
+  "bg": "village",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.3,
+    "pose": "hold",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "solar",
+    "x": 0.62,
+    "y": 0.66,
+    "scale": 0.9
+   },
+   {
+    "kind": "phone",
+    "x": 0.84,
+    "y": 0.4,
+    "scale": 0.6
+   }
+  ],
+  "flash": false,
+  "camera": "push-in",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.3,
+      "pose": "hold",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "solar",
+      "x": 0.62,
+      "y": 0.66,
+      "scale": 0.9
+     },
+     {
+      "kind": "phone",
+      "x": 0.84,
+      "y": 0.4,
+      "scale": 0.6
+     }
+    ],
+    "bg": "village",
+    "camera": "push-in"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "read",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "candle",
+      "x": 0.64,
+      "y": 0.66,
+      "scale": 1.0
+     },
+     {
+      "kind": "book",
+      "x": 0.84,
+      "y": 0.46,
+      "scale": 0.6
+     }
+    ],
+    "bg": "nightroom",
+    "camera": "pan-left"
+   }
+  ]
+ },
+ {
+  "meaning": "56 If 24-hour power came only to big cities and not the countryside, the gap would grow.",
+  "bg": "street",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.3,
+    "pose": "think",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "tower",
+    "x": 0.62,
+    "y": 0.66,
+    "scale": 0.9
+   },
+   {
+    "kind": "scales",
+    "x": 0.84,
+    "y": 0.4,
+    "scale": 0.6
+   }
+  ],
+  "flash": false,
+  "camera": "pan-right",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.3,
+      "pose": "think",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "tower",
+      "x": 0.62,
+      "y": 0.66,
+      "scale": 0.9
+     },
+     {
+      "kind": "scales",
+      "x": 0.84,
+      "y": 0.4,
+      "scale": 0.6
+     }
+    ],
+    "bg": "street",
+    "camera": "push-in"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.3,
+      "pose": "sad",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "house",
+      "x": 0.64,
+      "y": 0.66,
+      "scale": 0.8
+     },
+     {
+      "kind": "chartdown",
+      "x": 0.86,
+      "y": 0.3,
+      "scale": 0.6
+     }
+    ],
+    "bg": "village",
+    "camera": "pan-right"
+   }
+  ]
+ },
+ {
+  "meaning": "57 But if full power reached the villages too...",
+  "bg": "village",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.3,
+    "pose": "happy",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "pylon",
+    "x": 0.64,
+    "y": 0.66,
+    "scale": 1.0
+   },
+   {
+    "kind": "bulb",
+    "x": 0.86,
+    "y": 0.28,
+    "scale": 0.6
+   }
+  ],
+  "flash": false,
+  "camera": "pull-out"
+ },
+ {
+  "meaning": "58 farmers could build cold stores in their own village for tomatoes and vegetables...",
+  "bg": "village",
+  "characters": [
+   {
+    "who": "F",
+    "x": 0.3,
+    "pose": "carry",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "veg",
+    "x": 0.62,
+    "y": 0.66,
+    "scale": 1.2
+   },
+   {
+    "kind": "fridge",
+    "x": 0.84,
+    "y": 0.66,
+    "scale": 0.9
+   }
+  ],
+  "flash": false,
+  "camera": "pan-left",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "F",
+      "x": 0.3,
+      "pose": "carry",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "veg",
+      "x": 0.62,
+      "y": 0.66,
+      "scale": 1.2
+     },
+     {
+      "kind": "fridge",
+      "x": 0.84,
+      "y": 0.66,
+      "scale": 0.9
+     }
+    ],
+    "bg": "village",
+    "camera": "push-in"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.3,
+      "pose": "happy",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "truck",
+      "x": 0.64,
+      "y": 0.66,
+      "scale": 0.8
+     },
+     {
+      "kind": "veg",
+      "x": 0.86,
+      "y": 0.66,
+      "scale": 1.2
+     }
+    ],
+    "bg": "market",
+    "camera": "pan-left"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.3,
+      "pose": "point",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "sheaf",
+      "x": 0.62,
+      "y": 0.66,
+      "scale": 0.9
+     },
+     {
+      "kind": "chartup",
+      "x": 0.84,
+      "y": 0.3,
+      "scale": 0.6
+     }
+    ],
+    "bg": "farm",
+    "camera": "pull-out"
+   }
+  ]
+ },
+ {
+  "meaning": "59 This leads to a basic question.",
+  "bg": "plain",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "think",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "bulb",
+    "x": 0.62,
+    "y": 0.28,
+    "scale": 0.8
+   },
+   {
+    "kind": "scales",
+    "x": 0.84,
+    "y": 0.4,
+    "scale": 0.6
+   }
+  ],
+  "flash": false,
+  "camera": "static",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "think",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "bulb",
+      "x": 0.62,
+      "y": 0.28,
+      "scale": 0.8
+     },
+     {
+      "kind": "scales",
+      "x": 0.84,
+      "y": 0.4,
+      "scale": 0.6
+     }
+    ],
+    "bg": "plain",
+    "camera": "push-in"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.3,
+      "pose": "point",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "coin",
+      "x": 0.62,
+      "y": 0.36,
+      "scale": 0.8
+     },
+     {
+      "kind": "tower",
+      "x": 0.84,
+      "y": 0.66,
+      "scale": 0.7
+     }
+    ],
+    "bg": "street",
+    "camera": "pan-right"
+   }
+  ]
+ },
+ {
+  "meaning": "60 Is electricity something only people with money in big cities deserve...",
+  "bg": "street",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.3,
+    "pose": "point",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "coin",
+    "x": 0.62,
+    "y": 0.36,
+    "scale": 0.8
+   },
+   {
+    "kind": "tower",
+    "x": 0.84,
+    "y": 0.66,
+    "scale": 0.7
+   }
+  ],
+  "flash": false,
+  "camera": "push-in"
+ },
+ {
+  "meaning": "61 or a basic human need that city and village people should share equally?",
+  "bg": "village",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.3,
+    "pose": "stand",
+    "facing": 1
+   },
+   {
+    "who": "F",
+    "x": 0.5,
+    "pose": "stand",
+    "facing": -1
+   }
+  ],
+  "props": [
+   {
+    "kind": "scales",
+    "x": 0.72,
+    "y": 0.4,
+    "scale": 0.8
+   },
+   {
+    "kind": "bulb",
+    "x": 0.88,
+    "y": 0.28,
+    "scale": 0.6
+   }
+  ],
+  "flash": false,
+  "camera": "pan-right"
+ },
+ {
+  "meaning": "62 And 24-hour power is not only about building towers and power stations...",
+  "bg": "powerplant",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.3,
+    "pose": "point",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "pylon",
+    "x": 0.64,
+    "y": 0.66,
+    "scale": 1.0
+   },
+   {
+    "kind": "shovel",
+    "x": 0.86,
+    "y": 0.66,
+    "scale": 0.7
+   }
+  ],
+  "flash": false,
+  "camera": "pull-out"
+ },
+ {
+  "meaning": "63 it needs open management, fair tariffs and fewer losses on the lines.",
+  "bg": "office",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "point",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "meter",
+    "x": 0.62,
+    "y": 0.4,
+    "scale": 0.9
+   },
+   {
+    "kind": "scales",
+    "x": 0.84,
+    "y": 0.4,
+    "scale": 0.6
+   }
+  ],
+  "flash": false,
+  "camera": "pan-left",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "point",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "meter",
+      "x": 0.62,
+      "y": 0.4,
+      "scale": 0.9
+     },
+     {
+      "kind": "scales",
+      "x": 0.84,
+      "y": 0.4,
+      "scale": 0.6
+     }
+    ],
+    "bg": "office",
+    "camera": "push-in"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.3,
+      "pose": "point",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "pylon",
+      "x": 0.64,
+      "y": 0.66,
+      "scale": 1.0
+     },
+     {
+      "kind": "meter",
+      "x": 0.86,
+      "y": 0.4,
+      "scale": 0.6
+     }
+    ],
+    "bg": "powerplant",
+    "camera": "pan-left"
+   }
+  ]
+ },
+ {
+  "meaning": "64 Don't forget something deeper than economic numbers...",
+  "bg": "sunset",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.3,
+    "pose": "think",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "heart",
+    "x": 0.62,
+    "y": 0.3,
+    "scale": 0.8
+   },
+   {
+    "kind": "chartup",
+    "x": 0.84,
+    "y": 0.3,
+    "scale": 0.6
+   }
+  ],
+  "flash": false,
+  "camera": "static"
+ },
+ {
+  "meaning": "65 It's the peace of mind every ordinary family would gain.",
+  "bg": "room",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.3,
+    "pose": "happy",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "family",
+    "x": 0.64,
+    "y": 0.66,
+    "scale": 1.0
+   },
+   {
+    "kind": "bulb",
+    "x": 0.86,
+    "y": 0.28,
+    "scale": 0.6
+   }
+  ],
+  "flash": false,
+  "camera": "push-in"
+ },
+ {
+  "meaning": "66 A mother who no longer worries the food in the fridge will spoil in a blackout...",
+  "bg": "kitchen",
+  "characters": [
+   {
+    "who": "F",
+    "x": 0.4,
+    "pose": "happy",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "fridge",
+    "x": 0.64,
+    "y": 0.66,
+    "scale": 1.0
+   },
+   {
+    "kind": "bowl",
+    "x": 0.86,
+    "y": 0.5,
+    "scale": 1.2
+   }
+  ],
+  "flash": false,
+  "camera": "pan-right",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "F",
+      "x": 0.4,
+      "pose": "happy",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "fridge",
+      "x": 0.64,
+      "y": 0.66,
+      "scale": 1.0
+     },
+     {
+      "kind": "bowl",
+      "x": 0.86,
+      "y": 0.5,
+      "scale": 1.2
+     }
+    ],
+    "bg": "kitchen",
+    "camera": "push-in"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.3,
+      "pose": "happy",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "family",
+      "x": 0.64,
+      "y": 0.66,
+      "scale": 1.0
+     },
+     {
+      "kind": "heart",
+      "x": 0.86,
+      "y": 0.3,
+      "scale": 0.6
+     }
+    ],
+    "bg": "room",
+    "camera": "pan-right"
+   }
+  ]
+ },
+ {
+  "meaning": "67 Those small daily dignities can't be measured in money.",
+  "bg": "room",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "stand",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "heart",
+    "x": 0.62,
+    "y": 0.3,
+    "scale": 0.9
+   },
+   {
+    "kind": "coin",
+    "x": 0.84,
+    "y": 0.36,
+    "scale": 0.6
+   }
+  ],
+  "flash": false,
+  "camera": "pull-out"
+ },
+ {
+  "meaning": "68 Summing up both sides we have looked at...",
+  "bg": "classroom",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "point",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "scales",
+    "x": 0.64,
+    "y": 0.4,
+    "scale": 0.9
+   },
+   {
+    "kind": "board",
+    "x": 0.86,
+    "y": 0.32,
+    "scale": 0.6
+   }
+  ],
+  "flash": false,
+  "camera": "pan-left"
+ },
+ {
+  "meaning": "69 On one side, constant power lifts productivity, health care and education.",
+  "bg": "factory",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "happy",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "chartup",
+    "x": 0.62,
+    "y": 0.3,
+    "scale": 0.9
+   },
+   {
+    "kind": "bulb",
+    "x": 0.84,
+    "y": 0.28,
+    "scale": 0.6
+   }
+  ],
+  "flash": false,
+  "camera": "static",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "happy",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "chartup",
+      "x": 0.62,
+      "y": 0.3,
+      "scale": 0.9
+     },
+     {
+      "kind": "bulb",
+      "x": 0.84,
+      "y": 0.28,
+      "scale": 0.6
+     }
+    ],
+    "bg": "factory",
+    "camera": "push-in"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "point",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "oxygen",
+      "x": 0.64,
+      "y": 0.66,
+      "scale": 0.9
+     },
+     {
+      "kind": "heart",
+      "x": 0.84,
+      "y": 0.3,
+      "scale": 0.6
+     }
+    ],
+    "bg": "hospital",
+    "camera": "pan-left"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "read",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "book",
+      "x": 0.6,
+      "y": 0.46,
+      "scale": 0.8
+     },
+     {
+      "kind": "wifi",
+      "x": 0.84,
+      "y": 0.3,
+      "scale": 0.6
+     }
+    ],
+    "bg": "classroom",
+    "camera": "pull-out"
+   }
+  ]
+ },
+ {
+  "meaning": "70 On the other, choosing energy that spares nature, controlling demand and closing the city-village gap.",
+  "bg": "powerplant",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.3,
+    "pose": "think",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "leaf",
+    "x": 0.62,
+    "y": 0.34,
+    "scale": 0.8
+   },
+   {
+    "kind": "pylon",
+    "x": 0.84,
+    "y": 0.66,
+    "scale": 0.8
+   }
+  ],
+  "flash": false,
+  "camera": "push-in",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.3,
+      "pose": "think",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "leaf",
+      "x": 0.62,
+      "y": 0.34,
+      "scale": 0.8
+     },
+     {
+      "kind": "pylon",
+      "x": 0.84,
+      "y": 0.66,
+      "scale": 0.8
+     }
+    ],
+    "bg": "powerplant",
+    "camera": "push-in"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "sad",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "aircon",
+      "x": 0.64,
+      "y": 0.3,
+      "scale": 0.8
+     },
+     {
+      "kind": "chartup",
+      "x": 0.84,
+      "y": 0.3,
+      "scale": 0.6
+     }
+    ],
+    "bg": "room",
+    "camera": "pan-right"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.3,
+      "pose": "point",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "house",
+      "x": 0.62,
+      "y": 0.66,
+      "scale": 0.8
+     },
+     {
+      "kind": "scales",
+      "x": 0.84,
+      "y": 0.4,
+      "scale": 0.6
+     }
+    ],
+    "bg": "village",
+    "camera": "pull-out"
+   }
+  ]
+ },
+ {
+  "meaning": "71 So the answer is both.",
+  "bg": "plain",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "think",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "scales",
+    "x": 0.64,
+    "y": 0.4,
+    "scale": 0.9
+   },
+   {
+    "kind": "bulb",
+    "x": 0.84,
+    "y": 0.28,
+    "scale": 0.6
+   }
+  ],
+  "flash": false,
+  "camera": "pan-right",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "think",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "scales",
+      "x": 0.64,
+      "y": 0.4,
+      "scale": 0.9
+     },
+     {
+      "kind": "bulb",
+      "x": 0.84,
+      "y": 0.28,
+      "scale": 0.6
+     }
+    ],
+    "bg": "plain",
+    "camera": "push-in"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "stand",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "plug",
+      "x": 0.62,
+      "y": 0.4,
+      "scale": 0.9
+     },
+     {
+      "kind": "heart",
+      "x": 0.84,
+      "y": 0.3,
+      "scale": 0.6
+     }
+    ],
+    "bg": "room",
+    "camera": "pan-right"
+   }
+  ]
+ },
+ {
+  "meaning": "72 This thought experiment isn't just saying electricity is good...",
+  "bg": "room",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "stand",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "plug",
+    "x": 0.62,
+    "y": 0.4,
+    "scale": 0.9
+   },
+   {
+    "kind": "heart",
+    "x": 0.84,
+    "y": 0.3,
+    "scale": 0.6
+   }
+  ],
+  "flash": false,
+  "camera": "pull-out"
+ },
+ {
+  "meaning": "73 It wants us to think about what Myanmar really needs to develop...",
+  "bg": "oldtown",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.3,
+    "pose": "point",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "pagoda",
+    "x": 0.64,
+    "y": 0.66,
+    "scale": 0.8
+   },
+   {
+    "kind": "chartup",
+    "x": 0.86,
+    "y": 0.3,
+    "scale": 0.6
+   }
+  ],
+  "flash": false,
+  "camera": "pan-left"
+ },
+ {
+  "meaning": "74 clean energy in harmony with nature, careful use, and power shared fairly.",
+  "bg": "farm",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.3,
+    "pose": "happy",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "solar",
+    "x": 0.62,
+    "y": 0.66,
+    "scale": 1.0
+   },
+   {
+    "kind": "tree",
+    "x": 0.84,
+    "y": 0.66,
+    "scale": 0.8
+   }
+  ],
+  "flash": false,
+  "camera": "static",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.3,
+      "pose": "happy",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "solar",
+      "x": 0.62,
+      "y": 0.66,
+      "scale": 1.0
+     },
+     {
+      "kind": "tree",
+      "x": 0.84,
+      "y": 0.66,
+      "scale": 0.8
+     }
+    ],
+    "bg": "farm",
+    "camera": "push-in"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.3,
+      "pose": "happy",
+      "facing": 1
+     },
+     {
+      "who": "F",
+      "x": 0.48,
+      "pose": "happy",
+      "facing": -1
+     }
+    ],
+    "props": [
+     {
+      "kind": "pylon",
+      "x": 0.7,
+      "y": 0.66,
+      "scale": 1.0
+     },
+     {
+      "kind": "bulb",
+      "x": 0.88,
+      "y": 0.28,
+      "scale": 0.6
+     }
+    ],
+    "bg": "village",
+    "camera": "pan-left"
+   }
+  ]
+ },
+ {
+  "meaning": "75 Well...",
+  "bg": "sunset",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.3,
+    "pose": "stand",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "tree",
+    "x": 0.62,
+    "y": 0.66,
+    "scale": 0.8
+   },
+   {
+    "kind": "sun",
+    "x": 0.84,
+    "y": 0.2,
+    "scale": 0.8
+   }
+  ],
+  "flash": false,
+  "camera": "push-in",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.3,
+      "pose": "stand",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "tree",
+      "x": 0.62,
+      "y": 0.66,
+      "scale": 0.8
+     },
+     {
+      "kind": "sun",
+      "x": 0.84,
+      "y": 0.2,
+      "scale": 0.8
+     }
+    ],
+    "bg": "sunset",
+    "camera": "push-in"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.3,
+      "pose": "walk",
+      "facing": 1,
+      "walk_to": 0.42
+     }
+    ],
+    "props": [
+     {
+      "kind": "lowtable",
+      "x": 0.7,
+      "y": 0.66,
+      "scale": 1.6
+     },
+     {
+      "kind": "clock",
+      "x": 0.88,
+      "y": 0.3,
+      "scale": 0.6
+     }
+    ],
+    "bg": "room",
+    "camera": "pan-right"
+   }
+  ]
+ },
+ {
+  "meaning": "76 now go back to that summer evening dining room where you sat at the start.",
+  "bg": "room",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.3,
+    "pose": "walk",
+    "facing": 1,
+    "walk_to": 0.42
+   }
+  ],
+  "props": [
+   {
+    "kind": "lowtable",
+    "x": 0.7,
+    "y": 0.66,
+    "scale": 1.6
+   },
+   {
+    "kind": "clock",
+    "x": 0.88,
+    "y": 0.3,
+    "scale": 0.6
+   }
+  ],
+  "flash": false,
+  "camera": "pan-right"
+ },
+ {
+  "meaning": "77 No sudden blackout this time...",
+  "bg": "nightroom",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "happy",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "bulb",
+    "x": 0.62,
+    "y": 0.28,
+    "scale": 0.9
+   },
+   {
+    "kind": "fan",
+    "x": 0.84,
+    "y": 0.66,
+    "scale": 0.8
+   }
+  ],
+  "flash": false,
+  "camera": "pull-out",
+  "beats": [
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.4,
+      "pose": "happy",
+      "facing": 1
+     }
+    ],
+    "props": [
+     {
+      "kind": "bulb",
+      "x": 0.62,
+      "y": 0.28,
+      "scale": 0.9
+     },
+     {
+      "kind": "fan",
+      "x": 0.84,
+      "y": 0.66,
+      "scale": 0.8
+     }
+    ],
+    "bg": "nightroom",
+    "camera": "push-in"
+   },
+   {
+    "characters": [
+     {
+      "who": "P",
+      "x": 0.3,
+      "pose": "happy",
+      "facing": 1
+     },
+     {
+      "who": "F",
+      "x": 0.46,
+      "pose": "happy",
+      "facing": -1
+     }
+    ],
+    "props": [
+     {
+      "kind": "lowtable",
+      "x": 0.68,
+      "y": 0.66,
+      "scale": 1.6
+     },
+     {
+      "kind": "fan",
+      "x": 0.9,
+      "y": 0.66,
+      "scale": 0.8
+     }
+    ],
+    "bg": "room",
+    "camera": "pan-right"
+   }
+  ]
+ },
+ {
+  "meaning": "78 the family eats peacefully under the cool breeze of the fan.",
+  "bg": "room",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.3,
+    "pose": "happy",
+    "facing": 1
+   },
+   {
+    "who": "F",
+    "x": 0.46,
+    "pose": "happy",
+    "facing": -1
+   }
+  ],
+  "props": [
+   {
+    "kind": "lowtable",
+    "x": 0.68,
+    "y": 0.66,
+    "scale": 1.6
+   },
+   {
+    "kind": "fan",
+    "x": 0.9,
+    "y": 0.66,
+    "scale": 0.8
+   }
+  ],
+  "flash": false,
+  "camera": "pan-left"
+ },
+ {
+  "meaning": "79 and clear light falls on the book of the student in the next room.",
+  "bg": "bedroom",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "read",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "book",
+    "x": 0.6,
+    "y": 0.46,
+    "scale": 0.9
+   },
+   {
+    "kind": "lamp",
+    "x": 0.84,
+    "y": 0.66,
+    "scale": 0.8
+   }
+  ],
+  "flash": false,
+  "camera": "static"
+ },
+ {
+  "meaning": "80 If from tomorrow all of Myanmar had power 24 hours a day...",
+  "bg": "oldtown",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.3,
+    "pose": "think",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "bulb",
+    "x": 0.64,
+    "y": 0.28,
+    "scale": 0.8
+   },
+   {
+    "kind": "pagoda",
+    "x": 0.84,
+    "y": 0.66,
+    "scale": 0.7
+   }
+  ],
+  "flash": false,
+  "camera": "push-in"
+ },
+ {
+  "meaning": "81 what would you start doing first in your life...",
+  "bg": "room",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.4,
+    "pose": "point",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "laptop",
+    "x": 0.62,
+    "y": 0.66,
+    "scale": 0.8
+   },
+   {
+    "kind": "book",
+    "x": 0.84,
+    "y": 0.42,
+    "scale": 0.6
+   }
+  ],
+  "flash": false,
+  "camera": "pan-right"
+ },
+ {
+  "meaning": "82 and that first answer shows what matters most in your life today.",
+  "bg": "sunset",
+  "characters": [
+   {
+    "who": "P",
+    "x": 0.3,
+    "pose": "happy",
+    "facing": 1
+   }
+  ],
+  "props": [
+   {
+    "kind": "bulb",
+    "x": 0.62,
+    "y": 0.28,
+    "scale": 0.8
+   },
+   {
+    "kind": "heart",
+    "x": 0.84,
+    "y": 0.3,
+    "scale": 0.6
+   }
+  ],
+  "flash": false,
+  "camera": "pull-out"
+ }
+]
