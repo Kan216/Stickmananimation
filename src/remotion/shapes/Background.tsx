@@ -16,7 +16,7 @@ export const Background: React.FC<{
   // Crisp layers: no blur or vignette, which made the earlier frames look muddy.
   // atmospheric perspective: far layers (factor < 0.5) are veiled with the sky colour so they recede;
   // interiors are left alone, a haze there would wash out the room
-  const haze = kind === "underwater" ? "#1f6f93" : kind === "mars" ? "#e7b6a3" : kind === "space" ? "#0b1026" : kind === "night" ? "#34405f" : kind === "sunset" ? "#f6c99a" : kind === "snow" ? "#e4eef7" : "#e8f3f9";
+  const haze = kind === "underwater" ? "#1f6f93" : kind === "mars" ? "#e7b6a3" : kind === "space" ? "#0b1026" : kind === "ruins" ? "#e9b98f" : kind === "camp" ? "#1c2540" : kind === "night" ? "#34405f" : kind === "sunset" ? "#f6c99a" : kind === "snow" ? "#e4eef7" : "#e8f3f9";
   // interiors keep their own colours: a haze there would wash out the room
   const INTERIOR = new Set(["room", "hall", "studio", "bedroom", "kitchen", "plain", "nightroom", "office", "hospital", "factory", "classroom", "habitat", "colony"]);
   const layer = (factor: number, children: React.ReactNode) => (
@@ -95,6 +95,8 @@ export const Background: React.FC<{
         {kind === "mars" && <Mars W={W} H={H} layer={layer} />}
         {kind === "colony" && <Colony W={W} H={H} layer={layer} />}
         {kind === "space" && <Space W={W} H={H} layer={layer} />}
+        {kind === "ruins" && <Ruins W={W} H={H} layer={layer} />}
+        {kind === "camp" && <Camp W={W} H={H} layer={layer} />}
 
       </svg>
     </AbsoluteFill>
@@ -1014,6 +1016,107 @@ const Space: React.FC<{ W: number; H: number; layer: LayerFn }> = ({ W, H, layer
           <rect x={-W} y={groundY} width={3 * W} height={H * 0.014} fill="#9aa5ae" />
           {Array.from({ length: 30 }, (_, i) => (
             <rect key={i} x={-W + i * 120} y={groundY + H * 0.03} width={60} height={H * 0.025} rx={4} fill="#4fd1a5" opacity={0.35} />
+          ))}
+        </>
+      ))}
+    </>
+  );
+};
+
+// Ruins: a dead city seen from a grassy hill at dusk; dark towers with no lit windows, a broken one,
+// vines and trees taking the streets back, a cracked road, and the hilltop grass in front.
+const Ruins: React.FC<{ W: number; H: number; layer: LayerFn }> = ({ W, H, layer }) => {
+  const groundY = H * 0.8;
+  return (
+    <>
+      <rect x={-W} y={0} width={3 * W} height={H} fill="url(#bg-sky-sunset)" />
+      {layer(0.15, (
+        <>
+          {Array.from({ length: 16 }, (_, i) => {
+            const h = H * (0.18 + ((i * 37) % 5) * 0.05);
+            const x = -W + i * 200 + (i % 3) * 30;
+            return (
+              <g key={i}>
+                <rect x={x} y={H * 0.62 - h} width={W * 0.07} height={h} fill={i % 2 ? "#6e5a63" : "#5d4c57"} />
+                {i % 5 === 2 && <polygon points={`${x},${H * 0.62 - h} ${x + W * 0.07},${H * 0.62 - h + 40} ${x + W * 0.07},${H * 0.62 - h - 10}`} fill="#f5a86e" />}
+                {Array.from({ length: 3 }, (_, j) => (
+                  <rect key={j} x={x + W * 0.012} y={H * 0.62 - h + 20 + j * 46} width={W * 0.045} height={14} fill="#43363f" />
+                ))}
+              </g>
+            );
+          })}
+          <rect x={-W} y={H * 0.6} width={3 * W} height={H * 0.04} fill="#4e5a3e" />
+        </>
+      ))}
+      {layer(0.4, (
+        <>
+          {Array.from({ length: 14 }, (_, i) => (
+            <g key={i} transform={`translate(${-W + i * 260 + 60} ${H * 0.66})`}>
+              <rect x={-6} y={-10} width={12} height={40} fill="#5e4632" />
+              <circle cx={0} cy={-34} r={46} fill={i % 2 ? "#5f8a4c" : "#6e9a56"} />
+            </g>
+          ))}
+          <rect x={-W} y={H * 0.68} width={3 * W} height={groundY - H * 0.68} fill="#7f8f5a" />
+          <path d={`M ${-W} ${H * 0.74} L ${2 * W} ${H * 0.72}`} stroke="#9a9480" strokeWidth={26} />
+          {Array.from({ length: 12 }, (_, i) => (
+            <path key={`c${i}`} d={`M ${-W + i * 280} ${H * 0.735} l 30 -8 l 20 10`} stroke="#6b6656" strokeWidth={3} fill="none" />
+          ))}
+        </>
+      ))}
+      {layer(1, (
+        <>
+          <path d={`M ${-W} ${groundY} Q ${W * 0.5} ${groundY - H * 0.03} ${2 * W} ${groundY} L ${2 * W} ${H} L ${-W} ${H} Z`} fill="#6f8f45" />
+          {Array.from({ length: 50 }, (_, i) => (
+            <path key={i} d={`M ${-W + i * 62} ${groundY + 6} l 6 -22 l 6 22`} fill="#5b7a36" />
+          ))}
+        </>
+      ))}
+    </>
+  );
+};
+
+// Camp: a clearing by a river at night; stars, a dark tree line, the river with moonlight on it,
+// a few tents, and the warm glow of a campfire lighting the ground the cast stands on.
+const Camp: React.FC<{ W: number; H: number; layer: LayerFn }> = ({ W, H, layer }) => {
+  const groundY = H * 0.8;
+  return (
+    <>
+      <rect x={-W} y={0} width={3 * W} height={H} fill="#1c2540" />
+      {layer(0.05, (
+        <>
+          {Array.from({ length: 70 }, (_, i) => (
+            <circle key={i} cx={-W + ((i * 431) % (3 * W))} cy={(i * 173) % (H * 0.5)} r={1 + (i % 3)} fill="#ffffff" opacity={0.35 + (i % 4) * 0.15} />
+          ))}
+        </>
+      ))}
+      {layer(0.2, (
+        <>
+          {Array.from({ length: 30 }, (_, i) => (
+            <polygon key={i} points={`${-W + i * 110},${H * 0.6} ${-W + i * 110 + 55},${H * (0.4 + (i % 3) * 0.04)} ${-W + i * 110 + 110},${H * 0.6}`} fill="#16301f" />
+          ))}
+          <rect x={-W} y={H * 0.6} width={3 * W} height={H * 0.08} fill="#2b4f7a" />
+          {Array.from({ length: 20 }, (_, i) => (
+            <rect key={`m${i}`} x={-W + i * 170 + (i % 2) * 40} y={H * (0.62 + (i % 3) * 0.018)} width={60} height={4} fill="#9fc3e6" opacity={0.5} />
+          ))}
+        </>
+      ))}
+      {layer(0.6, (
+        <>
+          <rect x={-W} y={H * 0.68} width={3 * W} height={groundY - H * 0.68} fill="#3d4a2c" />
+          {Array.from({ length: 6 }, (_, i) => (
+            <g key={i} transform={`translate(${-W + i * 620 + 200} ${H * 0.72})`}>
+              <polygon points="-60,0 0,-70 60,0" fill={i % 2 ? "#a9773f" : "#8f6a3e"} />
+              <polygon points="-10,0 0,-40 10,0" fill="#2a1d12" />
+            </g>
+          ))}
+        </>
+      ))}
+      {layer(1, (
+        <>
+          <rect x={-W} y={groundY} width={3 * W} height={H - groundY} fill="#4a4030" />
+          <ellipse cx={W * 0.5} cy={groundY} rx={W * 0.6} ry={H * 0.12} fill="#f2a33a" opacity={0.18} />
+          {Array.from({ length: 24 }, (_, i) => (
+            <ellipse key={i} cx={-W + i * 140 + (i % 3) * 30} cy={groundY + H * (0.06 + (i % 3) * 0.04)} rx={12} ry={5} fill="#3a3224" />
           ))}
         </>
       ))}

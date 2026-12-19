@@ -877,6 +877,98 @@ const SHAPES: Record<string, (accent: string) => React.ReactNode> = {
       <rect x={76} y={14} width={8} height={12} fill="#f2a33a" />
     </>
   ),
+  campfire: () => (
+    <>
+      <circle cx={0} cy={-50} r={90} fill="#ffb02e" opacity={0.15} />
+      <path d="M -36 -8 Q -40 -70 -6 -110 Q -12 -70 8 -60 Q 10 -96 30 -120 Q 50 -60 36 -8 Z" fill="#f2793a" />
+      <path d="M -20 -8 Q -20 -50 0 -76 Q 4 -46 12 -44 Q 22 -60 24 -70 Q 34 -40 22 -8 Z" fill="#ffc94a" />
+      <rect x={-56} y={-14} width={112} height={16} rx={8} fill="#7a4c28" transform="rotate(12)" />
+      <rect x={-56} y={-14} width={112} height={16} rx={8} fill="#5e3d27" transform="rotate(-12)" />
+      {[-60, -30, 0, 30, 60].map((x, i) => <ellipse key={i} cx={x} cy={2} rx={14} ry={8} fill="#8a8f98" />)}
+    </>
+  ),
+  tent: () => (
+    <>
+      <polygon points="-120,0 0,-130 120,0" fill="#e08a3a" />
+      <polygon points="0,-130 120,0 60,0" fill="#c06f28" />
+      <polygon points="-34,0 0,-70 34,0" fill="#3a2516" />
+      <line x1={0} y1={-130} x2={0} y2={-150} stroke="#5e3d27" strokeWidth={6} />
+      <line x1={-120} y1={0} x2={-150} y2={6} stroke="#cdd5dc" strokeWidth={3} />
+      <line x1={120} y1={0} x2={150} y2={6} stroke="#cdd5dc" strokeWidth={3} />
+    </>
+  ),
+  dna: () => (
+    <>
+      {Array.from({ length: 9 }, (_, i) => {
+        const y = -100 + i * 25;
+        const dx = Math.sin(i * 0.8) * 40;
+        return (
+          <g key={i}>
+            <line x1={-dx} y1={y} x2={dx} y2={y} stroke={i % 2 ? "#f2c14e" : "#4fd1a5"} strokeWidth={6} />
+            <circle cx={-dx} cy={y} r={9} fill="#3b6fd6" />
+            <circle cx={dx} cy={y} r={9} fill="#d1473a" />
+          </g>
+        );
+      })}
+    </>
+  ),
+  chest: () => (
+    <>
+      <rect x={-80} y={-60} width={160} height={70} rx={6} fill="#a8692e" />
+      <path d="M -80 -60 Q 0 -120 80 -60 Z" fill="#c27c38" />
+      {[-60, 60].map((x, i) => <rect key={i} x={x - 6} y={-96} width={12} height={106} fill="#d9a23a" />)}
+      <rect x={-80} y={-64} width={160} height={10} fill="#d9a23a" />
+      <rect x={-18} y={-58} width={36} height={40} rx={6} fill="#ffd34a" />
+      <circle cx={0} cy={-44} r={6} fill="#3a2516" />
+      <rect x={-3} y={-42} width={6} height={14} fill="#3a2516" />
+      <path d="M -12 -58 Q -12 -84 0 -84 Q 12 -84 12 -58" stroke="#8a8f98" strokeWidth={6} fill="none" />
+    </>
+  ),
+  torch: () => (
+    <>
+      <circle cx={0} cy={-110} r={50} fill="#ffb02e" opacity={0.18} />
+      <rect x={-7} y={-80} width={14} height={110} rx={5} fill="#7a4c28" />
+      <rect x={-12} y={-86} width={24} height={14} rx={4} fill="#5d6873" />
+      <path d="M -16 -86 Q -20 -130 0 -156 Q 4 -126 12 -122 Q 22 -138 18 -150 Q 30 -110 16 -86 Z" fill="#f2793a" />
+      <path d="M -8 -86 Q -8 -112 2 -126 Q 6 -108 10 -86 Z" fill="#ffc94a" />
+    </>
+  ),
+  solar: () => (
+    <>
+      <rect x={-6} y={-60} width={12} height={60} fill="#5d6873" />
+      <g transform="translate(0 -70) skewX(-12)">
+        <rect x={-90} y={-50} width={180} height={60} fill="#27509e" stroke="#cdd5dc" strokeWidth={5} />
+        {[-45, 0, 45].map((x, i) => <line key={i} x1={x} y1={-50} x2={x} y2={10} stroke="#9fc3e6" strokeWidth={3} />)}
+        <line x1={-90} y1={-20} x2={90} y2={-20} stroke="#9fc3e6" strokeWidth={3} />
+      </g>
+    </>
+  ),
+  cans: () => (
+    <>
+      {[[-50, 0, "#d1473a"], [0, 0, "#3b6fd6"], [50, 0, "#4f9d69"], [-25, -62, "#f2c14e"], [25, -62, "#d1473a"]].map(([x, y, c], i) => (
+        <g key={i} transform={`translate(${x} ${y})`}>
+          <rect x={-22} y={-60} width={44} height={60} rx={4} fill="#cdd5dc" />
+          <rect x={-22} y={-46} width={44} height={30} fill={c as string} />
+          <rect x={-22} y={-60} width={44} height={5} fill="#9aa5ae" />
+        </g>
+      ))}
+    </>
+  ),
+  chimp: () => (
+    <>
+      <ellipse cx={0} cy={-50} rx={36} ry={44} fill="#5e3d27" />
+      <path d="M -34 -40 Q -60 -10 -50 0" stroke="#5e3d27" strokeWidth={16} strokeLinecap="round" fill="none" />
+      <path d="M 34 -40 Q 60 -10 50 0" stroke="#5e3d27" strokeWidth={16} strokeLinecap="round" fill="none" />
+      <path d="M -16 -8 L -20 0 M 16 -8 L 20 0" stroke="#5e3d27" strokeWidth={16} strokeLinecap="round" />
+      <circle cx={0} cy={-112} r={32} fill="#5e3d27" />
+      <circle cx={-32} cy={-114} r={11} fill="#c9946a" />
+      <circle cx={32} cy={-114} r={11} fill="#c9946a" />
+      <ellipse cx={0} cy={-104} rx={22} ry={20} fill="#c9946a" />
+      <circle cx={-9} cy={-114} r={4} fill="#1a1a1a" />
+      <circle cx={9} cy={-114} r={4} fill="#1a1a1a" />
+      <path d="M -8 -96 Q 0 -90 8 -96" stroke="#1a1a1a" strokeWidth={3} fill="none" />
+    </>
+  ),
   submarine: () => (
     <>
       <ellipse cx={0} cy={0} rx={110} ry={38} fill="#f2c14e" />
@@ -1188,7 +1280,7 @@ export const WaveArcs: React.FC<{ x: number; y: number; scale: number; delay: nu
 
 // Props that stand on the floor. BASE is the distance from the shape's origin down to
 // the floor, so the prop's bottom sits on the ground line instead of hovering.
-export const GROUNDED: Record<string, number> = { house: 80, truck: 50, car: 40, table: 88, lamp: 80, plant: 50, tree: 90, pagoda: 90, chair: 40, dog: 50, cat: 48, cow: 52, pig: 48, chicken: 38, goat: 48, horse: 60, elephant: 56, turtle: 28, bed: 32, cage: 50, tv: 48, wall: 50, tiger: 52, factory: 70, train: 46, robot: 74, mat: 10, hospital: 80, family: 60, stall: 50, bag: 46, desk: 60, briefcase: 40, sofa: 22, whale: 28, tower: 90, lotus: 30, suitcase: 40, shutter: 60, pole: 80, ship: 30, shop: 60, shovel: 46, laptop: 44, fridge: 20, flame: 80, cart: 46, parcel: 40, bookshelf: 20, coral: 0, seaweed: 0, dome: 8, rocket: 110, rover: 0, spacesuit: 4, oxygen: 0, flag: 20, snowpile: 24, mirror: 66, plastic: 46 };
+export const GROUNDED: Record<string, number> = { house: 80, truck: 50, car: 40, table: 88, lamp: 80, plant: 50, tree: 90, pagoda: 90, chair: 40, dog: 50, cat: 48, cow: 52, pig: 48, chicken: 38, goat: 48, horse: 60, elephant: 56, turtle: 28, bed: 32, cage: 50, tv: 48, wall: 50, tiger: 52, factory: 70, train: 46, robot: 74, mat: 10, hospital: 80, family: 60, stall: 50, bag: 46, desk: 60, briefcase: 40, sofa: 22, whale: 28, tower: 90, lotus: 30, suitcase: 40, shutter: 60, pole: 80, ship: 30, shop: 60, shovel: 46, laptop: 44, fridge: 20, flame: 80, cart: 46, parcel: 40, bookshelf: 20, coral: 0, seaweed: 0, dome: 8, rocket: 110, rover: 0, spacesuit: 4, oxygen: 0, flag: 20, snowpile: 24, mirror: 66, plastic: 46, campfire: 4, tent: 6, chest: 10, torch: 30, solar: 0, cans: 0, chimp: 0 };
 
 // Gravity drop with one damped bounce and a squash on impact. Returns a vertical offset
 // (negative = above the floor) and the squash factor for that instant.

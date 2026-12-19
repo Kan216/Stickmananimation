@@ -40,6 +40,8 @@ PALETTE = {
   "mars": {"base": "#f0c3b0", "accent": "#c4573a"},
   "colony": {"base": "#d8d2cc", "accent": "#c77dff"},
   "space": {"base": "#0b1026", "accent": "#f4e7b5"},
+  "ruins": {"base": "#f5a86e", "accent": "#6f8f45"},
+  "camp": {"base": "#1c2540", "accent": "#f4e7b5"},
   "sea": {"base": "#bfe0f2", "accent": "#2f7fb5"},
 }
 
