@@ -371,6 +371,8 @@ def fit_props(entry, bg):
             p["scale"] = max(p["scale"], 1.2)
         elif p["kind"] == "family":
             p["scale"] = max(p["scale"], 0.85)
+        elif p["kind"] in ("tank", "train"):
+            p["scale"] = max(p["scale"], 1.0)
 
 
 def lay_on_furniture(entry, bg):
