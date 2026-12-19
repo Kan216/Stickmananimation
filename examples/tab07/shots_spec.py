@@ -348,7 +348,7 @@ BEATS = {
          B([C("P", 0.30, "happy", 1), C("F", 0.46, "think", -1)], [P("campfire", 0.66, 0.66, 0.8), P("tent", 0.86, 0.66, 0.6)], "camp", "pull-out")],
     79: [R(79, camera="push-in"),
          B([C("P", 0.40, "sad", 1)], [P("heart", 0.62, 0.30, 0.8), P("house", 0.82, 0.66, 0.7)], "ruins", "pan-right")],
-    80: [B([C("P", 0.30, "stand", 1), C("F", 0.70, "wave", -1)], [P("sun", 0.86, 0.20, 0.8), P("tent", 0.54, 0.66, 0.6)], "camp", "push-in"),
+    80: [B([C("P", 0.30, "stand", 1), C("F", 0.70, "wave", -1)], [P("sun", 0.86, 0.20, 0.8), P("tent", 0.54, 0.66, 0.6)], "sunset", "push-in"),
          R(80, camera="pan-left"),
          B([C("P", 0.30, "carry", 1)], [P("torch", 0.60, 0.66, 1.0), P("family", 0.82, 0.66, 0.7)], "ruins", "pull-out")],
     82: [R(82, camera="push-in"),
@@ -390,7 +390,7 @@ def fit_habitat(entry, bg):
 
 def fit_props(entry, bg):
     """Grid review fixes: the crowd's four figures fit inside the frame, glass domes on the Mars ground
-    stand clear of the caption band, and planted flags are big enough to read."""
+    stand clear of the caption band, and planted flags and families are big enough to read."""
     for p in entry["props"]:
         if p["kind"] == "crowd":
             p["x"] = min(p["x"], 0.76)
@@ -398,6 +398,8 @@ def fit_props(entry, bg):
             p["scale"] = max(p["scale"], 1.1)
         elif p["kind"] == "flag":
             p["scale"] = max(p["scale"], 1.2)
+        elif p["kind"] == "family":
+            p["scale"] = max(p["scale"], 0.85)
 
 
 def lay_on_furniture(entry, bg):
