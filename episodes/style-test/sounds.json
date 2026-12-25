@@ -1,0 +1,104 @@
+{
+ "bell-toll": {
+  "file": "public/mystery/style-test/standins/bell-toll.wav",
+  "standin": true,
+  "bed": false,
+  "gain": 0
+ },
+ "card-place": {
+  "file": "public/mystery/style-test/standins/card-place.wav",
+  "standin": true,
+  "bed": false,
+  "gain": 0
+ },
+ "low-pulse": {
+  "file": "public/mystery/style-test/standins/low-pulse.wav",
+  "standin": true,
+  "bed": false,
+  "gain": 0
+ },
+ "marker": {
+  "file": "public/mystery/style-test/standins/marker.wav",
+  "standin": true,
+  "bed": false,
+  "gain": 0
+ },
+ "music-dread": {
+  "file": "public/mystery/style-test/standins/music-dread.wav",
+  "standin": true,
+  "bed": true,
+  "gain": -9
+ },
+ "music-investigate": {
+  "file": "public/mystery/style-test/standins/music-investigate.wav",
+  "standin": true,
+  "bed": true,
+  "gain": -9
+ },
+ "night-insects": {
+  "file": "public/mystery/style-test/standins/night-insects.wav",
+  "standin": true,
+  "bed": true,
+  "gain": -9
+ },
+ "paper-slide": {
+  "file": "public/mystery/style-test/standins/paper-slide.wav",
+  "standin": true,
+  "bed": false,
+  "gain": 0
+ },
+ "paper-unfold": {
+  "file": "public/mystery/style-test/standins/paper-unfold.wav",
+  "standin": true,
+  "bed": false,
+  "gain": 0
+ },
+ "sub-hit": {
+  "file": "public/mystery/style-test/standins/sub-hit.wav",
+  "standin": true,
+  "bed": false,
+  "gain": 0
+ },
+ "thread": {
+  "file": "public/mystery/style-test/standins/thread.wav",
+  "standin": true,
+  "bed": false,
+  "gain": 0
+ },
+ "tick": {
+  "file": "public/mystery/style-test/standins/tick.wav",
+  "standin": true,
+  "bed": false,
+  "gain": 0
+ },
+ "underwater": {
+  "file": "public/mystery/style-test/standins/underwater.wav",
+  "standin": true,
+  "bed": true,
+  "gain": -9
+ },
+ "water": {
+  "file": "public/mystery/style-test/standins/water.wav",
+  "standin": true,
+  "bed": true,
+  "gain": -9
+ },
+ "whoosh": {
+  "file": "public/mystery/style-test/standins/whoosh.wav",
+  "standin": true,
+  "bed": false,
+  "gain": 0
+ },
+ "wind": {
+  "file": "public/mystery/style-test/standins/wind.wav",
+  "standin": true,
+  "bed": true,
+  "gain": -9
+ },
+ "wood-creak": {
+  "file": "public/mystery/style-test/standins/wood-creak.wav",
+  "standin": true,
+  "bed": false,
+  "gain": 0
+ }
+}

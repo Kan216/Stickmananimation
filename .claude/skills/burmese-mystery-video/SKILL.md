@@ -1,0 +1,117 @@
+---
+name: burmese-mystery-video
+description: Makes a complete video for the Burmese mystery documentary channel from a 5-10 minute voice-over - research and fact check, sentence timing, shot plan, cinematic scenes (Remotion, Three.js, HyperFrames), licensed music and sound effects, mix, render, thumbnail and YouTube schedule. Use it whenever the user sends a voice-over, script or topic for the mystery channel, says "mystery video", "Magnates Media style" or "documentary style", or asks to change the look, shots, sound or thumbnail of a mystery episode. This is a different channel from the stickman "What if" explainers, which use the burmese-explainer skills.
+---
+
+# Burmese mystery documentary
+
+The user gives a voice-over. You make everything else, up to a video ready to schedule.
+
+The channel tells true mysteries in Burmese with the drive of a business documentary in the
+Magnates Media manner: a cold open, evidence shown rather than described, constant movement,
+and sound that carries the tension. The look is our own (`references/look.md`).
+
+Keep apart from the stickman channel: its files (`src/remotion/`, `examples/`, the
+`burmese-explainer-*` skills) are used by published videos, so do not change them from here.
+
+## Where things are
+
+| Path | What |
+| --- | --- |
+| `src/mystery/` | The engine: ten shot types, transitions, 3D places, thumbnail |
+| `episodes/<slug>/` | One episode's script, facts, shot plan, sound and picture lists (committed) |
+| `public/mystery/<slug>/` | Voice, timings, pictures, sounds, built files (not committed) |
+| `out/mystery/<slug>/` | Frames, drawn shots, final video, thumbnail (not committed) |
+| `scripts/` in this skill | The tools below; run them from the repo root |
+
+`episodes/style-test/` is a small worked example that uses nearly every shot type.
+
+In a new session, run `npm ci` first. `transcribe.py` also needs `pip install faster-whisper` and
+access to huggingface.co.
+
+## Steps
+
+Two points need the user: approval of the still frames before the full render, and approval
+of the upload. Do the rest without stopping.
+
+### 1. Voice and script
+- Ask for the script text with the voice-over if it did not come. It decides how good
+  everything after it is: every picture is timed from it.
+- With a script: save it as `episodes/<slug>/script-my.txt`, blank line between paragraphs.
+- Without one: `transcribe.py <slug> <voice>` writes a Whisper draft. Whisper is weak in
+  Burmese, so correct the draft against the topic and context, then show the user the parts
+  marked `??` and any names, places and years before building on them.
+- `align.py <slug> <voice>` times each sentence. It lists sentences read at an odd pace;
+  those usually mean the text and the recording differ there. Aim for an empty list.
+
+### 2. Facts
+Write `episodes/<slug>/facts.md`: each name, date, number and claim in the narration, with a
+source and a verdict of record, claim or legend. The verdict becomes the seal on screen. If
+the narration says something the sources contradict, tell the user before rendering; the
+voice is theirs to correct. Real people, living ones above all, are shown only as sources
+support: no invented quotes, no guilt a court has not found.
+
+### 3. Shot plan
+Write `episodes/<slug>/shots.json`. Read `references/shot-plan.md` first; it has every field
+and how to pace a story. In short: a new picture every 3-6 seconds, each showing what the
+sentence says, and an opening 20 seconds that asks a question the viewer needs answered.
+Build new 3D places in `src/mystery/shots/World.tsx` when the story has a place of its own.
+A place made for the story is what makes an episode look expensive.
+
+### 4. Pictures and sound
+- Real photographs, maps and scans beat drawings whenever they exist and are free to use.
+  List each in `episodes/<slug>/assets.json` as
+  `{"file.jpg": {"source": "page URL", "author": "...", "licence": "..."}}`.
+- Choose sounds by `references/sound.md`. `make_standins.py <slug>` fills the gaps so a draft
+  can be timed; the final build refuses stand-ins, unlicensed pictures and unlicensed sounds.
+
+### 5. Build and look
+```
+S=.claude/skills/burmese-mystery-video/scripts
+python3 $S/build_episode.py <slug> --draft     # checks the plan, writes the built files
+python3 $S/frames.py <slug> --at 0.3,0.9       # numbered sheets of stills
+```
+Look at every sheet yourself, early and late in each shot: text over busy picture, labels on
+top of each other, empty halves, a figure cut by the frame, a subject that has not arrived or
+has already gone. Fix, then send the sheets to the user and wait for approval.
+
+### 6. Mix, render, check
+```
+python3 $S/build_episode.py <slug>             # without --draft: must print OK
+python3 $S/mix_audio.py <slug>
+nohup python3 $S/render.py <slug> > out/mystery/<slug>/render.log 2>&1 &
+```
+Drawing takes roughly 9 minutes per minute of video on this machine, so a 10-minute episode is
+about an hour and a half; start it and do other work, and do not edit `src/mystery/` meanwhile.
+Each shot is drawn to its own file and kept, so a fix redraws one shot and a new mix redraws
+nothing. Changing the engine or a texture redraws everything. Every shot is scanned for spoiled
+frames (a missing layer, a repeated tile) and drawn again; `out/mystery/<slug>/faults/` keeps a
+picture of each. More than one or two means something is wrong with the browser. Before showing the video, watch the joins: take frames just before and after ten
+or so cuts from the finished MP4, and check that its length matches the voice.
+
+### 7. Thumbnail
+Fill `thumb` in the shot plan: two to four words from the narration that open a question, and
+one lit subject on the right. `render.py <slug> --thumb` draws it. Look at it at 1280 and at
+320 pixels wide. Keep the bottom-right corner clear for YouTube's time label.
+
+### 8. YouTube
+- Only through the YouTube Data API with the access the user gives. Never through Composio or
+  any other service in between.
+- Upload tool: `examples/burmese-internet/youtube_upload.py`. This channel has its own sign-in:
+  always pass `--token /root/.config/burmese-mystery-youtube/token.json`. The other token
+  belongs to the stickman channel and would publish there.
+- The channel is not connected yet. When the user gives access, sign in to that token path,
+  and after the first private upload ask the user to confirm it is on the right channel.
+- Show the title (100 characters at most, counted), description with picture and music
+  credits, tags, thumbnail and time, and wait for a yes before every upload.
+- `captions.srt` is made with every build. The upload tool does not send captions; the user can add
+  the file in YouTube Studio.
+- Ask once whether this channel marks its videos as altered or synthetic, and follow it.
+
+## HyperFrames
+Remotion holds the timeline. Use HyperFrames for a self-contained moment that suits its HTML
+and GSAP style. The title sting is one: gold leaf covers the lacquer, washes away and stays only
+in the title, as in shwezawa lacquerware. It is the channel's signature, so use it once in every
+episode. `title_sting.py <slug> "<title>" "<small line>"` renders it, and it goes in the plan as
+a `clip` shot with `"natural": true`. It runs here with no account; the script
+turns its usage reporting off. Do not use its cloud tools for this channel unless asked.

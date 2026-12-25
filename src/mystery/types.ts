@@ -1,0 +1,107 @@
+// One episode = one list of shots, written by build_episode.py to
+// public/mystery/<slug>/episode.json. All times are in seconds; `at` values inside a
+// shot count from the start of that shot.
+export type Tone = "warm" | "cold"; // warm = documented, cold = unknown or unproven
+export type Evidence = "record" | "claim" | "legend";
+export type Entrance = "cut" | "dip" | "lantern" | "whip" | "flash";
+
+export type TextLine = { text: string; at?: number; hot?: boolean };
+
+export type ShotBase = {
+  id: string;
+  start: number;
+  end: number;
+  tone?: Tone;
+  in?: Entrance;
+  evidence?: Evidence; // small seal, top right
+  recreated?: boolean; // "illustration" label: this is not a real photo, scan or recording
+  credit?: string; // source line, bottom right
+  text?: TextLine[]; // large words over the picture
+  textPos?: "lower-left" | "upper-left" | "lower-right" | "centre";
+};
+
+export type ChapterShot = ShotBase & { type: "chapter"; number: string; title: string };
+export type KineticShot = ShotBase & { type: "kinetic"; lines: TextLine[][]; size?: number };
+export type PhotoShot = ShotBase & {
+  type: "photo";
+  src: string;
+  mode?: "full" | "print";
+  front?: string; // transparent cut-out drawn over src, for depth
+  focus?: [number, number]; // point the camera moves towards, 0..1
+  zoom?: [number, number];
+  caption?: string;
+  natural?: boolean; // keep the photo's own colour
+};
+export type ClipShot = ShotBase & { type: "clip"; src: string; startFrom?: number; natural?: boolean };
+export type DocumentShot = ShotBase & {
+  type: "document";
+  kind?: "report" | "newspaper" | "letter";
+  masthead?: string;
+  date?: string;
+  headline?: string;
+  quote?: string; // real words only; every other line is drawn as unreadable strokes
+  mark?: { text: string; at: number };
+  scan?: string; // a real scan replaces the drawn page
+};
+export type MapShot = ShotBase & {
+  type: "map";
+  from: [number, number, number, number]; // lon0, lat0, lon1, lat1
+  to: [number, number, number, number];
+  detail?: "50m" | "10m";
+  pins?: { lon: number; lat: number; label: string; at: number; hot?: boolean; side?: "left" | "right" | "top" | "bottom" }[];
+  route?: { points: [number, number][]; at: number; dur: number };
+  rivers?: [number, number][][];
+};
+export type BoardShot = ShotBase & {
+  type: "board";
+  items: {
+    id: string; x: number; y: number; w?: number; rot?: number;
+    title: string; note?: string; src?: string; at?: number; hot?: boolean;
+  }[];
+  links?: { a: string; b: string; at: number }[];
+  focus?: { at: number; x: number; y: number; zoom: number }[];
+};
+export type TimelineShot = ShotBase & {
+  type: "timeline";
+  events: { year: string; title: string; at: number; hot?: boolean }[];
+};
+export type NumberShot = ShotBase & {
+  type: "number";
+  value: number;
+  unit: string;
+  label?: string;
+  prefix?: string;
+  dur?: number;
+};
+export type WorldShot = ShotBase & {
+  type: "world";
+  set: "river" | "pagodas" | "forest" | "underwater";
+  subject?: "boat" | "raft-bell" | "bell" | "none";
+  sinkAt?: number;
+  camera?: { from: [number, number, number]; to: [number, number, number]; look: [number, number, number]; lookTo?: [number, number, number] };
+};
+
+export type Shot =
+  | ChapterShot | KineticShot | PhotoShot | ClipShot | DocumentShot
+  | MapShot | BoardShot | TimelineShot | NumberShot | WorldShot;
+
+export type Thumb = {
+  hook: string[]; // 2 to 4 words, one string per line
+  hotLine?: number;
+  world?: Omit<WorldShot, "id" | "start" | "end" | "type">;
+  worldTime?: number;
+  src?: string;
+};
+
+export type Episode = {
+  slug: string;
+  title: string;
+  fps: number;
+  width: number;
+  height: number;
+  durationSec: number;
+  shots: Shot[];
+  captions?: { start: number; end: number; text: string }[];
+  burnCaptions?: boolean;
+  thumb?: Thumb;
+};

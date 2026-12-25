@@ -1,0 +1,512 @@
+{
+ "title": "ပျောက်ဆုံးနေသော ခေါင်းလောင်းကြီး | Style test",
+ "shots": [
+  {
+   "id": "s01",
+   "dur": 7,
+   "type": "world",
+   "set": "river",
+   "subject": "raft-bell",
+   "tone": "cold",
+   "sinkAt": 3.2,
+   "in": "dip",
+   "recreated": true,
+   "text": [
+    {
+     "text": "၁၆၀၈ ခုနှစ်",
+     "at": 0.8,
+     "hot": true
+    },
+    {
+     "text": "ရန်ကုန်မြစ်ဆုံ",
+     "at": 1.5
+    }
+   ],
+   "sfx": [
+    {
+     "role": "water",
+     "at": 0
+    },
+    {
+     "role": "wood-creak",
+     "at": 2.6
+    },
+    {
+     "role": "sub-hit",
+     "at": 4.4
+    }
+   ],
+   "textPos": "upper-left"
+  },
+  {
+   "id": "s02",
+   "dur": 4,
+   "type": "kinetic",
+   "tone": "cold",
+   "in": "cut",
+   "lines": [
+    [
+     {
+      "text": "ခေါင်းလောင်းကြီး",
+      "at": 0.2
+     },
+     {
+      "text": "တစ်လုံး",
+      "at": 0.7
+     }
+    ],
+    [
+     {
+      "text": "ဘယ်ရောက်သွားသလဲ",
+      "at": 1.5,
+      "hot": true
+     }
+    ]
+   ],
+   "sfx": [
+    {
+     "role": "low-pulse",
+     "at": 1.5
+    }
+   ]
+  },
+  {
+   "id": "s02b",
+   "dur": 4,
+   "type": "clip",
+   "src": "mystery/style-test/title-sting.mp4",
+   "natural": true,
+   "credit": " ",
+   "in": "dip",
+   "sfx": [
+    {
+     "role": "whoosh",
+     "at": 1.3
+    },
+    {
+     "role": "bell-toll",
+     "at": 1.7
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "dur": 4.2,
+   "type": "chapter",
+   "number": "အခန်း ၁",
+   "title": "ရွှေတိဂုံမှ ခေါင်းလောင်း",
+   "in": "lantern",
+   "sfx": [
+    {
+     "role": "paper-unfold",
+     "at": 0.1
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "dur": 4,
+   "type": "world",
+   "set": "pagodas",
+   "tone": "warm",
+   "recreated": true,
+   "in": "cut",
+   "text": [
+    {
+     "text": "ဓမ္မစေတီမင်း လက်ထက်",
+     "at": 0.6
+    }
+   ],
+   "sfx": [
+    {
+     "role": "wind",
+     "at": 0
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "dur": 7,
+   "type": "timeline",
+   "evidence": "record",
+   "in": "whip",
+   "events": [
+    {
+     "year": "၁၄၈၄",
+     "title": "ခေါင်းလောင်းကြီး သွန်းလုပ်",
+     "at": 0.5
+    },
+    {
+     "year": "၁၆၀၈",
+     "title": "ဒီဘရစ်တို ယူဆောင်၊ မြစ်ထဲ နစ်မြုပ်",
+     "at": 3.2,
+     "hot": true
+    }
+   ],
+   "sfx": [
+    {
+     "role": "whoosh",
+     "at": 0
+    },
+    {
+     "role": "tick",
+     "at": 0.5
+    },
+    {
+     "role": "tick",
+     "at": 3.2
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "dur": 3.6,
+   "type": "number",
+   "value": 300,
+   "unit": "တန်ခန့်",
+   "label": "ခန့်မှန်း အလေးချိန်",
+   "evidence": "claim",
+   "in": "flash",
+   "sfx": [
+    {
+     "role": "sub-hit",
+     "at": 0
+    }
+   ]
+  },
+  {
+   "id": "s07",
+   "dur": 8,
+   "type": "map",
+   "detail": "10m",
+   "from": [
+    90,
+    9,
+    103,
+    29
+   ],
+   "to": [
+    95.9,
+    16.52,
+    96.5,
+    16.98
+   ],
+   "in": "cut",
+   "rivers": [
+    [
+     [
+      95.86,
+      17.02
+     ],
+     [
+      95.95,
+      16.92
+     ],
+     [
+      96.03,
+      16.85
+     ],
+     [
+      96.09,
+      16.8
+     ],
+     [
+      96.13,
+      16.772
+     ],
+     [
+      96.17,
+      16.76
+     ],
+     [
+      96.198,
+      16.757
+     ]
+    ],
+    [
+     [
+      96.198,
+      16.757
+     ],
+     [
+      96.235,
+      16.782
+     ],
+     [
+      96.29,
+      16.8
+     ],
+     [
+      96.35,
+      16.86
+     ],
+     [
+      96.42,
+      16.95
+     ],
+     [
+      96.5,
+      17.06
+     ]
+    ]
+   ],
+   "pins": [
+    {
+     "lon": 96.1497,
+     "lat": 16.7984,
+     "label": "ရွှေတိဂုံ",
+     "at": 3.4,
+     "side": "top"
+    },
+    {
+     "lon": 96.255,
+     "lat": 16.74,
+     "label": "သန်လျင်",
+     "at": 4.2
+    },
+    {
+     "lon": 96.198,
+     "lat": 16.758,
+     "label": "နစ်မြုပ်ရာဟု ယူဆသည့်နေရာ",
+     "at": 5.8,
+     "hot": true,
+     "side": "left"
+    }
+   ],
+   "route": {
+    "points": [
+     [
+      96.1497,
+      16.7984
+     ],
+     [
+      96.172,
+      16.79
+     ],
+     [
+      96.185,
+      16.775
+     ],
+     [
+      96.198,
+      16.758
+     ]
+    ],
+    "at": 4.4,
+    "dur": 1.4
+   },
+   "evidence": "claim",
+   "sfx": [
+    {
+     "role": "tick",
+     "at": 3.4
+    },
+    {
+     "role": "tick",
+     "at": 4.2
+    },
+    {
+     "role": "sub-hit",
+     "at": 5.8
+    }
+   ]
+  },
+  {
+   "id": "s08",
+   "dur": 6,
+   "type": "document",
+   "kind": "report",
+   "masthead": "မှတ်တမ်းအကျဉ်း",
+   "date": "၁၆၀၈",
+   "headline": "ဓမ္မစေတီ ခေါင်းလောင်း",
+   "in": "whip",
+   "recreated": true,
+   "quote": "ဖောင်ပျက်ပြီး ခေါင်းလောင်းသည် မြစ်ထဲသို့ နစ်မြုပ်သွားသည်။",
+   "mark": {
+    "text": "မြစ်ထဲသို့ နစ်မြုပ်သွားသည်",
+    "at": 2.4
+   },
+   "sfx": [
+    {
+     "role": "paper-slide",
+     "at": 0
+    },
+    {
+     "role": "marker",
+     "at": 2.4
+    }
+   ]
+  },
+  {
+   "id": "s09",
+   "dur": 8,
+   "type": "board",
+   "in": "cut",
+   "items": [
+    {
+     "id": "a",
+     "x": 0.2,
+     "y": 0.34,
+     "title": "ဓမ္မစေတီမင်း",
+     "note": "၁၄၈၄ တွင် လှူဒါန်း"
+    },
+    {
+     "id": "b",
+     "x": 0.52,
+     "y": 0.62,
+     "title": "ဒီဘရစ်တို",
+     "note": "ပေါ်တူဂီ စစ်သူကြီး၊ သန်လျင်",
+     "hot": true
+    },
+    {
+     "id": "c",
+     "x": 0.82,
+     "y": 0.32,
+     "title": "မြစ်ဆုံ",
+     "note": "ပဲခူးမြစ်နှင့် ရန်ကုန်မြစ်"
+    }
+   ],
+   "links": [
+    {
+     "a": "a",
+     "b": "b",
+     "at": 2.6
+    },
+    {
+     "a": "b",
+     "b": "c",
+     "at": 5
+    }
+   ],
+   "focus": [
+    {
+     "at": 0,
+     "x": 0.3,
+     "y": 0.42,
+     "zoom": 0.92
+    },
+    {
+     "at": 2.2,
+     "x": 0.5,
+     "y": 0.56,
+     "zoom": 1.0
+    },
+    {
+     "at": 4.6,
+     "x": 0.52,
+     "y": 0.47,
+     "zoom": 0.7
+    }
+   ],
+   "sfx": [
+    {
+     "role": "card-place",
+     "at": 0.1
+    },
+    {
+     "role": "thread",
+     "at": 2.6
+    },
+    {
+     "role": "thread",
+     "at": 5
+    }
+   ]
+  },
+  {
+   "id": "s10",
+   "dur": 4.5,
+   "type": "world",
+   "set": "forest",
+   "tone": "cold",
+   "recreated": true,
+   "in": "dip",
+   "evidence": "legend",
+   "sfx": [
+    {
+     "role": "night-insects",
+     "at": 0
+    }
+   ]
+  },
+  {
+   "id": "s11",
+   "dur": 7,
+   "type": "world",
+   "set": "underwater",
+   "subject": "bell",
+   "tone": "cold",
+   "in": "dip",
+   "recreated": true,
+   "textPos": "lower-left",
+   "text": [
+    {
+     "text": "ယနေ့အထိ",
+     "at": 2.2
+    },
+    {
+     "text": "အတည်ပြု မတွေ့ရှိသေး",
+     "at": 3,
+     "hot": true
+    }
+   ],
+   "sfx": [
+    {
+     "role": "underwater",
+     "at": 0
+    },
+    {
+     "role": "bell-toll",
+     "at": 3
+    }
+   ]
+  }
+ ],
+ "music": [
+  {
+   "role": "music-dread",
+   "from": "s01",
+   "to": "s02"
+  },
+  {
+   "role": "music-investigate",
+   "from": "s03",
+   "to": "s09"
+  },
+  {
+   "role": "music-dread",
+   "from": "s10",
+   "to": "s11"
+  }
+ ],
+ "thumb": {
+  "hook": [
+   "တန် ၃၀၀",
+   "ပျောက်သွားတယ်"
+  ],
+  "world": {
+   "set": "river",
+   "subject": "raft-bell",
+   "tone": "cold",
+   "sinkAt": 0.4,
+   "camera": {
+    "from": [
+     -1.6,
+     1.25,
+     6.4
+    ],
+    "to": [
+     -1.6,
+     1.25,
+     6.4
+    ],
+    "look": [
+     -1.7,
+     1.0,
+     0
+    ]
+   }
+  },
+  "worldTime": 1.9
+ }
+}

@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="my">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1920, height=1080" />
+    <script src="assets/gsap.min.js"></script>
+    <style>
+      @font-face { font-family: "NSM"; src: url("assets/title.woff2"); font-weight: 900; }
+      @font-face { font-family: "NSMText"; src: url("assets/text.woff2"); font-weight: 500; }
+      * { margin: 0; box-sizing: border-box; }
+      html, body { width: 1920px; height: 1080px; overflow: hidden; background: #0a0504; }
+      #root { position: relative; width: 1920px; height: 1080px; overflow: hidden; background: #0a0504; }
+      .fill { position: absolute; inset: 0; }
+      #lacquer { background: url("assets/lacquer.webp") center / cover; }
+      #words { display: flex; flex-direction: column; justify-content: center; padding-left: 130px; }
+      #kicker { font: 500 56px/1.8 "NSMText"; color: #e2cc9b; margin-bottom: 26px; }
+      #title { font: 900 {{SIZE}}px/1.7 "NSM"; white-space: nowrap; padding: 0.45em 0 0.45em; margin: -0.38em 0 -0.45em; background: url("assets/gold.webp") center / 1920px 1080px; -webkit-background-clip: text; background-clip: text; color: transparent; }
+      #light { background: linear-gradient(105deg, rgba(5, 2, 1, 0.94) 0%, rgba(5, 2, 1, 0.5) 34%, rgba(255, 214, 140, 0.16) 50%, rgba(5, 2, 1, 0.5) 66%, rgba(5, 2, 1, 0.94) 100%); width: 5760px; }
+      #edge { background: radial-gradient(ellipse 80% 90% at 42% 50%, transparent 40%, rgba(0, 0, 0, 0.8) 100%); }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="4" data-width="1920" data-height="1080">
+      <div id="scene" class="fill clip" data-start="0" data-duration="4" data-track-index="0">
+        <div id="lacquer" class="fill"></div>
+        <div id="words" class="fill">
+          <div id="kicker">{{KICKER}}</div>
+          <div id="title">{{TITLE}}</div>
+        </div>
+        <canvas id="sheet" class="fill" width="1920" height="1080"></canvas>
+        <div id="light" class="fill"></div>
+        <div id="edge" class="fill"></div>
+      </div>
+      <img id="gold" src="assets/gold.webp" alt="" style="display: none" />
+      <img id="wash" src="assets/wash.webp" alt="" style="display: none" />
+    </div>
+    <script>
+      // Shwezawa: gold leaf covers the whole lacquer, then is washed off, and stays only in the
+      // design. Here the design is the title.
+      window.__timelines = window.__timelines || {};
+      const ctx = document.getElementById("sheet").getContext("2d", { willReadFrequently: true });
+      const read = (id) => {
+        ctx.clearRect(0, 0, 1920, 1080);
+        ctx.drawImage(document.getElementById(id), 0, 0, 1920, 1080);
+        return ctx.getImageData(0, 0, 1920, 1080);
+      };
+      let gold, wash;
+      const state = { p: 0 };
+      const draw = () => {
+        if (!gold) {
+          if (!document.getElementById("gold").complete || !document.getElementById("wash").complete) return;
+          gold = read("gold");
+          wash = read("wash");
+        }
+        const d = gold.data, w = wash.data;
+        for (let i = 0, n = 0; i < d.length; i += 4, n++) {
+          const across = (n % 1920) / 1920;
+          const left = (w[i] / 255) * 0.62 + across * 0.38 + 0.12 - state.p * 1.24;
+          d[i + 3] = left <= 0 ? 0 : left >= 0.05 ? 255 : left * 5100;
+        }
+        ctx.putImageData(gold, 0, 0);
+      };
+      const tl = gsap.timeline({ paused: true });
+      tl.fromTo("#light", { x: -3840 }, { x: -1500, duration: 1.5, ease: "power1.inOut" }, 0);
+      tl.to("#light", { opacity: 0, duration: 0.7, ease: "power1.out" }, 1.2);
+      tl.to(state, { p: 1, duration: 1.95, ease: "power1.inOut", onUpdate: draw }, 0.7);
+      tl.fromTo("#words", { scale: 1.0 }, { scale: 1.035, transformOrigin: "0 50%", duration: 4, ease: "none" }, 0);
+      tl.fromTo("#kicker", { opacity: 0 }, { opacity: 1, duration: 0.6, ease: "power2.out" }, 2.6);
+      tl.eventCallback("onUpdate", draw);
+      Promise.all(["gold", "wash"].map((id) => document.getElementById(id).decode())).then(draw);
+      window.__timelines["main"] = tl;
+    </script>
+  </body>
+</html>

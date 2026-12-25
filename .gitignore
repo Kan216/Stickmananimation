@@ -3,6 +3,8 @@ out/
 .cache/
 # Generated per-project media and storyboards (regenerate with the pipeline)
 public/projects/
+# Mystery episodes: built files, voice, downloaded pictures and sounds (the engine textures in public/mystery-kit are kept)
+public/mystery/
 # Audio inputs are not committed; generate the placeholder with examples/sample/make_placeholder.py
 *.wav
 *.mp3
