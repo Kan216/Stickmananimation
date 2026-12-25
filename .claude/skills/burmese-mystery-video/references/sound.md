@@ -9,42 +9,67 @@ forest. Ask what a microphone would hear there. For moments with no physical sou
 landing, a reveal) use low, short, soft-edged hits, not cartoon or trailer noises.
 
 - Record of a real thing, close and dry, over a synthetic one.
-- 48 kHz or 44.1 kHz WAV where offered; MP3 at 192 kbps or more otherwise.
 - Never meme sounds, stock record scratches, camera-shutter spam or a whoosh on every cut.
 - Every place has a bed (wind, water, room) under it. Silence between places sounds like a fault.
 - Listen for what is wrong: clipping, a voice in the background, a loop that clicks.
 
 About one effect per shot on average, two or three on a reveal, none on some cuts.
 
+## The library
+
+`get_sounds.py` downloads 1,453 CC0 recordings once per session (a few seconds) into
+`.cache/mystery-sounds/`; `get_sounds.py paper` searches it. CC0 means free for a channel that
+earns money, with no credit needed.
+
+| Folder | What | Good for |
+| --- | --- | --- |
+| `fx` | SFX Kit by Wyzowl: 320 studio effects, each described and with a sync point | Hits, whooshes, paper, cards, marker, wood |
+| `world` | Kenney, OpenGameArt and Freesound (CC0) recordings | Beds: `water_flow-2`, `wind-4`, `crickets-2`, `forest-3`; creaks, doors, steps, cloth, bells |
+| `players1`, `players2` | VSCO 2 CE orchestra, note by note | `compose_music.py` |
+
+Skip its cartoon, casino, interface and jingle sounds; they are wrong for this channel.
+
+`episodes/<slug>/sounds.json` maps each role in the plan to a file. Copy `source`, `author`,
+`licence` and `sync` from `library.json`; `episodes/style-test/sounds.json` is a full example.
+
+```
+"bell-toll": {"file": ".cache/mystery-sounds/world/public/sounds/impact-sounds/impactBell_heavy_001.mp3",
+              "source": "...", "author": "...", "licence": "CC0 1.0",
+              "rate": 0.3, "hall": 5.5, "wet": 0.55, "gain": 1}
+```
+
+- `rate`: under 1 plays slower and lower. A hand bell at 0.3 becomes a bell of many tons, a small
+  creak at 0.55 becomes a ship's timber.
+- `lowpass`: keeps only what is under this many Hz. 320 puts a sound under water, 900 outside a wall.
+- `hall` and `wet`: seconds of ring, and how much. Match the place: 1 for a room, 5 for a pagoda.
+- `sync`: seconds into the file that must meet the cue. Without it, the loudest moment does.
+- `bed`: the sound lasts under a place. It is cut or looped to the length of its shot and faded.
+- `gain`: decibels up or down, after everything has been brought to a standard level.
+
+When the library has nothing true to the scene (a Burmese gong, a market, a train), do not bend
+something that is only nearly right. Ask the user to download it from Pixabay with exact search
+words. Pixabay refuses automated visits and Freesound's rules exclude them, so do not try to
+fetch from either site.
+
 ## Music
 
-One track per part of the story, changed at chapters: dread for the cold open, a steady pulse
-for the investigation, something thin and cold for the theories, near-silence before the
-answer. Instrumental only. It must hold under speech, so avoid busy melodies.
+`compose_music.py <slug>` writes four original tracks from the recorded instruments, in a key and
+tempo of the episode's own. The notes are ours, so nobody else can claim the music.
 
-## Where from
-
-| Source | Licence | How |
+| Role | For | Sound |
 | --- | --- | --- |
-| Pixabay | Pixabay Content Licence, no credit needed | Site only; its API has no audio. If the site refuses automated visits, give the user a short list of exact search words and take the files from them |
-| Freesound | Use CC0. CC BY needs credit in the description. Not CC BY-NC: the channel earns money | Has an API with a free key |
-| YouTube Audio Library | Free for YouTube; some need credit | In YouTube Studio; the user downloads |
-| Sounds the user owns | Theirs | Ask for proof only if unclear |
+| `music-dread` | Cold open, a death, a threat | One low note held, violins a half step apart, slow heartbeat drum |
+| `music-investigate` | The search, documents, maps | Short cello bows that never stop; piano, violins, horns join |
+| `music-theory` | Theories, legends, doubt | Slow lone piano over quiet strings |
+| `music-reveal` | The answer, the ending | Strings and horns that grow over 16 bars |
 
-"No copyright" in a title is not a licence. Pixabay music can still draw a Content ID claim, so
-keep the download page link and licence for each track.
+Change track at chapters. Use `offset` to start later in a track, or `--seed 2` for another
+version. If the user supplies a track, use theirs: "no copyright" in a title is not a licence, so
+keep the download page and licence with it. Keep music under the title too; dead silence sounds
+like a fault, and silence on purpose is what `hush` is for.
 
-`episodes/<slug>/sounds.json` maps each role in the plan to a file:
-
-```
-"wood-creak": {"file": "public/mystery/<slug>/sounds/creak.wav", "source": "page URL",
-               "author": "name", "licence": "CC0", "gain": -3}
-"water":      {..., "bed": true}
-```
-
-`bed` marks a sound that lasts under a place: it is cut or looped to the length of its shot and
-faded in and out. Others are placed so that their
-loudest moment lands on the cue.
+You cannot hear the result. Say so when you hand over a video, and ask the user to judge the
+music and effects by ear.
 
 ## The mix
 

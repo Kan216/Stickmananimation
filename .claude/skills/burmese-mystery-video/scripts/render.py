@@ -37,7 +37,7 @@ def digest(*parts):
 
 
 def source(top, skip=()):
-    return b''.join(open(os.path.join(d, f), 'rb').read() for d, _, fs in sorted(os.walk(top)) for f in sorted(fs) if d not in skip and f != 'Thumb.tsx')
+    return b''.join(open(os.path.join(d, f), 'rb').read() for d, _, fs in sorted(os.walk(top)) for f in sorted(fs) if d not in skip and f not in ('Thumb.tsx', 'types.ts'))
 
 
 # A shot is redrawn when its own plan, its type's file, or anything every shot shares changes.

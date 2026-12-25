@@ -62,8 +62,10 @@ A place made for the story is what makes an episode look expensive.
 - Real photographs, maps and scans beat drawings whenever they exist and are free to use.
   List each in `episodes/<slug>/assets.json` as
   `{"file.jpg": {"source": "page URL", "author": "...", "licence": "..."}}`.
-- Choose sounds by `references/sound.md`. `make_standins.py <slug>` fills the gaps so a draft
-  can be timed; the final build refuses stand-ins, unlicensed pictures and unlicensed sounds.
+- Sound: read `references/sound.md`. `get_sounds.py` fetches the CC0 library, `compose_music.py
+  <slug>` writes the episode's own music, and `sounds.json` gives each role in the plan a file.
+  `make_standins.py <slug>` fills any gap so a draft can be timed; the final build refuses
+  stand-ins, unlicensed pictures and unlicensed sounds.
 
 ### 5. Build and look
 ```

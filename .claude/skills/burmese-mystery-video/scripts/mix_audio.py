@@ -5,28 +5,19 @@
 # their cue by their loudest moment, so an impact hits on the word and not after it.
 import json, os, re, subprocess, sys
 import numpy as np
+from sound_kit import R, db, hall, lowpass, read
 
 slug = sys.argv[1]
 OUT = f'public/mystery/{slug}'
-R = 48000
 plan = json.load(open(f'{OUT}/mix.json', encoding='utf-8'))
 sounds = json.load(open(f'episodes/{slug}/sounds.json', encoding='utf-8'))
 n = int(plan['durationSec'] * R)
 VOICE_LUFS, MUSIC_LUFS, DUCK_DB = -16, -27, -5
 
 
-def read(path):
-    raw = subprocess.run(['ffmpeg', '-v', 'error', '-i', path, '-ac', '2', '-ar', str(R), '-f', 'f32le', '-'], capture_output=True, check=True).stdout
-    return np.frombuffer(raw, np.float32).reshape(-1, 2).copy()
-
-
 def lufs(path):
     log = subprocess.run(['ffmpeg', '-hide_banner', '-nostats', '-i', path, '-af', 'ebur128', '-f', 'null', '-'], capture_output=True, text=True).stderr
     return float(re.findall(r'I:\s+(-?[\d.]+) LUFS', log)[-1])
-
-
-def db(x):
-    return 10 ** (x / 20)
 
 
 def smooth(x, sec):
@@ -78,8 +69,14 @@ cache = {}
 for c in plan['cues']:
     s = sounds[c['role']]
     if c['role'] not in cache:
-        clip = read(s['file'])
-        cache[c['role']] = clip * (db(-9) / max(1e-6, np.abs(clip).max()))
+        clip = read(s['file'], s.get('rate', 1))
+        if s.get('lowpass'):  # under water, behind a wall, far away
+            clip = lowpass(clip, s['lowpass'])
+        if s.get('hall'):  # seconds of ring: a bell in a pagoda, a hit in the dark
+            clip = hall(clip, s['hall'], s.get('wet', 0.35))
+        # A place is set by how loud it is overall, 16 dB under the voice; an effect by its peak.
+        level = np.sqrt((clip ** 2).mean()) / db(-32) if s.get('bed') else np.abs(clip).max() / db(-9)
+        cache[c['role']] = clip / max(1e-6, level)
     clip = cache[c['role']] * db(s.get('gain', 0) + c['gain'])
     if s.get('bed'):  # places (wind, water) start softly at the cue and last as long as the shot
         lead = 0
@@ -88,7 +85,7 @@ for c in plan['cues']:
         clip[:k] *= np.linspace(0, 1, k, dtype=np.float32)[:, None]
         clip[-k:] *= np.linspace(1, 0, k, dtype=np.float32)[:, None]
     else:
-        lead = min(int(np.abs(clip[:int(1.5 * R)]).max(1).argmax()), int(1.5 * R))
+        lead = int(s['sync'] / s.get('rate', 1) * R) if s.get('sync') is not None else int(np.abs(clip[:int(1.5 * R)]).max(1).argmax())
     a = int(c['at'] * R) - lead
     cut = max(0, -a)
     a = max(0, a)

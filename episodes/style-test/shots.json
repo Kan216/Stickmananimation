@@ -466,7 +466,7 @@
   {
    "role": "music-dread",
    "from": "s01",
-   "to": "s02"
+   "to": "s02b"
   },
   {
    "role": "music-investigate",
@@ -474,7 +474,7 @@
    "to": "s09"
   },
   {
-   "role": "music-dread",
+   "role": "music-theory",
    "from": "s10",
    "to": "s11"
   }
