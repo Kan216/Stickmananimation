@@ -36,7 +36,15 @@ def digest(*parts):
     return h.hexdigest()[:10]
 
 
-code = b''.join(open(os.path.join(d, f), 'rb').read() for top in ('src/mystery', 'public/mystery-kit') for d, _, fs in sorted(os.walk(top)) for f in sorted(fs))
+def source(top, skip=()):
+    return b''.join(open(os.path.join(d, f), 'rb').read() for d, _, fs in sorted(os.walk(top)) for f in sorted(fs) if d not in skip and f != 'Thumb.tsx')
+
+
+# A shot is redrawn when its own plan, its type's file, or anything every shot shares changes.
+SHOTS = 'src/mystery/shots'
+shared = source('src/mystery', skip=(SHOTS,)) + source('public/mystery-kit')
+FILE = {'world': 'World', 'map': 'Map', 'chapter': 'Words', 'kinetic': 'Words', 'number': 'Words', 'timeline': 'Words'}
+code = {f: shared + open(f'{SHOTS}/{f}.tsx', 'rb').read() for f in {*FILE.values(), 'Evidence'}}
 
 
 def files_in(node):
@@ -57,7 +65,7 @@ for i, s in enumerate(ep['shots']):
     after = ep['shots'][i + 1].get('in') if i + 1 < len(ep['shots']) else None
     media = [os.path.getmtime(f'public/{f}') for f in files_in(s)]
     subs = ep['captions'] if ep.get('burnCaptions') else None
-    key = digest(code, {k: v for k, v in s.items() if k not in ('start', 'end')}, [a, b, after, media, subs, draft])
+    key = digest(code[FILE.get(s['type'], 'Evidence')], {k: v for k, v in s.items() if k not in ('start', 'end')}, [a, b, after, media, subs, draft])
     shots.append({'id': s['id'], 'from': a, 'to': b, 'world': s['type'] == 'world', 'file': os.path.abspath(f'{OUT}/shots/{s["id"]}-{key}.raw.mp4'), 'done': os.path.abspath(f'{OUT}/shots/{s["id"]}-{key}.mp4')})
 
 
@@ -75,39 +83,55 @@ def grain(s):
     os.remove(s['file'])
 
 
-def fault(s):
-    """A spoiled frame differs from both neighbours while the neighbours agree with each other."""
+def suspects(s):
+    """Frames that differ from both neighbours while the neighbours agree with each other."""
     f = frames_of(s['file'])
     want = s['to'] - s['from'] + 1
     if len(f) != want:
-        return f'{len(f)} frames instead of {want}'
-    if len(f) > 2:
-        near = np.minimum(np.abs(f[1:-1] - f[:-2]).mean((1, 2)), np.abs(f[1:-1] - f[2:]).mean((1, 2)))
-        apart = np.abs(f[2:] - f[:-2]).mean((1, 2))
-        bad = np.where((near > 3.5) & (near > 2.2 * apart + 1))[0]
-        if len(bad):
-            i = int(bad[0]) + 1
-            os.makedirs(f'{OUT}/faults', exist_ok=True)  # before, bad, after: to see what went wrong
-            subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', s['file'], '-vf', f"select='between(n,{i - 1},{i + 1})',scale=640:-1,tile=3x1", '-frames:v', '1', f'{OUT}/faults/{s["id"]}-{i}.jpg'])
-            return f'spoiled frame {i + s["from"]} ({len(bad)} in this shot)'
-    return None
+        raise SystemExit(f'{s["id"]}: {len(f)} frames instead of {want}')
+    if want < 3:
+        return []
+    near = np.minimum(np.abs(f[1:-1] - f[:-2]).mean((1, 2)), np.abs(f[1:-1] - f[2:]).mean((1, 2)))
+    apart = np.abs(f[2:] - f[:-2]).mean((1, 2))
+    return [(int(i) + 1, f[i + 1]) for i in np.where((near > 3.5) & (near > 2.2 * apart + 1))[0]]
 
 
+def spoiled(batch):
+    """Draws each suspect frame again on its own. A frame meant to look that way comes out the
+    same (a running number, a flash); a frame the browser spoiled does not."""
+    found = [(s, i, was) for s in batch for i, was in suspects(s)[:8]]
+    if not found:
+        return []
+    again = [{'id': f'{s["id"]} frame {s["from"] + i} again', 'from': s['from'] + i, 'to': s['from'] + i, 'world': s['world'], 'file': f'{s["file"]}.{i}.mp4'} for s, i, _ in found]
+    run_node({'slug': slug, 'scale': SCALE, 'crf': CRF, 'shots': again})
+    bad = []
+    for (s, i, was), one in zip(found, again):
+        same = np.abs(frames_of(one['file'])[0] - was).mean() < 1.5
+        os.remove(one['file'])
+        if same:
+            continue
+        os.makedirs(f'{OUT}/faults', exist_ok=True)  # before, bad, after: to see what went wrong
+        subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', s['file'], '-vf', f"select='between(n,{i - 1},{i + 1})',scale=640:-1,tile=3x1", '-frames:v', '1', f'{OUT}/faults/{s["id"]}-{i}.jpg'])
+        print(f'{s["id"]}: frame {s["from"] + i} is spoiled, drawing the shot again', flush=True)
+        bad.append(s['id'])
+    return bad
+
+
+SCALE, CRF = (0.5, 20) if draft else (1, 12)
 t0 = time.time()
 todo = [s for s in shots if not os.path.exists(s['done'])]
 print(f'{len(shots)} shots, {len(shots) - len(todo)} already drawn, {len(todo)} to draw', flush=True)
 tries = {}
 while todo:
     batch, todo = todo[:6], todo[6:]  # small groups, so a render that is stopped keeps most of its work
-    run_node({'slug': slug, 'scale': 0.5 if draft else 1, 'crf': 20 if draft else 12, 'shots': batch})
+    run_node({'slug': slug, 'scale': SCALE, 'crf': CRF, 'shots': batch})
+    bad = spoiled(batch)
     for s in batch:
-        why = fault(s)
-        if not why:
+        if s['id'] not in bad:
             grain(s)
             continue
         os.remove(s['file'])
         tries[s['id']] = tries.get(s['id'], 0) + 1
-        print(f'{s["id"]}: {why}, drawing it again', flush=True)
         if tries[s['id']] > 3:
             raise SystemExit(f'{s["id"]} keeps failing')
         todo.append(s)

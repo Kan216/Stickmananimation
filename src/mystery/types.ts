@@ -78,6 +78,8 @@ export type WorldShot = ShotBase & {
   set: "river" | "pagodas" | "forest" | "underwater";
   subject?: "boat" | "raft-bell" | "bell" | "none";
   sinkAt?: number;
+  /** Keep the light, hide the lamp and its post: for thumbnails where they would sit behind words. */
+  hideLamp?: boolean;
   camera?: { from: [number, number, number]; to: [number, number, number]; look: [number, number, number]; lookTo?: [number, number, number] };
 };
 

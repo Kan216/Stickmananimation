@@ -78,10 +78,10 @@ const Glow = ({ at, size, color, opacity = 1 }: { at: [number, number, number]; 
 const flicker = (t: number) => 0.9 + 0.06 * Math.sin(t * 9.1) + 0.04 * Math.sin(t * 23.7);
 
 /** Lamp on a boat, in a hand or hung from a post. */
-const Lamp = ({ at, t, power = 26, size = 2.6 }: { at: [number, number, number]; t: number; power?: number; size?: number }) => (
+const Lamp = ({ at, t, power = 26, size = 2.6, hidden = false }: { at: [number, number, number]; t: number; power?: number; size?: number; hidden?: boolean }) => (
   <group>
     <pointLight position={at} color="#FF9A3C" intensity={power * flicker(t)} distance={26} decay={1.7} />
-    <mesh position={at}>
+    <mesh position={at} visible={!hidden}>
       <sphereGeometry args={[0.07, 12, 12]} />
       <meshBasicMaterial color="#FFB95A" fog={false} />
     </mesh>
@@ -224,7 +224,7 @@ const River = ({ shot, t }: SetProps) => {
             </mesh>
           ))}
           <group position={[0.35, 0.36, 0]} scale={1.15}><Bell /></group>
-          <mesh position={[-1.815, 0.66, -0.13]}><cylinderGeometry args={[0.03, 0.035, 1.24, 8]} /><meshStandardMaterial color="#3A2417" /></mesh>
+          <mesh position={[-1.815, 0.66, -0.13]} visible={!shot.hideLamp}><cylinderGeometry args={[0.03, 0.035, 1.24, 8]} /><meshStandardMaterial color="#3A2417" /></mesh>
         </group>
       )}
       {(shot.subject ?? "boat") === "boat" && (
@@ -237,7 +237,7 @@ const River = ({ shot, t }: SetProps) => {
           <mesh position={[0.65, 1.14, 0]}><coneGeometry args={[0.36, 0.2, 20]} /><meshStandardMaterial color="#5A3F22" roughness={1} /></mesh>
         </group>
       )}
-      {power > 0.02 && <Lamp at={lamp} t={t} power={26 * power} size={2.6 * power + 0.2} />}
+      {power > 0.02 && <Lamp at={lamp} t={t} power={26 * power} size={2.6 * power + 0.2} hidden={shot.hideLamp} />}
     </>
   );
 };

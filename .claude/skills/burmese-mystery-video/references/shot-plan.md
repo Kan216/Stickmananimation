@@ -29,7 +29,8 @@ Top level: `title`, `shots`, `music`, `thumb`, `burnCaptions` (off by default).
   music.
 - `thumb`: `{"hook": ["first line", "second line"], "hotLine": 1}` with either `src` (a picture) or
   `world` (fields of a `world` shot) and `worldTime` (the second to freeze). Each line is sized to
-  fill the left 60%, so keep the subject right of that.
+  fill the left 60%, so keep the subject right of that. `"hideLamp": true` in `world` keeps the
+  light but hides the lamp and its post, which behind words can look like a Burmese mark.
 
 A shot takes its time from the narration:
 - `"say": 4` covers sentence 4; `"say": [4, 6]` covers 4 to 6. Numbers come from `timings.json`.
@@ -73,7 +74,8 @@ narrator says it, `"@မြစ်ထဲ+0.2"` a little later. Use phrases: they 
 `src`, `front` and `scan` are paths inside `public/`. `x` and `y` run from 0 to 1.
 
 Document pages draw unreadable strokes for text we do not have. Only real words go in `quote`:
-an invented quotation on an old page is a forgery, even as decoration.
+an invented quotation on an old page is a forgery, even as decoration. To show a summary in our own
+words, give it the masthead `အကျဉ်းချုပ်` and no date.
 
 Map outlines are coarse below about one degree across. Add `rivers` from known coordinates,
 keep pins apart with `side` (left, right, top, bottom), and look at the frame.

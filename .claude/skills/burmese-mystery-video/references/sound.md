@@ -49,6 +49,6 @@ loudest moment lands on the cue.
 ## The mix
 
 `mix_audio.py` sets the voice at -16 LUFS, music 11 dB under it and a further 5 dB down while
-someone speaks, and the whole at -14 LUFS with peaks under -1.5 dB, which is YouTube's level.
+someone speaks, and the whole at -14 LUFS with peaks under -1 dB in the finished video, which is YouTube's level.
 Adjust one sound with `gain` in decibels. If the narrator is hard to follow anywhere on phone
 speakers, lower the music, not the effects.

@@ -81,10 +81,11 @@ python3 $S/build_episode.py <slug>             # without --draft: must print OK
 python3 $S/mix_audio.py <slug>
 nohup python3 $S/render.py <slug> > out/mystery/<slug>/render.log 2>&1 &
 ```
-Drawing takes roughly 9 minutes per minute of video on this machine, so a 10-minute episode is
-about an hour and a half; start it and do other work, and do not edit `src/mystery/` meanwhile.
+Drawing takes roughly 7 minutes per minute of video on this machine, so a 10-minute episode is
+about 70 minutes; start it and do other work, and do not edit `src/mystery/` meanwhile.
 Each shot is drawn to its own file and kept, so a fix redraws one shot and a new mix redraws
-nothing. Changing the engine or a texture redraws everything. Every shot is scanned for spoiled
+nothing. Changing one file in `shots/` redraws the shots of its types; changing a shared file or a
+texture redraws everything. Every shot is scanned for spoiled
 frames (a missing layer, a repeated tile) and drawn again; `out/mystery/<slug>/faults/` keeps a
 picture of each. More than one or two means something is wrong with the browser. Before showing the video, watch the joins: take frames just before and after ten
 or so cuts from the finished MP4, and check that its length matches the voice.

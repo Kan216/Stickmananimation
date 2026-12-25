@@ -172,7 +172,8 @@
      "role": "sub-hit",
      "at": 0
     }
-   ]
+   ],
+   "hush": 0.9
   },
   {
    "id": "s07",
@@ -316,8 +317,7 @@
    "dur": 6,
    "type": "document",
    "kind": "report",
-   "masthead": "မှတ်တမ်းအကျဉ်း",
-   "date": "၁၆၀၈",
+   "masthead": "အကျဉ်းချုပ်",
    "headline": "ဓမ္မစေတီ ခေါင်းလောင်း",
    "in": "whip",
    "recreated": true,
@@ -505,7 +505,8 @@
      1.0,
      0
     ]
-   }
+   },
+   "hideLamp": true
   },
   "worldTime": 1.9
  }

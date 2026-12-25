@@ -3,7 +3,8 @@ import { C, F } from "./theme";
 import { ShotDurProvider, useShot } from "./lib";
 import { Entrances, Labels, PictureText, Vignette } from "./overlays";
 import { Chapter, Kinetic, NumberCount, Timeline } from "./shots/Words";
-import { Board, Clip, Document, MapView, Photo } from "./shots/Evidence";
+import { Board, Clip, Document, Photo } from "./shots/Evidence";
+import { MapView } from "./shots/Map";
 import { World } from "./shots/World";
 import type { Episode as EpisodeData, Shot } from "./types";
 

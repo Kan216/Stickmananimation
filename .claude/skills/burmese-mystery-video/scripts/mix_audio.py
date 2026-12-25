@@ -98,7 +98,7 @@ for c in plan['cues']:
 mix = voice + music + fx
 tmp = f'{OUT}/mix-raw.wav'
 subprocess.run(['ffmpeg', '-v', 'error', '-y', '-f', 'f32le', '-ar', str(R), '-ac', '2', '-i', '-', '-c:a', 'pcm_f32le', tmp], input=mix.astype(np.float32).tobytes(), check=True)
-target = 'loudnorm=I=-14:TP=-1.5:LRA=14'
+target = 'loudnorm=I=-14:TP=-2.2:LRA=14'  # AAC adds up to 1 dB to the peaks
 log = subprocess.run(['ffmpeg', '-hide_banner', '-nostats', '-i', tmp, '-af', f'{target}:print_format=json', '-f', 'null', '-'], capture_output=True, text=True).stderr
 q = json.loads(log[log.rindex('{'):log.rindex('}') + 1])
 second = f'{target}:measured_I={q["input_i"]}:measured_TP={q["input_tp"]}:measured_LRA={q["input_lra"]}:measured_thresh={q["input_thresh"]}:offset={q["target_offset"]}:linear=true'

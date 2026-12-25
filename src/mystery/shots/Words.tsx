@@ -1,3 +1,4 @@
+import type { CSSProperties } from "react";
 import { AbsoluteFill, Img, staticFile } from "remotion";
 import { C, F } from "../theme";
 import { INOUT, mix, myNum, OUT, ramp, useShot } from "../lib";
@@ -79,19 +80,20 @@ export const Kinetic = ({ shot }: { shot: KineticShot }) => {
 export const NumberCount = ({ shot }: { shot: NumberShot }) => {
   const { t, dur } = useShot();
   const k = ramp(t, 0.2, shot.dur ?? 1.6, OUT);
+  const digits: CSSProperties = {
+    gridArea: "1 / 1", fontFamily: F.display, fontWeight: 900, fontSize: 470, lineHeight: 1.45, padding: "0 0 0.35em", marginBottom: "-0.35em",
+    backgroundImage: `url(${staticFile("mystery-kit/leaf.webp")}), linear-gradient(170deg, #F2BE5A, ${C.leaf} 45%, #A86C1C)`,
+    backgroundSize: "1920px 1080px, 100% 100%", backgroundClip: "text", WebkitBackgroundClip: "text", color: "transparent",
+  };
   return (
     <AbsoluteFill>
       <Lacquer tone={shot.tone} light={[0.42, 0.5]} />
       <div style={{ position: "absolute", left: 130, top: 150, fontFamily: F.text, fontWeight: 500, fontSize: 54, lineHeight: 1.8, color: C.palm, opacity: ramp(t, 0.1, 0.5) }}>{shot.label}</div>
       <div style={{ position: "absolute", left: 110, bottom: 60, display: "flex", alignItems: "baseline", gap: 48, scale: String(mix(1, 1.05, t / dur)), transformOrigin: "0% 100%" }}>
-        <span
-          style={{
-            fontFamily: F.display, fontWeight: 900, fontSize: 470, lineHeight: 1.45, padding: "0 0 0.35em", marginBottom: "-0.35em",
-            backgroundImage: `url(${staticFile("mystery-kit/leaf.webp")}), linear-gradient(170deg, #F2BE5A, ${C.leaf} 45%, #A86C1C)`,
-            backgroundSize: "1920px 1080px, 100% 100%", backgroundClip: "text", WebkitBackgroundClip: "text", color: "transparent",
-          }}
-        >
-          {myNum(shot.value * k)}
+        {/* The final number holds the width, so the unit stays still while the digits run. */}
+        <span style={{ display: "inline-grid" }}>
+          <span style={{ ...digits, visibility: "hidden" }}>{myNum(shot.value)}</span>
+          <span style={digits}>{myNum(shot.value * k)}</span>
         </span>
         <span style={{ fontFamily: F.display, fontWeight: 900, fontSize: 130, lineHeight: 1.6, color: C.bone, opacity: ramp(t, 0.6, 0.5) }}>{shot.unit}</span>
       </div>
