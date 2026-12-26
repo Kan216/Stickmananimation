@@ -64,8 +64,11 @@ A place made for the story is what makes an episode look expensive.
 
 ### 4. Pictures and sound
 - Real photographs, maps and scans beat drawings whenever they exist and are free to use.
-  List each in `episodes/<slug>/assets.json` as
+  `find_photos.py <slug> search "..."` looks on Wikimedia Commons, and `get "..."` fetches a picture
+  and lists it in `episodes/<slug>/assets.json` as
   `{"file.jpg": {"source": "page URL", "author": "...", "licence": "..."}}`.
+- Do this before building a place. If the subject still exists, viewers know what it looks like, so
+  model it from photographs of the right period and note in `facts.md` which ones.
 - Sound: read `references/sound.md`. `get_sounds.py` fetches the CC0 library, `compose_music.py
   <slug>` writes the episode's own music, and `sounds.json` gives each role in the plan a file.
   `make_standins.py <slug>` fills any gap so a draft can be timed; the final build refuses
