@@ -966,22 +966,117 @@ export const Tsar = ({ shot, t }: SetProps) => {
 
 // ---------------------------------------------------------------- the white pagoda of Mingun
 
-/** A wall that runs in a circle with a waving top, like the terraces of Myatheindan. */
-const waveWall = (r: number, h: number, waves: number) => {
-  const N = waves * 12;
-  const pos: number[] = [], idx: number[] = [];
-  for (let i = 0; i <= N; i++) {
-    const a = (i / N) * Math.PI * 2;
-    const w = Math.pow(Math.abs(Math.sin((a * waves) / 2)), 0.7);
-    const [c, s, R] = [Math.cos(a), Math.sin(a), r + 0.12 * w];
-    pos.push(c * R, 0, s * R, c * R, h + 0.42 * w, s * R, c * (R - 0.32), h + 0.42 * w, s * (R - 0.32), c * (R - 0.32), 0, s * (R - 0.32));
-    if (i < N) for (const [p, q] of [[0, 1], [1, 2], [2, 3]]) { const o = i * 4; idx.push(o + p, o + q, o + 4 + p, o + q, o + 4 + q, o + 4 + p); }
+// Modelled on photographs of 2006 and 2014 (Wikimedia Commons, "Hsinbyume"): seven white terraces
+// with waving rails and little shrines, and a tall round drum with a spire above them.
+
+const TERRACES = Array.from({ length: 7 }, (_, i) => ({ r: 10.6 - i * 1.0, waves: 44 - i * 4, shrines: 18 - i * 1 }));
+const RISE = 0.5;
+
+/** One waving rail: a thick white rope of plaster that runs up and down round the terrace. */
+const railCurve = (r: number, waves: number) => {
+  const n = waves * 8;
+  const points = Array.from({ length: n }, (_, i) => {
+    const a = (i / n) * Math.PI * 2;
+    return new THREE.Vector3(Math.sin(a) * r, 0.37 + 0.25 * Math.cos(a * waves), Math.cos(a) * r);
+  });
+  return new THREE.TubeGeometry(new THREE.CatmullRomCurve3(points, true), waves * 12, 0.13, 7, true);
+};
+
+const copies = (geo: THREE.BufferGeometry, color: string, n: number, place: (i: number) => { a: number; r: number; y: number }) => {
+  const m = new THREE.InstancedMesh(geo, new THREE.MeshStandardMaterial({ color, roughness: 0.92 }), n);
+  const o = new THREE.Object3D();
+  for (let i = 0; i < n; i++) {
+    const { a, r, y } = place(i);
+    o.position.set(Math.sin(a) * r, y, Math.cos(a) * r);
+    o.rotation.set(0, a, 0);
+    o.updateMatrix();
+    m.setMatrixAt(i, o.matrix);
   }
-  const g = new THREE.BufferGeometry();
-  g.setAttribute("position", new THREE.Float32BufferAttribute(pos, 3));
-  g.setIndex(idx);
-  g.computeVertexNormals();
-  return g;
+  m.frustumCulled = false;
+  return m;
+};
+
+const Terrace = ({ r, waves, shrines, color }: { r: number; waves: number; shrines: number; color: string }) => {
+  const parts = useMemo(() => {
+    const at = (y: number, out = 0) => (i: number) => ({ a: ((i + 0.5) / shrines) * Math.PI * 2, r: r - 0.1 + out, y });
+    const roof = new THREE.ConeGeometry(0.44, 0.34, 4).rotateY(Math.PI / 4);
+    return [
+      new THREE.Mesh(railCurve(r, waves), new THREE.MeshStandardMaterial({ color, roughness: 0.92 })),
+      copies(new THREE.BoxGeometry(0.56, 0.94, 0.5), color, shrines, at(0.5)),
+      copies(roof, color, shrines, at(1.12)),
+      copies(new THREE.ConeGeometry(0.08, 0.34, 8), color, shrines, at(1.4)),
+      copies(new THREE.PlaneGeometry(0.24, 0.52), "#1A1614", shrines, at(0.5, 0.256)),
+      copies(new THREE.CircleGeometry(0.12, 3, Math.PI / 6 + Math.PI / 3), "#1A1614", shrines, at(0.79, 0.256)),
+    ];
+  }, [r, waves, shrines, color]);
+  return (
+    <>
+      {parts.map((m, i) => <primitive key={i} object={m} />)}
+      <mesh position={[0, RISE / 2, 0]}><cylinderGeometry args={[r - 0.3, r - 0.3, RISE, 96]} /><meshStandardMaterial color={color} roughness={0.95} /></mesh>
+    </>
+  );
+};
+
+const DRUM = [V(0, 0), V(2.35, 0), V(2.35, 1.5), V(2.5, 1.56), V(2.5, 1.7), V(1.86, 1.72), V(1.86, 2.5), V(1.98, 2.56), V(1.98, 2.66), V(1.62, 2.7), V(1.62, 2.86), V(1.42, 2.9), V(1.42, 3.04), V(1.24, 3.08)];
+const DOME = new THREE.SplineCurve([V(1.24, 3.08), V(1.16, 3.5), V(0.92, 3.86), V(0.58, 4.12), V(0.42, 4.4), V(0.32, 4.9), V(0.2, 5.6), V(0.13, 6.0)]).getPoints(40);
+
+/** The round tower above the terraces, with its crown of small spires. */
+const Drum = ({ color }: { color: string }) => {
+  const parts = useMemo(() => [
+    copies(new THREE.ConeGeometry(0.1, 0.46, 8), color, 34, (i) => ({ a: (i / 34) * Math.PI * 2, r: 2.42, y: 1.92 })),
+    copies(new THREE.ConeGeometry(0.08, 0.36, 8), color, 26, (i) => ({ a: (i / 26) * Math.PI * 2, r: 1.9, y: 2.84 })),
+    copies(new THREE.PlaneGeometry(0.16, 0.3), "#4B4A48", 34, (i) => ({ a: ((i + 0.5) / 34) * Math.PI * 2, r: 2.36, y: 1.24 })),
+  ], [color]);
+  return (
+    <>
+      <mesh><latheGeometry args={[[...DRUM, ...DOME], 72]} /><meshStandardMaterial color={color} roughness={0.9} side={THREE.DoubleSide} /></mesh>
+      {parts.map((m, i) => <primitive key={i} object={m} />)}
+      {[0, 1, 2, 3, 4].map((i) => <mesh key={i} position={[0, 6.0 + i * 0.17, 0]}><cylinderGeometry args={[0.17 - i * 0.028, 0.24 - i * 0.036, 0.12, 20]} /><meshStandardMaterial color="#C9952E" metalness={0.7} roughness={0.35} /></mesh>)}
+      <mesh position={[0, 7.1, 0]}><coneGeometry args={[0.035, 0.7, 8]} /><meshStandardMaterial color="#C9952E" metalness={0.7} roughness={0.35} /></mesh>
+    </>
+  );
+};
+
+/** A gable with flame-shaped edges, as over Burmese gates and stairs. */
+const flameGable = (w: number, h: number) => {
+  const g = new THREE.Shape();
+  const n = 6;
+  g.moveTo(-w / 2, 0);
+  for (let i = 0; i < n; i++) {
+    const [u, v] = [i / n, (i + 1) / n];
+    const x = (k: number) => (-w / 2) * (1 - k) ** 1.15;
+    g.quadraticCurveTo(x(u) - w * 0.07, h * (u + 0.09), x(u) - w * 0.035, h * (u + 0.2));
+    g.lineTo(x(v), h * v);
+  }
+  for (let i = n; i > 0; i--) {
+    const [u, v] = [i / n, (i - 1) / n];
+    const x = (k: number) => (w / 2) * (1 - k) ** 1.15;
+    g.lineTo(x(v) + w * 0.035, h * (v + 0.2));
+    g.quadraticCurveTo(x(v) + w * 0.07, h * (v + 0.09), x(v), h * v);
+    void u;
+  }
+  return new THREE.ExtrudeGeometry(g, { depth: 0.3, bevelEnabled: true, bevelSize: 0.03, bevelThickness: 0.04, bevelSegments: 1 });
+};
+
+const Gate = ({ color }: { color: string }) => {
+  const gables = useMemo(() => [flameGable(2.5, 1.9), flameGable(1.9, 1.7), flameGable(1.5, 1.5)], []);
+  const white = <meshStandardMaterial color={color} roughness={0.92} />;
+  return (
+    <group position={[0, 0, 10.9]} scale={[0.84, 0.92, 1]}>
+      {[-0.92, 0.92].map((x) => (
+        <group key={x}>
+          <mesh position={[x, 0.95, 0]}><boxGeometry args={[0.44, 1.9, 0.9]} />{white}</mesh>
+          <mesh position={[x, 1.92, 0]}><boxGeometry args={[0.6, 0.14, 1.04]} />{white}</mesh>
+          <mesh position={[x, 0.1, 0]}><boxGeometry args={[0.62, 0.2, 1.06]} />{white}</mesh>
+        </group>
+      ))}
+      <mesh position={[0, 1.86, 0]}><boxGeometry args={[1.5, 0.3, 0.8]} />{white}</mesh>
+      <mesh position={[0, 0.86, -0.2]}><planeGeometry args={[1.45, 1.75]} /><meshBasicMaterial color="#0B0908" /></mesh>
+      {[0, 1, 2, 3].map((i) => <mesh key={i} position={[0, 0.1 + i * 0.16, 0.1 - i * 0.1]}><boxGeometry args={[1.36, 0.2, 0.3]} /><meshStandardMaterial color={color} roughness={1} /></mesh>)}
+      {gables.map((g, i) => <mesh key={i} geometry={g} position={[0, 1.96 + i * 0.95, 0.1 - i * 2.1]}>{white}</mesh>)}
+      {[1, 2, 3, 4, 5].map((i) => <mesh key={i} position={[0, 0.9 + i * 0.5, -i * 1.05]}><boxGeometry args={[1.5, 1.6, 1.1]} />{white}</mesh>)}
+    </group>
+  );
 };
 
 export const WhitePagoda = ({ shot, t }: SetProps) => {
@@ -991,26 +1086,24 @@ export const WhitePagoda = ({ shot, t }: SetProps) => {
   const T = shot.eventAt ?? 1.2;
   const s = quake ? Math.max(0, t - T) : 0;
   const drop = Math.min(1, (s * 0.62) ** 2);
-  const walls = useMemo(() => Array.from({ length: 7 }, (_, i) => waveWall(9 - i * 0.95, 0.62, 30 - i * 3)), []);
-  const white = <meshStandardMaterial color={cold ? "#9FB0B0" : "#C2B49E"} roughness={0.92} side={THREE.DoubleSide} />;
-  const lamp: P3 = [-3.2, 0.7, 11];
+  const plaster = cold ? "#A9B8B8" : "#CDBFA8";
+  const white = <meshStandardMaterial color={plaster} roughness={0.92} />;
+  const lamp: P3 = [-3.4, 0.7, 13.6];
   return (
     <>
       <Evening cold={cold} near={26} far={110} sun={[-26, 14, -90]} size={70} />
       <mesh rotation={[-Math.PI / 2, 0, 0]}><planeGeometry args={[300, 300]} /><meshStandardMaterial color={c.ground} roughness={1} /></mesh>
       <Shade at={[0, 0.03, 0]} size={30} k={0.7} />
-      {walls.map((g, i) => {
-        const fall = i > 2 ? drop * (i - 2) * 0.52 : 0;
+      {TERRACES.map((k, i) => {
+        const fall = i > 2 ? drop * (i - 2) * 0.36 : 0;
         return (
-          <group key={i} position={[drop * (i > 2 ? 0.16 * i * Math.sin(i) : 0), i * 0.72 - fall, 0]} rotation={[drop * (i > 2 ? 0.03 * i : 0), 0, drop * (i > 2 ? -0.035 * i : 0)]}>
-            <mesh geometry={g}>{white}</mesh>
-            <mesh position={[0, 0.66, 0]} rotation={[-Math.PI / 2, 0, 0]}><circleGeometry args={[8.8 - i * 0.95, 64]} />{white}</mesh>
+          <group key={i} position={[drop * (i > 2 ? 0.12 * i * Math.sin(i) : 0), i * RISE - fall, 0]} rotation={[drop * (i > 2 ? 0.02 * i : 0), 0, drop * (i > 2 ? -0.026 * i : 0)]}>
+            <Terrace {...k} color={plaster} />
           </group>
         );
       })}
-      <group position={[drop * 2.2, 5 - drop * 4.4, drop * 1.2]} rotation={[drop * 0.35, 0, -drop * 0.9]}><Stupa at={[0, 0, 0]} s={1.02} color={cold ? "#C2CFCF" : "#DDD2BE"} /></group>
-      <mesh position={[0, 1.1, 8.9]}><boxGeometry args={[1.7, 2.2, 0.8]} />{white}</mesh>
-      <mesh position={[0, 0.85, 9.32]}><planeGeometry args={[0.75, 1.6]} /><meshBasicMaterial color="#080506" /></mesh>
+      <group position={[drop * 1.5, 7 * RISE - drop * 3.1, drop * 0.9]} rotation={[drop * 0.24, 0, -drop * 0.62]}><Drum color={plaster} /></group>
+      <Gate color={plaster} />
       {quake && Array.from({ length: 60 }, (_, i) => {
         const u = s - rnd(i) * 1.5;
         if (u <= 0) return null;
@@ -1020,7 +1113,7 @@ export const WhitePagoda = ({ shot, t }: SetProps) => {
         return <mesh key={i} position={[Math.cos(a) * d, Math.max(0.15 + Math.max(0, (9 - d) * 0.45), y), Math.sin(a) * d]} rotation={[u * 4 * rnd(i), u * 3, i]}><boxGeometry args={[0.25 + 0.5 * rnd(i + 8), 0.2 + 0.25 * rnd(i + 3), 0.3]} />{white}</mesh>;
       })}
       <Dust s={s - 0.5} r={4} reach={8} n={40} y={1.2} color={cold ? "#9DB4B4" : "#CDB79A"} />
-      {shot.people !== false && [[-2.6, 12.4], [2.4, 12.8]].map(([x, z], i) => <Man key={i} at={[x, 0, z]} s={0.62} turn={Math.PI} />)}
+      {shot.people !== false && [[-2.7, 14.4], [2.6, 14.9]].map(([x, z], i) => <Man key={i} at={[x, 0, z]} s={0.62} turn={Math.PI} />)}
       <pointLight position={[6, 8, 19]} color={cold ? "#CFE6E8" : "#FFE6CC"} intensity={200} distance={44} decay={1.6} />
       <Mist t={t} color={c.haze} y={0.5} n={14} z0={-14} z1={-60} size={26} spread={40} opacity={0.08} />
       <Lamp at={lamp} t={t} power={16} size={1.8} hidden={shot.hideLamp} />

@@ -192,6 +192,16 @@ json.dump(episode, open(f'{OUT}/episode.json', 'w', encoding='utf-8'), ensure_as
 json.dump({'durationSec': round(total, 3), 'voice': timings.get('voice'), 'cues': cues, 'music': music, 'hushes': hushes}, open(f'{OUT}/mix.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 if captions:
     open(f'{OUT}/captions.srt', 'w', encoding='utf-8').write('\n'.join(f'{i}\n{stamp(c["start"])} --> {stamp(c["end"])}\n{c["text"]}\n' for i, c in enumerate(captions, 1)))
+# Lines for the video's description. CC BY asks for the author, the licence, a link and a word on changes.
+owed = []
+for name in sorted({os.path.basename(f) for f in used_files(shots)} | {os.path.basename(f) for f in used_files(plan.get('thumb', {}))}):
+    a = assets[name]
+    if 'own work' not in a['licence']:
+        owed.append(f'{a.get("author", "unknown")} ({a["licence"]}{"" if re.search("public domain|CC0", a["licence"], re.I) else ", cropped and recoloured"}): {a["source"]}')
+owed += sorted({f'{sounds[r].get("author", "")} ({sounds[r]["licence"]}): {sounds[r]["source"]}'
+                for r in {c['role'] for c in cues} | {m['role'] for m in music}
+                if r in sounds and not re.search('own work|CC0', sounds[r].get('licence', ''), re.I)})
+open(f'{OUT}/credits.txt', 'w', encoding='utf-8').write('\n'.join(owed) + '\n')
 kinds = {}
 for s in shots:
     kinds[s['type']] = kinds.get(s['type'], 0) + 1

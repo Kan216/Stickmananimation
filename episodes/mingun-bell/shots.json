@@ -4560,11 +4560,48 @@
    ]
   },
   {
-   "id": "l04",
+   "id": "l04a",
    "say": 58,
    "part": [
     0,
-    0.56
+    0.32
+   ],
+   "type": "photo",
+   "src": "mystery/mingun-bell/Hsinbyume_Mya_Thein_Dan_Pagoda_-_2014.01_-_panoramio.jpg",
+   "mode": "full",
+   "focus": [
+    0.49,
+    0.42
+   ],
+   "zoom": [
+    1.06,
+    1.16
+   ],
+   "tone": "cold",
+   "in": "cut",
+   "evidence": "record",
+   "credit": "ဓာတ်ပုံ အစစ် · ၂၀၁၄ · rheins · CC BY 3.0",
+   "text": [
+    {
+     "text": "မပြိုခင် ၁၁ နှစ်",
+     "at": 0.35,
+     "hot": true
+    }
+   ],
+   "textPos": "upper-left",
+   "sfx": [
+    {
+     "role": "wind",
+     "at": 0
+    }
+   ]
+  },
+  {
+   "id": "l04",
+   "say": 58,
+   "part": [
+    0.32,
+    0.64
    ],
    "type": "world",
    "set": "white-pagoda",
@@ -4574,23 +4611,23 @@
    "evidence": "record",
    "eventAt": "@ပြိုကျ-0.6",
    "shake": {
-    "at": 0.4,
-    "dur": 4
+    "at": 0,
+    "dur": 3.4
    },
    "camera": {
     "from": [
-     -10.5,
-     2.6,
+     -9.5,
+     2.2,
      27
     ],
     "to": [
-     -9,
-     2.8,
-     24.5
+     -8.4,
+     2.4,
+     25
     ],
     "look": [
-     -3.4,
-     4.6,
+     -3.6,
+     5,
      0
     ]
    },
@@ -4606,7 +4643,7 @@
    "sfx": [
     {
      "role": "quake",
-     "at": 0.2
+     "at": 0
     },
     {
      "role": "stone-break",
@@ -4623,7 +4660,7 @@
    "id": "l05",
    "say": 58,
    "part": [
-    0.56,
+    0.64,
     1
    ],
    "type": "world",

@@ -57,3 +57,8 @@ side of the crown, and an iron shackle over the beam.
   https://commons.wikimedia.org/wiki/File:Mingun_Bell.JPG (looked at only, not used)
 
 No picture from before 1839 was found, so the unbroken pillars are a reconstruction.
+
+The white pagoda (Hsinbyume, Myatheindan) follows photographs of 2006 and 2014, before it fell in
+2025: seven terraces with waving rails, a round drum and a gilded spire.
+https://commons.wikimedia.org/wiki/File:Hsinbyume_(Mya_Thein_Dan)_Pagoda_-_2014.01_-_panoramio.jpg
+(rheins, CC BY 3.0, shot l04a)

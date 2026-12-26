@@ -114,8 +114,8 @@ one lit subject on the right. `render.py <slug> --thumb` draws it. Look at it at
   belongs to the stickman channel and would publish there.
 - The channel is not connected yet. When the user gives access, sign in to that token path,
   and after the first private upload ask the user to confirm it is on the right channel.
-- Show the title (100 characters at most, counted), description with picture and music
-  credits, tags, thumbnail and time, and wait for a yes before every upload.
+- Show the title (100 characters at most, counted), description with the credits from
+  `public/mystery/<slug>/credits.txt`, tags, thumbnail and time, and wait for a yes before every upload.
 - `captions.srt` is made with every build. The upload tool does not send captions; the user can add
   the file in YouTube Studio.
 - Ask once whether this channel marks its videos as altered or synthetic, and follow it.
