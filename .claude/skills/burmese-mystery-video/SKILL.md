@@ -1,11 +1,11 @@
 ---
 name: burmese-mystery-video
-description: Makes a complete video for the Burmese mystery documentary channel from a 5-10 minute voice-over - research and fact check, sentence timing, shot plan, cinematic scenes (Remotion, Three.js, HyperFrames), licensed music and sound effects, mix, render, thumbnail and YouTube schedule. Use it whenever the user sends a voice-over, script or topic for the mystery channel, says "mystery video", "Magnates Media style" or "documentary style", or asks to change the look, shots, sound or thumbnail of a mystery episode. This is a different channel from the stickman "What if" explainers, which use the burmese-explainer skills.
+description: Makes a complete video for the Burmese mystery documentary channel from a script or a 5-10 minute voice-over - Burmese narration (Nara), research and fact check, sentence timing, shot plan, cinematic scenes (Remotion, Three.js, HyperFrames), licensed music and sound effects, mix, render, thumbnail and YouTube schedule. Use it whenever the user sends a voice-over, script or topic for the mystery channel, says "mystery video", "Magnates Media style" or "documentary style", or asks to change the look, shots, sound or thumbnail of a mystery episode. This is a different channel from the stickman "What if" explainers, which use the burmese-explainer skills.
 ---
 
 # Burmese mystery documentary
 
-The user gives a voice-over. You make everything else, up to a video ready to schedule.
+The user gives a script or a voice-over. You make everything else, up to a video ready to schedule.
 
 The channel tells true mysteries in Burmese with the drive of a business documentary in the
 Magnates Media manner: a cold open, evidence shown rather than described, constant movement,
@@ -26,20 +26,23 @@ Keep apart from the stickman channel: its files (`src/remotion/`, `examples/`, t
 
 `episodes/style-test/` is a small worked example that uses nearly every shot type.
 
-In a new session, run `npm ci` first. `transcribe.py` also needs `pip install faster-whisper` and
-access to huggingface.co.
+In a new session, run `npm ci` first. `speak.py` and `transcribe.py`
+(`pip install faster-whisper`) download models from huggingface.co and us.aws.cdn.hf.co.
 
 ## Steps
 
-Two points need the user: approval of the still frames before the full render, and approval
+Three points need the user: approval of a generated voice, approval of the still frames before the full render, and approval
 of the upload. Do the rest without stopping.
 
 ### 1. Voice and script
+- With a script and no recording: `speak.py <slug> --voice ko-banyar` reads it aloud and writes
+  the exact timings, so skip `align.py`. Read `references/voice.md` first. Send the user the
+  audio and wait for their yes before planning shots; every picture is timed from it.
 - Ask for the script text with the voice-over if it did not come. It decides how good
   everything after it is: every picture is timed from it.
 - With a script: save it as `episodes/<slug>/script-my.txt`, blank line between paragraphs.
-- Without one: `transcribe.py <slug> <voice>` writes a Whisper draft. Whisper is weak in
-  Burmese, so correct the draft against the topic and context, then show the user the parts
+- Without one: `transcribe.py <slug> <voice>` writes a Whisper draft. Whisper is very weak in
+  Burmese, often giving only Latin letters, so ask for the text again before using it. Correct the draft against the topic and context, then show the user the parts
   marked `??` and any names, places and years before building on them.
 - `align.py <slug> <voice>` times each sentence. It lists sentences read at an odd pace;
   those usually mean the text and the recording differ there. Aim for an empty list.
