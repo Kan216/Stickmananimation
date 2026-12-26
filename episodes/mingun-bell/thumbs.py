@@ -1,8 +1,8 @@
 """Three thumbnail ideas for the Mingun bell, built from Bourne & Shepherd's 1873 photograph (public domain).
 
-    python3 episodes/mingun-bell/thumbs.py [A|B|C]    ->  out/mystery/mingun-bell/thumbnail-a.png ...
+    python3 episodes/mingun-bell/thumbs.py [A1|A2|A3|B|C]    ->  out/mystery/mingun-bell/thumbnail-a1.png ...
 
-For another episode copy this file: trace the new subject (BODY and the rest) and change A, B, C.
+For another episode copy this file: trace the new subject (BODY and the rest) and change the ideas at the end.
 scene, text and slab carry the channel's thumbnail look."""
 import sys, math
 import numpy as np, cv2
@@ -140,13 +140,20 @@ def slab(im,s,size,xy,rot=0,bg=('#ff2a1a','#c40d08'),fg='#ffffff',pad=(46,30),ed
     d=ImageDraw.Draw(lay); d.text((o[0]+4,o[1]+6),s,font=f,fill='#5a0000'); d.text(o,s,font=f,fill=fg)
     lay=lay.rotate(rot,Image.BICUBIC,expand=True); im.alpha_composite(lay,(int(xy[0]-m),max(0,int(xy[1]-lay.height/2)))); return im
 
-def A():
-    s,ox,oy=1.66,434,540; gc=((1222-ox)*s,(760-oy)*s)
+def A(lines):
+    """The bell lit from behind. The lines read on as one sentence: size, colour and place of each below."""
+    s,ox,oy=1.66,418,540; gc=((1222-ox)*s,(760-oy)*s)
     d=np.hypot((xx-gc[0])/1.25,yy-gc[1]+60)
     sky=ramp(np.clip(1-d/980,0,1)**1.25,[(0,'#02131c'),(.35,'#07505f'),(.62,'#e0801c'),(.82,'#ffc648'),(1,'#fff6c8')])+rays(gc[0],gc[1]-60)[...,None]*hexc('#ffcf70')*.5
     o,_,_=scene(s,ox,oy,sky,COLD,gc,'#ff9a22',struct_gain=.8,left_dark=.6,haze=.62); o=dust(o,'#ffc860'); im=fin(o)
-    im=text(im,'တန် ၉၀',440,(50,350),('#fff36b','#ffb400'),rot=4,stroke=32,extrude=24,maxw=940)
-    return slab(im,'ဘယ်လို ချီမလဲ?',146,(56,838),rot=4)
+    for words,look,size,x,y,room in lines:
+        if look=='label': im=slab(im,words,size,(x,y),rot=4)
+        else: im=text(im,words,size,(x,y),('#fff36b','#ffb400') if look=='gold' else ('#ffffff','#f1eadc'),rot=4,stroke=max(16,size//13),extrude=max(12,size//18),maxw=room)
+    return im
+
+A1=[('တန် ၉၀','gold',380,40,235,830),('ခေါင်းလောင်းကြီးကို','white',205,40,592,940),('ဘယ်လို ချိတ်ဆွဲခဲ့သလဲ?','label',112,56,880,0)]
+A2=[('ဝန်ချီစက် မရှိဘဲ','white',205,40,200,860),('တန် ၉၀ ကို','gold',350,40,535,920),('ဘယ်လို တင်ခဲ့ကြသလဲ?','label',118,56,880,0)]
+A3=[('တန် ၉၀','gold',380,40,235,830),('ခေါင်းလောင်းကြီးရဲ့','white',205,40,592,940),('လျှို့ဝှက်ချက်','label',165,56,875,0)]
 
 def cracks(cx,cy,seed=5):
     """Gaps in the ground: wide at the bell, closing as they run out towards us."""
@@ -198,6 +205,6 @@ def Cc():
     im=text(im,'ဒီဂဏန်း',300,(45,300),('#fff36b','#ffb400'),rot=4,stroke=28,extrude=20,maxw=760)
     return slab(im,'ဘာလဲ?',250,(70,740),rot=4)
 
-for n,fn in (('A',A),('B',B),('C',Cc)):
-    if len(sys.argv)>1 and n not in sys.argv[1]: continue
+for n,fn in (('A1',lambda:A(A1)),('A2',lambda:A(A2)),('A3',lambda:A(A3)),('B',B),('C',Cc)):
+    if len(sys.argv)>1 and n!=sys.argv[1]: continue
     im=fn().convert('RGB').resize((1280,720),Image.LANCZOS); im.save(f'{T}{n.lower()}.png')

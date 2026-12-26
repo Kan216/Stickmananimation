@@ -109,8 +109,12 @@ check the licence allows changes). `episodes/mingun-bell/thumbs.py` is the worke
 
 - One huge subject on the right, cut out, coloured hot, with a light behind it. Everything else is
   one cold or dark colour. A person beside it gives the scale.
-- Two to four words on the left in Noto Sans Myanmar Black: yellow with a thick black outline and
-  drop, on a slight slant. The question goes in a red label with a white edge.
+- The words on the left are **one complete, natural sentence or phrase** that reads on from line to
+  line, with its particles (ကို, ရဲ့), close to the narration's own wording. The user turned down
+  "တန် ၉၀ / ဘယ်လို ချီမလဲ?": cut into pieces, it read as fragments and its meaning changed. Three
+  short lines at most, close together.
+- Noto Sans Myanmar Black on a slight slant with a thick black outline and drop: the number or key
+  word large in yellow, the joining words white, the ending in a red label with a white edge.
 - Make three ideas that each open a different question from the narration, and let the user choose.
 - Real people in old photos: change colour only, and never place them in an event they were not at.
 - Look at each at 1280 and at 246 pixels wide. Under 2 MB. Keep the bottom-right corner free of
