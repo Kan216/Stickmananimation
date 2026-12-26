@@ -1,5 +1,5 @@
 // Renders the frames listed in <out>/jobs.json with one bundle and one browser.
-import { readFileSync, existsSync, readdirSync } from "node:fs";
+import { existsSync, readFileSync, readdirSync, rmSync, unlinkSync } from "node:fs";
 import { createRequire } from "node:module";
 import path from "node:path";
 const require = createRequire(path.join(process.cwd(), "package.json"));
@@ -14,7 +14,15 @@ const local = existsSync(root) ? readdirSync(root).filter((d) => /^chromium_head
 const browserExecutable = process.env.REMOTION_BROWSER_EXECUTABLE ?? local ?? null;
 const chromiumOptions = { gl: "swangle" };
 const envVariables = { REMOTION_EPISODE: process.env.REMOTION_EPISODE };
-const serveUrl = await bundle({ entryPoint: path.resolve("src/mystery/index.ts") });
+// Link to public/ instead of copying it, and remove the bundle afterwards: copies of the sound and pictures
+// are over half a gigabyte each and once filled the disk in the middle of a render.
+const serveUrl = await bundle({ entryPoint: path.resolve("src/mystery/index.ts"), symlinkPublicDir: true });
+process.on("exit", () => {
+  if (!path.basename(serveUrl).startsWith("remotion-webpack-bundle-")) return;
+  if (existsSync(path.join(serveUrl, "public"))) unlinkSync(path.join(serveUrl, "public")); // the link, never what it points to
+  rmSync(serveUrl, { recursive: true, force: true });
+});
+for (const signal of ["SIGINT", "SIGTERM"]) process.on(signal, () => process.exit(1));
 const browser = await openBrowser("chrome", { browserExecutable, chromiumOptions });
 const composition = await selectComposition({ serveUrl, id: "Episode", puppeteerInstance: browser, browserExecutable, chromiumOptions, envVariables });
 const queue = [...jobs];
