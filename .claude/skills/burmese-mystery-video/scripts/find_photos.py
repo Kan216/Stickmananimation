@@ -9,23 +9,30 @@
 #
 # The site asks for one request at a time and limits busy addresses, so this waits when told to.
 # Needs commons.wikimedia.org and upload.wikimedia.org in the environment's allowed hosts.
-import html, json, os, re, subprocess, sys, tempfile, time, urllib.parse
+import html, json, os, re, shutil, subprocess, sys, tempfile, time, urllib.parse
 
 slug, what, names = sys.argv[1], sys.argv[2], sys.argv[3:]
 LIST = f'out/mystery/{slug}/photos.json'
 SIZES = [1920, 1280, 960, 500]  # the site only serves its standard widths
+# The robot policy asks for a way to reach whoever runs this. Only ever an address the user agreed to share.
+AGENT = 'video-research/1.0' + (f' ({os.environ["PHOTO_CONTACT"]})' if os.environ.get('PHOTO_CONTACT') else '')
 os.makedirs(os.path.dirname(LIST), exist_ok=True)
 found = json.load(open(LIST, encoding='utf-8')) if os.path.exists(LIST) else {}
 
 
 def fetch(url, out):
-    head = tempfile.mktemp()
+    head, body = tempfile.mktemp(), tempfile.mktemp()  # a refusal must not be left looking like a picture
     for _ in range(12):
-        p = subprocess.run(['curl', '-sS', '-m', '60', '-A', 'video-research/1.0', '-D', head, '-o', out,
+        p = subprocess.run(['curl', '-sS', '-m', '60', '-A', AGENT, '-D', head, '-o', body,
                             '-w', '%{http_code}', url], capture_output=True, text=True)
         if p.stdout == '200':
+            shutil.move(body, out)
             time.sleep(3)
             return True
+        if os.path.exists(body) and 'robot policy' in open(body, encoding='utf-8', errors='replace').read(20000):
+            sys.exit('  The site says these requests do not follow its robot policy (https://w.wiki/4wJS).\n'
+                     '  Do not retry. Ask the user to download the picture, or for a contact address they\n'
+                     '  agree to share with the site, and set it in PHOTO_CONTACT.')
         if p.stdout != '429':
             print('  refused:', p.stdout, p.stderr.strip()[:120])
             return False
