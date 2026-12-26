@@ -33,3 +33,7 @@ export const rnd = (n: number) => {
 const MY = "၀၁၂၃၄၅၆၇၈၉";
 export const myNum = (n: number) =>
   Math.round(n).toLocaleString("en-US").replace(/\d/g, (d) => MY[Number(d)]);
+
+/** Roughly how wide a line is in the display face, in ems. Measured from the font: marks above and below take no width. */
+export const emWidth = (text: string) =>
+  [...text].reduce((n, c) => n + (/[\u102D-\u1030\u1032-\u1037\u1039\u103A\u103D\u103E]/.test(c) ? 0 : c === " " ? 0.34 : "းာြျေ".includes(c) ? 0.4 : "ခဂငစဎဒဓပဖဗမရဝဏ၀၁၂၃၄၅၆၇၈၉".includes(c) ? 0.63 : 0.97), 0);

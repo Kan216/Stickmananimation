@@ -34,14 +34,15 @@ export const Thumb = ({ episode }: { episode: Episode | null }) => {
   if (!thumb) return null;
   return (
     <AbsoluteFill style={{ backgroundColor: C.lacquer }}>
-      <AbsoluteFill style={{ width: 1920, height: 1080, scale: "0.66667", transformOrigin: "0 0" }}>
+      {/* Brighter than the film: it has to be seen at the size of a stamp. */}
+      <AbsoluteFill style={{ width: 1920, height: 1080, scale: "0.66667", transformOrigin: "0 0", filter: "brightness(1.45) saturate(1.12) contrast(1.05)" }}>
         {thumb.src ? (
           <Img src={staticFile(thumb.src)} style={{ width: 1920, height: 1080, objectFit: "cover" }} />
         ) : thumb.world ? (
           <World shot={{ id: "thumb", start: 0, end: 6, type: "world", ...thumb.world }} frozenAt={thumb.worldTime ?? 3} sharp={1} />
         ) : null}
       </AbsoluteFill>
-      <AbsoluteFill style={{ background: "linear-gradient(90deg, rgba(8,4,3,0.88) 0%, rgba(8,4,3,0.55) 38%, transparent 62%)" }} />
+      <AbsoluteFill style={{ background: "linear-gradient(90deg, rgba(8,4,3,0.86) 0%, rgba(8,4,3,0.5) 36%, transparent 58%)" }} />
       <div style={{ position: "absolute", left: 56, top: 0, bottom: 0, display: "flex", flexDirection: "column", justifyContent: "center" }}>
         {thumb.hook.map((l, i) => (
           <div key={l} style={{ fontFamily: F.display, fontWeight: 900, fontSize: sizes?.[i] ?? 0, lineHeight: 1.6, marginTop: i ? 22 : 0, whiteSpace: "nowrap", color: i === (thumb.hotLine ?? thumb.hook.length - 1) ? C.leaf : C.bone, textShadow: "0 6px 26px #000, 0 2px 5px #000", WebkitTextStroke: "10px #0A0504", paintOrder: "stroke fill" }}>{l}</div>

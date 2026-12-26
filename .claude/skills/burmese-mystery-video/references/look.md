@@ -26,6 +26,6 @@ What the reference style (Magnates Media) contributes is method, not appearance:
 camera movement, evidence as objects, words landing on the beat, chapters with their own
 music. Do not copy its graphics, fonts, music or footage.
 
-To add a place, write it in `World.tsx` as a function of time only, with seeded randomness
+To add a place, write it in a file in `shots/places/` as a function of time only, with seeded randomness
 (`rnd`), and add it to `SETS`. Give it a near, middle and far layer, mist between them, and one
 lamp. Check it at three moments.

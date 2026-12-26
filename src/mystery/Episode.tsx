@@ -48,7 +48,7 @@ export const Episode = ({ episode }: { episode: EpisodeData | null }) => {
               <Entrances kind={shot.in} next={shots[i + 1]?.in}>
                 <Picture shot={shot} />
                 <Vignette amount={shot.type === "kinetic" ? 0.35 : 0.6} />
-                {shot.text && <PictureText lines={shot.text} pos={shot.textPos} />}
+                {shot.text && <PictureText lines={shot.text} pos={shot.textPos} tone={shot.tone} />}
                 <Labels shot={shot} />
               </Entrances>
             </ShotDurProvider>

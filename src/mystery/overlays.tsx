@@ -32,7 +32,7 @@ export const Vignette = ({ amount = 0.6 }: { amount?: number }) => (
 );
 
 /** One phrase coming into focus. Never split Burmese below a whole phrase: stacked marks break. */
-export const Phrase = ({ line, size, weight = 900, base = C.bone }: { line: TextLine; size: number; weight?: number; base?: string }) => {
+export const Phrase = ({ line, size, weight = 900, base = C.bone, shadow }: { line: TextLine; size: number; weight?: number; base?: string; shadow?: string }) => {
   const { t } = useShot();
   const k = ramp(t, line.at ?? 0, 0.45);
   return (
@@ -45,6 +45,7 @@ export const Phrase = ({ line, size, weight = 900, base = C.bone }: { line: Text
         fontSize: size,
         lineHeight: 1.62,
         color: line.hot ? C.leaf : base,
+        textShadow: shadow,
         opacity: k,
         translate: `0px ${mix(size * 0.16, 0, k)}px`,
         filter: k < 1 ? `blur(${mix(10, 0, k)}px)` : undefined,
@@ -63,16 +64,17 @@ const POS = {
 } as const;
 
 /** Large words over a picture, with a soft shadow bed so they stay readable. */
-export const PictureText = ({ lines, pos = "lower-left" }: { lines: TextLine[]; pos?: keyof typeof POS }) => {
+export const PictureText = ({ lines, pos = "lower-left", tone }: { lines: TextLine[]; pos?: keyof typeof POS; tone?: Tone }) => {
   const { t } = useShot();
   const bed = ramp(t, Math.max(0, (lines[0].at ?? 0) - 0.2), 0.6);
   const [bx, by] = pos === "centre" ? [50, 50] : [pos.endsWith("left") ? 20 : 80, pos.startsWith("lower") ? 82 : 18];
   return (
     <AbsoluteFill>
-      <AbsoluteFill style={{ opacity: bed, background: `radial-gradient(ellipse 62% 46% at ${bx}% ${by}%, rgba(6,3,3,0.78), transparent 100%)` }} />
+      {/* Multiplied, so a lamp or a sun under the bed dims in its own colour and does not turn grey. */}
+      <AbsoluteFill style={{ opacity: bed, mixBlendMode: "multiply", background: `radial-gradient(ellipse 62% 46% at ${bx}% ${by}%, ${tone === "cold" ? "rgba(8,22,28,0.86)" : "rgba(52,20,9,0.86)"}, transparent 100%)` }} />
       <div style={{ position: "absolute", display: "flex", flexDirection: "column", ...POS[pos] }}>
         {lines.map((l, i) => (
-          <Phrase key={i} line={l} size={l.hot ? 112 : 76} weight={l.hot ? 900 : 500} />
+          <Phrase key={i} line={l} size={l.hot ? 112 : 76} weight={l.hot ? 900 : 500} shadow="0 3px 10px rgba(6,3,3,0.85), 0 0 46px rgba(6,3,3,0.8)" />
         ))}
       </div>
     </AbsoluteFill>

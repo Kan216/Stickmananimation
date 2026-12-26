@@ -58,7 +58,8 @@ support: no invented quotes, no guilt a court has not found.
 Write `episodes/<slug>/shots.json`. Read `references/shot-plan.md` first; it has every field
 and how to pace a story. In short: a new picture every 3-6 seconds, each showing what the
 sentence says, and an opening 20 seconds that asks a question the viewer needs answered.
-Build new 3D places in `src/mystery/shots/World.tsx` when the story has a place of its own.
+Build new 3D places in `src/mystery/shots/places/` when the story has a place of its own, from the
+pieces in `parts.tsx`, and list them in `World.tsx` and in `references/shot-plan.md`.
 A place made for the story is what makes an episode look expensive.
 
 ### 4. Pictures and sound
@@ -78,7 +79,9 @@ python3 $S/frames.py <slug> --at 0.3,0.9       # numbered sheets of stills
 ```
 Look at every sheet yourself, early and late in each shot: text over busy picture, labels on
 top of each other, empty halves, a figure cut by the frame, a subject that has not arrived or
-has already gone. Fix, then send the sheets to the user and wait for approval.
+has already gone. Fix, then send the sheets to the user and wait for approval. Sound cannot be judged
+from stills, so send a moving minute with them: mix, then `render.py <slug> --part a01-b02,f03-f11`
+writes `preview.mp4` from those shots, and the full render reuses them.
 
 ### 6. Mix, render, check
 ```

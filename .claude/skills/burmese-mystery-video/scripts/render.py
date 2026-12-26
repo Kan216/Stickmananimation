@@ -1,9 +1,11 @@
 # Renders a built episode and joins it with its sound.
 #   python3 .claude/skills/burmese-mystery-video/scripts/render.py <slug> [--draft] [--thumb] [--jobs-only]
+#                                                                         [--part a01-b02,f03-f11]
 #
 # Each shot is drawn to its own file in out/mystery/<slug>/shots/ and kept, so changing one
 # shot redraws one shot, and changing only the sound redraws nothing. Every shot is checked
-# for spoiled frames and drawn again if one is found. --draft is half size.
+# for spoiled frames and drawn again if one is found. --draft is half size. --part makes a
+# preview of those shots with their sound; the full render then has less left to draw.
 import hashlib, json, os, subprocess, sys, time
 import numpy as np
 
@@ -42,9 +44,10 @@ def source(top, skip=()):
 
 # A shot is redrawn when its own plan, its type's file, or anything every shot shares changes.
 SHOTS = 'src/mystery/shots'
-shared = source('src/mystery', skip=(SHOTS,)) + source('public/mystery-kit')
+shared = source('src/mystery', skip=(SHOTS, f'{SHOTS}/places')) + source('public/mystery-kit')
 FILE = {'world': 'World', 'map': 'Map', 'chapter': 'Words', 'kinetic': 'Words', 'number': 'Words', 'timeline': 'Words'}
 code = {f: shared + open(f'{SHOTS}/{f}.tsx', 'rb').read() for f in {*FILE.values(), 'Evidence'}}
+code['World'] += source(f'{SHOTS}/places')
 
 
 def files_in(node):
@@ -117,6 +120,13 @@ def spoiled(batch):
     return bad
 
 
+if '--part' in sys.argv:
+    ids, part = [s['id'] for s in shots], []
+    for r in sys.argv[sys.argv.index('--part') + 1].split(','):
+        a, _, b = r.partition('-')
+        part.append(shots[ids.index(a):ids.index(b or a) + 1])
+    shots = sum(part, [])
+
 SCALE, CRF = (0.5, 20) if draft else (1, 12)
 t0 = time.time()
 todo = [s for s in shots if not os.path.exists(s['done'])]
@@ -137,14 +147,28 @@ while todo:
         todo.append(s)
 if '--jobs-only' in sys.argv:
     raise SystemExit
+sound = f'public/mystery/{slug}/mix.wav'
+name = slug
+if '--part' in sys.argv:
+    import soundfile as sf
+    x, rate = sf.read(sound)
+    pieces = []
+    for p in part:
+        y = x[int(p[0]['from'] / fps * rate):int((p[-1]['to'] + 1) / fps * rate)].copy()
+        ramp = np.linspace(0, 1, int(0.06 * rate))[:, None]
+        y[:len(ramp)] *= ramp
+        y[-len(ramp):] *= ramp[::-1]
+        pieces.append(y)
+    sound, name = f'{OUT}/preview.wav', 'preview'
+    sf.write(sound, np.concatenate(pieces), rate, subtype='PCM_24')
 listing = f'{OUT}/shots.txt'
 open(listing, 'w').write(''.join(f"file '{s['done']}'\n" for s in shots))
-final = f'{OUT}/{slug}{"-draft" if draft else ""}.mp4'
-subprocess.run(['ffmpeg', '-v', 'error', '-y', '-f', 'concat', '-safe', '0', '-i', listing, '-i', f'public/mystery/{slug}/mix.wav', '-map', '0:v', '-map', '1:a',
+final = f'{OUT}/{name}{"-draft" if draft else ""}.mp4'
+subprocess.run(['ffmpeg', '-v', 'error', '-y', '-f', 'concat', '-safe', '0', '-i', listing, '-i', sound, '-map', '0:v', '-map', '1:a',
                 '-c:v', 'copy', '-c:a', 'aac', '-b:a', '320k', '-movflags', '+faststart', final], check=True)
 info = json.loads(subprocess.run(['ffprobe', '-v', 'error', '-count_packets', '-show_entries', 'format=duration,size:stream=codec_name,width,height,nb_read_packets', '-of', 'json', final], capture_output=True, text=True).stdout)
 v = info['streams'][0]
-want = shots[-1]['to'] + 1
+want = sum(s['to'] - s['from'] + 1 for s in shots)
 print(f'{final}: {v["width"]}x{v["height"]} {v["codec_name"]}, {v["nb_read_packets"]} frames (plan {want}), {float(info["format"]["duration"]):.2f} s, {int(info["format"]["size"]) / 1e6:.0f} MB, {time.time() - t0:.0f} s to make')
 if int(v['nb_read_packets']) != want:
     raise SystemExit('frame count does not match the plan')

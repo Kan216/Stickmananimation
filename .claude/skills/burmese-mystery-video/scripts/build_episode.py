@@ -31,8 +31,8 @@ timings = load(f'{OUT}/timings.json', {})
 sents = timings.get('sentences', [])
 runs = timings.get('runs', [])
 errors, notes = [], []
-CONTROL = {'say', 'dur', 'sfx', 'hush'}
-TIMED = {'at', 'sinkAt'}
+CONTROL = {'say', 'dur', 'sfx', 'hush', 'sequence'}
+TIMED = {'at', 'sinkAt', 'eventAt'}
 
 
 def speech(a, b):
@@ -59,21 +59,24 @@ def phrase_time(phrase, shot_id, first, last):
     return None
 
 
-def resolve(value, shot_id, start, say):
+def resolve(value, shot_id, start, say, length, spare):
     """'@phrase' or '@phrase+0.3' -> seconds from the start of the shot."""
     m = re.fullmatch(r'@(.+?)([+-]\d+(?:\.\d+)?)?', value)
     if not say:
         errors.append(f'{shot_id}: "{value}" needs a "say" range')
         return 0
     at = phrase_time(m.group(1), shot_id, *say)
-    return round(max(0, (at or start) - start + float(m.group(2) or 0)), 3)
+    at = round(max(0, (at or start) - start + float(m.group(2) or 0)), 3)
+    if at > length - spare:
+        errors.append(f'{shot_id}: "{value}" comes {at:.1f} s in, but the shot is {length:.1f} s long; too late to take in')
+    return at
 
 
-def walk(node, shot_id, start, say):
+def walk(node, *where):
     if isinstance(node, list):
-        return [walk(n, shot_id, start, say) for n in node]
+        return [walk(n, *where) for n in node]
     if isinstance(node, dict):
-        return {k: resolve(v, shot_id, start, say) if k in TIMED and isinstance(v, str) else walk(v, shot_id, start, say) for k, v in node.items()}
+        return {k: resolve(v, *where) if k in TIMED and isinstance(v, str) else walk(v, *where) for k, v in node.items()}
     return node
 
 
@@ -97,9 +100,9 @@ for i, p in enumerate(plan['shots']):
     if abs(start - clock) > 0.05:
         errors.append(f'{sid}: starts at {start:.2f} s but the shot before ends at {clock:.2f} s')
     start, clock = clock, end
-    body = walk({k: v for k, v in p.items() if k not in CONTROL | {'part'}}, sid, start, say)
+    body = walk({k: v for k, v in p.items() if k not in CONTROL | {'part'}}, sid, start, say, end - start, 0.8)
     shots.append({**body, 'start': round(start, 3), 'end': round(end, 3)})
-    for c in walk(p.get('sfx', []), sid, start, say):
+    for c in walk(p.get('sfx', []), sid, start, say, end - start, 0.2):
         cues.append({'shot': sid, 'role': c['role'], 'at': round(start + c.get('at', 0), 3), 'until': round(end, 3), 'gain': c.get('gain', 0)})
     if p.get('hush'):  # the music drops away for this long before the shot, and comes back on its first frame
         hushes.append({'from': round(max(0, start - p['hush']), 3), 'to': round(start, 3)})
@@ -159,7 +162,10 @@ for s, n in zip(shots, lens):
         pace.append(f'{s["id"]}: {n:.1f} s on one {s["type"]} picture; split it')
     if s['type'] in ('document', 'photo', 'clip', 'world') and not (s.get('credit') or s.get('recreated')):
         errors.append(f'{s["id"]}: say where the picture comes from ("credit") or mark it "recreated"')
+story = {p['id']: p.get('sequence') for p in plan['shots']}  # one event told in several shots may stay in one place
 for a, b, c in zip(shots, shots[1:], shots[2:]):
+    if story[a['id']] and story[a['id']] == story[b['id']] == story[c['id']]:
+        continue
     if a['type'] == b['type'] == c['type'] and a['type'] not in ('photo', 'clip'):
         pace.append(f'{a["id"]}-{c["id"]}: three {a["type"]} shots in a row')
 if len(plan['title']) > 100:

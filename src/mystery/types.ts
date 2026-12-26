@@ -75,7 +75,16 @@ export type NumberShot = ShotBase & {
 };
 export type WorldShot = ShotBase & {
   type: "world";
-  set: "river" | "pagodas" | "forest" | "underwater";
+  set: "river" | "pagodas" | "forest" | "underwater" | "glass" | "great-bell" | "foundry" | "crossing" | "canal" | "paya" | "tsar" | "white-pagoda" | "gramophone";
+  /** What a place is doing. great-bell: hung, fall, ground, bare, section, jacks, steel. foundry: offer.
+   *  canal: enter, rise, drain. paya: plain, ghost, build, quake. white-pagoda: plain, quake. */
+  state?: "hung" | "fall" | "ground" | "bare" | "section" | "jacks" | "steel" | "offer" | "enter" | "rise" | "drain" | "plain" | "ghost" | "build" | "quake";
+  /** When the thing this shot is about happens: the fall, the pour, the crack. */
+  eventAt?: number;
+  shake?: { at: number; dur: number; power?: number };
+  people?: boolean; // false leaves the figures out
+  chip?: boolean; // great-bell: a piece broken from the lip
+  rise?: [number, number]; // canal: how much of the rise this shot shows, 0 to 1
   subject?: "boat" | "raft-bell" | "bell" | "none";
   sinkAt?: number;
   /** Keep the light, hide the lamp and its post: for thumbnails where they would sit behind words. */

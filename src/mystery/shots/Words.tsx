@@ -1,9 +1,9 @@
 import type { CSSProperties } from "react";
 import { AbsoluteFill, Img, staticFile } from "remotion";
 import { C, F } from "../theme";
-import { INOUT, mix, myNum, OUT, ramp, useShot } from "../lib";
+import { emWidth, INOUT, mix, myNum, OUT, ramp, useShot } from "../lib";
 import { Lacquer, Phrase } from "../overlays";
-import type { ChapterShot, KineticShot, NumberShot, TimelineShot } from "../types";
+import type { ChapterShot, KineticShot, NumberShot, TextLine, TimelineShot } from "../types";
 
 const PANELS = 7;
 
@@ -55,7 +55,9 @@ export const Chapter = ({ shot }: { shot: ChapterShot }) => {
 /** Words that land as they are spoken, over torn gold leaf. */
 export const Kinetic = ({ shot }: { shot: KineticShot }) => {
   const { t, dur } = useShot();
-  const size = shot.size ?? 132;
+  // A row must fit beside the gold leaf (or across the frame when there is none).
+  const wide = (row: TextLine[]) => row.reduce((n, w) => n + emWidth(w.text) * (w.hot ? 1.22 : 1), 0) + 0.32 * (row.length - 1);
+  const size = Math.min(shot.size ?? 132, (shot.tone === "cold" ? 1600 : 1130) / Math.max(...shot.lines.map(wide)));
   return (
     <AbsoluteFill>
       <Lacquer tone={shot.tone} light={[0.3, 0.5]} />
@@ -80,8 +82,11 @@ export const Kinetic = ({ shot }: { shot: KineticShot }) => {
 export const NumberCount = ({ shot }: { shot: NumberShot }) => {
   const { t, dur } = useShot();
   const k = ramp(t, 0.2, shot.dur ?? 1.6, OUT);
+  const figures = myNum(shot.value);
+  const commas = figures.split(",").length - 1;
+  const size = Math.min(470, (1600 - 48 - emWidth(shot.unit ?? "") * 130) / ((figures.length - commas) * 0.66 + commas * 0.28));
   const digits: CSSProperties = {
-    gridArea: "1 / 1", fontFamily: F.display, fontWeight: 900, fontSize: 470, lineHeight: 1.45, padding: "0 0 0.35em", marginBottom: "-0.35em",
+    gridArea: "1 / 1", fontFamily: F.display, fontWeight: 900, fontSize: size, lineHeight: 1.45, padding: "0 0 0.35em", marginBottom: "-0.35em",
     backgroundImage: `url(${staticFile("mystery-kit/leaf.webp")}), linear-gradient(170deg, #F2BE5A, ${C.leaf} 45%, #A86C1C)`,
     backgroundSize: "1920px 1080px, 100% 100%", backgroundClip: "text", WebkitBackgroundClip: "text", color: "transparent",
   };

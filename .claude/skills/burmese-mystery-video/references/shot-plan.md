@@ -40,7 +40,9 @@ A shot takes its time from the narration:
 Shots must follow each other with no gap; the build stops if they do not.
 
 `at` inside a shot is seconds from the shot's start, or a phrase: `"@မြစ်ထဲ"` is when the
-narrator says it, `"@မြစ်ထဲ+0.2"` a little later. Use phrases: they survive a new recording.
+narrator says it, `"@မြစ်ထဲ+0.2"` a little later. Use phrases: they survive a new recording. The
+build stops when a phrase comes so late in its shot that nobody could read it: move the shot's
+`part`, or let the words arrive a little early with `-0.4`.
 
 ## Fields every shot can have
 
@@ -54,13 +56,15 @@ narrator says it, `"@မြစ်ထဲ+0.2"` a little later. Use phrases: they 
 - `text`: lines over the picture, `[{"text", "at", "hot"}]`; `textPos`: `lower-left`,
   `upper-left`, `lower-right`, `centre`. Put it where the picture is empty.
 - `sfx`: `[{"role", "at", "gain"}]`. Sounds marked `bed` in `sounds.json` run to the end of the shot.
+- `sequence`: the same name on shots that tell one event in one place, such as a bell being lifted.
+  They may then be more than two of a type in a row. Change the camera in each.
 - `hush`: seconds of near-silent music before this shot, such as `0.9` ahead of a reveal.
 
 ## Shot types
 
 | Type | Shows | Main fields |
 | --- | --- | --- |
-| `world` | A 3D place lit by one lamp | `set`: river, pagodas, forest, underwater; `subject`: boat, raft-bell, bell, none; `sinkAt`; `camera` {from, to, look} |
+| `world` | A 3D place lit by one lamp | `set` (see Places below), `camera` {from, to, look, lookTo}, `eventAt`, `shake` {at, dur, power}, `people`: false for an empty place |
 | `photo` | A real picture | `src`, `mode`: full or print, `focus` [x, y], `zoom` [a, b], `front` (cut-out for depth), `caption`, `natural` |
 | `clip` | Stock footage or a HyperFrames piece | `src`, `startFrom`, `natural` |
 | `document` | A page with the key line marked | `kind`, `masthead`, `date`, `headline`, `quote`, `mark` {text, at}, `scan` (a real scan) |
@@ -70,6 +74,23 @@ narrator says it, `"@မြစ်ထဲ+0.2"` a little later. Use phrases: they 
 | `number` | One figure that matters | `value`, `unit`, `label` |
 | `kinetic` | The line itself, when the words are the point | `lines` (rows of {text, at, hot}), `size` |
 | `chapter` | A folding manuscript opens on the title | `number`, `title` |
+
+### Places
+
+| `set` | What it is | Its own fields |
+| --- | --- | --- |
+| `river`, `pagodas`, `forest`, `underwater` | General scenery | `subject`: boat, raft-bell, bell, none; `sinkAt` |
+| `great-bell` | A giant bell and its frame | `state`: hung, fall (breaks at `eventAt`), ground (in grass; `chip`), bare (men pushing), section (cut open), jacks, steel |
+| `foundry` | Furnaces pouring into a mould | `state`: offer (jewels thrown in); `tone: cold` puts the fires out |
+| `crossing` | Two joined boats carry the bell | |
+| `canal` | The canal cut open to show the water | `state`: enter (dam closes at `eventAt`), rise (`rise` [a, b] shows part of the lift), drain |
+| `paya` | An unfinished giant brick pagoda | `state`: plain, build, ghost (gold outline of the planned height), quake |
+| `white-pagoda` | A white terraced pagoda | `state`: plain, quake |
+| `tsar`, `gramophone`, `glass` | A cracking bell in a fire; a record playing; a drinking glass that shatters | `eventAt` |
+
+`eventAt` is when the thing happens; a negative number means it has already happened. `rise`,
+`eventAt` and the camera let one place carry a whole sequence. Try a camera by drawing single
+frames, not by guessing: `frames.py <slug> --shots f06 --at 0.2,0.9`.
 
 `src`, `front` and `scan` are paths inside `public/`. `x` and `y` run from 0 to 1.
 
@@ -87,6 +108,6 @@ the stacked marks come apart.
 
 - 3-6 s for most shots; never over 7, or 9.5 for `world`, `map`, `board` and `timeline`, which
   move inside themselves.
-- Never three of the same type in a row (photos and clips excepted).
+- Never three of the same type in a row (photos, clips and a `sequence` excepted).
 - In the first 30 seconds, cut faster: 2-4 s.
 - One idea in cinnabar or gold per frame. If two things are hot, neither is.

@@ -1,6 +1,6 @@
 import { AbsoluteFill, Img, OffthreadVideo, staticFile } from "remotion";
 import { C, F } from "../theme";
-import { INOUT, mix, OUT, ramp, rnd, useShot } from "../lib";
+import { emWidth, INOUT, mix, OUT, ramp, rnd, useShot } from "../lib";
 import { Lacquer } from "../overlays";
 import type { BoardShot, ClipShot, DocumentShot, PhotoShot, Tone } from "../types";
 
@@ -194,6 +194,8 @@ export const Board = ({ shot }: { shot: BoardShot }) => {
         {shot.items.map((it, i) => {
           const a = ramp(t, it.at ?? i * 0.18, 0.5);
           const w = it.w ?? 660;
+          // Cards without a picture carry their words as large as the card allows.
+          const fit = (text: string, min: number, max: number) => (it.src ? min : Math.max(min, Math.min(max, (w - 84) / (emWidth(text) * 1.08))));
           return (
             <div
               key={it.id}
@@ -206,8 +208,8 @@ export const Board = ({ shot }: { shot: BoardShot }) => {
               }}
             >
               {it.src && <Img src={staticFile(it.src)} style={{ width: "100%", height: 350, objectFit: "cover", filter: GRADE }} />}
-              <div style={{ fontFamily: F.display, fontWeight: 900, fontSize: 68, lineHeight: 1.65 }}>{it.title}</div>
-              {it.note && <div style={{ fontFamily: F.text, fontWeight: 500, fontSize: 44, lineHeight: 1.85 }}>{it.note}</div>}
+              <div style={{ fontFamily: F.display, fontWeight: 900, fontSize: fit(it.title ?? "", 60, 116), lineHeight: 1.65 }}>{it.title}</div>
+              {it.note && <div style={{ fontFamily: F.text, fontWeight: 500, fontSize: fit(it.note, 44, 62), lineHeight: 1.85 }}>{it.note}</div>}
             </div>
           );
         })}
