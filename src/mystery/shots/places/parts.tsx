@@ -85,7 +85,8 @@ export const Lamp = ({ at, t, power = 26, size = 2.6, hidden = false }: { at: [n
       <sphereGeometry args={[0.07, 12, 12]} />
       <meshBasicMaterial color="#FFB95A" fog={false} />
     </mesh>
-    <Glow at={at} size={size} color="#FF9A3C" opacity={0.85 * flicker(t)} />
+    {/* A hidden lamp sits against walls: a full glow there overexposes to yellow-green. */}
+    <Glow at={at} size={size} color="#FF9A3C" opacity={(hidden ? 0.3 : 0.85) * flicker(t)} />
   </group>
 );
 
