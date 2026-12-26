@@ -43,3 +43,17 @@ casting yard and every person. The river line and the Sagaing Fault on the maps 
 11. https://en.wikipedia.org/wiki/Bell_of_Good_Luck
 12. https://en.wikipedia.org/wiki/List_of_heaviest_bells
 13. https://en.wikipedia.org/wiki/Bodawpaya
+
+## What the bell looks like
+
+The 3D bell follows photographs: straight sides with a flared lip, a stepped neck, a lion on each
+side of the crown, and an iron shackle over the beam.
+
+- 1873, Bourne & Shepherd: on low supports between cracked brick-and-plaster pillars, the logs still
+  overhead. https://commons.wikimedia.org/wiki/File:Mingun_Bell_1873.jpg (public domain, shot j04)
+- 1896, photographer unknown: on two iron columns with iron beams, the cracked pagoda behind.
+  https://commons.wikimedia.org/wiki/File:Mingun_Bell_1896.jpg (public domain, shot j07)
+- 2011: the rhyme and ၅၅၅၅၅ painted on the front.
+  https://commons.wikimedia.org/wiki/File:Mingun_Bell.JPG (looked at only, not used)
+
+No picture from before 1839 was found, so the unbroken pillars are a reconstruction.

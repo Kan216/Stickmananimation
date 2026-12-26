@@ -1,8 +1,10 @@
-import { AbsoluteFill } from "remotion";
+import { useEffect, useState } from "react";
+import { AbsoluteFill, continueRender, delayRender } from "remotion";
 import { ThreeCanvas } from "@remotion/three";
 import { useThree } from "@react-three/fiber";
 import * as THREE from "three";
 import { mix, ramp, useShot } from "../lib";
+import { fontsReady } from "../theme";
 import type { WorldShot } from "../types";
 import { Forest, Pagodas, River, Underwater } from "./places/Basics";
 import { BellFrame, Canal, Crossing, Foundry, Glass, Gramophone, Paya, Tsar, WhitePagoda } from "./places/Mingun";
@@ -36,7 +38,17 @@ const Rig = ({ pos, look, roll = 0 }: { pos: P3; look: P3; roll?: number }) => {
   return null;
 };
 
+/** Words painted on things are drawn once, so a scene waits for the fonts. */
+const useFonts = () => {
+  const [ready, setReady] = useState(false);
+  const [handle] = useState(() => delayRender("fonts for the scene"));
+  useEffect(() => { fontsReady.then(() => setReady(true)); }, []);
+  useEffect(() => { if (ready) continueRender(handle); }, [ready, handle]);
+  return ready;
+};
+
 export const World = ({ shot, frozenAt, sharp = 0.6 }: { shot: WorldShot; frozenAt?: number; sharp?: number }) => {
+  const ready = useFonts();
   const s = useShot();
   const t = frozenAt ?? s.t;
   const dur = frozenAt === undefined ? s.dur : 6;
@@ -52,6 +64,7 @@ export const World = ({ shot, frozenAt, sharp = 0.6 }: { shot: WorldShot; frozen
   const jolt = q && t > q.at ? (q.power ?? 1) * Math.min(1, (t - q.at) * 5) * Math.max(0, 1 - (t - q.at) / q.dur) : 0;
   const sway = (f: number, p: number) => jolt * (Math.sin(t * f + p) + 0.6 * Math.sin(t * f * 2.3 + p * 2)) * 0.09;
   for (const v of [pos, look]) { v[0] += sway(31, 0); v[1] += sway(37, 1.7); }
+  if (!ready) return null;
   return (
     <AbsoluteFill>
       <ThreeCanvas width={1920} height={1080} dpr={sharp} camera={{ fov: set.fov, near: 0.1, far: 320, position: pos }} gl={{ antialias: true, toneMapping: THREE.ACESFilmicToneMapping, toneMappingExposure: 1.5 }}>

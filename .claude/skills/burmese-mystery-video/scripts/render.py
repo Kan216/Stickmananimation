@@ -150,17 +150,18 @@ if '--jobs-only' in sys.argv:
 sound = f'public/mystery/{slug}/mix.wav'
 name = slug
 if '--part' in sys.argv:
-    import soundfile as sf
-    x, rate = sf.read(sound)
+    rate = 48000
+    raw = subprocess.run(['ffmpeg', '-v', 'error', '-i', sound, '-f', 'f32le', '-ac', '2', '-ar', str(rate), '-'], capture_output=True, check=True).stdout
+    x = np.frombuffer(raw, np.float32).reshape(-1, 2)
     pieces = []
     for p in part:
         y = x[int(p[0]['from'] / fps * rate):int((p[-1]['to'] + 1) / fps * rate)].copy()
-        ramp = np.linspace(0, 1, int(0.06 * rate))[:, None]
+        ramp = np.linspace(0, 1, int(0.06 * rate), dtype=np.float32)[:, None]
         y[:len(ramp)] *= ramp
         y[-len(ramp):] *= ramp[::-1]
         pieces.append(y)
     sound, name = f'{OUT}/preview.wav', 'preview'
-    sf.write(sound, np.concatenate(pieces), rate, subtype='PCM_24')
+    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-f', 'f32le', '-ac', '2', '-ar', str(rate), '-i', '-', '-c:a', 'pcm_s24le', sound], input=np.concatenate(pieces).tobytes(), check=True)
 listing = f'{OUT}/shots.txt'
 open(listing, 'w').write(''.join(f"file '{s['done']}'\n" for s in shots))
 final = f'{OUT}/{name}{"-draft" if draft else ""}.mp4'

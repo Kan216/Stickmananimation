@@ -1,33 +1,115 @@
 import { useMemo } from "react";
 import * as THREE from "three";
 import { INOUT, mix, ramp, rnd } from "../../lib";
+import { F } from "../../theme";
 import { flicker, Glow, Lamp, Mist, Stupa, useGlow, usePatina, V, Water, type P3, type SetProps } from "./parts";
 
 // The Mingun bell and the places of its story. One unit is one metre, except in Paya, where it
-// is five. Bell: 4.95 m across the lip, 3.66 m high, walls 15 to 30 cm, as published.
+// is five. Bell: 4.95 m across the lip, 3.66 m high, walls 15 to 30 cm, as published. Its outline,
+// the lions on its crown, the shackle, the brick pillars and the iron columns follow photographs
+// of 1873, 1896 and 2011 (Wikimedia Commons: "Mingun Bell 1873", "Mingun Bell 1896", "Mingun Bell").
 
 const linear = (x: number) => x;
-const OUTER = [V(0, 3.66), V(0.7, 3.66), V(1.25, 3.6), V(1.55, 3.42), V(1.66, 3.1), V(1.71, 2.6), V(1.79, 1.9), V(1.91, 1.25), V(2.09, 0.7), V(2.34, 0.24), V(2.48, 0)];
-const INNER = [V(2.46, -0.07), V(2.2, -0.05), V(1.96, 0.45), V(1.7, 1.3), V(1.54, 2.4), V(1.38, 3.2)];
+const OUTER = [V(0, 3.66), V(0.8, 3.66), V(1.12, 3.6), V(1.27, 3.42), V(1.34, 3.1), V(1.47, 2.6), V(1.66, 1.9), V(1.86, 1.35), V(2.03, 1.0), V(2.2, 0.66), V(2.38, 0.28), V(2.48, 0)];
+const INNER = [V(2.46, -0.07), V(2.2, -0.05), V(1.96, 0.45), V(1.62, 1.3), V(1.32, 2.4), V(1.02, 3.2)];
 const PROFILE = [...new THREE.SplineCurve(OUTER).getPoints(70), ...INNER];
 const wallAt = (y: number) => OUTER.reduce((r, p, i) => {
   const q = OUTER[i + 1];
   return q && y <= p.y && y >= q.y ? mix(p.x, q.x, (p.y - y) / Math.max(0.001, p.y - q.y)) : r;
 }, 1.6);
+const BANDS: [number, number][] = [[0.6, 0.03], [0.98, 0.022], [1.06, 0.022], [1.14, 0.022], [1.22, 0.022], [3.36, 0.03]];
+const PIN = 4.85; // the pin that holds the shackle, above the lip
+const UNDER = 5.55; // underside of the beam, above the lip
 
-export const GreatBell = ({ green = 0.12 }: { green?: number }) => {
-  const { map, bump } = usePatina(green, [7, 3]);
-  const metal = <meshStandardMaterial map={map} bumpMap={bump} bumpScale={0.38} color="#C9BBA6" metalness={0.62} roughness={0.46} side={THREE.DoubleSide} />;
+const useMetal = (green: number, repeat: [number, number] = [7, 3]) => {
+  const { map, bump } = usePatina(green, repeat);
+  return <meshStandardMaterial map={map} bumpMap={bump} bumpScale={0.38} color="#C9BBA6" metalness={0.62} roughness={0.46} side={THREE.DoubleSide} />;
+};
+
+/** The lotus base, the lug, and a guardian lion on each side. */
+const CROWN_REPEAT: [number, number] = [1.5, 0.5]; // small parts: the wall's pattern would look like grit
+const Crown = ({ green = 0.12 }: { green?: number }) => {
+  const metal = useMetal(green, CROWN_REPEAT);
+  return (
+  <group>
+    {([[3.72, 1.04, 0.16], [3.87, 0.94, 0.14], [4.02, 1.02, 0.14]] as const).map(([y, w, h]) => <mesh key={y} position={[0, y, 0]}><cylinderGeometry args={[w, w * 1.04, h, 48]} />{metal}</mesh>)}
+    <mesh position={[0, 4.45, 0]}><boxGeometry args={[0.72, 0.8, 0.62]} />{metal}</mesh>
+    <mesh position={[0, PIN, 0]} rotation={[Math.PI / 2, 0, 0]}><cylinderGeometry args={[0.42, 0.42, 0.62, 32]} />{metal}</mesh>
+    {[0, Math.PI].map((turn) => (
+      <group key={turn} rotation={[0, turn, 0]}>
+        <group position={[0.62, 4.09, 0]}>
+          <mesh position={[0.02, 0.4, 0]} rotation={[0, 0, 0.22]} scale={[0.25, 0.44, 0.24]}><sphereGeometry args={[1, 20, 16]} />{metal}</mesh>
+          <mesh position={[-0.12, 0.2, 0]} scale={[0.26, 0.22, 0.32]}><sphereGeometry args={[1, 18, 14]} />{metal}</mesh>
+          {[-0.14, 0.14].map((z) => (
+            <group key={z}>
+              <mesh position={[0.2, 0.26, z]}><capsuleGeometry args={[0.065, 0.36, 4, 10]} />{metal}</mesh>
+              <mesh position={[0.26, 0.05, z]} scale={[1.5, 0.7, 1]}><sphereGeometry args={[0.075, 12, 10]} />{metal}</mesh>
+              <mesh position={[0.02, 1.12, z * 0.9]} rotation={[z * 1.4, 0, 0.35]}><coneGeometry args={[0.07, 0.24, 8]} />{metal}</mesh>
+            </group>
+          ))}
+          <mesh position={[0.02, 0.86, 0]} rotation={[0, Math.PI / 2, 0]} scale={[1, 1.1, 0.7]}><torusGeometry args={[0.19, 0.085, 10, 24]} />{metal}</mesh>
+          <mesh position={[0.12, 0.92, 0]} scale={[1, 1, 0.92]}><sphereGeometry args={[0.2, 18, 14]} />{metal}</mesh>
+          <mesh position={[0.31, 0.9, 0]} rotation={[0, 0, 0.18]}><boxGeometry args={[0.2, 0.09, 0.2]} />{metal}</mesh>
+          <mesh position={[0.28, 0.79, 0]} rotation={[0, 0, -0.22]}><boxGeometry args={[0.17, 0.05, 0.16]} />{metal}</mesh>
+        </group>
+      </group>
+    ))}
+  </group>
+  );
+};
+
+/** The iron loop over the beam (which runs along x), with its two eyes on the pin. `y` is the bell's lip. */
+const Shackle = ({ y = 0, color = "#46362A" }: { y?: number; color?: string }) => {
+  const loop = useMemo(() => {
+    const arc = Array.from({ length: 13 }, (_, i) => { const a = (i / 12) * Math.PI; return new THREE.Vector3(0, 6.43 + 0.64 * Math.sin(a), 0.64 * Math.cos(a)); });
+    return new THREE.CatmullRomCurve3([new THREE.Vector3(0, PIN + 0.3, 0.6), new THREE.Vector3(0, 5.8, 0.64), ...arc, new THREE.Vector3(0, 5.8, -0.64), new THREE.Vector3(0, PIN + 0.3, -0.6)]);
+  }, []);
+  const iron = <meshStandardMaterial color={color} metalness={0.5} roughness={0.6} />;
+  return (
+    <group position={[0, y, 0]}>
+      <mesh scale={[1.5, 1, 1]}><tubeGeometry args={[loop, 60, 0.17, 14]} />{iron}</mesh>
+      {[0.6, -0.6].map((z) => (
+        <group key={z} position={[0, PIN, z]} rotation={[Math.PI / 2, 0, 0]}>
+          <mesh><cylinderGeometry args={[0.52, 0.52, 0.3, 40]} />{iron}</mesh>
+          <mesh position={[0, Math.sign(z) * 0.2, 0]}><cylinderGeometry args={[0.23, 0.25, 0.16, 28]} />{iron}</mesh>
+        </group>
+      ))}
+    </group>
+  );
+};
+
+/** The words painted on the bell today: the rhyme for its weight, and the weight. */
+const Words = () => {
+  const map = useMemo(() => {
+    const c = document.createElement("canvas");
+    c.width = 1024; c.height = 640;
+    const g = c.getContext("2d")!;
+    g.fillStyle = "#EFE6CE";
+    g.textAlign = "center";
+    g.font = `700 128px ${F.text}`;
+    g.fillText("မင်းဖြူမှန်မှန်ပြော", 512, 250);
+    g.font = `700 150px ${F.text}`;
+    g.fillText("၅၅၅၅၅", 512, 500);
+    const t = new THREE.CanvasTexture(c);
+    t.colorSpace = THREE.SRGBColorSpace;
+    t.anisotropy = 4;
+    return t;
+  }, []);
+  const patch = useMemo(() => {
+    const pts = Array.from({ length: 12 }, (_, i) => { const y = mix(1.75, 2.8, i / 11); return V(wallAt(y) + 0.045, y); });
+    return new THREE.LatheGeometry(pts, 40, -0.52, 1.04);
+  }, []);
+  return <mesh geometry={patch} renderOrder={2}><meshStandardMaterial map={map} transparent roughness={0.9} side={THREE.DoubleSide} depthWrite={false} /></mesh>;
+};
+
+export const GreatBell = ({ green = 0.12, words = false }: { green?: number; words?: boolean }) => {
+  const metal = useMetal(green);
   return (
     <group>
       <mesh><latheGeometry args={[PROFILE, 128]} />{metal}</mesh>
-      {[0.42, 0.52, 1.02, 2.5, 2.6, 2.98, 3.08].map((y) => (
-        <mesh key={y} position={[0, y, 0]} rotation={[Math.PI / 2, 0, 0]}><torusGeometry args={[wallAt(y) + 0.005, 0.034, 8, 128]} />{metal}</mesh>
-      ))}
-      <mesh position={[0, 3.82, 0]}><cylinderGeometry args={[0.52, 0.72, 0.36, 40]} />{metal}</mesh>
-      {[0, 1].map((i) => (
-        <mesh key={i} position={[0, 4.42, 0]} rotation={[0, i * (Math.PI / 2), 0]}><torusGeometry args={[0.55, 0.19, 14, 40]} />{metal}</mesh>
-      ))}
+      {BANDS.map(([y, w]) => <mesh key={y} position={[0, y, 0]} rotation={[Math.PI / 2, 0, 0]}><torusGeometry args={[wallAt(y) + 0.005, w, 8, 128]} />{metal}</mesh>)}
+      <Crown green={green} />
+      {words && <Words />}
     </group>
   );
 };
@@ -56,21 +138,17 @@ const useGrain = () =>
 const CLOSED = [...PROFILE, V(0, 3.2)];
 /** The bell with a slice taken out, so the walls can be seen: `open` radians, facing `at`. */
 const CutBell = ({ at, open }: { at: number; open: number }) => {
-  const { map, bump } = usePatina(0.12, [7, 3]);
-  const metal = <meshStandardMaterial map={map} bumpMap={bump} bumpScale={0.38} color="#C9BBA6" metalness={0.62} roughness={0.46} side={THREE.DoubleSide} />;
+  const metal = useMetal(0.12);
   const [from, len] = [at + open / 2, Math.PI * 2 - open];
   const face = useMemo(() => new THREE.ShapeGeometry(new THREE.Shape(CLOSED)), []);
   return (
     <group>
       <mesh><latheGeometry args={[CLOSED, 128, from, len]} />{metal}</mesh>
-      {[0.42, 0.52, 1.02, 2.5, 2.6, 2.98, 3.08].map((y) => (
-        <mesh key={y} position={[0, y, 0]} rotation={[Math.PI / 2, 0, Math.PI / 2 - from - len]}><torusGeometry args={[wallAt(y) + 0.005, 0.034, 8, 128, len]} />{metal}</mesh>
-      ))}
+      {BANDS.map(([y, w]) => <mesh key={y} position={[0, y, 0]} rotation={[Math.PI / 2, 0, Math.PI / 2 - from - len]}><torusGeometry args={[wallAt(y) + 0.005, w, 8, 128, len]} />{metal}</mesh>)}
       {[from, from + len].map((a) => (
         <mesh key={a} geometry={face} rotation={[0, a - Math.PI / 2, 0]}><meshStandardMaterial color="#F0B23C" emissive="#D98A1E" emissiveIntensity={0.55} metalness={0.3} roughness={0.5} side={THREE.DoubleSide} /></mesh>
       ))}
-      <mesh position={[0, 3.82, 0]}><cylinderGeometry args={[0.52, 0.72, 0.36, 40]} />{metal}</mesh>
-      {[0, 1].map((i) => <mesh key={i} position={[0, 4.42, 0]} rotation={[0, i * (Math.PI / 2), 0]}><torusGeometry args={[0.55, 0.19, 14, 40]} />{metal}</mesh>)}
+      <Crown />
     </group>
   );
 };
@@ -253,8 +331,85 @@ const useField = (n: number, place: (i: number) => { at: P3; s: P3; tilt?: numbe
 
 // ---------------------------------------------------------------- the bell in its frame
 
-const HANG = 1.15;
-const FALL = 0.62; // slow motion: seconds of story per second of film
+const HANG = 0.95; // the lip above the ground
+const REST = 0.42; // the same, on the low supports it stood on from 1839 to 1896
+const FALL = 0.545; // slow motion: seconds of story per second of film
+
+/** Old lime plaster over brick; `worn` is how much has come off. */
+const usePlaster = (worn: number) =>
+  useMemo(() => {
+    const [W, H] = [256, 512];
+    const data = new Uint8Array(W * H * 4);
+    const soft = (x: number, y: number, c: number, k: number) => {
+      const [i, j, u, v] = [Math.floor(x / c), Math.floor(y / c), (x / c) % 1, (y / c) % 1];
+      const at = (a: number, b: number) => rnd(a * 13 + b * 71 + k);
+      return mix(mix(at(i, j), at(i + 1, j), u * u * (3 - 2 * u)), mix(at(i, j + 1), at(i + 1, j + 1), u * u * (3 - 2 * u)), v * v * (3 - 2 * v));
+    };
+    for (let y = 0; y < H; y++) for (let x = 0; x < W; x++) {
+      const n = 0.6 * soft(x, y, 64, 3) + 0.28 * soft(x, y, 21, 90) + 0.12 * soft(x, y, 7, 400);
+      const bare = n < worn * 0.62;
+      const edge = !bare && n < worn * 0.62 + 0.025;
+      const row = Math.floor(y / 11);
+      const joint = y % 11 < 2 || (x + (row % 2) * 13) % 26 < 2;
+      const grit = 0.86 + 0.14 * rnd(x * 3 + y * 517);
+      const stain = 0.72 + 0.28 * soft(x, y / 3, 30, 800);
+      const c = bare ? (joint ? [58, 40, 30] : [96 + 22 * rnd(row * 31 + Math.floor((x + (row % 2) * 13) / 26)), 68, 52]) : edge ? [52, 40, 32] : [168 * stain, 154 * stain, 132 * stain];
+      const i = (y * W + x) * 4;
+      for (let k = 0; k < 3; k++) data[i + k] = c[k] * grit;
+      data[i + 3] = 255;
+    }
+    const m = new THREE.DataTexture(data, W, H, THREE.RGBAFormat);
+    m.magFilter = THREE.LinearFilter;
+    m.minFilter = THREE.LinearMipmapLinearFilter;
+    m.generateMipmaps = true;
+    m.anisotropy = 4;
+    m.colorSpace = THREE.SRGBColorSpace;
+    m.needsUpdate = true;
+    return m;
+  }, [worn]);
+
+const WAIST = 5.3; // where a pillar breaks
+/** Brick pillars on both sides and the logs across them. `give` is how far they have broken. */
+const Pillars = ({ give, old, drop }: { give: number; old: boolean; drop: number }) => {
+  const skin = usePlaster(old ? 0.8 : 0.3);
+  const plaster = <meshStandardMaterial map={skin} color="#A89880" roughness={0.95} />;
+  return (
+    <>
+      {[-1, 1].map((d) => {
+        const k = give * (d < 0 ? 1 : 0.7);
+        return (
+          <group key={d} position={[d * 4.55, 0, 0]}>
+            <mesh position={[0, 0.2, 0]}><boxGeometry args={[2.5, 0.4, 2.9]} />{plaster}</mesh>
+            <mesh position={[0, WAIST / 2, 0]}><boxGeometry args={[1.95, WAIST, 2.35]} />{plaster}</mesh>
+            <group position={[d * 0.75 * k, WAIST - 0.55 * k, 0]} rotation={[0.05 * k * d, 0, -d * 0.2 * k]}>
+              <mesh position={[0, (8.2 - WAIST) / 2, 0]}><boxGeometry args={[1.95, 8.2 - WAIST, 2.35]} />{plaster}</mesh>
+              {!old && <mesh position={[0, 8.2 - WAIST + 0.1, 0]}><boxGeometry args={[2.3, 0.28, 2.7]} />{plaster}</mesh>}
+            </group>
+          </group>
+        );
+      })}
+      {[0.34, 1.0].map((h, i) => (
+        <Log key={h} a={[-5.9, HANG + UNDER + h - drop * 1.04 - 0.1 * give, 0]} b={[5.9, HANG + UNDER + h - drop * 0.96 + 0.1 * give, 0]} r={0.33} color={i ? "#6B4C35" : "#7E5C40"} />
+      ))}
+    </>
+  );
+};
+
+/** Bricks thrown from the pillars, `s` seconds after they give way. */
+const Bricks = ({ s }: { s: number }) =>
+  s <= 0 ? null : (
+    <>
+      {Array.from({ length: 80 }, (_, i) => {
+        const d = i % 2 ? 1 : -1;
+        const [vx, vy, vz] = [(rnd(i) - 0.62) * 3.4 * d, 0.6 + 2.2 * rnd(i + 20), 0.2 + 1.5 * rnd(i + 40)];
+        const k = 0.07 + 0.11 * rnd(i + 60);
+        const y0 = 4.4 + 3.2 * rnd(i + 80);
+        const land = (vy + Math.sqrt(vy * vy + 19.6 * (y0 - k * 0.5))) / 9.8;
+        const u = Math.min(s, land);
+        return <mesh key={i} position={[d * 3.9 + vx * u, Math.max(k * 0.5, y0 + vy * u - 4.9 * u * u), 1.0 + vz * u]} rotation={[u * 5 * rnd(i + 5), u * 4 + i, u * 6 * rnd(i + 7)]} scale={[k * 1.7, k * 0.8, k]}><boxGeometry args={[1, 1, 1]} /><meshStandardMaterial color={i % 3 ? "#6B4534" : "#8F826E"} roughness={1} /></mesh>;
+      })}
+    </>
+  );
 
 export const BellFrame = ({ shot, t }: SetProps) => {
   const cold = shot.tone === "cold";
@@ -266,15 +421,20 @@ export const BellFrame = ({ shot, t }: SetProps) => {
   const s = state === "fall" ? Math.max(0, t - T) * FALL : 0;
   const down = Math.sqrt((2 * HANG) / 9.8);
   const landed = state === "fall" ? (t - T) - down / FALL : -1;
-  const y = state === "ground" ? 0.3 : state === "jacks" ? mix(0.3, HANG, lift) : bare ? 0.08 : state !== "fall" ? HANG : s < down ? HANG - 4.9 * s * s : 0.1 * Math.abs(Math.sin(landed * 7)) * Math.exp(-landed * 5);
-  const tilt = state === "fall" ? 0.045 * Math.min(1, Math.max(0, landed) * 6) : state === "ground" ? 0.05 : bare || state === "jacks" ? 0 : 0.004 * Math.sin(t * 0.7);
-  const give = Math.min(1, s * s * 5.2); // the beam breaks in the middle and its halves swing down
-  const top = 6.0;
+  const y = state === "ground" ? REST : state === "jacks" ? mix(REST, HANG, lift) : bare ? 0.08 : state !== "fall" ? HANG : s < down ? HANG - 4.9 * s * s : 0.08 * Math.abs(Math.sin(landed * 7)) * Math.exp(-landed * 5);
+  const tilt = state === "fall" ? -0.03 * Math.min(1, Math.max(0, landed) * 6) : state === "ground" ? -0.012 : bare || state === "jacks" ? 0 : 0.003 * Math.sin(t * 0.7);
+  const give = state === "ground" ? 0.12 : Math.min(1, s * s * 5.2); // the tops of the pillars break outwards
   const grass = useField(1500, (i) => {
     const [a, d] = [rnd(i) * 6.283, 2.9 + rnd(i + 40) ** 1.6 * 15];
     return { at: [Math.cos(a) * d, 0, Math.sin(a) * d], s: [1, 0.35 + rnd(i + 90) * 0.75, 1], tilt: 0.7 };
   }, useMemo(() => new THREE.ConeGeometry(0.03, 1, 3).translate(0, 0.5, 0), []), "#4B4A26");
-  const lamp: P3 = state === "ground" ? [-4.3, 0.75, 3.2] : [-4.1, 0.55, 3.4];
+  const leaves = useField(2600, (i) => { // fig trees have taken the pillars
+    const d = i % 2 ? 1 : -1;
+    const [cx, cy, cz, w] = [[4.9, 7.6, 0.2, 1.9], [5.6, 5.6, 0.9, 1.5], [4.3, 8.6, -0.3, 1.3], [5.9, 3.4, 1.1, 1.3], [6.4, 1.2, 1.4, 1.6]][i % 5];
+    const [a, b, q] = [rnd(i) * 6.283, Math.acos(2 * rnd(i + 3000) - 1), Math.cbrt(rnd(i + 6000)) * w];
+    return { at: [d * cx + Math.sin(b) * Math.cos(a) * q, Math.max(0.1, cy + Math.cos(b) * q * 0.9), cz + Math.sin(b) * Math.sin(a) * q * 0.8], s: [0.6 + rnd(i + 90), 0.6 + rnd(i + 90), 1], tilt: 3 };
+  }, useMemo(() => new THREE.CircleGeometry(0.1, 7), []), "#3A4524");
+  const lamp: P3 = shot.hideLamp ? [-4.6, 2.4, 5.2] : state === "ground" ? [-4.3, 0.75, 3.2] : [-4.1, 0.55, 3.4];
   return (
     <>
       <Evening cold={cold} />
@@ -283,43 +443,30 @@ export const BellFrame = ({ shot, t }: SetProps) => {
       {[[-13, -17, 11], [-17, -23, 9], [15, -26, 12], [-26, -34, 13], [30, -30, 10], [9, -38, 10]].map(([x, z, h], i) => <Palm key={i} at={[x, 0, z]} h={h} seed={i + 2} />)}
       <pointLight position={[5, 4.5, 7]} color={cold ? "#A8D4D8" : "#FFE0BE"} intensity={cold ? 46 : 60} distance={26} decay={1.7} />
       <Shade at={[0, 0.03, 0]} size={mix(10.5, 8, y / HANG)} k={mix(0.95, 0.7, y / HANG)} />
-      {[-1, 1].map((d) => <Shade key={d} at={[d * 4.5, 0.025, 0]} size={5} k={0.6} />)}
-      <group position={[0, y, 0]} rotation={[tilt * 0.5, 0.3, tilt]}>{state === "section" ? <CutBell at={-0.55} open={1.5} /> : <GreatBell green={state === "ground" ? 0.42 : steel ? 0.3 : 0.12} />}
-        {shot.chip && <mesh position={[Math.sin(-0.62) * 2.44, 0.02, Math.cos(-0.62) * 2.44]} rotation={[0.3, -0.62, 0.2]} scale={[0.36, 0.17, 0.16]}><icosahedronGeometry args={[1, 1]} /><meshStandardMaterial color="#170B05" roughness={1} /></mesh>}
+      {!steel && !bare && [-1, 1].map((d) => <Shade key={d} at={[d * 4.55, 0.025, 0]} size={5.6} k={0.7} />)}
+      <group position={[0, y, 0]} rotation={[tilt * 0.5, 0, tilt]}>{state === "section" ? <CutBell at={-0.25} open={1.5} /> : <GreatBell green={state === "ground" ? 0.34 : steel ? 0.3 : 0.12} words={state === "steel"} />}
+        {!bare && state !== "jacks" && <Shackle color={steel ? "#3B342F" : undefined} />}
+        {shot.chip && <mesh position={[Math.sin(-0.32) * 2.44, 0.02, Math.cos(-0.32) * 2.44]} rotation={[0.3, -0.32, 0.2]} scale={[0.36, 0.17, 0.16]}><icosahedronGeometry args={[1, 1]} /><meshStandardMaterial color="#170B05" roughness={1} /></mesh>}
       </group>
       {shot.chip && [[-1.75, 3.6, 0.2], [-1.3, 3.95, 0.11], [-2.25, 3.35, 0.08]].map(([x, z, k], i) => <group key={i}><Shade at={[x, 0.03, z]} size={k * 5} k={0.8} /><mesh position={[x, k * 0.45, z]} rotation={[0.4, i, 0.2]} scale={[k * 1.6, k * 0.6, k]}><icosahedronGeometry args={[1, 1]} /><meshStandardMaterial color="#C98A3A" metalness={0.6} roughness={0.4} /></mesh></group>)}
 
-      {(state === "hung" || state === "fall") && (
-        <>
-          {[-1, 1].map((d) => (
-            <group key={d}>
-              {[-0.75, 0.75].map((z) => (
-                <group key={z} position={[d * 4.35, 0, z]} rotation={[z * 0.04 * give, 0, -d * (0.03 + 0.24 * give)]}><mesh position={[0, 3.2, 0]}><cylinderGeometry args={[0.36, 0.44, 6.6, 16]} /><Wood /></mesh></group>
-              ))}
-              <group position={[d * (4.35 + 1.1 * give), top + 0.35 - 0.5 * give, 0]} rotation={[0, 0, d * 1.02 * give]}>
-                <mesh position={[-d * 2.05, 0, 0]}><boxGeometry args={[5.4, 0.62, 0.9]} /><Wood color="#7E5C40" /></mesh>
-                <mesh position={[-d * 1.8, 0.56, 0]}><boxGeometry args={[4.4, 0.42, 0.7]} /><Wood color="#583823" /></mesh>
-              </group>
-            </group>
-          ))}
-          {give < 0.05 && <mesh position={[0, top + 0.3, 0]} rotation={[0, Math.PI / 2, 0]}><torusGeometry args={[0.66, 0.1, 10, 36]} /><meshStandardMaterial color="#1B1512" roughness={0.6} metalness={0.6} /></mesh>}
-        </>
-      )}
+      {(state === "hung" || state === "fall" || state === "ground") && <Pillars give={give} old={state === "ground"} drop={HANG - y} />}
+      {state === "fall" && <Bricks s={s} />}
       {steel && (
         <>
-          {[-1, 1].map((d) => (
-            <group key={d} position={[d * 4.6, 0, 0]}>
-              <mesh position={[0, 3, 0]}><boxGeometry args={[1.5, 6, 1.7]} /><meshStandardMaterial color="#7F7565" roughness={0.9} /></mesh>
-              {[0.25, 5.8].map((h) => <mesh key={h} position={[0, h, 0]}><boxGeometry args={[1.85, 0.5, 2.05]} /><meshStandardMaterial color="#8C8170" roughness={0.9} /></mesh>)}
+          {[-3.65, 3.65].map((x) => (
+            <group key={x} position={[x, 0, 0]}>
+              {([[0.12, 0.85, 0.95, 0.24], [0.42, 0.52, 0.6, 0.4], [3.4, 0.36, 0.42, 6.2], [2.1, 0.5, 0.5, 0.14], [6.2, 0.52, 0.38, 0.34], [6.43, 0.62, 0.58, 0.14]] as const).map(([h, a, b, l], i) => <mesh key={i} position={[0, h, 0]}><cylinderGeometry args={[a, b, l, 36]} /><meshStandardMaterial color="#6A4A3A" metalness={0.35} roughness={0.62} /></mesh>)}
+              <Shade at={[0, 0.03, 0]} size={3} />
             </group>
           ))}
-          {[0.5, -0.5].map((z) => (
-            <group key={z} position={[0, 6.45, z]}>
-              {[0.36, -0.36].map((h) => <mesh key={h} position={[0, h, 0]}><boxGeometry args={[11.4, 0.1, 0.55]} /><meshStandardMaterial color="#39413F" roughness={0.45} metalness={0.7} /></mesh>)}
-              <mesh><boxGeometry args={[11.4, 0.66, 0.09]} /><meshStandardMaterial color="#39413F" roughness={0.45} metalness={0.7} /></mesh>
+          {[0.21, -0.21].map((z) => (
+            <group key={z} position={[0, HANG + UNDER + 0.55, z]}>
+              {[0.5, -0.5].map((h) => <mesh key={h} position={[0, h, 0]}><boxGeometry args={[8.9, 0.09, 0.36]} /><meshStandardMaterial color="#403831" roughness={0.75} metalness={0.2} /></mesh>)}
+              <mesh><boxGeometry args={[8.9, 0.95, 0.07]} /><meshStandardMaterial color="#403831" roughness={0.75} metalness={0.2} /></mesh>
             </group>
           ))}
-          <mesh position={[0, 6.05, 0]} rotation={[0, Math.PI / 2, 0]}><torusGeometry args={[0.7, 0.13, 12, 40]} /><meshStandardMaterial color="#262B2A" roughness={0.5} metalness={0.8} /></mesh>
+          {state === "jacks" && <Shackle y={HANG} color="#3B342F" />}
         </>
       )}
       {state === "jacks" && (
@@ -339,8 +486,8 @@ export const BellFrame = ({ shot, t }: SetProps) => {
       {state === "ground" && (
         <>
           <primitive object={grass} />
-          {[-1.6, 0, 1.6].map((z) => <Log key={z} a={[-3.1, 0.14, z]} b={[3.1, 0.14, z]} r={0.17} color="#4A3425" />)}
-          <Log a={[3.6, 0.2, 2.4]} b={[7.8, 0.35, -0.6]} r={0.36} /><Log a={[-3.2, 0.24, -2.6]} b={[-8.2, 0.3, -1.2]} r={0.38} />
+          <primitive object={leaves} />
+          {Array.from({ length: 8 }, (_, i) => { const a = i * 0.785 + 0.2; return <mesh key={i} position={[Math.sin(a) * 2.2, REST / 2, Math.cos(a) * 2.2]} rotation={[0, a, 0]}><cylinderGeometry args={[0.24, 0.17, REST, 10]} /><meshStandardMaterial color="#8A7D69" roughness={1} /></mesh>; })}
         </>
       )}
       {state === "bare" && shot.people !== false && Array.from({ length: 9 }, (_, i) => { const a = -1.75 + i * 0.44; return Math.abs(a + 0.1) < 0.35 ? null : <Man key={i} at={[Math.sin(a) * 3.05, 0, Math.cos(a) * 3.05]} pose="push" />; })}
@@ -352,7 +499,7 @@ export const BellFrame = ({ shot, t }: SetProps) => {
       )}
       <Dust s={landed} />
       <Mist t={t} color={pal(cold).haze} y={0.4} n={14} z0={-10} z1={-52} size={22} opacity={0.09} />
-      <Lamp at={lamp} t={t} power={steel ? 17 : 30} size={steel ? 1.1 : 2.4} hidden={shot.hideLamp} />
+      <Lamp at={lamp} t={t} power={shot.hideLamp ? 42 : steel ? 17 : 30} size={steel ? 1.1 : 2.4} hidden={shot.hideLamp} />
     </>
   );
 };
@@ -530,7 +677,7 @@ export const Crossing = ({ shot, t }: SetProps) => {
 // ---------------------------------------------------------------- lifting it with water
 
 const HALF = 7, FLOOR = -3.2, CUT = 5, MOUTH = -30;
-const LOW = -1.3, HIGH = 1.75, BEAM = HIGH + DECK + 5.2;
+const LOW = -1.3, HIGH = 1.75, BEAM = HIGH + DECK + UNDER - 0.35;
 
 /** The canal, cut open: water is let in, the boats rise, and the bell meets the beam. */
 export const Canal = ({ shot, t, dur }: SetProps) => {
@@ -569,7 +716,7 @@ export const Canal = ({ shot, t, dur }: SetProps) => {
         </group>
       ))}
       <mesh position={[0, FLOOR - 4.4, (CUT + MOUTH) / 2]}><boxGeometry args={[HALF * 2, 8.8, CUT - MOUTH]} />{earth}</mesh>
-      {[-0.5, 0.5].map((dz) => <Log key={dz} a={[-10.8, BEAM + 0.62, -6 + dz]} b={[10.8, BEAM + 0.62, -6 + dz]} r={0.52} color="#866446" />)}
+      {[0.68, 1.34].map((h) => <Log key={h} a={[-10.8, BEAM + h, -6]} b={[10.8, BEAM + h, -6]} r={0.33} color="#866446" />)}
 
       {/* The dam closing the mouth */}
       <group position={[0, mix(FLOOR - 4.4, 0, dam), MOUTH + 1.5]}>
@@ -584,7 +731,7 @@ export const Canal = ({ shot, t, dur }: SetProps) => {
 
       <group position={[0, float, z]}><TwinBoats bell={state !== "drain"} crew={state === "enter"} rowing={t * 2} /></group>
       {state === "drain" && <group position={[0, HIGH + DECK, -6]} rotation={[0, 0, 0.006 * Math.sin(t * 1.3)]}><GreatBell /></group>}
-      {(state === "drain" || (state === "rise" && up > 0.97)) && <mesh position={[0, BEAM + 0.35, -6]} rotation={[0, Math.PI / 2, 0]}><torusGeometry args={[1.02, 0.12, 10, 40]} /><meshStandardMaterial color="#1B1512" roughness={0.6} metalness={0.6} /></mesh>}
+      <group position={[0, HIGH + DECK, -6]} rotation={[0, 0, out * 0.006 * Math.sin(t * 1.3)]}><Shackle color="#3F352D" /></group>
 
       {([[-12.4, 2.6], [-13.4, 0.8], [12.6, 1.6], [13.8, 3.2], [11.9, -12], [-12, -14]] as const).map(([x, pz], i) => <Man key={i} at={[x, 0, pz]} to={[0, z]} pose={i === 2 ? "raise" : "stand"} />)}
       {state === "enter" && dam > 0.02 && ([[-3.4, 0.4], [-1, 0.9], [1.9, 0.5], [4, 1]] as const).map(([x, r], i) => <Man key={i} at={[x, mix(-3.4, 1.35, dam), MOUTH + 1.4]} turn={r + i} />)}
