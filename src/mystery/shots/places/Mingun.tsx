@@ -679,6 +679,25 @@ export const Crossing = ({ shot, t }: SetProps) => {
 const HALF = 7, FLOOR = -3.2, CUT = 5, MOUTH = -30;
 const LOW = -1.3, HIGH = 1.75, BEAM = HIGH + DECK + UNDER - 0.35;
 
+/** One arm of the earth dam, built out from its bank; `w` is how far it has come. The people who build it walk on it. */
+const DamArm = ({ d, w, t, moving, earth }: { d: number; w: number; t: number; moving: boolean; earth: JSX.Element }) => {
+  const top = 1.4 * Math.min(1, w / 1.2);
+  const g = useMemo(() => {
+    const s = new THREE.Shape([V(-2.4, 0), V(0, top), V(w, top), V(w + 1.9, FLOOR), V(-2.4, FLOOR)]);
+    return new THREE.ExtrudeGeometry(s, { depth: 2.6, bevelEnabled: false }).translate(0, 0, -1.3);
+  }, [w, top]);
+  return (
+    <group position={[d * HALF, 0, MOUTH + 1.5]}>
+      {w > 0.05 && <mesh geometry={g} scale={[-d, 1, 1]}>{earth}</mesh>}
+      {[-0.7, -3.1].map((back, i) => {
+        const x = Math.max(-2.6 + back * 0.5, w + back - 0.2 * i);
+        const y = x < -2.4 ? 0 : top * Math.min(1, (x + 2.4) / 2.4);
+        return <Man key={i} at={[-d * x, y + (moving ? 0.07 * Math.abs(Math.sin(t * 8 + i * 2)) : 0), i ? 0.5 : -0.3]} turn={-d * Math.PI / 2} />;
+      })}
+    </group>
+  );
+};
+
 /** The canal, cut open: water is let in, the boats rise, and the bell meets the beam. */
 export const Canal = ({ shot, t, dur }: SetProps) => {
   const cold = shot.tone === "cold";
@@ -693,7 +712,7 @@ export const Canal = ({ shot, t, dur }: SetProps) => {
   const float = Math.max(level, FLOOR + 0.95) + 0.03 * Math.sin(t * 1.4) * (1 - out);
   const bank = state === "enter" ? 0 : 0.25 + Math.max(0, level + 0.6) * (1 - out) + 2.35 * out;
   const z = state === "enter" ? mix(-44, -6, ramp(t, 0, Math.max(1.5, T), (x) => x * (2 - x))) : -6;
-  const dam = state === "enter" ? ramp(t, T, Math.max(0.8, dur - T - 0.6), INOUT) : 1;
+  const dam = state === "enter" ? ramp(t, T - 0.8, Math.max(1.4, dur - T + 0.3), INOUT) : 1;
   const soil = useRows([40, 25, 17], [92, 60, 38], 26, 0, [4, 1]);
   const mound = useMemo(() => {
     const s = new THREE.Shape([V(0, 0), V(0.15, 1), V(1.7, 1), V(4.6, 0)]);
@@ -719,10 +738,11 @@ export const Canal = ({ shot, t, dur }: SetProps) => {
       {[0.68, 1.34].map((h) => <Log key={h} a={[-10.8, BEAM + h, -6]} b={[10.8, BEAM + h, -6]} r={0.33} color="#866446" />)}
 
       {/* The dam closing the mouth */}
-      <group position={[0, mix(FLOOR - 4.4, 0, dam), MOUTH + 1.5]}>
+      {state === "enter" && [-1, 1].map((d) => <DamArm key={d} d={d} w={HALF * dam} t={t} moving={dam > 0.01 && dam < 0.99} earth={earth} />)}
+      {state !== "enter" && <group position={[0, 0, MOUTH + 1.5]}>
         <mesh position={[0, -0.9, 0]} rotation={[0, Math.PI / 4, 0]} scale={[1, 1, 1]}><cylinderGeometry args={[3.2, 6.4, 4.8 + bank * 1.6, 4]} />{earth}</mesh>
         <mesh position={[0, -0.9 + bank * 0.4, 0]}><boxGeometry args={[HALF * 2, 4.6 + bank * 0.9, 2.6]} />{earth}</mesh>
-      </group>
+      </group>}
 
       {/* Water in the canal: its surface, and the cut face at the front */}
       {level > FLOOR + 0.3 && <Water t={t * 0.6} lamp={[lamp[0] + 2, lamp[1], lamp[2]]} pow={0.7} fog={c.fog} near={34} far={96} deep="#0A2A2E" sky="#5E9A98" at={[0, level, (CUT + MOUTH) / 2]} size={[HALF * 2 - 0.02, CUT - MOUTH - 0.05]} />}
@@ -734,7 +754,6 @@ export const Canal = ({ shot, t, dur }: SetProps) => {
       <group position={[0, HIGH + DECK, -6]} rotation={[0, 0, out * 0.006 * Math.sin(t * 1.3)]}><Shackle color="#3F352D" /></group>
 
       {([[-12.4, 2.6], [-13.4, 0.8], [12.6, 1.6], [13.8, 3.2], [11.9, -12], [-12, -14]] as const).map(([x, pz], i) => <Man key={i} at={[x, 0, pz]} to={[0, z]} pose={i === 2 ? "raise" : "stand"} />)}
-      {state === "enter" && dam > 0.02 && ([[-3.4, 0.4], [-1, 0.9], [1.9, 0.5], [4, 1]] as const).map(([x, r], i) => <Man key={i} at={[x, mix(-3.4, 1.35, dam), MOUTH + 1.4]} turn={r + i} />)}
       {[[-26, -20, 11], [-31, -26, 13], [27, -24, 12], [33, -18, 10]].map(([x, pz, h], i) => <Palm key={i} at={[x, 0, pz]} h={h} seed={i + 3} />)}
       <pointLight position={[7, 9, 13]} color={cold ? "#A8D4D8" : "#FFE4C6"} intensity={cold ? 190 : 330} distance={50} decay={1.6} />
       <Mist t={t} color={c.haze} y={1} n={12} z0={-26} z1={-70} spread={44} size={26} opacity={0.08} />
