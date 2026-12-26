@@ -102,9 +102,21 @@ picture of each. More than one or two means something is wrong with the browser.
 or so cuts from the finished MP4, and check that its length matches the voice.
 
 ### 7. Thumbnail
-Fill `thumb` in the shot plan: two to four words from the narration that open a question, and
-one lit subject on the right. `render.py <slug> --thumb` draws it. Look at it at 1280 and at
-320 pixels wide. Keep the bottom-right corner clear for YouTube's time label.
+The user turned down a still from the 3D world as not eye-catching: too brown, flat gold serif words,
+a faceless figure. Build it from a **real photograph** of the subject instead (`find_photos.py`;
+check the licence allows changes). `episodes/mingun-bell/thumbs.py` is the worked example; it needs
+`pip install opencv-python-headless`.
+
+- One huge subject on the right, cut out, coloured hot, with a light behind it. Everything else is
+  one cold or dark colour. A person beside it gives the scale.
+- Two to four words on the left in Noto Sans Myanmar Black: yellow with a thick black outline and
+  drop, on a slight slant. The question goes in a red label with a white edge.
+- Make three ideas that each open a different question from the narration, and let the user choose.
+- Real people in old photos: change colour only, and never place them in an event they were not at.
+- Look at each at 1280 and at 246 pixels wide. Under 2 MB. Keep the bottom-right corner free of
+  words for YouTube's time label.
+
+With no usable photo, fill `thumb` in the shot plan and `render.py <slug> --thumb` draws a 3D one.
 
 ### 8. YouTube
 - Only through the YouTube Data API with the access the user gives. Never through Composio or
