@@ -29,7 +29,7 @@ Seals: record = in the ruling or another document, claim = said by one side or i
 | 18 | The appeal court sat in Mandalay | The Court of the Judicial Commissioner, Upper Burma; general knowledge, not in the ruling | record |
 | 19 | Reported in 1918 | AIR 1918 Upper Burma 24; 44 Indian Cases 679 | record |
 | 20 | Cited in 1963 | *In re Divan Sahib*, Madras, 28 October 1963: <https://indiankanoon.org/doc/668672/> | record |
-| 21 | Cited in 1987 | *Bhajan Singh v. State of Punjab*, criminal appeal 390-DB of 1986. The citation is seen in search results; the judgment and its date were not opened | record |
+| 21 | Cited in 1987 | *Bhajan Singh v. State of Punjab*, criminal appeal 390-DB of 1986. The citation is seen in search results; the judgment and its date were not opened, so the timeline carries no seal | claim |
 | 22 | Cited in 2005 | *Sawinder Singh v. State of Punjab*, 9 November 2005, cited by the defence: <https://indiankanoon.org/doc/225009/> | record |
 | 23 | Cited in 2020 | *Jitu Murmu v. State of Odisha*, 10 August 2020: <https://indiankanoon.org/doc/25451841/> | record |
 

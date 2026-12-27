@@ -383,7 +383,7 @@ export const House = ({ shot, t, dur }: SetProps) => {
         <>
           {crowd && <Sitting at={[1.75, 0, -0.3]} turn={-1.15} dress={DAUGHTER} leg />}
           {crowd && <Sitting at={[0.35, 0, -0.95]} turn={-1.1} dress={MOTHER} />}
-          {[0, 1, 2, 3].map((i) => <Person key={i} at={come(i)} turn={0.75 + i * 0.06} s={i === 3 ? 0.93 : 1.02 - i * 0.02} dress={i === 0 ? { skirt: "#1C1110", top: "#241513" } : i === 3 ? { skirt: "#3C100D", top: "#54201A" } : MEN} bun={i === 3 ? "back" : "top"} up={i === 0 ? [0.12, 0.7] : undefined} stick={i === 0 ? 1.15 : 0} />)}
+          {[0, 1, 2, 3].map((i) => <Person key={i} at={come(i)} turn={0.75 + i * 0.06} s={i === 3 ? 0.93 : 1.02 - i * 0.02} dress={i === 0 ? { skirt: "#1C1110", top: "#241513" } : i === 3 ? { skirt: "#3C100D", top: "#54201A" } : MEN} bun={i === 3 ? "back" : "top"} />)}
         </>
       )}
       {(state === "point" || state === "jump") && (
@@ -575,7 +575,7 @@ export const Village = ({ shot, t, dur }: SetProps) => {
       {([[-7, -34, 7], [16, -38, 8], [-28, -30, 7.5], [34, -30, 7]] as const).map(([x, z, r]) => <mesh key={x} position={[x, 1.5, z]} scale={[r, r * 0.55, 4]}><sphereGeometry args={[1, 18, 12]} />{flat(day ? "#20130C" : "#081113")}</mesh>)}
       {state === "arrive" && [0, 1, 2, 3].map((i) => {
         const z = mix(15.5, 5.2, walk) + i * 1.25 + (i === 2 ? 0.5 : 0);
-        return <Person key={i} at={[-1.55 + (i % 2 ? 0.55 : -0.25) + 0.05 * (z - 5), 0.03 * Math.abs(Math.sin(t * 4.4 + i * 1.7)), z]} turn={Math.PI - 0.05} s={i === 3 ? 0.93 : 1} dress={i === 3 ? { skirt: "#3C100D", top: "#54201A" } : MEN} bun={i === 3 ? "back" : "top"} stick={i === 0 ? 1.2 : 0} up={[0.12 + 0.2 * Math.sin(t * 4.4 + i), i === 0 ? 0.6 : 0.12 - 0.2 * Math.sin(t * 4.4 + i)]} />;
+        return <Person key={i} at={[-1.55 + (i % 2 ? 0.55 : -0.25) + 0.05 * (z - 5), 0.03 * Math.abs(Math.sin(t * 4.4 + i * 1.7)), z]} turn={Math.PI - 0.05} s={i === 3 ? 0.93 : 1} dress={i === 3 ? { skirt: "#3C100D", top: "#54201A" } : MEN} bun={i === 3 ? "back" : "top"} up={[0.12 + 0.2 * Math.sin(t * 4.4 + i), 0.12 - 0.2 * Math.sin(t * 4.4 + i)]} />;
       })}
       <Mist t={t} color={day ? "#FFB070" : dawn > 0.4 ? "#FFC8A0" : "#7FB0BC"} n={14} y={0.6} spread={24} z0={0} z1={-32} size={11} opacity={day ? 0.09 : 0.07 + 0.07 * dawn} />
     </>
