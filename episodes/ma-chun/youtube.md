@@ -1,7 +1,7 @@
 # YouTube: Ma Chun, 1917
 
 Thumbnail: `python3 episodes/ma-chun/thumbs.py A`, copied to `thumbnail.png` (chosen by the user).
-Draft: show the title, description, thumbnail and time to the user before uploading.
+Uploaded 27 December 2026: https://youtu.be/RU4bDDRfwSQ, public on 28 December 2026 at 8 PM Thailand time (13:00 UTC), AI label on.
 Chapter times come from the strict build; check them again if the voice changes.
 
 ## Title
