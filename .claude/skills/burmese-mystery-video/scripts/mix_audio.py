@@ -13,11 +13,28 @@ plan = json.load(open(f'{OUT}/mix.json', encoding='utf-8'))
 sounds = json.load(open(f'episodes/{slug}/sounds.json', encoding='utf-8'))
 n = int(plan['durationSec'] * R)
 VOICE_LUFS, MUSIC_LUFS, DUCK_DB = -16, -27, -5
+# Optional "_mix" in sounds.json: {"fx": decibels for the effects, "voicePitch": semitones for
+# the narrator}. "fx" leaves the beds alone: louder water or wind under the words would hide them.
+taste = sounds.get('_mix', {})
 
 
 def lufs(path):
     log = subprocess.run(['ffmpeg', '-hide_banner', '-nostats', '-i', path, '-af', 'ebur128', '-f', 'null', '-'], capture_output=True, text=True).stderr
     return float(re.findall(r'I:\s+(-?[\d.]+) LUFS', log)[-1])
+
+
+def lifted(path, semitones):
+    """The narrator a little higher or lower: same length, same timing, same mouth and throat."""
+    import parselmouth  # pip install praat-parselmouth
+    from parselmouth.praat import call
+    out = f'{OUT}/voice-pitch.wav'
+    s = parselmouth.Sound(path)
+    job = call(s, 'To Manipulation', 0.01, 55, 300)
+    tier = call(job, 'Extract pitch tier')
+    call(tier, 'Multiply frequencies', s.xmin, s.xmax, 2 ** (semitones / 12))
+    call([tier, job], 'Replace pitch tier')
+    call(job, 'Get resynthesis (overlap-add)').save(out, 'WAV_24')
+    return out
 
 
 def smooth(x, sec):
@@ -38,7 +55,8 @@ def fit(clip, need):
 
 voice, duck = np.zeros((n, 2), np.float32), np.ones(n, np.float32)
 if plan.get('voice'):
-    v = read(plan['voice'])[:n] * db(VOICE_LUFS - lufs(plan['voice']))
+    said = lifted(plan['voice'], taste['voicePitch']) if taste.get('voicePitch') else plan['voice']
+    v = read(said)[:n] * db(VOICE_LUFS - lufs(said))
     voice[:len(v)] = v
     hop = R // 100
     frames = n // hop
@@ -77,7 +95,7 @@ for c in plan['cues']:
         # A place is set by how loud it is overall, 16 dB under the voice; an effect by its peak.
         level = np.sqrt((clip ** 2).mean()) / db(-32) if s.get('bed') else np.abs(clip).max() / db(-9)
         cache[c['role']] = clip / max(1e-6, level)
-    clip = cache[c['role']] * db(s.get('gain', 0) + c['gain'])
+    clip = cache[c['role']] * db(s.get('gain', 0) + c['gain'] + (0 if s.get('bed') else taste.get('fx', 0)))
     if s.get('bed'):  # places (wind, water) start softly at the cue and last as long as the shot
         lead = 0
         clip = fit(clip, max(1, int((c['until'] - c['at'] + 0.5) * R)))
@@ -93,13 +111,37 @@ for c in plan['cues']:
     fx[a:a + len(part)] += part
 
 mix = voice + music + fx
-tmp = f'{OUT}/mix-raw.wav'
-subprocess.run(['ffmpeg', '-v', 'error', '-y', '-f', 'f32le', '-ar', str(R), '-ac', '2', '-i', '-', '-c:a', 'pcm_f32le', tmp], input=mix.astype(np.float32).tobytes(), check=True)
-target = 'loudnorm=I=-14:TP=-2.2:LRA=14'  # AAC adds up to 1 dB to the peaks
-log = subprocess.run(['ffmpeg', '-hide_banner', '-nostats', '-i', tmp, '-af', f'{target}:print_format=json', '-f', 'null', '-'], capture_output=True, text=True).stderr
-q = json.loads(log[log.rindex('{'):log.rindex('}') + 1])
-second = f'{target}:measured_I={q["input_i"]}:measured_TP={q["input_tp"]}:measured_LRA={q["input_lra"]}:measured_thresh={q["input_thresh"]}:offset={q["target_offset"]}:linear=true'
-subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', tmp, '-af', second, '-ar', str(R), '-c:a', 'pcm_s24le', f'{OUT}/mix.wav'], check=True)
-os.remove(tmp)
+if plan.get('voice'):  # places where an effect could hide the words, judged on the range that carries speech
+    def loud(x):
+        mono = x.mean(1)[:n // R * R].reshape(-1, R)
+        band = np.abs(np.fft.rfft(mono, axis=1))[:, 400:4000]
+        return 10 * np.log10((band ** 2).sum(1) + 1e-9)
+    lv, lf = loud(voice), loud(fx)
+    speaking = lv > np.median(lv) - 10
+    margin = (lv - lf)[speaking]
+    hidden = [f'{i}s' for i in np.where(speaking & (lv - lf < 6))[0]]
+
+
+def master(x, out, target=-14.0):
+    """One steady gain for the whole film, and a limiter for the sharpest peaks. ffmpeg's loudnorm rides the
+    volume here instead: about one effect in ten then came out quieter after all effects were raised."""
+    raw = out + '.raw.wav'
+    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-f', 'f32le', '-ar', str(R), '-ac', '2', '-i', '-', '-c:a', 'pcm_f32le', raw], input=x.astype(np.float32).tobytes(), check=True)
+    gain = target - lufs(raw)
+    for _ in range(3):  # the limiter takes a little loudness away: give it back
+        # AAC adds up to 1 dB to the peaks, so stop at -2.2
+        chain = f'volume={gain:.2f}dB,aresample={R * 4},alimiter=limit={db(-2.3):.4f}:attack=3:release=80:level=0:latency=1,aresample={R}'
+        subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', raw, '-af', chain, '-c:a', 'pcm_s24le', out], check=True)
+        got = lufs(out)
+        if abs(got - target) < 0.15:
+            break
+        gain += target - got
+    os.remove(raw)
+    return gain
+
+
+gain = master(mix, f'{OUT}/mix.wav')
 gap = 20 * np.log10((np.sqrt((voice ** 2).mean()) + 1e-9) / (np.sqrt((music ** 2).mean()) + 1e-9)) if plan.get('voice') else None
-print(f'{OUT}/mix.wav: {n / R:.1f} s, {lufs(f"{OUT}/mix.wav"):.1f} LUFS, {len(plan["cues"])} effects, {len(plan["music"])} music cues' + (f', voice {gap:.0f} dB over music' if gap else ', no voice'))
+print(f'{OUT}/mix.wav: {n / R:.1f} s, {lufs(f"{OUT}/mix.wav"):.1f} LUFS, {len(plan["cues"])} effects, {len(plan["music"])} music cues' + (f', voice {gap:.0f} dB over music' if gap else ', no voice') + f', raised {gain:.1f} dB')
+if plan.get('voice'):
+    print(f'words over effects: usually {np.median(margin):.0f} dB, tightest {margin.min():.0f} dB; under 6 dB at', ' '.join(hidden) or 'no point')
