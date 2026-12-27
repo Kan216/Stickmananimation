@@ -167,7 +167,7 @@ def B():
 def C():
     """The scales tipping, gold on the cold court."""
     a=plate('t4',1.3,260,-190); lum=a.mean(-1)
-    gold=np.clip((a[...,0]-a[...,2]*1.12-.03)*9,0,1)*np.clip((a[...,1]-a[...,2]*1.08)*12,0,1); gold=blur(gold*(yy<830)*(xx>1130)*(xx<1760),1.2)
+    gold=np.clip((a[...,0]-a[...,2]*1.12-.03)*9,0,1)*np.clip((a[...,1]-a[...,2]*1.08)*12,0,1); gold=blur(gold*((yy<830)*(xx>1030)*(xx<1850)+(yy>=830)*(np.abs(xx-1485)<200)*(yy<1015)>0),1.2)
     red=np.clip((a[...,0]-a[...,1]*1.7)*7,0,1)*np.clip(a[...,0]*4-.4,0,1); red=blur(red*(xx>1100)*(xx<1760),1.5)
     o=ramp(np.clip(lum*1.9,0,1),[(0,'#01070b'),(.35,'#062a35'),(.7,'#127080'),(1,'#7fe0e6')])
     cx,cy=1450,330; air=np.exp(-(((xx-cx)/430)**2+((yy-cy)/420)**2)); o=add(o,hexc('#ff3a10'),air*.75); o=add(o,hexc('#ffb040'),air**4*.5); o=add(o,hexc('#ff7a30'),rays(cx,cy,34,4)*.3)
