@@ -96,7 +96,12 @@ build stops when a phrase comes so late in its shot that nobody could read it: m
 | `house` | Inside a bamboo house at night, 1900s | `state`: calm (mother, daughter, lamp), foot (close on a bandaged foot), arrive (men at the door), point (one points at `eventAt`), jump (a shadow crosses at `eventAt`), shadows (figures on the wall only), morning (empty) |
 | `village` | Stilt houses among toddy palms | `state`: day, arrive (walkers), night (`rise` [a, b]: 0 is 10 pm, 1 is dawn; figures move in the lit door) |
 | `betel` | A betel leaf on a lacquer tray | turns red at `eventAt` |
-| `court`, `cell`, `lawbooks` | A colonial courtroom; a cell or a noose; a shelf of law reports | `state`: dock, bench (scales tip at `eventAt`); bars (opens at `eventAt`), rope (falls at `eventAt`); a volume slides out at `eventAt` |
+| `jail` | The gate of a walled colonial jail | `state`: wall (shut, in the rain; lightning at `eventAt`), leave (opens at `eventAt`, people walk out), shut (closes at `eventAt`) |
+| `jail-yard` | Inside it: wards with iron roofs, a two-storey hospital block | `state`: yard (men drawn up), count (hospital windows light up, `rise` [a, b]) |
+| `ward` | A long dormitory at night; sleepers are shapes under cloths | `state`: sleep, spread (they turn red, `rise`), out (their lamps go out, `rise`), crowd (men fill the gangway from `eventAt`), empty (by day) |
+| `jail-well` | A brick well; the ground under a jail | `state`: lime (the water clouds at `eventAt`), graves (old graves show at `eventAt`) |
+| `desk` | A doctor's or clerk's desk by lamplight | `state`: medicine (a bottle falls at `eventAt`), order (a sealed letter is buried by papers), microscope, ledger (names fade from `eventAt`) |
+| `court`, `cell`, `lawbooks` | A colonial courtroom; a cell or a noose; a shelf of law reports | `state`: dock, bench (scales tip at `eventAt`); bars (opens at `eventAt`), rope (falls at `eventAt`); a volume slides out at `eventAt`; its spine: `gazette`, `prisons`, or by default Upper Burma Rulings |
 
 People in these places have no faces, so keep the lamp behind them: they read as outlines. Lit from the front they look like dolls.
 

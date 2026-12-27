@@ -218,7 +218,7 @@ const useSpine = (label?: string[]) => useMemo(() => {
   for (const y of [50, 64, 410, 424, 720, 734, 930, 944]) g.fillRect(0, y, 256, 7);
   if (label) {
     g.textAlign = "center";
-    label.forEach((line, i) => { g.font = `700 ${i === 2 ? 52 : 62}px ${F.display}`; g.fillText(line, 128, 165 + i * 92); });
+    label.forEach((line, i) => { g.font = `700 ${i === 2 || line.length > 5 ? 52 : 62}px ${F.display}`; g.fillText(line, 128, 165 + i * 92); });
   }
   const t = new THREE.CanvasTexture(c);
   t.colorSpace = THREE.SRGBColorSpace;
@@ -231,7 +231,7 @@ export const LawBooks = ({ shot, t }: SetProps) => {
   const k = ramp(t, shot.eventAt ?? 99, 1.4, INOUT);
   const cold = shot.tone === "cold";
   const spine = useSpine();
-  const named = useSpine(["UPPER", "BURMA", "RULINGS"]);
+  const named = useSpine(shot.state === "gazette" ? ["INDIAN", "MEDICAL", "GAZETTE"] : shot.state === "prisons" ? ["PRISONS", "BRITISH", "BURMA"] : ["UPPER", "BURMA", "RULINGS"]);
   const books = useMemo(() => {
     let x = -3.3;
     return Array.from({ length: YEARS * 2 }, (_, i) => {

@@ -13,7 +13,7 @@ import { Person } from "./Village";
 
 const flat = (color: string, rough = 0.95) => <meshStandardMaterial color={color} roughness={rough} side={THREE.DoubleSide} />;
 const iron = <meshStandardMaterial color="#343838" metalness={0.6} roughness={0.5} />;
-const PRISONER = { skirt: "#8A7C62", top: "#9C8D70", skin: "#3A2216" };
+const PRISONER = { skirt: "#4E4536", top: "#5C5140", skin: "#2A1810" };
 const WARDER = { skirt: "#1A1512", top: "#241C16", skin: "#2A1A12" };
 
 /** Monsoon rain: two sheets of fine lines that follow each other down. */
@@ -37,6 +37,37 @@ const Rain = ({ t, n = 420, box = [30, 14, 26] as P3, at = [0, 0, 0] as P3, k = 
 const useBrick = (cold: boolean, repeat: [number, number] = [0.32, 0.32]) =>
   useRows(cold ? [38, 40, 40] : [58, 26, 17], cold ? [92, 90, 84] : [142, 76, 48], 26, 9, repeat);
 
+/** Lime plaster: patches, damp under the ledges, hair cracks. */
+const usePlaster = (cold: boolean, repeat: [number, number]) => useMemo(() => {
+  const N = 1024;
+  const c = document.createElement("canvas");
+  c.width = c.height = N;
+  const g = c.getContext("2d")!;
+  g.fillStyle = cold ? "#7C8684" : "#A5835E";
+  g.fillRect(0, 0, N, N);
+  const blot = (i: number, rgb: string, a: number, r0: number, r1: number) => {
+    const [x, y, r] = [rnd(i * 3 + 1) * N, rnd(i * 5 + 2) * N, r0 + r1 * rnd(i * 7 + 3)];
+    for (const dx of [-N, 0, N]) for (const dy of [-N, 0, N]) {
+      const q = g.createRadialGradient(x + dx, y + dy, 0, x + dx, y + dy, r);
+      q.addColorStop(0, `rgba(${rgb},${a})`); q.addColorStop(1, `rgba(${rgb},0)`);
+      g.fillStyle = q; g.fillRect(x + dx - r, y + dy - r, 2 * r, 2 * r);
+    }
+  };
+  for (let i = 0; i < 90; i++) blot(i, i % 3 ? "24,18,14" : cold ? "196,206,200" : "214,176,128", 0.1 + 0.16 * rnd(i + 400), 40, 190);
+  for (let i = 0; i < 700; i++) blot(i + 1000, i % 2 ? "0,0,0" : "255,240,215", 0.12, 2, 7);
+  for (let i = 0; i < 26; i++) { // damp runs down
+    const [x, y, h, w] = [rnd(i + 50) * N, rnd(i + 90) * N * 0.7, 90 + 260 * rnd(i + 130), 5 + 22 * rnd(i + 170)];
+    const q = g.createLinearGradient(0, y, 0, y + h);
+    q.addColorStop(0, "rgba(14,12,10,0.26)"); q.addColorStop(1, "rgba(14,12,10,0)");
+    g.fillStyle = q; g.fillRect(x, y, w, h);
+  }
+  g.strokeStyle = "rgba(20,14,10,0.4)";
+  for (let i = 0; i < 9; i++) { g.lineWidth = 1 + rnd(i); g.beginPath(); let [x, y] = [rnd(i + 210) * N, rnd(i + 230) * N]; g.moveTo(x, y); for (let j = 0; j < 14; j++) { x += 34 * (rnd(i * 20 + j) - 0.5); y += 10 + 18 * rnd(i * 31 + j); g.lineTo(x, y); } g.stroke(); }
+  const t = new THREE.CanvasTexture(c);
+  t.colorSpace = THREE.SRGBColorSpace; t.wrapS = t.wrapT = THREE.RepeatWrapping; t.repeat.set(...repeat); t.anisotropy = 4;
+  return t;
+}, []);
+
 const archHole = (w: number, h: number, x = 0) => {
   const p = new THREE.Path();
   p.moveTo(x - w / 2, 0); p.lineTo(x - w / 2, h - w / 2);
@@ -48,6 +79,14 @@ const slab = (w: number, h: number, depth: number, holes: THREE.Path[] = []) => 
   const s = new THREE.Shape([V(-w / 2, 0), V(w / 2, 0), V(w / 2, h), V(-w / 2, h)]);
   s.holes = holes;
   return new THREE.ExtrudeGeometry(s, { depth, bevelEnabled: false, curveSegments: 20 });
+};
+
+const hipRoof = (w: number, d: number, h: number) => {
+  const [x, z, r] = [w / 2, d / 2, w / 2 - d / 2];
+  const [a, b, c, e, p, q] = [[-x, 0, z], [x, 0, z], [x, 0, -z], [-x, 0, -z], [-r, h, 0], [r, h, 0]];
+  const g = new THREE.BufferGeometry().setAttribute("position", new THREE.Float32BufferAttribute([a, b, q, a, q, p, c, e, p, c, p, q, b, c, q, e, a, p].flat(), 3));
+  g.computeVertexNormals();
+  return g;
 };
 
 const GateLeaf = ({ side, open }: { side: 1 | -1; open: number }) => (
@@ -63,7 +102,8 @@ export const Jail = ({ shot, t }: SetProps) => {
   const state = shot.state ?? "wall";
   const cold = shot.tone === "cold";
   const brick = useBrick(cold);
-  const plaster = useRows(cold ? [70, 78, 78] : [96, 74, 52], cold ? [104, 114, 112] : [150, 120, 86], 60, 0, [0.3, 0.3]);
+  const plaster = usePlaster(cold, [0.13, 0.13]);
+  const post = useBrick(cold, [0.26, 1.8]);
   const wall = useMemo(() => slab(64, 5.6, 0.7, [archHole(4.6, 4.8)]), []);
   const house = useMemo(() => slab(8.4, 7.2, 1.6, [archHole(3.4, 4.2)]), []);
   const T = shot.eventAt ?? 99;
@@ -81,12 +121,13 @@ export const Jail = ({ shot, t }: SetProps) => {
           <directionalLight position={[-9, 12, 14]} color="#A9CCD2" intensity={0.8 + 9 * strike} />
         </>
       ) : <Evening cold={cold} near={16} far={90} sun={[-20, 7, -70]} hills={false} />}
-      {!rain && <directionalLight position={[-9, 9, 16]} color={cold ? "#A9D2D6" : "#FFC890"} intensity={1.1} />}
+      {!rain && <directionalLight position={[-9, 9, 16]} color={cold ? "#A9D2D6" : "#FFC890"} intensity={state === "leave" ? 0.4 : 1.1} />}
+      {state === "leave" && <pointLight position={[0, 3.2, -5]} color={cold ? "#BFE4E8" : "#FFB070"} intensity={130} distance={24} decay={1.7} />}
       <mesh rotation={[-Math.PI / 2, 0, 0]}><planeGeometry args={[160, 90]} />{flat(cold ? "#161D1C" : "#2A1A12", rain ? 0.42 : 0.95)}</mesh>
       <group position={[0, 0, -0.7]}>
         <mesh geometry={wall}><meshStandardMaterial map={brick} bumpMap={brick} bumpScale={1.4} roughness={0.95} /></mesh>
         <mesh position={[0, 5.7, 0.35]}><boxGeometry args={[64, 0.24, 1]} />{flat(cold ? "#6E7674" : "#8E6A48")}</mesh>
-        {Array.from({ length: 12 }, (_, i) => (i - 5.5) * 5).filter((x) => Math.abs(x) > 5).map((x) => <mesh key={x} position={[x, 2.8, 0.8]}><boxGeometry args={[0.8, 5.6, 0.3]} /><meshStandardMaterial map={brick} color="#C9C4BC" roughness={0.95} /></mesh>)}
+        {Array.from({ length: 12 }, (_, i) => (i - 5.5) * 5).filter((x) => Math.abs(x) > 5).map((x) => <mesh key={x} position={[x, 2.8, 0.8]}><boxGeometry args={[0.8, 5.6, 0.3]} /><meshStandardMaterial map={post} color="#C9C4BC" roughness={0.95} /></mesh>)}
       </group>
       <group position={[0, 0, -0.9]}>
         <mesh geometry={house}><meshStandardMaterial map={plaster} bumpMap={plaster} bumpScale={0.8} roughness={0.95} /></mesh>
@@ -103,13 +144,13 @@ export const Jail = ({ shot, t }: SetProps) => {
       </group>
       {state === "leave" && open > 0.5 && <Glow at={[0, 1.9, -3]} size={8} color={cold ? "#8FC0C6" : "#FFB070"} opacity={0.5} />}
       <Lamp at={[2.75, 3.6, 1.15]} t={t} power={(state === "shut" ? 1 - 0.85 * ramp(t, T + 0.9, 1.4) : 1) * (rain ? 46 : 16)} size={2.6} hidden={state === "leave"} />
-      <Log a={[2.75, 3.95, 0.6]} b={[2.75, 3.95, 1.2]} r={0.03} color="#1C1512" />
+      <Log a={[2.75, 4.12, 0.6]} b={[2.75, 4.12, 1.2]} r={0.03} color="#1C1512" /><Log a={[2.75, 4.12, 1.15]} b={[2.75, 3.75, 1.15]} r={0.014} color="#1C1512" /><mesh position={[2.75, 3.84, 1.15]}><coneGeometry args={[0.2, 0.14, 16]} />{iron}</mesh>
       {rain && shot.people !== false && <Person at={[-2.7, 0, 1.7]} turn={0.25} dress={WARDER} stick={0} up={[0.1, 0.5]} bend={[0.2, 1.3]} />}
       {state === "leave" && Array.from({ length: 9 }, (_, i) => {
         const s = (t - T - 1.1 - i * 0.62) * 1.15;
         if (s < 0) return null;
         const step = Math.sin(s * 5.4 + i);
-        return <Person key={i} at={[(i % 2 ? 0.45 : -0.45) - 0.16 * s, 0.03 * Math.abs(step), -3 + s]} turn={-0.16} lean={0.05} dress={PRISONER} up={[0.32 * step, -0.32 * step]} s={0.98 + 0.05 * rnd(i)} />;
+        return <Person key={i} at={[(i % 2 ? 0.45 : -0.45) - 0.16 * s, 0.03 * Math.abs(step), -3 + s]} turn={-0.16} lean={0.05} dress={PRISONER} bun="none" up={[0.32 * step, -0.32 * step]} s={0.98 + 0.05 * rnd(i)} />;
       })}
       {rain && <Rain t={t} box={[34, 13, 22]} at={[0, 0, 8]} k={0.26} />}
       <Mist t={t} color={cold || rain ? "#8FB8BE" : "#E09A58"} n={10} y={0.6} spread={16} z0={8} z1={-1} size={9} opacity={rain ? 0.07 : 0.06} />
@@ -150,10 +191,12 @@ const Block = ({ at, turn = 0, len = 18, lit, cold, t }: { at: P3; turn?: number
 export const JailYard = ({ shot, t, dur }: SetProps) => {
   const state = shot.state ?? "yard";
   const cold = shot.tone === "cold";
-  const brick = useBrick(cold);
-  const plaster = useRows(cold ? [66, 74, 74] : [96, 72, 50], cold ? [100, 110, 108] : [148, 116, 82], 60, 0, [0.3, 0.3]);
+  const plaster = usePlaster(cold, [0.13, 0.13]);
+  const boxPlaster = usePlaster(cold, [1.7, 0.5]);
+  const far = useBrick(cold, [22, 1.8]);
   const [r0, r1] = shot.rise ?? [0.3, 0.3];
   const lit = mix(r0, r1, ramp(t, 0.2, dur - 0.6, (x) => x));
+  const roof = useMemo(() => hipRoof(14.4, 4.6, 1.9), []);
   const front = useMemo(() => slab(13, 4, 0.4, [-4.8, -2.4, 0, 2.4, 4.8].map((x) => archHole(1.5, 2.9, x))), []);
   return (
     <>
@@ -162,15 +205,15 @@ export const JailYard = ({ shot, t, dur }: SetProps) => {
       <Sky cold={cold} />
       <hemisphereLight args={[cold ? "#8CBCC4" : "#D9A078", "#140D0A", 0.8]} />
       <directionalLight position={[-7, 11, 9]} color={cold ? "#A9D2D6" : "#FFC890"} intensity={1.1} />
-      <mesh rotation={[-Math.PI / 2, 0, 0]}><planeGeometry args={[120, 90]} />{flat(cold ? "#1B2322" : "#38241A", 0.45)}</mesh>
-      <mesh position={[0, 2.8, -26]}><boxGeometry args={[70, 5.6, 0.6]} /><meshStandardMaterial map={brick} color="#8A8480" roughness={1} /></mesh>
+      <mesh rotation={[-Math.PI / 2, 0, 0]}><planeGeometry args={[120, 90]} />{flat(cold ? "#1B2322" : "#38241A", 0.62)}</mesh>
+      <mesh position={[0, 2.8, -26]}><boxGeometry args={[70, 5.6, 0.6]} /><meshStandardMaterial map={far} color="#8A8480" roughness={1} /></mesh>
       <Block at={[-9.2, 0, -7]} lit={0.45} cold={cold} t={t} />
       <Block at={[9.2, 0, -7]} turn={Math.PI} lit={0.3} cold={cold} t={t} />
       {/* the central building, hospital above */}
       <group position={[0, 0, -20]}>
         <mesh geometry={front}><meshStandardMaterial map={plaster} roughness={0.95} /></mesh>
         <mesh position={[0, 2, -1.2]}><planeGeometry args={[12.6, 4]} /><meshBasicMaterial color="#080606" /></mesh>
-        <mesh position={[0, 5.9, -1.2]}><boxGeometry args={[13, 3.8, 3]} /><meshStandardMaterial map={plaster} roughness={0.95} /></mesh>
+        <mesh position={[0, 5.9, -1.2]}><boxGeometry args={[13, 3.8, 3]} /><meshStandardMaterial map={boxPlaster} roughness={0.95} /></mesh>
         <mesh position={[0, 4.05, 0.3]}><boxGeometry args={[13.6, 0.22, 1.1]} />{flat(cold ? "#8C9894" : "#A98660")}</mesh>
         {[-5, -3, -1, 1, 3, 5].map((x, i) => {
           const on = Math.min(1, Math.max(0, lit * 6 - i));
@@ -183,13 +226,13 @@ export const JailYard = ({ shot, t, dur }: SetProps) => {
             </group>
           );
         })}
-        <mesh position={[0, 8.6, -1.2]} rotation={[0, Math.PI / 4, 0]} scale={[1.55, 1, 0.5]}><coneGeometry args={[6.6, 1.9, 4]} /><meshStandardMaterial color={cold ? "#4C5E61" : "#6E503C"} roughness={0.6} metalness={0.3} /></mesh>
+        <mesh position={[0, 7.8, -1.2]} geometry={roof}><meshStandardMaterial color={cold ? "#4C5E61" : "#6E503C"} roughness={0.6} metalness={0.3} flatShading side={THREE.DoubleSide} /></mesh>
       </group>
       {state === "yard" && shot.people !== false && [0, 1, 2].flatMap((r) => [0, 1, 2, 3, 4, 5].map((c) => (
-        <Person key={`${r}${c}`} at={[(c - 2.5) * 1.05 + 0.12 * rnd(r * 7 + c), 0, -3.6 - r * 1.7]} turn={Math.PI + 0.12 * (rnd(r + c * 9) - 0.5)} dress={PRISONER} lean={0.04 + 0.05 * rnd(c + r * 3)} s={0.96 + 0.08 * rnd(c * 3 + r)} />
+        <Person key={`${r}${c}`} at={[(c - 2.5) * 1.05 + 0.12 * rnd(r * 7 + c), 0, -3.6 - r * 1.7]} turn={Math.PI + 0.12 * (rnd(r + c * 9) - 0.5)} dress={PRISONER} bun="none" lean={0.04 + 0.05 * rnd(c + r * 3)} s={0.96 + 0.08 * rnd(c * 3 + r)} />
       )))}
-      {state === "yard" && shot.people !== false && <Person at={[4.4, 0, -2.4]} turn={-1.9} dress={WARDER} up={[0.1, 0.9]} bend={[0.2, 0.9]} />}
-      <Lamp at={[4.9, 1.4, -2.7]} t={t} power={state === "yard" ? 24 : 0.01} size={1.8} hidden={state !== "yard"} />
+      {state === "yard" && shot.people !== false && <Person at={[4.2, 0, -5.4]} turn={-1.9} dress={WARDER} up={[0.1, 0.9]} bend={[0.2, 0.9]} />}
+      {state === "yard" && <><Lamp at={[1.6, 2.5, -13.5]} t={t} power={150} size={3.2} /><Log a={[1.6, 0, -13.7]} b={[1.6, 2.9, -13.7]} r={0.05} color="#2C1C12" /></>}
       <pointLight position={[0, 5.5, -16.5]} color="#FF9A3C" intensity={60 * lit} distance={24} decay={1.6} />
       <Rain t={t} box={[26, 12, 20]} at={[0, 0, -3]} k={0.2} />
       <Mist t={t} color={cold ? "#8FC0C6" : "#D99A68"} n={10} y={0.7} spread={12} z0={-2} z1={-18} size={9} opacity={0.07} />
@@ -199,23 +242,56 @@ export const JailYard = ({ shot, t, dur }: SetProps) => {
 
 // ---------------------------------------------------------------- the ward at night
 
-const CLOTH = new THREE.SphereGeometry(1, 20, 14);
-/** Someone asleep under a cotton cloth, seen only as a shape. Head towards -x of the group. */
-const Sleeper = ({ at, turn, seed, there, breath, mark }: { at: P3; turn: number; seed: number; there: number; breath: number; mark: number }) => {
-  const c = new THREE.Color(["#A89878", "#B5A585", "#9A8C72"][seed % 3]).lerp(new THREE.Color("#B5301A"), mark * 0.75);
+/** A cotton cloth drawn over someone asleep: one sheet, falling from the body to the mat. Head towards -x. */
+const cloth = (seed: number) => {
+  const [L, W, nx, nz] = [1.72, 0.94, 84, 44];
+  const g = new THREE.PlaneGeometry(L, W, nx, nz);
+  g.rotateX(-Math.PI / 2);
+  const p = g.attributes.position;
+  const bump = (x: number, c: number, w: number) => Math.exp(-(((x - c) / w) ** 2));
+  const bend = 0.09 * (rnd(seed) - 0.5);
+  for (let i = 0; i < p.count; i++) {
+    const [x, z] = [p.getX(i), p.getZ(i)];
+    const u = (x + L / 2) / L; // 0 at the neck, 1 past the feet
+    const mid = bend * Math.sin(u * 3.1);
+    const high = 0.2 * bump(u, 0.16, 0.2) + 0.13 * bump(u, 0.46, 0.18) + (0.09 + 0.07 * rnd(seed + 9)) * bump(u, 0.68, 0.13) + 0.05 * bump(u, 0.8, 0.2);
+    const wide = 0.24 + 0.05 * bump(u, 0.14, 0.14) - 0.07 * u;
+    const q = Math.abs(z - mid) / wide;
+    const body = high * Math.pow(Math.max(0, 1 - q * q * 0.72), 0.75) * (q < 1.17 ? 1 : 0);
+    const feet = 0.12 * bump(u, 0.9, 0.055) * (bump(z - mid, -0.06, 0.09) + 0.9 * bump(z - mid, 0.08, 0.085));
+    const slack = Math.max(0, 1 - Math.abs(q - 1) * 1.6);
+    // folds run down the sides from the body, and a few long ones along it
+    const run = x * 9 + 2.2 * Math.sin(x * 3.1 + seed) + Math.sign(z) * 1.3;
+    const fold = 0.011 * Math.pow(Math.abs(Math.sin(run)), 3) * slack + 0.005 * Math.sin(z * 26 + 3 * Math.sin(x * 2.4 + seed));
+    const edge = 0.022 * Math.sin(x * 4.3 + seed * 3) + 0.007 * Math.sin(x * 12 + seed);
+    p.setY(i, 0.016 + Math.max(0, body + feet * (1 - 0.3 * q)) + Math.max(-0.008, fold) * (0.6 + 0.8 * Math.min(1, body * 9)));
+    p.setZ(i, z + (Math.abs(z) > W * 0.4 ? Math.sign(z) * edge : 0));
+    p.setX(i, x + (u < 0.05 || u > 0.95 ? 0.022 * Math.sin(z * 5.5 + seed) : 0));
+  }
+  g.computeVertexNormals();
+  return g;
+};
+const useCloths = () => useMemo(() => [0, 1, 2, 3].map((i) => cloth(i * 7 + 2)), []);
+
+/** Someone asleep, seen only as a shape under the cloth. */
+const Sleeper = ({ at, turn, seed, there, breath, mark, cloths }: { at: P3; turn: number; seed: number; there: number; breath: number; mark: number; cloths: THREE.BufferGeometry[] }) => {
+  const c = new THREE.Color(["#A2937A", "#B2A285", "#8E8069", "#9A8E7C"][seed % 4]).lerp(new THREE.Color("#B02414"), mark * 0.8);
   return (
     <group position={at} rotation={[0, turn, 0]}>
-      <mesh position={[0.1, 0.02, 0]}><boxGeometry args={[1.95, 0.03, 0.66]} />{flat("#6E5434")}</mesh>
+      <mesh position={[0, 0.012, 0]}><boxGeometry args={[2.02, 0.022, 0.8]} />{flat("#5E472C")}</mesh>
       {there > 0.02 ? (
         <group>
-          <mesh geometry={CLOTH} position={[-0.32, 0.12, 0]} scale={[0.42, 0.155 * (1 + breath), 0.24]}><meshStandardMaterial color={c} roughness={1} /></mesh>
-          <mesh geometry={CLOTH} position={[0.25, 0.1, 0.02]} scale={[0.5, 0.13, 0.2]}><meshStandardMaterial color={c} roughness={1} /></mesh>
-          <mesh geometry={CLOTH} position={[0.78, 0.12, 0]} scale={[0.13, 0.13, 0.13]}><meshStandardMaterial color={c} roughness={1} /></mesh>
-          <mesh position={[-0.86, 0.13, 0.01]} scale={[1.1, 0.9, 0.92]}><sphereGeometry args={[0.115, 16, 12]} />{flat("#140C0A", 0.7)}</mesh>
-          <mesh position={[-0.86, 0.045, 0]}><boxGeometry args={[0.2, 0.08, 0.34]} /><Wood color="#5A3E28" /></mesh>
-          {mark > 0.02 && <Glow at={[-0.1, 0.35, 0]} size={1.5} color="#FF3A1C" opacity={0.42 * mark} />}
+          <mesh geometry={cloths[seed % 4]} position={[0.14, 0.02, 0]} scale={[1, 1 + breath * 1.4, 1]}><meshStandardMaterial color={c} roughness={1} side={THREE.DoubleSide} /></mesh>
+          <mesh position={[-0.83, 0.155, 0.01]} scale={[1.12, 0.92, 0.9]}><sphereGeometry args={[0.108, 20, 16]} />{flat("#120B09", 0.75)}</mesh>
+          <mesh position={[-0.71, 0.12, 0.01]} scale={[1.2, 0.8, 0.9]}><sphereGeometry args={[0.085, 16, 12]} />{flat("#2A1810")}</mesh>
+          <mesh position={[-0.84, 0.045, 0]} rotation={[Math.PI / 2, 0, 0]}><cylinderGeometry args={[0.055, 0.055, 0.42, 16]} />{flat("#6E5E48")}</mesh>
+          {mark > 0.02 && <Glow at={[-0.1, 0.35, 0]} size={1.5} color="#FF3A1C" opacity={0.36 * mark} />}
         </group>
-      ) : <mesh position={[-0.6, 0.07, 0]} rotation={[0, 0.1, 0]}><boxGeometry args={[0.34, 0.08, 0.42]} />{flat("#A89878")}</mesh>}
+      ) : (
+        <group position={[-0.66, 0.02, 0]} rotation={[0, 0.12 * (rnd(seed + 3) - 0.5), 0]}>
+          {[0, 1, 2, 3].map((i) => <mesh key={i} position={[0.008 * (i % 2), 0.02 + i * 0.026, 0.006 * i]} rotation={[0, 0.05 * (rnd(seed + i) - 0.5), 0]}><boxGeometry args={[0.31 - 0.006 * i, 0.021, 0.44 - 0.01 * i]} />{flat(["#8A7D66", "#A0927A", "#8E816B", "#A89A82"][i])}</mesh>)}
+        </group>
+      )}
     </group>
   );
 };
@@ -227,7 +303,8 @@ export const Ward = ({ shot, t, dur }: SetProps) => {
   const state = shot.state ?? "sleep";
   const cold = shot.tone === "cold";
   const day = state === "empty";
-  const wall = useRows(cold ? [44, 54, 56] : [74, 54, 38], cold ? [76, 90, 90] : [122, 94, 66], 44, 0, [5, 1]);
+  const wall = usePlaster(cold, [4, 0.6]);
+  const cloths = useCloths();
   const [r0, r1] = shot.rise ?? [0, state === "out" || state === "spread" ? 1 : 0];
   const k = mix(r0, r1, ramp(t, shot.eventAt ?? 0.4, dur - (shot.eventAt ?? 0.4) - 0.7, state === "spread" ? (x) => x * x : (x) => x)) * 20;
   const rows = Array.from({ length: 20 }, (_, i) => ({ side: i % 2 ? 1 : -1, z: 1.6 - Math.floor(i / 2) * 1.35 }));
@@ -237,7 +314,7 @@ export const Ward = ({ shot, t, dur }: SetProps) => {
     <>
       <color attach="background" args={["#060505"]} />
       <fog attach="fog" args={[cold ? "#0D1E24" : "#1E100A", 5, 24]} />
-      <hemisphereLight args={[light, "#120A07", day ? 1 : 0.34]} />
+      <hemisphereLight args={[light, "#120A07", day ? 1 : 0.5]} />
       <mesh rotation={[-Math.PI / 2, 0, 0]} position={[0, 0, -6]}><planeGeometry args={[9, 26]} />{flat(cold ? "#2A3130" : "#4A3022", 0.8)}</mesh>
       {[-1, 1].map((d) => (
         <group key={d}>
@@ -269,7 +346,7 @@ export const Ward = ({ shot, t, dur }: SetProps) => {
         const gone = state === "out" ? hit : 0;
         return (
           <group key={i}>
-            <Sleeper at={[side * 2.95, 0.41, z]} turn={side > 0 ? Math.PI : 0} seed={i} there={day ? 0 : gone > 0.6 ? 0 : 1} breath={0.05 * Math.sin(t * 1.5 + i * 1.7)} mark={state === "spread" ? hit : 0} />
+            <Sleeper cloths={cloths} at={[side * 2.95, 0.41, z]} turn={side > 0 ? Math.PI : 0} seed={i} there={day ? 0 : gone > 0.6 ? 0 : 1} breath={0.05 * Math.sin(t * 1.5 + i * 1.7)} mark={state === "spread" ? hit : 0} />
             {state === "out" && (
               <group position={[side * 1.72, 0.41, z + 0.42]}>
                 <mesh position={[0, 0.04, 0]}><cylinderGeometry args={[0.07, 0.045, 0.07, 16]} />{flat("#7A4A2C")}</mesh>
@@ -282,13 +359,13 @@ export const Ward = ({ shot, t, dur }: SetProps) => {
       })}
       {Array.from({ length: extra }, (_, i) => (
         <group key={i} position={[0, 0.7 * (1 - ramp(t, (shot.eventAt ?? 0) + i * 0.28, 0.5)) - (t < (shot.eventAt ?? 0) + i * 0.28 ? 40 : 0), 0]}>
-          <Sleeper at={[(i % 2 ? 0.75 : -0.75) + 0.1 * rnd(i), 0.02, 1.9 - Math.floor(i / 2) * 1.9 - (i % 2) * 0.4]} turn={Math.PI / 2 * (i % 2 ? 1 : -1) + 0.1 * (rnd(i + 4) - 0.5)} seed={i + 5} there={1} breath={0.05 * Math.sin(t * 1.4 + i)} mark={0} />
+          <Sleeper cloths={cloths} at={[(i % 2 ? 0.75 : -0.75) + 0.1 * rnd(i), 0.02, 1.9 - Math.floor(i / 2) * 1.9 - (i % 2) * 0.4]} turn={Math.PI / 2 * (i % 2 ? 1 : -1) + 0.1 * (rnd(i + 4) - 0.5)} seed={i + 5} there={1} breath={0.05 * Math.sin(t * 1.4 + i)} mark={0} />
         </group>
       ))}
-      {state === "crowd" && [-1, 1].flatMap((d) => [0, 1, 2, 3, 4, 5, 6].map((i) => <Sleeper key={`${d}${i}`} at={[d * 2.95, 0.41, 0.95 - i * 1.35]} turn={d > 0 ? 0 : Math.PI} seed={i} there={1} breath={0.04 * Math.sin(t * 1.6 + i)} mark={0} />))}
+      {state === "crowd" && [-1, 1].flatMap((d) => [0, 1, 2, 3, 4, 5, 6].map((i) => <Sleeper cloths={cloths} key={`${d}${i}`} at={[d * 2.95, 0.41, 0.95 - i * 1.35]} turn={d > 0 ? 0 : Math.PI} seed={i} there={1} breath={0.04 * Math.sin(t * 1.6 + i)} mark={0} />))}
       {!day && <Lamp at={[0, 2.7, -7]} t={t} power={(cold ? 9 : 22) * (state === "out" ? mix(1, 0.35, Math.min(1, k / 20)) : 1)} size={1.8} />}
       {!day && <Log a={[0, 2.78, -7]} b={[0, 3.5, -7.4]} r={0.012} color="#1C1512" />}
-      {!day && <pointLight position={[0.3, 2.6, 0.6]} color={light} intensity={state === "out" ? mix(9, 2.5, Math.min(1, k / 20)) : cold ? 7 : 9} distance={9} decay={1.6} />}
+      {!day && <pointLight position={[0.3, 2.6, 0.6]} color={light} intensity={state === "out" ? mix(12, 3, Math.min(1, k / 20)) : cold ? 11 : 9} distance={9} decay={1.6} />}
       {!day && <pointLight position={[0, 2.5, -13]} color={light} intensity={7} distance={8} decay={1.6} />}
       {day && <directionalLight position={[-8, 7, 3]} color={light} intensity={1.6} />}
       <Mist t={t} color={light} n={7} y={0.9} spread={3} z0={1} z1={-12} size={4} opacity={0.045} />
@@ -298,18 +375,22 @@ export const Ward = ({ shot, t, dur }: SetProps) => {
 
 // ---------------------------------------------------------------- the well and the ground under the jail
 
+const WRAPPED = new THREE.SplineCurve([V(0.01, 0), V(0.085, 0.03), V(0.09, 0.12), V(0.075, 0.24), V(0.11, 0.62), V(0.16, 0.95), V(0.155, 1.12), V(0.185, 1.36), V(0.16, 1.47), V(0.078, 1.54), V(0.105, 1.63), V(0.1, 1.72), V(0.01, 1.78)]).getPoints(60);
 /** state: lime (looking down the shaft; the water clouds over at `eventAt`), graves (the ground cut open; old graves show at `eventAt`). */
 export const JailWell = ({ shot, t }: SetProps) => {
   const T = shot.eventAt ?? 99;
   const k = ramp(t, T, 1.8, INOUT);
   const brick = useRows([44, 44, 42], [104, 98, 88], 18, 16, [2, 3]);
-  const wallB = useBrick(true);
+  const wallB = useBrick(true, [19, 1.7]);
+  const wardB = useBrick(true, [2, 0.9]);
+  const lip = useRows([60, 58, 52], [134, 126, 112], 12, 12, [1.4, 1.4]);
+
   const soil = useMemo(() => {
     const c = document.createElement("canvas");
     c.width = 1024; c.height = 512;
     const g = c.getContext("2d")!;
     const down = g.createLinearGradient(0, 0, 0, 512);
-    ["#4A3020", "#3A2519", "#2E2019", "#1C1614"].forEach((x, i) => down.addColorStop([0, 0.18, 0.55, 1][i], x));
+    ["#7A5034", "#664530", "#523A2C", "#352A25"].forEach((x, i) => down.addColorStop([0, 0.18, 0.55, 1][i], x));
     g.fillStyle = down; g.fillRect(0, 0, 1024, 512);
     for (let i = 0; i < 2600; i++) { g.fillStyle = rnd(i) > 0.5 ? `rgba(190,150,105,${0.14 * rnd(i + 5)})` : `rgba(0,0,0,${0.3 * rnd(i + 9)})`; g.beginPath(); g.ellipse(rnd(i + 31) * 1024, rnd(i + 71) * 512, 1 + 5 * rnd(i + 3), 1 + 3 * rnd(i + 8), 0, 0, 7); g.fill(); }
     for (const y of [70, 150, 270, 390]) { g.strokeStyle = "rgba(0,0,0,0.3)"; g.lineWidth = 5; g.beginPath(); for (let x = 0; x <= 1024; x += 16) g.lineTo(x, y + 10 * Math.sin(x / 90 + y) + 5 * Math.sin(x / 31)); g.stroke(); }
@@ -325,7 +406,7 @@ export const JailWell = ({ shot, t }: SetProps) => {
         <mesh rotation={[-Math.PI / 2, 0, 0]}><ringGeometry args={[1.25, 14, 64]} />{flat("#3A2B20", 0.8)}</mesh>
         <mesh position={[0, -3.2, 0]}><cylinderGeometry args={[1.05, 1.05, 7.6, 56, 1, true]} /><meshStandardMaterial map={brick} bumpMap={brick} bumpScale={2} roughness={0.95} side={THREE.BackSide} /></mesh>
         <mesh position={[0, 0.3, 0]}><cylinderGeometry args={[1.42, 1.5, 0.75, 56, 1, true]} /><meshStandardMaterial map={brick} roughness={0.95} /></mesh>
-        <mesh position={[0, 0.68, 0]} rotation={[-Math.PI / 2, 0, 0]}><ringGeometry args={[1.05, 1.44, 56]} />{flat("#8E8474", 0.85)}</mesh>
+        <mesh position={[0, 0.68, 0]} rotation={[-Math.PI / 2, 0, 0]}><ringGeometry args={[1.05, 1.44, 96]} /><meshStandardMaterial map={lip} bumpMap={lip} bumpScale={2} roughness={0.9} /></mesh>
         <mesh position={[0, -2.6, 0]} rotation={[-Math.PI / 2, 0, 0]}><circleGeometry args={[1.05, 56]} /><meshStandardMaterial color={water} roughness={0.16} metalness={0.15} /></mesh>
         {[0, 1, 2].map((i) => { const q = ((t * 0.42 + i / 3) % 1); return <mesh key={i} position={[0.1, -2.585, 0.1]} rotation={[-Math.PI / 2, 0, 0]}><ringGeometry args={[0.95 * q, 0.95 * q + 0.018, 48]} /><meshBasicMaterial color="#D8ECEA" transparent opacity={0.4 * (1 - q)} /></mesh>; })}
         {Array.from({ length: 16 }, (_, i) => <Glow key={i} at={[Math.cos(i * 2.4) * 0.8 * rnd(i), -2.5, Math.sin(i * 2.4) * 0.8 * rnd(i)]} size={0.5 + 0.9 * k} color="#E6EEE2" opacity={0.13 * k} />)}
@@ -355,7 +436,7 @@ export const JailWell = ({ shot, t }: SetProps) => {
       <mesh position={[0, 2.6, -9]}><boxGeometry args={[60, 5.2, 0.6]} /><meshStandardMaterial map={wallB} roughness={0.95} /></mesh>
       <mesh position={[0, 5.3, -9]}><boxGeometry args={[60, 0.24, 0.9]} />{flat("#6E7674")}</mesh>
       <group position={[-6.4, 0, -4.4]}>
-        <mesh position={[0, 1.4, 0]}><boxGeometry args={[6.4, 2.8, 3]} /><meshStandardMaterial map={wallB} roughness={0.95} /></mesh>
+        <mesh position={[0, 1.4, 0]}><boxGeometry args={[6.4, 2.8, 3]} /><meshStandardMaterial map={wardB} roughness={0.95} /></mesh>
         <mesh position={[0, 3, 0.9]} rotation={[0.42, 0, 0]}><boxGeometry args={[7, 0.06, 2.6]} /><meshStandardMaterial color="#5C7074" metalness={0.3} roughness={0.5} /></mesh>
         {[-2, 0, 2].map((x) => <group key={x} position={[x, 1.4, 1.52]}><mesh><planeGeometry args={[0.9, 1.2]} /><meshBasicMaterial color={new THREE.Color("#D9782A").multiplyScalar(flicker(t + x))} /></mesh>{[-0.3, 0, 0.3].map((q) => <mesh key={q} position={[q, 0, 0.04]}><cylinderGeometry args={[0.025, 0.025, 1.25, 8]} />{iron}</mesh>)}<Glow at={[0, 0, 0.3]} size={2.6} color="#FF9A3C" opacity={0.4} /></group>)}
       </group>
@@ -367,8 +448,7 @@ export const JailWell = ({ shot, t }: SetProps) => {
         return (
           <group key={i} position={[x, y, 0.03]} rotation={[0, 0, r]}>
             <mesh scale={[1, 1, 0.3]}><boxGeometry args={[1.95, 0.52, 0.5]} />{flat("#120D0B")}</mesh>
-            <mesh position={[-0.05, -0.06, 0.12]} scale={[0.68, 0.13, 0.1]}><sphereGeometry args={[1, 22, 14]} /><meshStandardMaterial color="#8C8674" emissive="#9FD0D8" emissiveIntensity={0.75 * g} roughness={1} transparent opacity={0.15 + 0.85 * g} /></mesh>
-            <mesh position={[-0.78, -0.05, 0.12]} scale={[1, 1, 0.7]}><sphereGeometry args={[0.13, 18, 14]} /><meshStandardMaterial color="#8C8674" emissive="#9FD0D8" emissiveIntensity={0.75 * g} roughness={1} transparent opacity={0.15 + 0.85 * g} /></mesh>
+            <mesh position={[0.88, -0.05, 0.12]} rotation={[0, 0, Math.PI / 2]} scale={[1, 1, 0.55]}><latheGeometry args={[WRAPPED, 26]} /><meshStandardMaterial color="#A39C88" emissive="#6FA8B2" emissiveIntensity={0.34 * g} roughness={1} transparent opacity={0.1 + 0.9 * g} /></mesh>
             <Glow at={[0, 0, 0.3]} size={3.6} color="#8FD0D8" opacity={0.26 * g} />
           </group>
         );
@@ -422,14 +502,15 @@ const usePage = (seed: number, lines: number) => useMemo(() => {
 const Sheet = ({ at, turn, t, from, map, size = [0.72, 1.0], children }: { at: P3; turn: number; t: number; from: number; map: THREE.Texture; size?: [number, number]; children?: JSX.Element }) => {
   const k = ramp(t, from, 0.55, (x) => x * x * (3 - 2 * x));
   if (t < from) return null;
-  return <group position={[at[0] + 0.5 * (1 - k), at[1] + 0.9 * (1 - k), at[2] + 0.5 * (1 - k)]} rotation={[0.25 * (1 - k), turn + 0.5 * (1 - k), 0.2 * (1 - k)]}><mesh rotation={[-Math.PI / 2, 0, 0]}><planeGeometry args={size} /><meshStandardMaterial map={map} roughness={0.95} side={THREE.DoubleSide} /></mesh>{children}</group>;
+  return <group position={[at[0] + 0.5 * (1 - k), at[1] + 0.4 * (1 - k), at[2] + 0.5 * (1 - k)]} rotation={[0.25 * (1 - k), turn + 0.5 * (1 - k), 0.2 * (1 - k)]}><mesh rotation={[-Math.PI / 2, 0, 0]}><planeGeometry args={size} /><meshStandardMaterial map={map} roughness={0.95} side={THREE.DoubleSide} /></mesh>{children}</group>;
 };
 
 const Microscope = () => {
   const brass = <meshStandardMaterial color="#C8953A" metalness={0.75} roughness={0.3} />;
   return (
     <group>
-      <mesh position={[0, 0.03, 0.02]}><boxGeometry args={[0.36, 0.05, 0.42]} />{brass}</mesh>
+      {[-1, 1].map((d) => <mesh key={d} position={[d * 0.13, 0.03, 0.06]} rotation={[0, d * 0.16, 0]}><boxGeometry args={[0.08, 0.055, 0.42]} />{brass}</mesh>)}
+      <mesh position={[0, 0.04, -0.13]}><cylinderGeometry args={[0.13, 0.16, 0.075, 30]} />{brass}</mesh>
       <mesh position={[0, 0.27, -0.13]} rotation={[-0.1, 0, 0]}><boxGeometry args={[0.07, 0.46, 0.06]} />{brass}</mesh>
       <mesh position={[0, 0.3, 0.04]}><boxGeometry args={[0.26, 0.022, 0.24]} /><meshStandardMaterial color="#1C1512" roughness={0.5} /></mesh>
       <mesh position={[0, 0.17, 0.05]} rotation={[-0.7, 0, 0]}><cylinderGeometry args={[0.065, 0.065, 0.012, 26]} /><meshStandardMaterial color="#E8F0EC" metalness={0.9} roughness={0.08} /></mesh>
@@ -461,8 +542,8 @@ export const Desk = ({ shot, t, dur }: SetProps) => {
       <hemisphereLight args={[cold ? "#7FB0BC" : "#D9A070", "#140906", 0.6]} />
       <directionalLight position={[-3, 4, 3]} color={light} intensity={0.9} />
       <mesh position={[0, 1.6, -1.9]}><planeGeometry args={[14, 7]} />{flat(cold ? "#182629" : "#2C1A11")}</mesh>
-      <mesh position={[0, -0.06, 0]}><boxGeometry args={[5.4, 0.12, 2.4]} /><Wood color="#6B4329" /></mesh>
-      {[-0.9, -0.3, 0.3, 0.9].map((z) => <mesh key={z} position={[0, 0.002, z]}><boxGeometry args={[5.4, 0.002, 0.008]} />{flat("#24140C")}</mesh>)}
+      {[-1.05, -0.63, -0.21, 0.21, 0.63, 1.05].map((z, i) => <mesh key={z} position={[0.2 * (i % 2), -0.06 - 0.003 * (i % 2), z]} rotation={[0, Math.PI / 2, 0]}><boxGeometry args={[0.412, 0.12, 6]} /><Wood color={["#6B4329", "#5E3A24", "#704A2E"][i % 3]} /></mesh>)}
+      <mesh position={[0, -0.1, 0]}><boxGeometry args={[6, 0.1, 2.5]} />{flat("#140A06")}</mesh>
       {state === "medicine" && (
         <>
           {glass.map((c, i) => <Bottle key={i} at={[(i - 3) * 0.33, 0, -0.32 + 0.09 * (i % 2)]} s={0.95 + 0.4 * rnd(i + 2)} color={c} full={0.25 + 0.6 * rnd(i + 8)} turn={0.4 * (rnd(i) - 0.5)} />)}
@@ -476,15 +557,15 @@ export const Desk = ({ shot, t, dur }: SetProps) => {
           <group position={[0, 0.012, 0.15]} rotation={[0, 0.12, 0]}>
             <mesh rotation={[-Math.PI / 2, 0, 0]}><planeGeometry args={[0.95, 1.25]} /><meshStandardMaterial map={p1} roughness={0.95} /></mesh>
             <mesh position={[0.28, 0.014, 0.42]}><cylinderGeometry args={[0.085, 0.09, 0.028, 26]} /><meshStandardMaterial color="#B5281A" roughness={0.4} /></mesh>
-            <mesh position={[0.28, 0.03, 0.42]} rotation={[-Math.PI / 2, 0, 0]}><torusGeometry args={[0.055, 0.007, 8, 24]} /><meshStandardMaterial color="#D8452E" roughness={0.4} /></mesh>
+            <mesh position={[0.28, 0.027, 0.42]} rotation={[-Math.PI / 2, 0, 0]}><torusGeometry args={[0.055, 0.006, 8, 24]} /><meshStandardMaterial color="#D8452E" roughness={0.4} /></mesh>
           </group>
-          {[[-0.35, 0.3, 0.5], [0.42, -0.24, 0.35], [-0.12, 0.05, -0.15], [0.2, 0.34, 0.3], [-0.05, -0.12, 0.4]].map(([x, r, z], i) => <Sheet key={i} at={[x, 0.03 + i * 0.012, z - 0.2]} turn={r} t={t} from={T + i * 0.42} map={[p2, p3, p1, p2, p3][i]} size={[0.95, 1.25]} />)}
+          {[[-0.35, 0.3, 0.5], [0.42, -0.24, 0.35], [-0.12, 0.05, -0.15], [0.2, 0.34, 0.3], [-0.05, -0.12, 0.4]].map(([x, r, z], i) => <Sheet key={i} at={[x, 0.052 + i * 0.012, z - 0.2]} turn={r} t={t} from={T + i * 0.42} map={[p2, p3, p1, p2, p3][i]} size={[0.95, 1.25]} />)}
           {[0, 1, 2, 3].map((i) => <mesh key={i} position={[-1.35, 0.05 + i * 0.09, -0.35]} rotation={[0, 0.1 - i * 0.09, 0]}><boxGeometry args={[0.8, 0.08, 0.58]} />{flat(["#5E1712", "#2C3A34", "#6B4A22", "#33261E"][i], 0.6)}</mesh>)}
         </>
       )}
       {state === "microscope" && (
         <>
-          <group position={[0, 0, 0]} rotation={[0, -0.55, 0]} scale={1.35}><Microscope /></group>
+          <group position={[0, 0, 0]} rotation={[0, -0.55, 0]} scale={1.2}><Microscope /></group>
           <mesh position={[-0.85, 0.012, 0.3]} rotation={[-Math.PI / 2, 0, 0.25]}><planeGeometry args={[0.72, 1]} /><meshStandardMaterial map={p2} roughness={0.95} /></mesh>
           {[0, 1, 2].map((i) => <Bottle key={i} at={[0.85 + i * 0.3, 0, -0.4 + 0.12 * i]} color={glass[i + 1]} full={0.5} />)}
         </>
@@ -499,7 +580,7 @@ export const Desk = ({ shot, t, dur }: SetProps) => {
               {[-0.3, 0.26].map((x) => <mesh key={x} position={[x, 0.029, 0]}><boxGeometry args={[0.005, 0.002, 1.5]} />{flat("#B5583A")}</mesh>)}
               {Array.from({ length: 15 }, (_, r) => {
                 const z = -0.66 + r * 0.096;
-                const gone = ramp(t, T + (r + (d > 0 ? 15 : 0)) * Math.max(0.04, (dur - T - 1) / 34), 0.8, INOUT);
+                const gone = ramp(t, T + (r + (d > 0 ? 15 : 0)) * 0.16, 0.8, INOUT);
                 return (
                   <group key={r}>
                     <mesh position={[0, 0.0285, z + 0.03]}><boxGeometry args={[1.12, 0.001, 0.003]} />{flat("#9A8A62")}</mesh>
@@ -516,7 +597,9 @@ export const Desk = ({ shot, t, dur }: SetProps) => {
       <group position={[1.55, 0, -0.75]}>
         <mesh position={[0, 0.1, 0]}><cylinderGeometry args={[0.09, 0.15, 0.2, 24]} /><meshStandardMaterial color="#C8953A" metalness={0.7} roughness={0.35} /></mesh>
         <mesh position={[0, 0.42, 0]}><cylinderGeometry args={[0.06, 0.09, 0.42, 24, 1, true]} /><meshStandardMaterial color="#FFE2B0" transparent opacity={0.2} roughness={0.1} side={THREE.DoubleSide} depthWrite={false} /></mesh>
-        <Lamp at={[0, 0.36, 0]} t={t} power={(cold ? 2.4 : 4.2) * (state === "ledger" ? mix(1, 0.4, ramp(t, T, dur - T)) : 1)} size={1.3} />
+        <Lamp at={[0, 0.36, 0]} t={t} power={(cold ? 2.4 : 4.2) * (state === "ledger" ? mix(1, 0.4, ramp(t, T, dur - T)) : 1)} size={1.3} hidden />
+        <Glow at={[0, 0.36, 0]} size={1.5} color="#FFA64A" opacity={0.5} />
+        <mesh position={[0, 0.33, 0]} scale={[0.75, 2.3 * flicker(t), 0.75]}><sphereGeometry args={[0.03, 14, 12]} /><meshBasicMaterial color="#FFE3A8" fog={false} /></mesh>
       </group>
       <pointLight position={[-0.4, 1.7, 1.6]} color={light} intensity={3.4 * flicker(t)} distance={7} decay={1.6} />
       <Mist t={t} color={light} n={4} y={0.4} spread={2} z0={0.6} z1={-1} size={2} opacity={0.035} />

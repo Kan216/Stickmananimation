@@ -84,7 +84,7 @@ export type WorldShot = ShotBase & {
    *  jail: wall, leave, shut. jail-yard: yard, count. ward: sleep, spread, out, crowd, empty. jail-well: lime, graves. desk: medicine, order, microscope, ledger. */
   state?: "hung" | "fall" | "ground" | "bare" | "section" | "jacks" | "steel" | "offer" | "enter" | "rise" | "drain" | "plain" | "ghost" | "build" | "quake"
     | "calm" | "foot" | "arrive" | "point" | "jump" | "shadows" | "morning" | "day" | "night" | "dock" | "bench" | "bars" | "open" | "rope"
-    | "wall" | "leave" | "shut" | "yard" | "count" | "sleep" | "spread" | "out" | "crowd" | "empty" | "lime" | "graves" | "medicine" | "order" | "microscope" | "ledger";
+    | "wall" | "leave" | "shut" | "yard" | "count" | "sleep" | "spread" | "out" | "crowd" | "empty" | "lime" | "graves" | "medicine" | "order" | "microscope" | "ledger" | "gazette" | "prisons";
   /** When the thing this shot is about happens: the fall, the pour, the crack. */
   eventAt?: number;
   shake?: { at: number; dur: number; power?: number };
