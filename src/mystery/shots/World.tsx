@@ -9,6 +9,7 @@ import type { WorldShot } from "../types";
 import { Forest, Pagodas, River, Underwater } from "./places/Basics";
 import { BellFrame, Canal, Crossing, Foundry, Glass, Gramophone, Paya, Tsar, WhitePagoda } from "./places/Mingun";
 import { Cell, Court, LawBooks } from "./places/Court";
+import { Desk, Jail, JailWell, JailYard, Ward } from "./places/Prison";
 import { Betel, House, Village } from "./places/Village";
 import type { P3, SetProps } from "./places/parts";
 
@@ -34,6 +35,11 @@ const SETS: Record<WorldShot["set"], { El: (p: SetProps) => JSX.Element; from: P
   court: { El: Court, from: [2.6, 1.9, 9], to: [1.7, 2, 7.8], look: [-0.2, 2.1, -3], fov: 44 },
   cell: { El: Cell, from: [1.5, 1.7, 5.4], to: [0.9, 1.65, 4.6], look: [-0.1, 1.7, -1], fov: 44 },
   lawbooks: { El: LawBooks, from: [1.8, 1.5, 4.4], to: [0.9, 1.3, 3.4], look: [0.1, 0.95, 0], fov: 38 },
+  jail: { El: Jail, from: [-6.5, 1.7, 17], to: [-4, 1.8, 13.5], look: [0.4, 3, 0], fov: 44 },
+  "jail-yard": { El: JailYard, from: [-2.2, 2.2, 6], to: [-1.2, 2.4, 3.6], look: [0, 3.1, -12], fov: 46 },
+  ward: { El: Ward, from: [0.9, 2.1, 5.6], to: [0.3, 1.9, 3.6], look: [0, 1.1, -6], fov: 50 },
+  "jail-well": { El: JailWell, from: [1.6, 3.4, 3], to: [0.8, 3, 1.9], look: [0, -1, 0], fov: 46 },
+  desk: { El: Desk, from: [1, 1.25, 2.5], to: [0.5, 1.05, 2], look: [0, 0.12, 0], fov: 38 },
   paya: { El: Paya, from: [-9, 1.4, 27], to: [-6, 1.8, 23], look: [0, 6, 0], fov: 42 },
 };
 

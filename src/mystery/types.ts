@@ -76,12 +76,15 @@ export type NumberShot = ShotBase & {
 export type WorldShot = ShotBase & {
   type: "world";
   set: "river" | "pagodas" | "forest" | "underwater" | "glass" | "great-bell" | "foundry" | "crossing" | "canal" | "paya" | "tsar" | "white-pagoda" | "gramophone"
-    | "house" | "village" | "betel" | "court" | "cell" | "lawbooks";
+    | "house" | "village" | "betel" | "court" | "cell" | "lawbooks"
+    | "jail" | "jail-yard" | "ward" | "jail-well" | "desk";
   /** What a place is doing. great-bell: hung, fall, ground, bare, section, jacks, steel. foundry: offer.
    *  canal: enter, rise, drain. paya: plain, ghost, build, quake. white-pagoda: plain, quake.
-   *  house: calm, foot (lamp by the bandaged foot), arrive, point, jump, shadows, morning. village: day, arrive, night. court: dock, bench. cell: bars, open, rope. */
+   *  house: calm, foot (lamp by the bandaged foot), arrive, point, jump, shadows, morning. village: day, arrive, night. court: dock, bench. cell: bars, open, rope.
+   *  jail: wall, leave, shut. jail-yard: yard, count. ward: sleep, spread, out, crowd, empty. jail-well: lime, graves. desk: medicine, order, microscope, ledger. */
   state?: "hung" | "fall" | "ground" | "bare" | "section" | "jacks" | "steel" | "offer" | "enter" | "rise" | "drain" | "plain" | "ghost" | "build" | "quake"
-    | "calm" | "foot" | "arrive" | "point" | "jump" | "shadows" | "morning" | "day" | "night" | "dock" | "bench" | "bars" | "open" | "rope";
+    | "calm" | "foot" | "arrive" | "point" | "jump" | "shadows" | "morning" | "day" | "night" | "dock" | "bench" | "bars" | "open" | "rope"
+    | "wall" | "leave" | "shut" | "yard" | "count" | "sleep" | "spread" | "out" | "crowd" | "empty" | "lime" | "graves" | "medicine" | "order" | "microscope" | "ledger";
   /** When the thing this shot is about happens: the fall, the pour, the crack. */
   eventAt?: number;
   shake?: { at: number; dur: number; power?: number };
