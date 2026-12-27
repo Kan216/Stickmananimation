@@ -125,11 +125,15 @@ With no usable photo, fill `thumb` in the shot plan and `render.py <slug> --thum
 ### 8. YouTube
 - Only through the YouTube Data API with the access the user gives. Never through Composio or
   any other service in between.
-- Upload tool: `examples/burmese-internet/youtube_upload.py`. This channel has its own sign-in:
-  always pass `--token /root/.config/burmese-mystery-youtube/token.json`. The other token
-  belongs to the stickman channel and would publish there.
-- The channel is not connected yet. When the user gives access, sign in to that token path,
-  and after the first private upload ask the user to confirm it is on the right channel.
+- `upload.py <slug> --channel @handle --secret <client json> --publish-at <UTC> --ai yes|no` shows
+  exactly what would be sent. Add `--send` only after the user has said yes to the channel, title,
+  description, thumbnail, time and AI label. It stops if the sign-in belongs to another channel; the
+  user has several, and picked two others before the right one.
+- The sign-in is `/root/.config/burmese-mystery-youtube/token.json`, apart from the stickman channel's.
+  It lasts 7 days, so make a new link when it has run out: scopes `youtube.upload` and
+  `youtube.readonly`, `prompt=select_account consent`. The user pastes back the address of the last
+  page; exchange its code at once, then read the channel's name back to them.
+- A channel without a confirmed phone number (youtube.com/verify) cannot have its own thumbnails.
 - Show the title (100 characters at most, counted), description with the credits from
   `public/mystery/<slug>/credits.txt`, tags, thumbnail and time, and wait for a yes before every upload.
 - `captions.srt` is made with every build, with the same lines as the subtitles in the picture. Those

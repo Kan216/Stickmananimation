@@ -27,3 +27,6 @@ rheins, 2014 (CC BY 3.0, cropped and recoloured): https://commons.wikimedia.org/
 CC BY 3.0: https://creativecommons.org/licenses/by/3.0/
 
 #မင်းကွန်းခေါင်းလောင်းကြီး #မြန်မာ့သမိုင်း #MingunBell
+
+## Tags
+မင်းကွန်းခေါင်းလောင်းကြီး, မင်းကွန်း, မြန်မာ့သမိုင်း, ဘိုးတော်ဘုရား, လျှို့ဝှက်ဆန်းကြယ်, Mingun Bell, Mingun, Myanmar history, Burmese documentary
