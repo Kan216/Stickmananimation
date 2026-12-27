@@ -73,7 +73,7 @@ build stops when a phrase comes so late in its shot that nobody could read it: m
 | `world` | A 3D place lit by one lamp | `set` (see Places below), `camera` {from, to, look, lookTo}, `eventAt`, `shake` {at, dur, power}, `people`: false for an empty place |
 | `photo` | A real picture | `src`, `mode`: full or print, `focus` [x, y], `zoom` [a, b], `front` (cut-out for depth), `caption`, `natural` |
 | `clip` | Stock footage or a HyperFrames piece | `src`, `startFrom`, `natural` |
-| `document` | A page with the key line marked | `kind`, `masthead`, `date`, `headline`, `quote`, `mark` {text, at}, `scan` (a real scan) |
+| `document` | A page with the key line marked | `kind`, `masthead`, `date`, `headline`, `quote`, `mark` {text, at}; or a real page: `scan`, `view` [from, to] of {x, y, wide}, `marks` {x, y, w, h, at}, `credit`, `recreated: false` |
 | `map` | A place found and a route drawn | `from`, `to` as [west, south, east, north], `detail` (10m when close), `pins`, `route`, `rivers` |
 | `board` | How people and places connect | `items` {id, x, y, title, note, src, hot}, `links` {a, b, at}, `focus` {at, x, y, zoom} |
 | `timeline` | Years in order | `events` {year, title, at, hot} |
@@ -109,6 +109,11 @@ frames, not by guessing: `frames.py <slug> --shots f06 --at 0.2,0.9`.
 Document pages draw unreadable strokes for text we do not have. Only real words go in `quote`:
 an invented quotation on an old page is a forgery, even as decoration. To show a summary in our own
 words, give it the masthead `အကျဉ်းချုပ်` and no date.
+
+With a real page, the camera goes from one spot of `view` to the other and a marker runs along each of `marks`; all are
+parts (0 to 1) of the page's size. Choose `wide` so that a whole line of print fits the screen (about 1.24 for a page of
+text), and give the Burmese meaning of the marked line in `text`, at the default lower left. `h12` in
+`episodes/ma-chun/plan.py` is a good model.
 
 Map outlines are coarse below about one degree across. Add `rivers` from known coordinates,
 keep pins apart with `side` (left, right, top, bottom), and look at the frame.

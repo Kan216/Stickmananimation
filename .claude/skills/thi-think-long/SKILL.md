@@ -84,7 +84,7 @@ weak in Burmese, so show the user every name, place and year before building on 
 Write `episodes/<slug>/facts.md`: each name, date, number and claim in the narration, with a
 source and a verdict of record, claim or legend. The verdict becomes the seal on screen. If
 the narration says something the sources contradict, tell the user before rendering; the
-script is theirs to correct. Real people, living ones above all, are shown only as sources support:
+script is theirs to correct. Offer the corrected sentences already spoken, so one yes is enough. Real people, living ones above all, are shown only as sources support:
 no invented quotes, no guilt a court has not found.
 
 ### 3. Shot plan
@@ -104,6 +104,9 @@ A place made for the story is what makes an episode look expensive.
   and lists it in `episodes/<slug>/assets.json` with its source, author and licence.
 - Do this before building a place. If the subject still exists, viewers know what it looks like, so
   model it from photographs of the right period and note in `facts.md` which ones.
+- For a court case, look for the printed ruling and read all of it, not the summaries: myanmar-law-library.org has the
+  Burma law reports as PDFs with searchable text. It settles the facts, and its pages are the best pictures the film
+  can have (`document` with `scan`). The first check of a ruling found injuries copied from another case it cites.
 - Sound: read `references/sound.md`. `compose_music.py <slug>` writes the episode's own music, and
   `sounds.json` gives each role in the plan a file from the CC0 library.
   `make_standins.py <slug>` fills any gap so a draft can be timed; the final build refuses
