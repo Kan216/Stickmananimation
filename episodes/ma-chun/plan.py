@@ -94,7 +94,7 @@ sh('f01',40,WORLD,set='village',state='night',tone='cold',in_='dip',rise=[.1,.3]
 sh('f02',41,'number',value=7,unit='နာရီနီးပါး',label='တစ်ညလုံး၊ မနားတမ်း',tone='cold',in_='cut',evidence='record',sfx=[('sub-hit','@၇-0.1'),('clock',.2)])
 sh('f03',42,WORLD,[0,.5],set='village',state='night',tone='cold',in_='cut',rise=[.45,.7],camera=FAR,sequence='night',sfx=[('night-insects',0),('wind',0)])
 sh('f04',42,WORLD,[.5,1],sequence='night',set='house',state='morning',tone='cold',in_='cut',hush=1.0,eventAt='@အသက်ထွက်',camera=FLOOR,evidence='record',sfx=[('lamp-out','@အသက်ထွက်'),('sub-hit','@အသက်ထွက်',-4)])
-sh('f05',43,WORLD,[0,.42],sequence='night',set='village',state='night',tone='cold',in_='dip',rise=[.86,1],camera=YARD,sfx=[('birds',.5),('wind',0)])
+say('f05',43,[0,.42],['မိုးလင်းလို့',.15],['အလောင်းကို စစ်ဆေးတော့','@အလောင်း-0.1',True],sfx=[('birds',0),('low-pulse','@အလောင်း-0.1')])
 sh('f06',43,WORLD,[.42,1],set='lawbooks',tone='warm',in_='cut',eventAt=.5,camera=cam([-1.6,1.3,4.0],[-.8,1.2,3.4],[-.2,.72,.2]),text=T(['တရားရုံး မှတ်တမ်းထဲက','@တရားရုံးမှတ်တမ်း']),textPos='upper-left',sfx=[('book-slide',.5)])
 sh('f07',44,'document',kind='report',masthead='အကျဉ်းချုပ်',headline='ဆေးစစ်ချက်',in_='cut',evidence='record',quote='ဦးခေါင်းနဲ့ ခန္ဓာကိုယ် တစ်ခုလုံးမှာ အညိုအမည်း ဒဏ်ရာများ။',mark={'text':'တစ်ခုလုံးမှာ','at':'@တစ်ခုလုံး'},sfx=[('paper-slide',0),('marker','@တစ်ခုလုံး')])
 sh('f08',45,'board',in_='cut',evidence='record',items=[card('a',.27,'လည်ကုပ်ကနေ','ပေါင်ခြံအထိ',.15),card('b',.73,'ပခုံးဆစ်ကနေ','တံတောင်ဆစ်အထိ၊ နှစ်ဖက်လုံး','@ပခုံးဆစ်-0.2',hot=True)],focus=[{'at':0,'x':.36,'y':.5,'zoom':.8},{'at':'@ပခုံးဆစ်-0.7','x':.5,'y':.5,'zoom':.7}],sfx=[('card-place',.15),('card-place','@ပခုံးဆစ်-0.2')])

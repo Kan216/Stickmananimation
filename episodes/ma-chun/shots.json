@@ -2518,42 +2518,32 @@
     0,
     0.42
    ],
-   "type": "world",
-   "sequence": "night",
-   "set": "village",
-   "state": "night",
+   "type": "kinetic",
+   "in": "cut",
    "tone": "cold",
-   "in": "dip",
-   "rise": [
-    0.86,
-    1
-   ],
-   "camera": {
-    "from": [
-     4.6,
-     1.1,
-     9.2
+   "lines": [
+    [
+     {
+      "text": "မိုးလင်းလို့",
+      "at": 0.15
+     }
     ],
-    "to": [
-     3.7,
-     1.2,
-     8.0
-    ],
-    "look": [
-     0.6,
-     2.7,
-     -2.4
+    [
+     {
+      "text": "အလောင်းကို စစ်ဆေးတော့",
+      "at": "@အလောင်း-0.1",
+      "hot": true
+     }
     ]
-   },
-   "recreated": true,
+   ],
    "sfx": [
     {
      "role": "birds",
-     "at": 0.5
+     "at": 0
     },
     {
-     "role": "wind",
-     "at": 0
+     "role": "low-pulse",
+     "at": "@အလောင်း-0.1"
     }
    ]
   },
