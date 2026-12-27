@@ -1,5 +1,5 @@
 # Renders the 4-second title sting with HyperFrames, on this machine and with no account.
-#   python3 .claude/skills/burmese-mystery-video/scripts/title_sting.py <slug> "<title>" ["<small line above>"]
+#   python3 .claude/skills/thi-think-long/scripts/title_sting.py <slug> "<title>" ["<small line above>"]
 # Writes public/mystery/<slug>/title-sting.mp4 and lists it in the episode's assets.json.
 # In the plan: {"dur": 4, "type": "clip", "src": "mystery/<slug>/title-sting.mp4", "natural": true, "recreated": false, "credit": " "}
 import glob, html, json, os, shutil, subprocess, sys

@@ -1,5 +1,5 @@
 # Times every sentence of the script against the voice-over.
-#   python3 .claude/skills/burmese-mystery-video/scripts/align.py <slug> <voice file>
+#   python3 .claude/skills/thi-think-long/scripts/align.py <slug> <voice file>
 #
 # Reads episodes/<slug>/script-my.txt (blank line between paragraphs). The voice is cut at its
 # pauses, and the way of sharing those stretches of speech between the sentences that best

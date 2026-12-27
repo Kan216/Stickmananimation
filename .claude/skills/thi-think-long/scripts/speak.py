@@ -1,5 +1,5 @@
 # Reads an episode's script aloud with Nara Mini v1, a free Burmese voice that runs on this machine.
-#   python3 .claude/skills/burmese-mystery-video/scripts/speak.py <slug> --voice ko-banyar [--pace 1.0] [--pause 0.4]
+#   python3 .claude/skills/thi-think-long/scripts/speak.py <slug> --voice ko-banyar [--pace 1.0] [--pause 0.4]
 #
 # Voices: ko-banyar, htet-myat (low), shoon, thazin (high).
 # Reads episodes/<slug>/script-my.txt (blank line between paragraphs) and writes

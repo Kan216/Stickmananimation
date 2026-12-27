@@ -1,6 +1,6 @@
 # Makes rough stand-in sounds for every role an episode uses, so a draft can be timed by ear
 # before the real sounds are chosen. They are marked "standin", and the final build refuses them.
-#   python3 .claude/skills/burmese-mystery-video/scripts/make_standins.py <slug>
+#   python3 .claude/skills/thi-think-long/scripts/make_standins.py <slug>
 import json, os, subprocess, sys
 import numpy as np
 

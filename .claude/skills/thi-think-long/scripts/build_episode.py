@@ -1,5 +1,5 @@
 # Turns an episode's shot plan into what Remotion and the sound mix read.
-#   python3 .claude/skills/burmese-mystery-video/scripts/build_episode.py <slug> [--draft]
+#   python3 .claude/skills/thi-think-long/scripts/build_episode.py <slug> [--draft]
 #
 # Reads   episodes/<slug>/shots.json          the plan (see references/shot-plan.md)
 #         episodes/<slug>/sounds.json         sound roles -> files, with licences

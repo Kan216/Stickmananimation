@@ -1,6 +1,6 @@
 # Downloads the channel's sound library once, and searches it.
-#   python3 .claude/skills/burmese-mystery-video/scripts/get_sounds.py             download (about 230 MB)
-#   python3 .claude/skills/burmese-mystery-video/scripts/get_sounds.py paper wood  search
+#   python3 .claude/skills/thi-think-long/scripts/get_sounds.py             download (about 230 MB)
+#   python3 .claude/skills/thi-think-long/scripts/get_sounds.py paper wood  search
 #
 # Everything here is CC0: free for a channel that earns money, no credit needed. Versions and
 # checksums are pinned, and only audio files are taken out of the packages; no code is run.

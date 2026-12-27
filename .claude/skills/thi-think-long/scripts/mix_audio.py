@@ -1,5 +1,6 @@
 # Mixes voice, music and sound effects into public/mystery/<slug>/mix.wav at YouTube's level.
-#   python3 .claude/skills/burmese-mystery-video/scripts/mix_audio.py <slug>
+#   python3 .claude/skills/thi-think-long/scripts/mix_audio.py <slug>
+#   ... <slug> --voice     only the narrator, at the pitch and speed of the film: narration.mp3 to send to the user
 #
 # The voice leads. Music sits under it and dips further while someone speaks; effects land on
 # their cue by their loudest moment, so an impact hits on the word and not after it.
@@ -9,9 +10,7 @@ from sound_kit import R, db, hall, lowpass, read
 
 slug = sys.argv[1]
 OUT = f'public/mystery/{slug}'
-plan = json.load(open(f'{OUT}/mix.json', encoding='utf-8'))
 sounds = json.load(open(f'episodes/{slug}/sounds.json', encoding='utf-8'))
-n = int(plan['durationSec'] * R)
 VOICE_LUFS, MUSIC_LUFS, DUCK_DB = -16, -27, -5
 # Optional "_mix" in sounds.json: {"fx": decibels for the effects, "voicePitch": semitones for the
 # narrator, "voiceSpeed": 0.9 for slower}. After changing the speed run build_episode.py first: it
@@ -40,6 +39,16 @@ def narrator(path, semitones, speed):
         call([pace, job], 'Replace duration tier')
     call(job, 'Get resynthesis (overlap-add)').save(out, 'WAV_24')
     return out
+
+
+if '--voice' in sys.argv:
+    said = narrator(json.load(open(f'{OUT}/timings.json', encoding='utf-8'))['voice'], taste.get('voicePitch', 0), taste.get('voiceSpeed', 1))
+    os.makedirs(f'out/mystery/{slug}', exist_ok=True)
+    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', said, '-af', f'volume={VOICE_LUFS - lufs(said):.2f}dB', '-b:a', '160k', f'out/mystery/{slug}/narration.mp3'], check=True)
+    raise SystemExit(f'out/mystery/{slug}/narration.mp3')
+
+plan = json.load(open(f'{OUT}/mix.json', encoding='utf-8'))
+n = int(plan['durationSec'] * R)
 
 
 def smooth(x, sec):

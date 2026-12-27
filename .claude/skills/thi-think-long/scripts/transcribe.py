@@ -1,5 +1,5 @@
 # Writes a draft Burmese transcript of the voice-over with Whisper.
-#   python3 .claude/skills/burmese-mystery-video/scripts/transcribe.py <slug> <voice file> [--model medium]
+#   python3 .claude/skills/thi-think-long/scripts/transcribe.py <slug> <voice file> [--model medium]
 #
 # Use this only when there is no written script. In a test on clear Burmese narration even
 # large-v3 wrote Latin letters ("Manaa khin taku"), and a Burmese prompt made it worse. The

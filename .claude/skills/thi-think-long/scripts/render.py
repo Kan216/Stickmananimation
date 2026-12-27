@@ -1,5 +1,5 @@
 # Renders a built episode and joins it with its sound.
-#   python3 .claude/skills/burmese-mystery-video/scripts/render.py <slug> [--draft] [--thumb] [--jobs-only]
+#   python3 .claude/skills/thi-think-long/scripts/render.py <slug> [--draft] [--thumb] [--jobs-only]
 #                                                                         [--part a01-b02,f03-f11]
 #
 # Each shot is drawn to its own file in out/mystery/<slug>/shots/ and kept, so changing one

@@ -1,5 +1,5 @@
 # Renders still frames from a built episode and joins them into numbered sheets to look at.
-#   python3 .claude/skills/burmese-mystery-video/scripts/frames.py <slug> [--shots s01,s04] [--at 0.35,0.9] [--out DIR]
+#   python3 .claude/skills/thi-think-long/scripts/frames.py <slug> [--shots s01,s04] [--at 0.35,0.9] [--out DIR]
 # --at picks the moments inside each shot (0 = start, 1 = end).
 import argparse, json, math, os, subprocess
 from PIL import Image, ImageDraw

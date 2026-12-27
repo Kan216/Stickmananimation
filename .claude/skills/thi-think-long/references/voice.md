@@ -6,7 +6,7 @@ machine without a graphics card, at about ten times the speed of speech, and cos
 
 | Voice | Pitch |
 | --- | --- |
-| `ko-banyar` | Low, about 100 Hz. The user's choice for the Mingun bell episode |
+| `ko-banyar` | Low, about 100 Hz. The channel's narrator, chosen by the user |
 | `htet-myat` | Low, about 105 Hz |
 | `shoon` | High, about 235 Hz |
 | `thazin` | High, about 245 Hz |

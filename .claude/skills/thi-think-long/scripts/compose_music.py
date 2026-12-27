@@ -1,5 +1,5 @@
 # Writes original music for an episode from recorded cellos, violins, horns, tuba, piano and drums.
-#   python3 .claude/skills/burmese-mystery-video/scripts/compose_music.py <slug> [mood ...] [--seconds 150] [--seed 1]
+#   python3 .claude/skills/thi-think-long/scripts/compose_music.py <slug> [mood ...] [--seconds 150] [--seed 1]
 #
 # Moods: dread (cold open), investigate (the search), theory (cold, unsure), reveal (the answer).
 # The recordings are CC0 and the notes are ours, so nobody else can claim the music on YouTube.

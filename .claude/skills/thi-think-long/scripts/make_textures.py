@@ -1,6 +1,6 @@
 # Draws the surface textures the engine uses (lacquer, gold leaf, paper) into
 # public/mystery-kit/. They are generated, so there is no licence to track. Re-run only to
-# change the look:  python3 .claude/skills/burmese-mystery-video/scripts/make_textures.py
+# change the look:  python3 .claude/skills/thi-think-long/scripts/make_textures.py
 import os
 import numpy as np
 from PIL import Image
