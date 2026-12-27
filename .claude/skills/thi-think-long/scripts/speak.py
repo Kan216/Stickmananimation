@@ -85,7 +85,7 @@ for path in (f'{HERE}/../references/say.tsv', f'episodes/{a.slug}/say.tsv'):
 respell.sort(key=lambda x: -len(x[0]))
 NUMBER = re.compile(r'(?:' + num._NUM.pattern + r')\s*')
 # A space before a number is a pause, except after a unit or a label: တန် ၉၀, နှစ် ၂၀၀.
-LABEL = re.compile(r'(တန်|နှစ်|ပေ|လက်မ|မိုင်|ကြေး|ကျပ်|ဒေါ်လာ|ဂဏန်း|အမှတ်|နံပါတ်|ပေါင်း|အား|အကောင်|အသက်|အခန်း|အမြင့်|အချင်း)\s+(?=[0-9၀-၉])')
+LABEL = re.compile(r'(ပုဒ်မ|အပိုင်း|ည|တန်|နှစ်|ပေ|လက်မ|မိုင်|ကြေး|ကျပ်|ဒေါ်လာ|ဂဏန်း|အမှတ်|နံပါတ်|ပေါင်း|အား|အကောင်|အသက်|အခန်း|အမြင့်|အချင်း)\s+(?=[0-9၀-၉])')
 # နှစ် and ခုနစ် weaken before a unit: ၂၀ is hna-hse, ၇၀ is khun-na-hse.
 LEX['\ue010'], LEX['\ue011'] = 'n̥-ə', 'kʰ-ʊɴ-˧ n̥-ə'
 WEAK = re.compile('(ခုနစ်|နှစ်)(?=ဆယ|ရာ|ထောင|သောင်း|သိန်း)')
