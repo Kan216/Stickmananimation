@@ -1,6 +1,7 @@
 # YouTube: Thayetmyo jail, 1881
 
 Draft: show the user the title, description, thumbnail, time and AI label before uploading.
+Thumbnail: the user chose C, the jail well (`python3 episodes/thayet-jail/thumbs.py frames`, then `C`, copied to `thumbnail.png`).
 
 ## Title
 ၁၈၈၁ သရက်မြို့ထောင်ထဲက အမည်မဲ့ ကပ်ရောဂါ - ဆရာဝန်တွေတောင် သဘောမတူနိုင်ခဲ့ဘူး
