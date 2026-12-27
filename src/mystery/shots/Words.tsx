@@ -1,7 +1,7 @@
 import type { CSSProperties } from "react";
 import { AbsoluteFill, Img, staticFile } from "remotion";
 import { C, F } from "../theme";
-import { emWidth, INOUT, mix, myNum, OUT, ramp, useShot } from "../lib";
+import { emWidth, INOUT, mix, myNum, OUT, ramp, useShot, useSubtitles } from "../lib";
 import { Lacquer, Phrase } from "../overlays";
 import type { ChapterShot, KineticShot, NumberShot, TextLine, TimelineShot } from "../types";
 
@@ -84,7 +84,8 @@ export const NumberCount = ({ shot }: { shot: NumberShot }) => {
   const k = ramp(t, 0.2, shot.dur ?? 1.6, OUT);
   const figures = myNum(shot.value);
   const commas = figures.split(",").length - 1;
-  const size = Math.min(470, (1600 - 48 - emWidth(shot.unit ?? "") * 130) / ((figures.length - commas) * 0.66 + commas * 0.28));
+  const subtitles = useSubtitles();
+  const size = Math.min(subtitles ? 400 : 470, (1600 - 48 - emWidth(shot.unit ?? "") * 130) / ((figures.length - commas) * 0.66 + commas * 0.28));
   const digits: CSSProperties = {
     gridArea: "1 / 1", fontFamily: F.display, fontWeight: 900, fontSize: size, lineHeight: 1.45, padding: "0 0 0.35em", marginBottom: "-0.35em",
     backgroundImage: `url(${staticFile("mystery-kit/leaf.webp")}), linear-gradient(170deg, #F2BE5A, ${C.leaf} 45%, #A86C1C)`,
@@ -93,8 +94,8 @@ export const NumberCount = ({ shot }: { shot: NumberShot }) => {
   return (
     <AbsoluteFill>
       <Lacquer tone={shot.tone} light={[0.42, 0.5]} />
-      <div style={{ position: "absolute", left: 130, top: 150, fontFamily: F.text, fontWeight: 500, fontSize: 54, lineHeight: 1.8, color: C.palm, opacity: ramp(t, 0.1, 0.5) }}>{shot.label}</div>
-      <div style={{ position: "absolute", left: 110, bottom: 60, display: "flex", alignItems: "baseline", gap: 48, scale: String(mix(1, 1.05, t / dur)), transformOrigin: "0% 100%" }}>
+      <div style={{ position: "absolute", left: 130, top: subtitles ? 120 : 150, fontFamily: F.text, fontWeight: 500, fontSize: 54, lineHeight: 1.8, color: C.palm, opacity: ramp(t, 0.1, 0.5) }}>{shot.label}</div>
+      <div style={{ position: "absolute", left: 110, bottom: subtitles ? 170 : 60, display: "flex", alignItems: "baseline", gap: 48, scale: String(mix(1, 1.05, t / dur)), transformOrigin: "0% 100%" }}>
         {/* The final number holds the width, so the unit stays still while the digits run. */}
         <span style={{ display: "inline-grid" }}>
           <span style={{ ...digits, visibility: "hidden" }}>{myNum(shot.value)}</span>

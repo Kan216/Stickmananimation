@@ -31,6 +31,10 @@ timings = load(f'{OUT}/timings.json', {})
 sents = timings.get('sentences', [])
 runs = timings.get('runs', [])
 errors, notes = [], []
+# "_mix": {"voiceSpeed": 0.9} in sounds.json slows the narrator; mix_audio.py stretches the recording to match.
+slow = 1 / sounds.get('_mix', {}).get('voiceSpeed', 1)
+sents = [{**s, 'start': s['start'] * slow, 'end': s['end'] * slow, 'words': [w * slow for w in s.get('words', [])]} for s in sents]
+runs = [[a * slow, b * slow] for a, b in runs]
 CONTROL = {'say', 'dur', 'sfx', 'hush', 'sequence'}
 TIMED = {'at', 'sinkAt', 'eventAt'}
 
@@ -40,21 +44,46 @@ def speech(a, b):
     return sum(max(0, min(b, y) - max(a, x)) for x, y in runs)
 
 
+def syllables(word):
+    """How long a word takes to say; a written digit is said as a whole syllable or more."""
+    open_ones = re.sub('[က-အ]့?်', '', word)  # a letter with ် closes the syllable before it
+    return max(0.5, len(re.sub('္.|[^က-ဪဿ၀-၉]', '', open_ones)))
+
+
+def word_times(s):
+    """When each word starts: exact for speak.py's voice, otherwise by its share of the syllables."""
+    words = s['text'].split(' ')
+    if len(s['words']) == len(words):
+        return s['words']
+    size, talk, out = [syllables(w) for w in words], speech(s['start'], s['end']), []
+    for i in range(len(words)):
+        want, at = talk * sum(size[:i]) / sum(size), s['start']
+        for x, y in runs:
+            x, y = max(x, s['start']), min(y, s['end'])
+            if y > x:
+                if want < y - x - 0.25:  # not in the last breath of a stretch of speech, but after the pause
+                    at = x + max(0, want)
+                    break
+                want -= y - x
+                at = y
+        near = min((x for x, _ in runs if s['start'] <= x < s['end']), key=lambda x: abs(x - at), default=at)
+        out.append(near if abs(near - at) < 0.3 else at)
+    return out
+
+
 def phrase_time(phrase, shot_id, first, last):
-    """When a phrase is spoken: found in the shot's sentences, placed by its share of the characters."""
+    """When a phrase is spoken: the start of its word, or part of the way into it."""
     for s in sents[first:last + 1]:
         i = s['text'].find(phrase)
         if i < 0:
             continue
-        want = speech(s['start'], s['end']) * len(s['text'][:i].replace(' ', '')) / max(1, len(s['text'].replace(' ', '')))
-        for x, y in runs:
-            x, y = max(x, s['start']), min(y, s['end'])
-            if y <= x:
-                continue
-            if want <= y - x:
-                return x + want
-            want -= y - x
-        return s['start']
+        times, before = word_times(s), s['text'][:i].split(' ')
+        j, word = len(before) - 1, s['text'].split(' ')[len(before) - 1]
+        until = times[j + 1] if j + 1 < len(times) else max(min(y, s['end']) for x, y in runs if x < s['end'])
+        for x, y in runs:  # the word ends where the pause after it starts
+            if x <= times[j] < y:
+                until = min(until, y)
+        return times[j] + (until - times[j]) * (syllables(before[-1]) / syllables(word) if before[-1] else 0)
     errors.append(f'{shot_id}: "{phrase}" is not in the narration of this shot')
     return None
 
@@ -107,7 +136,7 @@ for i, p in enumerate(plan['shots']):
     if p.get('hush'):  # the music drops away for this long before the shot, and comes back on its first frame
         hushes.append({'from': round(max(0, start - p['hush']), 3), 'to': round(start, 3)})
 
-total = max(clock, timings.get('durationSec', 0)) if any('say' in p for p in plan['shots']) else clock
+total = max(clock, timings.get('durationSec', 0) * slow) if any('say' in p for p in plan['shots']) else clock
 shots[-1]['end'] = round(total, 3)
 by_id = {s['id']: s for s in shots}
 if len(by_id) != len(shots):
@@ -171,7 +200,51 @@ for a, b, c in zip(shots, shots[1:], shots[2:]):
 if len(plan['title']) > 100:
     errors.append(f'title is {len(plan["title"])} characters; YouTube allows 100')
 
-captions = [{'start': s['start'], 'end': s['end'], 'text': s['text']} for s in sents]
+# --- subtitles: one short line at a time, each on screen while its words are spoken ---
+LINE = 25  # widest line, in letter heights; it has to fit beside the label in the corner
+
+
+def width(text):
+    """The same rough width in ems as emWidth in src/mystery/lib.ts."""
+    return sum(0 if re.match('[\u102d-\u1030\u1032-\u1037\u1039\u103a\u103d\u103e]', c) else 0.34 if c in ' ၊' else 0.4 if c in 'းာြျေ'
+               else 0.63 if c in 'ခဂငစဎဒဓပဖဗမရဝဏ၀၁၂၃၄၅၆၇၈၉' else 0.97 for c in text)
+
+
+def subtitle_lines(s):
+    words = s['text'].split(' ')
+    times = word_times(s)
+    paused = [any(abs(x - t) < 0.15 for x, _ in runs) for t in times]
+    best = {0: (0, None)}
+    for j in range(1, len(words) + 1):  # the split with even lines that breaks at commas and pauses, never after a number
+        for i in range(j):
+            w = width(' '.join(words[i:j]))
+            if i not in best or (w > LINE and j - i > 1):
+                continue
+            cost = best[i][0] + 1 + ((LINE * 0.72 - w) / LINE) ** 2 * 3
+            if j < len(words):
+                cost += -0.5 * (words[j - 1][-1] in '၊။?') - 0.5 * paused[j] + 2 * bool(re.search('[၀-၉]$', words[j - 1])) + words[j].startswith('ကျော်')
+                before = ' '.join(words[:j])
+                cost += 2 * bool(re.search('(တန်|နှစ်|ပေ|ကြေး|ဂဏန်း)$', before) and re.match('[၀-၉]', words[j]))  # "90" stays with "tons"
+                cost += 2 * (before.count('“') > before.count('”')) + bool(re.search('[’”]$', before))  # a quotation stays whole
+            if j not in best or cost < best[j][0]:
+                best[j] = (cost, i)
+    cuts, j = [], len(words)
+    while j:
+        cuts.append((best[j][1], j))
+        j = best[j][1]
+    out = [{'start': times[i], 'text': ' '.join(words[i:j]).rstrip('၊။ ')} for i, j in reversed(cuts)]
+    last = max([min(y, s['end']) for x, y in runs if x < s['end'] and y > s['start']] or [s['end']])
+    for a, b in zip(out, out[1:] + [{'start': min(last + 0.35, s['end'])}]):
+        a['end'] = b['start']
+    return out
+
+
+captions = [{**c, 'start': round(max(0, c['start'] - 0.06), 3), 'end': round(c['end'] - 0.06, 3)} for s in sents for c in subtitle_lines(s)]
+for c in captions:
+    if c['end'] - c['start'] < 0.7:
+        notes.append(f'subtitle "{c["text"]}" shows for only {c["end"] - c["start"]:.1f} s')
+    if width(c['text']) > LINE + 3:
+        errors.append(f'subtitle "{c["text"]}" is too wide for one line; put a space in the script where it may break')
 
 
 def stamp(t):
@@ -189,7 +262,7 @@ if errors:
         print(' -', e)
     raise SystemExit(1)
 json.dump(episode, open(f'{OUT}/episode.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
-json.dump({'durationSec': round(total, 3), 'voice': timings.get('voice'), 'cues': cues, 'music': music, 'hushes': hushes}, open(f'{OUT}/mix.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+json.dump({'durationSec': round(total, 3), 'voice': timings.get('voice'), 'voiceSpeed': 1 / slow, 'cues': cues, 'music': music, 'hushes': hushes}, open(f'{OUT}/mix.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 if captions:
     open(f'{OUT}/captions.srt', 'w', encoding='utf-8').write('\n'.join(f'{i}\n{stamp(c["start"])} --> {stamp(c["end"])}\n{c["text"]}\n' for i, c in enumerate(captions, 1)))
 # Lines for the video's description. CC BY asks for the author, the licence, a link and a word on changes.

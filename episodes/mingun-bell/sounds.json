@@ -1,7 +1,8 @@
 {
  "_mix": {
   "fx": 3,
-  "voicePitch": 1
+  "voicePitch": 1,
+  "voiceSpeed": 0.9
  },
  "bell-crack": {
   "file": ".cache/mystery-sounds/fx/sounds/cinematic-hits/cinematic-metal-big.flac",

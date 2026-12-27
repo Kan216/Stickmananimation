@@ -13,8 +13,9 @@ plan = json.load(open(f'{OUT}/mix.json', encoding='utf-8'))
 sounds = json.load(open(f'episodes/{slug}/sounds.json', encoding='utf-8'))
 n = int(plan['durationSec'] * R)
 VOICE_LUFS, MUSIC_LUFS, DUCK_DB = -16, -27, -5
-# Optional "_mix" in sounds.json: {"fx": decibels for the effects, "voicePitch": semitones for
-# the narrator}. "fx" leaves the beds alone: louder water or wind under the words would hide them.
+# Optional "_mix" in sounds.json: {"fx": decibels for the effects, "voicePitch": semitones for the
+# narrator, "voiceSpeed": 0.9 for slower}. After changing the speed run build_episode.py first: it
+# re-times every shot. "fx" leaves the beds alone: louder water or wind would hide the words.
 taste = sounds.get('_mix', {})
 
 
@@ -23,16 +24,20 @@ def lufs(path):
     return float(re.findall(r'I:\s+(-?[\d.]+) LUFS', log)[-1])
 
 
-def lifted(path, semitones):
-    """The narrator a little higher or lower: same length, same timing, same mouth and throat."""
+def narrator(path, semitones, speed):
+    """The narrator a little higher or slower, in one pass from the recording, with the same mouth and throat."""
     import parselmouth  # pip install praat-parselmouth
     from parselmouth.praat import call
-    out = f'{OUT}/voice-pitch.wav'
+    out = f'{OUT}/voice-mixed.wav'
     s = parselmouth.Sound(path)
     job = call(s, 'To Manipulation', 0.01, 55, 300)
     tier = call(job, 'Extract pitch tier')
     call(tier, 'Multiply frequencies', s.xmin, s.xmax, 2 ** (semitones / 12))
     call([tier, job], 'Replace pitch tier')
+    if speed != 1:
+        pace = call('Create DurationTier', 'pace', s.xmin, s.xmax)
+        call(pace, 'Add point', (s.xmin + s.xmax) / 2, 1 / speed)
+        call([pace, job], 'Replace duration tier')
     call(job, 'Get resynthesis (overlap-add)').save(out, 'WAV_24')
     return out
 
@@ -55,7 +60,8 @@ def fit(clip, need):
 
 voice, duck = np.zeros((n, 2), np.float32), np.ones(n, np.float32)
 if plan.get('voice'):
-    said = lifted(plan['voice'], taste['voicePitch']) if taste.get('voicePitch') else plan['voice']
+    pitch, speed = taste.get('voicePitch', 0), plan.get('voiceSpeed', 1)
+    said = narrator(plan['voice'], pitch, speed) if pitch or speed != 1 else plan['voice']
     v = read(said)[:n] * db(VOICE_LUFS - lufs(said))
     voice[:len(v)] = v
     hop = R // 100

@@ -22,7 +22,7 @@ year is. A picture that only sets a mood is allowed for a breath, not for a run 
 
 ## Timing
 
-Top level: `title`, `shots`, `music`, `thumb`, `burnCaptions` (off by default).
+Top level: `title`, `shots`, `music`, `thumb`, `burnCaptions` (subtitles in the picture; the user wants them, so set it to `true`).
 
 - `music`: `[{"role": "music-dread", "from": "s01", "to": "s09", "gain": 0, "offset": 0}]`. `from`
   and `to` are shot ids, both included; `offset` skips into the track. A shot in no range has no
@@ -38,6 +38,12 @@ A shot takes its time from the narration:
 - `"dur": 4` sets seconds by hand, for episodes with no voice.
 
 Shots must follow each other with no gap; the build stops if they do not.
+
+Subtitles are cut from the script by the build, one line at a time, each shown while its words are
+spoken. Lines break at spaces, by preference at commas and pauses, and never between a number and its
+noun or inside a quotation. If the build says a line is too wide, put a space in the script where it may
+break. With subtitles on, large words, numbers, prints and photo credits move up by themselves; keep
+anything new you draw out of the bottom 170 pixels.
 
 `at` inside a shot is seconds from the shot's start, or a phrase: `"@မြစ်ထဲ"` is when the
 narrator says it, `"@မြစ်ထဲ+0.2"` a little later. Use phrases: they survive a new recording. The

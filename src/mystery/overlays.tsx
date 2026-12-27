@@ -1,7 +1,7 @@
 import type { ReactNode } from "react";
 import { AbsoluteFill, Img, staticFile } from "remotion";
 import { C, F } from "./theme";
-import { INOUT, mix, OUT, ramp, useShot } from "./lib";
+import { INOUT, mix, OUT, ramp, useShot, useSubtitles } from "./lib";
 import type { Entrance, Evidence, ShotBase, TextLine, Tone } from "./types";
 
 /** Lacquer surface with a slow pool of lamplight moving over it. */
@@ -66,13 +66,14 @@ const POS = {
 /** Large words over a picture, with a soft shadow bed so they stay readable. */
 export const PictureText = ({ lines, pos = "lower-left", tone }: { lines: TextLine[]; pos?: keyof typeof POS; tone?: Tone }) => {
   const { t } = useShot();
+  const lift = useSubtitles() && pos.startsWith("lower") ? { bottom: 176 } : null;
   const bed = ramp(t, Math.max(0, (lines[0].at ?? 0) - 0.2), 0.6);
   const [bx, by] = pos === "centre" ? [50, 50] : [pos.endsWith("left") ? 20 : 80, pos.startsWith("lower") ? 82 : 18];
   return (
     <AbsoluteFill>
       {/* Multiplied, so a lamp or a sun under the bed dims in its own colour and does not turn grey. */}
       <AbsoluteFill style={{ opacity: bed, mixBlendMode: "multiply", background: `radial-gradient(ellipse 62% 46% at ${bx}% ${by}%, ${tone === "cold" ? "rgba(8,22,28,0.86)" : "rgba(52,20,9,0.86)"}, transparent 100%)` }} />
-      <div style={{ position: "absolute", display: "flex", flexDirection: "column", ...POS[pos] }}>
+      <div style={{ position: "absolute", display: "flex", flexDirection: "column", ...POS[pos], ...lift }}>
         {lines.map((l, i) => (
           <Phrase key={i} line={l} size={l.hot ? 112 : 76} weight={l.hot ? 900 : 500} shadow="0 3px 10px rgba(6,3,3,0.85), 0 0 46px rgba(6,3,3,0.8)" />
         ))}
@@ -91,6 +92,7 @@ const SEAL: Record<Evidence, { label: string; color: string }> = {
 export const Labels = ({ shot }: { shot: ShotBase }) => {
   const { t } = useShot();
   const k = ramp(t, 0.35, 0.4);
+  const raised = useSubtitles() && !!shot.credit?.trim(); // a long credit would run into the subtitle
   const seal = shot.evidence ? SEAL[shot.evidence] : null;
   return (
     <AbsoluteFill style={{ opacity: k, fontFamily: F.text }}>
@@ -101,7 +103,7 @@ export const Labels = ({ shot }: { shot: ShotBase }) => {
         </div>
       )}
       {(shot.credit || shot.recreated) && (
-        <div style={{ position: "absolute", bottom: 40, right: 76, color: C.bone, background: "rgba(10,5,4,0.62)", padding: "0 14px", fontSize: 24, lineHeight: 1.8 }}>
+        <div style={{ position: "absolute", bottom: raised ? 172 : 40, right: 76, color: C.bone, background: "rgba(10,5,4,0.62)", padding: "0 14px", fontSize: 24, lineHeight: 1.8 }}>
           {shot.recreated ? "ပုံဖော်ထားခြင်း" : ""}
           {shot.recreated && shot.credit ? "  ·  " : ""}
           {shot.credit ?? ""}

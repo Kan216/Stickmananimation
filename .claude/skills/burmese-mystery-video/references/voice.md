@@ -11,7 +11,8 @@ machine without a graphics card, at about ten times the speed of speech, and cos
 | `shoon` | High, about 235 Hz |
 | `thazin` | High, about 245 Hz |
 
-`--pace 0.95` is slower at the same pitch. `--pause 0.5` lengthens the gaps between sentences.
+`--pace 0.95` is slower at the same pitch, but reads everything again and never twice quite the same.
+To slow a voice the user has already approved, use `"voiceSpeed"` (`references/sound.md`) instead. `--pause 0.5` lengthens the gaps between sentences.
 
 ## Before generating: check what will be said
 

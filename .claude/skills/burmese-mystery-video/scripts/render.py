@@ -67,7 +67,7 @@ for i, s in enumerate(ep['shots']):
     a, b = round(s['start'] * fps), round(s['end'] * fps) - 1
     after = ep['shots'][i + 1].get('in') if i + 1 < len(ep['shots']) else None
     media = [os.path.getmtime(f'public/{f}') for f in files_in(s)]
-    subs = ep['captions'] if ep.get('burnCaptions') else None
+    subs = [c for c in ep['captions'] if c['end'] > s['start'] and c['start'] < s['end']] if ep.get('burnCaptions') else None
     key = digest(code[FILE.get(s['type'], 'Evidence')], {k: v for k, v in s.items() if k not in ('start', 'end')}, [a, b, after, media, subs, draft])
     shots.append({'id': s['id'], 'from': a, 'to': b, 'world': s['type'] == 'world', 'file': os.path.abspath(f'{OUT}/shots/{s["id"]}-{key}.raw.mp4'), 'done': os.path.abspath(f'{OUT}/shots/{s["id"]}-{key}.mp4')})
 

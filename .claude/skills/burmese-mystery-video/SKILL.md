@@ -36,7 +36,7 @@ of the upload. Do the rest without stopping.
 
 ### 1. Voice and script
 - With a script and no recording: `speak.py <slug> --voice ko-banyar` reads it aloud and writes
-  the exact timings, so skip `align.py`. Read `references/voice.md` first. Send the user the
+  the exact timings down to each word, so skip `align.py`. Read `references/voice.md` first. Send the user the
   audio and wait for their yes before planning shots; every picture is timed from it.
 - Ask for the script text with the voice-over if it did not come. It decides how good
   everything after it is: every picture is timed from it.
@@ -132,8 +132,10 @@ With no usable photo, fill `thumb` in the shot plan and `render.py <slug> --thum
   and after the first private upload ask the user to confirm it is on the right channel.
 - Show the title (100 characters at most, counted), description with the credits from
   `public/mystery/<slug>/credits.txt`, tags, thumbnail and time, and wait for a yes before every upload.
-- `captions.srt` is made with every build. The upload tool does not send captions; the user can add
-  the file in YouTube Studio.
+- `captions.srt` is made with every build, with the same lines as the subtitles in the picture. Those
+  are always visible, so the file is only for YouTube's own captions and translation. The upload tool
+  does not send it; the user can add it in YouTube Studio.
+- Chapter times in the description come from the finished build. Update them after any change of speed.
 - Ask once whether this channel marks its videos as altered or synthetic, and follow it.
 
 ## HyperFrames

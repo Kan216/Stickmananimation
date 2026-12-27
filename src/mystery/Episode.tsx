@@ -1,6 +1,6 @@
 import { AbsoluteFill, Sequence } from "remotion";
 import { C, F } from "./theme";
-import { ShotDurProvider, useShot } from "./lib";
+import { ShotDurProvider, SubtitleProvider, useShot } from "./lib";
 import { Entrances, Labels, PictureText, Vignette } from "./overlays";
 import { Chapter, Kinetic, NumberCount, Timeline } from "./shots/Words";
 import { Board, Clip, Document, Photo } from "./shots/Evidence";
@@ -28,9 +28,7 @@ const Captions = ({ items }: { items: NonNullable<EpisodeData["captions"]> }) =>
   const now = items.find((c) => t >= c.start && t < c.end);
   if (!now) return null;
   return (
-    <div style={{ position: "absolute", left: 200, right: 200, bottom: 56, textAlign: "center" }}>
-      <span style={{ fontFamily: F.text, fontWeight: 700, fontSize: 44, lineHeight: 2, color: C.bone, background: "rgba(10,5,4,0.76)", padding: "8px 22px", boxDecorationBreak: "clone", WebkitBoxDecorationBreak: "clone" }}>{now.text}</span>
-    </div>
+    <div style={{ position: "absolute", left: 0, right: 0, bottom: 42, textAlign: "center", whiteSpace: "nowrap", fontFamily: F.text, fontWeight: 700, fontSize: 52, lineHeight: 1.9, color: "#FFFDF6", WebkitTextStroke: "11px #0A0403", paintOrder: "stroke fill", textShadow: "0 4px 14px rgba(0,0,0,0.85), 0 0 34px rgba(0,0,0,0.6)" }}>{now.text}</div>
   );
 };
 
@@ -38,6 +36,7 @@ export const Episode = ({ episode }: { episode: EpisodeData | null }) => {
   if (!episode) return null;
   const { fps, shots } = episode;
   return (
+    <SubtitleProvider value={!!episode.burnCaptions}>
     <AbsoluteFill style={{ backgroundColor: "#050302" }}>
       {shots.map((shot, i) => {
         const from = Math.round(shot.start * fps);
@@ -57,5 +56,6 @@ export const Episode = ({ episode }: { episode: EpisodeData | null }) => {
       })}
       {episode.burnCaptions && episode.captions && <Captions items={episode.captions} />}
     </AbsoluteFill>
+    </SubtitleProvider>
   );
 };

@@ -7,6 +7,11 @@ export const INOUT = Easing.bezier(0.65, 0, 0.35, 1);
 const ShotDur = createContext(5);
 export const ShotDurProvider = ShotDur.Provider;
 
+const Subtitles = createContext(false);
+export const SubtitleProvider = Subtitles.Provider;
+/** True when subtitles are drawn: words near the bottom edge move up out of their way. */
+export const useSubtitles = () => useContext(Subtitles);
+
 /** Seconds since this shot began, and the shot's length. */
 export const useShot = () => {
   const frame = useCurrentFrame();

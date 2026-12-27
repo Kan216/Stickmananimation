@@ -1,6 +1,6 @@
 import { AbsoluteFill, Img, OffthreadVideo, staticFile } from "remotion";
 import { C, F } from "../theme";
-import { emWidth, INOUT, mix, OUT, ramp, rnd, useShot } from "../lib";
+import { emWidth, INOUT, mix, OUT, ramp, rnd, useShot, useSubtitles } from "../lib";
 import { Lacquer } from "../overlays";
 import type { BoardShot, ClipShot, DocumentShot, PhotoShot, Tone } from "../types";
 
@@ -15,6 +15,7 @@ const Wash = ({ tone }: { tone?: Tone }) => (
 
 export const Photo = ({ shot }: { shot: PhotoShot }) => {
   const { t, dur } = useShot();
+  const subtitles = useSubtitles();
   const k = t / dur;
   const [fx, fy] = shot.focus ?? [0.5, 0.45];
   const [z0, z1] = shot.zoom ?? [1.04, 1.18];
@@ -25,7 +26,7 @@ export const Photo = ({ shot }: { shot: PhotoShot }) => {
     return (
       <AbsoluteFill>
         <Lacquer tone={shot.tone} light={[0.5, 0.4]} />
-        <AbsoluteFill style={{ alignItems: "center", justifyContent: "center", perspective: 1800 }}>
+        <AbsoluteFill style={{ alignItems: "center", justifyContent: "center", perspective: 1800, ...(subtitles ? { scale: "0.88", translate: "0px -74px" } : null) }}>
           <div style={{ background: "#E9DDC2", padding: "26px 26px 96px", boxShadow: "0 50px 90px rgba(0,0,0,0.65)", transform: `translateY(${mix(90, -14 * k, inK)}px) rotateX(${mix(26, 5, inK)}deg) rotateZ(${mix(-7, -2.2, inK)}deg) scale(${mix(0.96, 1.05, k)})`, opacity: Math.min(1, inK * 3) }}>
             <div style={{ width: 1020, height: 660, overflow: "hidden", position: "relative" }}>
               <Img src={staticFile(shot.src)} style={pic} />

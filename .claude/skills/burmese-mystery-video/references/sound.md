@@ -77,8 +77,10 @@ music and effects by ear.
 someone speaks, and the whole at -14 LUFS with peaks under -1 dB in the finished video, which is YouTube's level.
 Adjust one sound with `gain` in decibels. For the whole episode put a `"_mix"` entry first in
 `sounds.json`: `"fx": 3` raises every effect except the beds (about 2 dB is heard in the finished
-sound), and `"voicePitch": 1` lifts the narrator one semitone without changing the timing
-(`pip install praat-parselmouth`). Nara's Ko Banyar is very deep, about 94 Hz, and the user asked for
-both of these on the first episode, so start the next one with them. The script prints where effects
+sound), `"voicePitch": 1` lifts the narrator one semitone, and `"voiceSpeed": 0.9` slows them down at
+the same pitch (both in one pass, `pip install praat-parselmouth`). Nara's Ko Banyar is very deep, about
+94 Hz, and quick. The user asked for all three on the first episode, so start the next one with them.
+A new speed moves every shot, effect and subtitle, so run `build_episode.py` before `mix_audio.py` and
+render the whole film again. Settle the voice before rendering. The script prints where effects
 come close to the words; water and wind beds are the usual cause. If the narrator is hard to follow anywhere on phone
 speakers, lower the music, not the effects.

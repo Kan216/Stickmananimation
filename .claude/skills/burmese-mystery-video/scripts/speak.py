@@ -139,9 +139,10 @@ encoder, decoder = (ort.InferenceSession(f'{HOME}/onnx/{a.voice}/{k}.onnx', opt,
 
 
 def say(phonemes):
-    kept = f'{HOME}/said/{hashlib.sha1(f"{a.voice}|{a.pace}|{phonemes}".encode()).hexdigest()}.npy'
-    if os.path.exists(kept):
-        return np.load(kept)
+    """The sound, and the second at which each syllable starts in it."""
+    kept = f'{HOME}/said/{hashlib.sha1(f"{a.voice}|{a.pace}|{phonemes}".encode()).hexdigest()}'
+    if os.path.exists(f'{kept}.npy') and os.path.exists(f'{kept}-t.npy'):
+        return np.load(f'{kept}.npy'), np.load(f'{kept}-t.npy')
     tokens = [meta['vocab'][c] for c in phonemes if c in meta['vocab']]
     if not 0 < len(tokens) <= 508:
         raise SystemExit(f'cannot read this in one piece ({len(tokens)} sounds): {phonemes[:80]}')
@@ -153,19 +154,28 @@ def say(phonemes):
     if not np.isfinite(x).all() or np.abs(x).max() < 0.02:
         raise SystemExit(f'the model returned no sound for: {phonemes[:80]}')
     loud = np.flatnonzero(np.abs(x) > 0.012)
+    begin = np.cumsum([0, *length])[1:-1] * len(x) / length.sum()  # where each sound starts; the first and last are padding
+    n, at = 0, []
+    for syllable in phonemes.split(' '):
+        if syllable.strip(',.?!;:'):
+            at.append(begin[n])
+        n += sum(c in meta['vocab'] for c in syllable + ' ')
+    at = np.maximum(0, np.asarray(at) - max(0, loud[0] - int(0.03 * R))) / R
     x = x[max(0, loud[0] - int(0.03 * R)):loud[-1] + int(0.06 * R)].astype(np.float32)
     k = int(0.008 * R)
     x[:k] *= np.linspace(0, 1, k)
     x[-k:] *= np.linspace(1, 0, k)
     os.makedirs(f'{HOME}/said', exist_ok=True)
-    np.save(kept, x)
-    return x
+    np.save(f'{kept}.npy', x)
+    np.save(f'{kept}-t.npy', at)
+    return x, at
 
 
 SPLIT = r'(?<=[။?!])\s*|(?<=\.\.\.)\s+'  # the same as align.py
 paras = [p.strip() for p in open(f'episodes/{a.slug}/script-my.txt', encoding='utf-8').read().split('\n\n') if p.strip()]
 sents = [(pi, s.strip()) for pi, p in enumerate(paras) for s in re.split(SPLIT, p) if s.strip()]
-jobs = [(i, phonemize(to_tokens(piece))) for i, (_, s) in enumerate(sents) for piece in pieces(prepare(s))]
+sounds_of = lambda text: [phonemize(to_tokens(piece)) for piece in pieces(prepare(text))]
+jobs = [(i, p) for i, (_, s) in enumerate(sents) for p in sounds_of(s)]
 jobs = [(i, p) for i, p in jobs if p.strip(' ,.?!')]
 silent = sorted(set(range(len(sents))) - {i for i, _ in jobs})
 if silent:
@@ -173,6 +183,7 @@ if silent:
 with ThreadPoolExecutor(os.cpu_count()) as pool:
     sound = list(pool.map(say, [p for _, p in jobs]))
 
+sound, begins = zip(*sound)
 track, t, marks = [np.zeros(int(0.25 * R), np.float32)], 0.25, []
 for n, ((i, _), x) in enumerate(zip(jobs, sound)):
     marks.append((i, t, t + len(x) / R))
@@ -199,11 +210,18 @@ for k in np.flatnonzero(talk):
         runs[-1][1] = k * 0.01 + 0.01
     else:
         runs.append([k * 0.01, k * 0.01 + 0.01])
+syllables, word_at = {}, []
+for (i, start, _), at in zip(marks, begins):
+    syllables.setdefault(i, []).extend(start + at)
+for i, (_, s) in enumerate(sents):  # a word starts after the syllables of the words before it
+    words = s.split(' ')
+    before = [sum(bool(x.strip(',.?!;:')) for p in sounds_of(' '.join(words[:j])) for x in p.split(' ')) if j else 0 for j in range(len(words))]
+    word_at.append([round(float(syllables[i][min(k, len(syllables[i]) - 1)]), 3) for k in before])
 first = {i: next(m[1] for m in marks if m[0] == i) for i in range(len(sents))}
 last = {i: [m[2] for m in marks if m[0] == i][-1] for i in range(len(sents))}
 cuts = [0.0] + [(last[i] + first[i + 1]) / 2 for i in range(len(sents) - 1)] + [total]
 json.dump({'voice': f'{out}/voice.wav', 'durationSec': round(total, 3), 'runs': [[round(x, 3), round(y, 3)] for x, y in runs],
-           'sentences': [{'i': i, 'para': p, 'text': s, 'start': round(cuts[i], 3), 'end': round(cuts[i + 1], 3)} for i, (p, s) in enumerate(sents)]},
+           'sentences': [{'i': i, 'para': p, 'text': s, 'start': round(cuts[i], 3), 'end': round(cuts[i + 1], 3), 'words': word_at[i]} for i, (p, s) in enumerate(sents)]},
           open(f'{out}/timings.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 letters = [max(1, len(re.sub(r'\s', '', s))) for _, s in sents]
 rate = sum(last[i] - first[i] for i in first) / sum(letters)
