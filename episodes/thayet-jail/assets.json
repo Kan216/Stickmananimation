@@ -1,0 +1,27 @@
+{
+ "sailing-boat.jpg": {
+  "source": "https://archive.org/details/burmaferrars00ferr (plate 294, Laungzat sailing up-stream, facing p. 132)",
+  "author": "Max and Bertha Ferrars, Burma, 1900",
+  "licence": "Public domain"
+ },
+ "irrawaddy-prome.jpg": {
+  "source": "https://archive.org/details/burmaferrars00ferr (no. 179, The Irawadi at Prome, p. 82)",
+  "author": "Max and Bertha Ferrars, Burma, 1900",
+  "licence": "Public domain"
+ },
+ "king-and-queen.jpg": {
+  "source": "https://archive.org/details/thibawsqueen00fieluoft (The King and Queen, facing p. 224)",
+  "author": "plate signed R.S. in H. Fielding, Thibaw's Queen, 1899",
+  "licence": "Public domain"
+ },
+ "koch-memorial.jpg": {
+  "source": "https://archive.org/details/b21353207_0001 (frontispiece, Epitaph aus dem Koch-Mausoleum)",
+  "author": "photographer not named, Gesammelte Werke von Robert Koch, vol. 2, Leipzig 1912",
+  "licence": "Public domain"
+ },
+ "title-sting.mp4": {
+  "source": "made with title_sting.py",
+  "author": "this channel",
+  "licence": "own work"
+ }
+}

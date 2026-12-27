@@ -32,10 +32,8 @@ SCOPE = cam([-1.6,.95,2.5], [-1.25,.85,2.1], [-.12,.5,0])
 SCOPE2 = cam([.95,.62,1.75], [.7,.66,1.4], [-.22,.42,0])
 SCOPE3 = cam([-1.0,1.35,1.9], [-.7,1.2,1.7], [-.2,.35,0])
 BOOK = cam([1.3,1.75,2.3], [.85,1.6,1.9], [.05,0,.0])
-BOOK2 = cam([-1.1,.72,1.5], [-.75,.66,1.25], [.1,0,-.1])
 
 THAYET = {'lon': 95.18, 'lat': 19.32}
-CR = 'STAND-IN'
 RAIN = [('rain', 0)]
 NIGHT = [('rain-in', 0), ('lamp-bed', 0)]
 ROOM = [('room', 0), ('lamp-bed', 0)]
@@ -54,7 +52,7 @@ def place(id, s, part, set, state=None, sfx=(), bed=None, **k):
 # --- cold open: a jail in the rain, and lamps that go out one by one
 place('a01',0,[0,.34],'jail','wall',tone='cold',in_='dip',eventAt=1.25,camera=GATE,text=T(['၁၈၈၁',.4,True]),textPos='upper-left',sfx=[('thunder',1.25)])
 place('a02',0,[.34,.62],'jail-yard','yard',tone='cold',camera=MEN,sfx=[('chain',.3)])
-place('a03',0,[.62,1],'ward','spread',tone='cold',camera=AISLE,rise=[0,.3],sfx=[('breath',.4),('low-pulse','@ကပ်ရောဂါ')])
+say('a03',0,[.62,1],['ထူးဆန်းပြီး ကြောက်မက်ဖွယ်',.15],['ကပ်ရောဂါတစ်ခု','@ကပ်ရောဂါ-0.2',True],tone='cold',sfx=[('low-pulse',.15),('sub-hit','@ကပ်ရောဂါ-0.2',-3)])
 place('a04',1,[0,.56],'ward','out',tone='cold',camera=HIGH,rise=[.05,.75],sfx=[('lamp-out',.8),('lamp-out',2.0),('lamp-out',3.1)])
 sh('a05',1,'number',[.56,1],value=100,unit='ကျော်',label='သေဆုံးသူ',tone='cold',in_='cut',evidence='claim',sfx=[('sub-hit',.3)])
 place('a06',2,[0,.42],'ward','empty',tone='cold',camera=SIDE,sfx=[('water-drop',.7)],hush=.5)
@@ -67,24 +65,24 @@ place('a11',4,None,'desk','medicine',tone='cold',camera=FALL,eventAt='@ဘာတ
 # --- where it was
 sh('b01',[5,6],'clip',[0,.5],src=P+'title-sting.mp4',natural=True,credit=' ',in_='dip',hush=.5,sfx=[('whoosh',1.2),('bell-toll',1.6)])
 sh('b02',[5,6],'map',[.5,1],from_=[88,8,104,30],to=[92.5,16.6,99,22.2],in_='whip',evidence='record',rivers=RIV,pins=[{**THAYET,'label':'သရက်မြို့','at':'@သရက်မြို့-0.2','hot':True,'side':'right'}],sfx=[('whoosh',.1),('low-pulse','@သရက်မြို့-0.2')])
-sh('b03',7,'photo',None,src=P+'thayet-tripe.jpg',credit=CR,mode='full',focus=[.5,.45],zoom=[1.02,1.16],caption='သရက်မြို့ တပ်မြေ၊ ၁၈၅၅',tone='warm',in_='dip',sfx=[('wind',0,-4),('birds',.8)])
-sh('b04',[8,9],'map',[0,.42],from_=[90,14,103,29],to=[91.5,15.4,101,25.4],in_='cut',evidence='record',rivers=RIV,pins=[{'lon':96.08,'lat':21.97,'label':'အထက်မြန်မာပြည် · သီပေါမင်း','at':'@အထက်မြန်မာ-0.2','side':'right'},{'lon':96.16,'lat':16.8,'label':'အောက်မြန်မာပြည် · ဗြိတိသျှ','at':1.0,'side':'right'}],sfx=[('thread',1.0),('tick','@အထက်မြန်မာ-0.2')])
-sh('b05',[8,9],'photo',[.42,.62],src=P+'thibaw.jpg',credit=CR,mode='print',focus=[.5,.35],zoom=[1,1.08],caption='သီပေါမင်း',tone='warm',in_='cut',sfx=[('card-place',.1)])
-sh('b06',[8,9],'photo',[.62,1],src=P+'steamer.jpg',credit=CR,mode='full',focus=[.5,.5],zoom=[1.02,1.12],caption='ဧရာဝတီမြစ်ပေါ်က ဗြိတိသျှ မီးသင်္ဘော၊ ၁၈၈၆',tone='warm',in_='cut',evidence='record',sfx=[('water',0)])
-sh('b07',10,'photo',[0,.4],src=P+'troops.jpg',credit=CR,mode='full',focus=[.5,.5],zoom=[1.02,1.12],caption='မြန်မာပြည်က ဗြိတိသျှတပ်၊ ၁၈၈၅-၈၆',tone='warm',in_='whip',evidence='record',sfx=[('march',.3),('march',1.0),('march',1.7)])
+sh('b03',7,'photo',None,src=P+'sailing-boat.jpg',credit='မြန်မာရွက်လှေ · ဓာတ်ပုံ Ferrars · ၁၉၀၀',mode='full',focus=[.58,.55],zoom=[1.02,1.16],tone='warm',in_='dip',sfx=[('wind',0,-4),('birds',.8)])
+sh('b04',[8,9],'map',[0,.32],from_=[90,14,103,29],to=[91.5,15.4,101,25.4],in_='cut',evidence='record',rivers=RIV,pins=[{'lon':96.08,'lat':21.97,'label':'အထက်မြန်မာပြည် · သီပေါမင်း','at':1.8,'side':'right'},{'lon':96.16,'lat':16.8,'label':'အောက်မြန်မာပြည် · ဗြိတိသျှ','at':1.0,'side':'right'}],sfx=[('thread',1.0),('tick',1.8)])
+sh('b05',[8,9],'photo',[.32,.52],src=P+'king-and-queen.jpg',credit='ပန်းချီ · Thibaw\'s Queen · ၁၈၉၉',mode='print',focus=[.5,.5],zoom=[1,1.08],caption='သီပေါမင်းနဲ့ စုဖုရားလတ်',tone='warm',in_='cut',sfx=[('card-place',.1)])
+sh('b06',[8,9],'photo',[.52,1],src=P+'irrawaddy-prome.jpg',credit='ပြည်မြို့က ဧရာဝတီ · ဓာတ်ပုံ Ferrars · ၁၉၀၀',mode='full',focus=[.55,.6],zoom=[1.02,1.12],tone='warm',in_='cut',evidence='record',sfx=[('water',0)])
+say('b07',10,[0,.4],['ဗြိတိသျှနဲ့ အိန္ဒိယစစ်သား',.2],['ထောင်နဲ့ချီ','@ထောင်နဲ့ချီ-0.2',True],tone='warm',evidence='record',sfx=[('march',.3),('march',1.0),('march',1.7)])
 place('b08',10,[.4,.72],'jail','shut',tone='warm',bed=[('wind',0,-3)],camera=OUT,eventAt=1.6,sfx=[('gate',2.9)])
 place('b09',10,[.72,1],'jail-yard','yard',tone='warm',camera=YARD,sfx=[('chain',.5)])
-place('b10',11,[0,.34],'desk','medicine',tone='warm',camera=SHELF,sfx=[('bottles',.4)])
+say('b10',11,[0,.34],['ခေတ်မီ',.2],['အနောက်တိုင်း ဆေးပညာ','@ဆေးပညာ-0.9',True],tone='warm',sfx=[('tick',.2)])
 place('b11',11,[.34,.62],'lawbooks','prisons',tone='warm',eventAt=.7,camera=cam([2.0,1.4,4.2],[.9,1.25,3.3],[.1,.72,.2]),sfx=[('book-slide',.7)])
 say('b12',11,[.62,1],['“အရင်ခေတ်ထက်','@အရင်ခေတ်'],['အများကြီး သာလွန်တယ်”','@အများကြီး',True],tone='warm')
 
 # --- 22 June
 say('c01',12,None,['၁၈၈၁','@၁၈၈၁'],['ဇွန်လ ၂၂ ရက်','@ဇွန်လ',True],hush=.8,evidence='record',in_='dip',sfx=[('clock',.2),('sub-hit','@ဇွန်လ')])
 place('c02',13,None,'jail','wall',tone='cold',camera=WALLS,eventAt='@အိပ်မက်ဆိုး-0.1',people=False,sfx=[('thunder','@အိပ်မက်ဆိုး-0.1')])
-place('c03',14,None,'ward','sleep',tone='cold',camera=CLOSE,evidence='record',text=T(['ကိုယ်တွေ ဖောရောင်','@ဖောရောင်-0.2',True]),textPos='upper-left',sfx=[('breath',.6),('breath',3.2)])
+say('c03',14,None,['ရုတ်တရက်','@ရုတ်တရက်-0.1'],['ကိုယ်တွေ ဖောရောင်','@ဖောရောင်-0.4',True],evidence='record',sfx=[('breath',.3),('sub-hit','@ဖောရောင်-0.4',-3)])
 place('c04',[15,17],None,'ward','spread',tone='cold',camera=AISLE,rise=[.05,1],eventAt=.1,sfx=[('heart',.2),('heart',2.0),('sub-hit','@ရာနဲ့ချီ',-3)])
 place('c05',18,[0,.3],'jail','wall',tone='cold',camera=GATE_LOW,sfx=[('cell-lock','@ဖြတ်တောက်')])
-place('c06',18,[.3,.66],'jail-yard','count',tone='cold',camera=UPPER,rise=[.1,1],sfx=[('low-pulse',.6),('low-pulse',2.2)])
+sh('c06',18,'number',[.3,.66],value=150,unit='ယောက်',label='အစိုးရစာရင်း · ဖျားနာသူ',tone='cold',in_='cut',evidence='record',sfx=[('sub-hit',.3,-2)])
 say('c07',18,[.66,1],['ဘယ်လို','@ဘယ်လို'],['ဝင်လာတာလဲ?','@ဝင်ရောက်',True],sfx=[('tick','@ဘယ်လို'),('sub-hit','@ဝင်ရောက်',-3)])
 
 # --- nothing works
@@ -106,7 +104,7 @@ sh('e03',[28,30],'board',None,in_='cut',evidence='record',items=[
     sfx=[('card-place','@ထောင်ဆရာဝန်'),('card-place','@စုံစမ်းရေး'),('card-place','@ထောင်မင်းကြီး')])
 say('e04',31,None,['ကူးစက်တတ်သလား','@ကူးစက်တတ်'],['မကူးစက်တတ်ဘူးလား','@မကူးစက်'],evidence='record',sfx=[('tick','@ကူးစက်တတ်'),('tick','@မကူးစက်')])
 place('e05',32,None,'desk','microscope',tone='warm',camera=SCOPE2,evidence='record',text=T(['ပိုးမွှားဗေဒ','@ပိုးမွှား-0.1'],['အစပျိုးခါစ','@အစပျိုး',True]),textPos='upper-left',sfx=[('low-pulse','@အစပျိုး')])
-sh('e06',33,'photo',[0,.55],src=P+'koch.jpg',credit=CR,mode='print',focus=[.5,.35],zoom=[1,1.1],caption='ရောဘတ်ကော့ချ်',tone='warm',in_='cut',evidence='record',sfx=[('card-place',.1)])
+sh('e06',33,'photo',[0,.55],src=P+'koch-memorial.jpg',credit='ဓာတ်ပုံ အစစ် · Koch, Gesammelte Werke · ၁၉၁၂',mode='print',focus=[.5,.5],zoom=[1,1.1],caption='ရောဘတ်ကော့ချ် အထိမ်းအမှတ်ကျောက်စာ၊ ဘာလင်',tone='warm',in_='cut',evidence='record',sfx=[('card-place',.1)])
 sh('e07',33,'timeline',[.55,1],in_='cut',evidence='record',events=[{'year':'၁၈၈၁','title':'သရက်မြို့ထောင်','at':.1,'hot':True},{'year':'၁၈၈၃-၈၄','title':'ကာလဝမ်းပိုး တွေ့ရှိ','at':'@၁၈၈၃-0.2'}],sfx=[('low-pulse',.1),('low-pulse','@၁၈၈၃-0.2')])
 place('e08',34,[0,.22],'ward','sleep',tone='cold',camera=SIDE,sfx=[('breath',.8)])
 say('e09',34,[.22,.52],['ဗီတာမင် ဆိုတာ','@ဗီတာမင်ချို့တဲ့တာမှန်း-0.3'],['မသိကြသေးဘူး','@မသိကြသေး-0.8',True],evidence='record')
@@ -132,7 +130,7 @@ place('f08',41,None,'ward','crowd',tone='warm',camera=HIGH,eventAt=.9,evidence='
 sh('f09',42,'document',None,kind='report',masthead='အကျဉ်းချုပ်',headline='ထောင်မင်းကြီးရဲ့ ပြန်လည်ဖြေရှင်းချက်',quote='ကျပ်ညပ်မှု မရှိသလောက်ပါပဲ',mark={'text':'မရှိသလောက်ပါပဲ','at':'@မရှိသလောက်-0.2'},in_='cut',evidence='record',sfx=[('paper-slide',0),('marker','@မရှိသလောက်-0.2')])
 say('f10',43,None,['၂','@ဒုတိယ'],['ရေ၊ အစားအစာ၊ သန့်ရှင်းရေး','@အစားအစာ-0.6',True],tone='warm',evidence='record',sfx=[('low-pulse','@အစားအစာ-0.6')])
 place('f11',44,None,'jail-well','lime',tone='cold',eventAt='@ထုံးဓာတ်-0.4',camera=cam([1.2,2.9,1.5],[.7,2.4,1.0],[0,-1.6,0]),evidence='record',sfx=[('water-drop',.4),('water-drop',1.5)])
-place('f12',45,None,'desk','order',tone='cold',camera=PAGE,eventAt='@အမိန့်စာ-0.6',evidence='record',sfx=[('seal',.4),('page','@အမိန့်စာ-0.4'),('page','@အမိန့်စာ+0.5')])
+sh('f12',45,'document',None,kind='report',masthead='RESOLUTION',date='21 April, 1882',quote='It was proposed in May to use river water; but unfortunately by some accident orders were never issued',mark={'text':'orders were never issued','at':'@အမိန့်စာ-0.2'},in_='cut',evidence='record',sfx=[('paper-slide',0),('marker','@အမိန့်စာ-0.2')])
 place('f13',[46,47],None,'jail-well','graves',tone='cold',eventAt='@တစ်စိတ်',hush=.9,camera=cam([.6,1.2,13.5],[.2,-.9,10.6],[0,.9,0],[0,-1.7,0]),evidence='record',sfx=[('frogs',.4),('sub-hit','@သင်္ချိုင်းမြေ-0.3')])
 
 # --- blaming the prisoners
@@ -159,10 +157,9 @@ place('h07',60,[.58,1],'jail','leave',tone='warm',camera=OUT,eventAt=-3,bed=[('w
 # --- who were they
 place('i01',[61,62],[0,.42],'ward','empty',tone='cold',in_='dip',camera=AISLE,sfx=[('water-drop',.9)])
 say('i02',[61,62],[.42,1],['လူပေါင်း ၁၀၀ ကျော်','@လူပေါင်း-0.2'],['ဘယ်သူတွေလဲ?','@ဘယ်သူတွေ-0.2',True],evidence='claim')
-place('i03',63,[0,.55],'desk','ledger',tone='warm',camera=BOOK,eventAt=1.9,text=T(['သူတို့ရဲ့ နာမည်တွေ','@နာမည်တွေ-0.2']),textPos='upper-left',sfx=[('pen',.4),('page',2.2)])
-place('i04',63,[.55,1],'desk','ledger',tone='cold',camera=BOOK2,eventAt=-3.2,sfx=[('lamp-out','@ပျောက်ကွယ်')])
-place('i05',[64,65],[0,.32],'jail','wall',tone='cold',camera=GATE,sfx=[('frogs',.8)])
-place('i06',[64,65],[.32,1],'desk','microscope',tone='warm',camera=SCOPE3,text=T(['ဆေးပညာ','@ဆေးပညာ-0.2'],['မပြည့်စုံသေးလို့လား?','@မပြည့်စုံ-0.2',True]),textPos='upper-left',sfx=[('low-pulse','@မပြည့်စုံ-0.2')])
+place('i03',63,None,'desk','ledger',tone='cold',camera=BOOK,eventAt=2.6,text=T(['သူတို့ရဲ့ နာမည်တွေ','@နာမည်တွေ-0.2']),textPos='upper-left',sfx=[('pen',.4),('page',2.4),('lamp-out','@ပျောက်ကွယ်')])
+place('i05',[64,65],[0,.4],'jail','wall',tone='cold',camera=GATE,sfx=[('frogs',.8)])
+say('i06',[64,65],[.4,1],['ဆေးပညာ','@ဆေးပညာ-0.2'],['မပြည့်စုံသေးလို့လား?','@မပြည့်စုံ-0.2',True],sfx=[('low-pulse','@မပြည့်စုံ-0.2')])
 place('i07',66,None,'ward','crowd',tone='cold',camera=HIGH,eventAt=-5,text=T(['လူမဆန်တဲ့','@လူမဆန်'],['ကျပ်ညပ်မှုကြောင့်လား?','@ကျပ်ညပ်မှု-0.1',True]),textPos='upper-left',sfx=[('breath',.5),('low-pulse','@ကျပ်ညပ်မှု-0.1')])
 place('i08',67,None,'jail','wall',tone='cold',camera=GATE_FAR,eventAt=.9,in_='dip',sfx=[('thunder',.9)])
 

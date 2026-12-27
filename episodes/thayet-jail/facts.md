@@ -25,6 +25,9 @@ Seals: record = in the sources, claim = told by one source or disputed.
 Good to show: hottest and stillest months (wind much lower than 1880) [G]; hospital on the upper floor of the central building; masonry walls and iron roofs; an ice machine worked by eight prisoners a night [G].
 The cause was never proved. Beriberi is a likely reading today, not a finding: do not state it as the answer.
 
+Pictures: the river at Prome is about 70 km down the river from Thayetmyo, and the sailing boat's place is not named in the book, so neither is captioned as Thayetmyo. The King and Queen plate is a drawing after a photograph. The Koch picture is his memorial of 1910-12, so its caption says so. No free photograph of the jail was found.
+The jail in 3D is a reconstruction from [G]: masonry walls, iron roofs, long wards, a two-storey central building with the hospital upstairs, a well, and an old burial-ground under part of it. The exact plan is not known, so every such shot carries the reconstruction label.
+
 G. https://pmc.ncbi.nlm.nih.gov/articles/PMC5166804/ (scan is marked CC BY-NC by PMC; the 1884 page itself is out of copyright)
 1. Jonathan Saha, "State Medicine or Medical State? A Prison Epidemic in Colonial Burma, 1881", Locating the Medical, OUP 2019, pp. 103-125. https://academic.oup.com/book/11289/chapter-abstract/159851619
 4. https://deriv.nls.uk/dcn9/7510/75108891.9.htm or https://wiki.fibis.org/w/Thayetmyo (from a search summary)

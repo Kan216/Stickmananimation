@@ -100,49 +100,33 @@
     0.62,
     1
    ],
-   "type": "world",
-   "set": "ward",
-   "state": "spread",
+   "type": "kinetic",
    "in": "cut",
    "tone": "cold",
-   "camera": {
-    "from": [
-     0.7,
-     2.35,
-     5.2
+   "lines": [
+    [
+     {
+      "text": "ထူးဆန်းပြီး ကြောက်မက်ဖွယ်",
+      "at": 0.15
+     }
     ],
-    "to": [
-     0.2,
-     2.1,
-     3.0
-    ],
-    "look": [
-     0,
-     1.0,
-     -6
+    [
+     {
+      "text": "ကပ်ရောဂါတစ်ခု",
+      "at": "@ကပ်ရောဂါ-0.2",
+      "hot": true
+     }
     ]
-   },
-   "rise": [
-    0,
-    0.3
    ],
-   "recreated": true,
    "sfx": [
     {
-     "role": "rain-in",
-     "at": 0
-    },
-    {
-     "role": "lamp-bed",
-     "at": 0
-    },
-    {
-     "role": "breath",
-     "at": 0.4
-    },
-    {
      "role": "low-pulse",
-     "at": "@ကပ်ရောဂါ"
+     "at": 0.15
+    },
+    {
+     "role": "sub-hit",
+     "at": "@ကပ်ရောဂါ-0.2",
+     "gain": -3
     }
    ]
   },
@@ -702,18 +686,17 @@
    "id": "b03",
    "say": 7,
    "type": "photo",
-   "src": "mystery/thayet-jail/thayet-tripe.jpg",
-   "credit": "STAND-IN",
+   "src": "mystery/thayet-jail/sailing-boat.jpg",
+   "credit": "မြန်မာရွက်လှေ · ဓာတ်ပုံ Ferrars · ၁၉၀၀",
    "mode": "full",
    "focus": [
-    0.5,
-    0.45
+    0.58,
+    0.55
    ],
    "zoom": [
     1.02,
     1.16
    ],
-   "caption": "သရက်မြို့ တပ်မြေ၊ ၁၈၅၅",
    "tone": "warm",
    "in": "dip",
    "sfx": [
@@ -736,7 +719,7 @@
    ],
    "part": [
     0,
-    0.42
+    0.32
    ],
    "type": "map",
    "from": [
@@ -902,7 +885,7 @@
      "lon": 96.08,
      "lat": 21.97,
      "label": "အထက်မြန်မာပြည် · သီပေါမင်း",
-     "at": "@အထက်မြန်မာ-0.2",
+     "at": 1.8,
      "side": "right"
     },
     {
@@ -920,7 +903,7 @@
     },
     {
      "role": "tick",
-     "at": "@အထက်မြန်မာ-0.2"
+     "at": 1.8
     }
    ]
   },
@@ -931,22 +914,22 @@
     9
    ],
    "part": [
-    0.42,
-    0.62
+    0.32,
+    0.52
    ],
    "type": "photo",
-   "src": "mystery/thayet-jail/thibaw.jpg",
-   "credit": "STAND-IN",
+   "src": "mystery/thayet-jail/king-and-queen.jpg",
+   "credit": "ပန်းချီ · Thibaw's Queen · ၁၈၉၉",
    "mode": "print",
    "focus": [
     0.5,
-    0.35
+    0.5
    ],
    "zoom": [
     1,
     1.08
    ],
-   "caption": "သီပေါမင်း",
+   "caption": "သီပေါမင်းနဲ့ စုဖုရားလတ်",
    "tone": "warm",
    "in": "cut",
    "sfx": [
@@ -963,22 +946,21 @@
     9
    ],
    "part": [
-    0.62,
+    0.52,
     1
    ],
    "type": "photo",
-   "src": "mystery/thayet-jail/steamer.jpg",
-   "credit": "STAND-IN",
+   "src": "mystery/thayet-jail/irrawaddy-prome.jpg",
+   "credit": "ပြည်မြို့က ဧရာဝတီ · ဓာတ်ပုံ Ferrars · ၁၉၀၀",
    "mode": "full",
    "focus": [
-    0.5,
-    0.5
+    0.55,
+    0.6
    ],
    "zoom": [
     1.02,
     1.12
    ],
-   "caption": "ဧရာဝတီမြစ်ပေါ်က ဗြိတိသျှ မီးသင်္ဘော၊ ၁၈၈၆",
    "tone": "warm",
    "in": "cut",
    "evidence": "record",
@@ -996,21 +978,24 @@
     0,
     0.4
    ],
-   "type": "photo",
-   "src": "mystery/thayet-jail/troops.jpg",
-   "credit": "STAND-IN",
-   "mode": "full",
-   "focus": [
-    0.5,
-    0.5
-   ],
-   "zoom": [
-    1.02,
-    1.12
-   ],
-   "caption": "မြန်မာပြည်က ဗြိတိသျှတပ်၊ ၁၈၈၅-၈၆",
+   "type": "kinetic",
+   "in": "cut",
    "tone": "warm",
-   "in": "whip",
+   "lines": [
+    [
+     {
+      "text": "ဗြိတိသျှနဲ့ အိန္ဒိယစစ်သား",
+      "at": 0.2
+     }
+    ],
+    [
+     {
+      "text": "ထောင်နဲ့ချီ",
+      "at": "@ထောင်နဲ့ချီ-0.2",
+      "hot": true
+     }
+    ]
+   ],
    "evidence": "record",
    "sfx": [
     {
@@ -1118,41 +1103,28 @@
     0,
     0.34
    ],
-   "type": "world",
-   "set": "desk",
-   "state": "medicine",
+   "type": "kinetic",
    "in": "cut",
    "tone": "warm",
-   "camera": {
-    "from": [
-     1.05,
-     0.75,
-     2.0
+   "lines": [
+    [
+     {
+      "text": "ခေတ်မီ",
+      "at": 0.2
+     }
     ],
-    "to": [
-     0.7,
-     0.66,
-     1.6
-    ],
-    "look": [
-     0,
-     0.2,
-     -0.1
+    [
+     {
+      "text": "အနောက်တိုင်း ဆေးပညာ",
+      "at": "@ဆေးပညာ-0.9",
+      "hot": true
+     }
     ]
-   },
-   "recreated": true,
+   ],
    "sfx": [
     {
-     "role": "room",
-     "at": 0
-    },
-    {
-     "role": "lamp-bed",
-     "at": 0
-    },
-    {
-     "role": "bottles",
-     "at": 0.4
+     "role": "tick",
+     "at": 0.2
     }
    ]
   },
@@ -1310,54 +1282,34 @@
   {
    "id": "c03",
    "say": 14,
-   "type": "world",
-   "set": "ward",
-   "state": "sleep",
+   "type": "kinetic",
    "in": "cut",
    "tone": "cold",
-   "camera": {
-    "from": [
-     -0.9,
-     1.0,
-     1.9
+   "lines": [
+    [
+     {
+      "text": "ရုတ်တရက်",
+      "at": "@ရုတ်တရက်-0.1"
+     }
     ],
-    "to": [
-     -1.15,
-     0.92,
-     1.55
-    ],
-    "look": [
-     -3.3,
-     0.45,
-     -0.4
+    [
+     {
+      "text": "ကိုယ်တွေ ဖောရောင်",
+      "at": "@ဖောရောင်-0.4",
+      "hot": true
+     }
     ]
-   },
-   "evidence": "record",
-   "text": [
-    {
-     "text": "ကိုယ်တွေ ဖောရောင်",
-     "at": "@ဖောရောင်-0.2",
-     "hot": true
-    }
    ],
-   "textPos": "upper-left",
-   "recreated": true,
+   "evidence": "record",
    "sfx": [
     {
-     "role": "rain-in",
-     "at": 0
-    },
-    {
-     "role": "lamp-bed",
-     "at": 0
-    },
-    {
      "role": "breath",
-     "at": 0.6
+     "at": 0.3
     },
     {
-     "role": "breath",
-     "at": 3.2
+     "role": "sub-hit",
+     "at": "@ဖောရောင်-0.4",
+     "gain": -3
     }
    ]
   },
@@ -1467,45 +1419,18 @@
     0.3,
     0.66
    ],
-   "type": "world",
-   "set": "jail-yard",
-   "state": "count",
-   "in": "cut",
+   "type": "number",
+   "value": 150,
+   "unit": "ယောက်",
+   "label": "အစိုးရစာရင်း · ဖျားနာသူ",
    "tone": "cold",
-   "camera": {
-    "from": [
-     -4.6,
-     1.7,
-     -4
-    ],
-    "to": [
-     -3,
-     1.9,
-     -7.4
-    ],
-    "look": [
-     0.4,
-     5.0,
-     -20
-    ]
-   },
-   "rise": [
-    0.1,
-    1
-   ],
-   "recreated": true,
+   "in": "cut",
+   "evidence": "record",
    "sfx": [
     {
-     "role": "rain",
-     "at": 0
-    },
-    {
-     "role": "low-pulse",
-     "at": 0.6
-    },
-    {
-     "role": "low-pulse",
-     "at": 2.2
+     "role": "sub-hit",
+     "at": 0.3,
+     "gain": -2
     }
    ]
   },
@@ -2067,18 +1992,18 @@
     0.55
    ],
    "type": "photo",
-   "src": "mystery/thayet-jail/koch.jpg",
-   "credit": "STAND-IN",
+   "src": "mystery/thayet-jail/koch-memorial.jpg",
+   "credit": "ဓာတ်ပုံ အစစ် · Koch, Gesammelte Werke · ၁၉၁၂",
    "mode": "print",
    "focus": [
     0.5,
-    0.35
+    0.5
    ],
    "zoom": [
     1,
     1.1
    ],
-   "caption": "ရောဘတ်ကော့ချ်",
+   "caption": "ရောဘတ်ကော့ချ် အထိမ်းအမှတ်ကျောက်စာ၊ ဘာလင်",
    "tone": "warm",
    "in": "cut",
    "evidence": "record",
@@ -2832,51 +2757,26 @@
   {
    "id": "f12",
    "say": 45,
-   "type": "world",
-   "set": "desk",
-   "state": "order",
-   "in": "cut",
-   "tone": "cold",
-   "camera": {
-    "from": [
-     0.75,
-     1.5,
-     1.55
-    ],
-    "to": [
-     0.4,
-     1.4,
-     1.3
-    ],
-    "look": [
-     0,
-     0,
-     0.1
-    ]
+   "type": "document",
+   "kind": "report",
+   "masthead": "RESOLUTION",
+   "date": "21 April, 1882",
+   "quote": "It was proposed in May to use river water; but unfortunately by some accident orders were never issued",
+   "mark": {
+    "text": "orders were never issued",
+    "at": "@အမိန့်စာ-0.2"
    },
-   "eventAt": "@အမိန့်စာ-0.6",
+   "in": "cut",
    "evidence": "record",
    "recreated": true,
    "sfx": [
     {
-     "role": "room",
+     "role": "paper-slide",
      "at": 0
     },
     {
-     "role": "lamp-bed",
-     "at": 0
-    },
-    {
-     "role": "seal",
-     "at": 0.4
-    },
-    {
-     "role": "page",
-     "at": "@အမိန့်စာ-0.4"
-    },
-    {
-     "role": "page",
-     "at": "@အမိန့်စာ+0.5"
+     "role": "marker",
+     "at": "@အမိန့်စာ-0.2"
     }
    ]
   },
@@ -4015,15 +3915,11 @@
   {
    "id": "i03",
    "say": 63,
-   "part": [
-    0,
-    0.55
-   ],
    "type": "world",
    "set": "desk",
    "state": "ledger",
    "in": "cut",
-   "tone": "warm",
+   "tone": "cold",
    "camera": {
     "from": [
      1.3,
@@ -4041,7 +3937,7 @@
      0.0
     ]
    },
-   "eventAt": 1.9,
+   "eventAt": 2.6,
    "text": [
     {
      "text": "သူတို့ရဲ့ နာမည်တွေ",
@@ -4065,49 +3961,7 @@
     },
     {
      "role": "page",
-     "at": 2.2
-    }
-   ]
-  },
-  {
-   "id": "i04",
-   "say": 63,
-   "part": [
-    0.55,
-    1
-   ],
-   "type": "world",
-   "set": "desk",
-   "state": "ledger",
-   "in": "cut",
-   "tone": "cold",
-   "camera": {
-    "from": [
-     -1.1,
-     0.72,
-     1.5
-    ],
-    "to": [
-     -0.75,
-     0.66,
-     1.25
-    ],
-    "look": [
-     0.1,
-     0,
-     -0.1
-    ]
-   },
-   "eventAt": -3.2,
-   "recreated": true,
-   "sfx": [
-    {
-     "role": "room",
-     "at": 0
-    },
-    {
-     "role": "lamp-bed",
-     "at": 0
+     "at": 2.4
     },
     {
      "role": "lamp-out",
@@ -4123,7 +3977,7 @@
    ],
    "part": [
     0,
-    0.32
+    0.4
    ],
    "type": "world",
    "set": "jail",
@@ -4166,53 +4020,28 @@
     65
    ],
    "part": [
-    0.32,
+    0.4,
     1
    ],
-   "type": "world",
-   "set": "desk",
-   "state": "microscope",
+   "type": "kinetic",
    "in": "cut",
-   "tone": "warm",
-   "camera": {
-    "from": [
-     -1.0,
-     1.35,
-     1.9
+   "tone": "cold",
+   "lines": [
+    [
+     {
+      "text": "ဆေးပညာ",
+      "at": "@ဆေးပညာ-0.2"
+     }
     ],
-    "to": [
-     -0.7,
-     1.2,
-     1.7
-    ],
-    "look": [
-     -0.2,
-     0.35,
-     0
+    [
+     {
+      "text": "မပြည့်စုံသေးလို့လား?",
+      "at": "@မပြည့်စုံ-0.2",
+      "hot": true
+     }
     ]
-   },
-   "text": [
-    {
-     "text": "ဆေးပညာ",
-     "at": "@ဆေးပညာ-0.2"
-    },
-    {
-     "text": "မပြည့်စုံသေးလို့လား?",
-     "at": "@မပြည့်စုံ-0.2",
-     "hot": true
-    }
    ],
-   "textPos": "upper-left",
-   "recreated": true,
    "sfx": [
-    {
-     "role": "room",
-     "at": 0
-    },
-    {
-     "role": "lamp-bed",
-     "at": 0
-    },
     {
      "role": "low-pulse",
      "at": "@မပြည့်စုံ-0.2"
