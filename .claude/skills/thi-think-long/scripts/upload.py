@@ -1,6 +1,6 @@
 # Uploads a finished episode to the mystery channel, private until its publish time.
 #   python3 .claude/skills/thi-think-long/scripts/upload.py <slug> --channel @handle --secret <client json> \
-#       --publish-at 2026-12-27T13:00:00Z --ai yes            shows what would be sent, and sends nothing
+#       --publish-at 2026-12-27T13:00:00Z                     shows what would be sent, and sends nothing
 #   ... --send                                                uploads; only after the user has said yes to all of it
 #   upload.py <slug> --channel @handle --secret <client json> --status       how the uploaded video stands
 #   upload.py <slug> --channel @handle --secret <client json> --thumbnail    sends the approved picture again
@@ -15,14 +15,14 @@ ap.add_argument('--channel', required=True, help='handle the sign-in must belong
 ap.add_argument('--secret', required=True)
 ap.add_argument('--token', default='/root/.config/burmese-mystery-youtube/token.json')
 ap.add_argument('--publish-at', default='', help='UTC, ending in Z')
-ap.add_argument('--ai', choices=['yes', 'no'], help="the user's answer on YouTube's altered or synthetic content label")
+ap.add_argument('--ai', choices=['yes', 'no'], default='no', help="YouTube's AI label; the user wants it off, so nothing is sent about it unless this is yes")
 ap.add_argument('--send', action='store_true')
 ap.add_argument('--status', action='store_true')
 ap.add_argument('--thumbnail', action='store_true')
 a = ap.parse_args()
 later = a.status or a.thumbnail
-if not later and not (a.publish_at and a.ai):
-    ap.error('--publish-at and --ai are needed')
+if not later and not a.publish_at:
+    ap.error('--publish-at is needed')
 
 out = f'out/mystery/{a.slug}'
 video, picture, receipt = f'{out}/{a.slug}.mp4', f'{out}/thumbnail.png', f'{out}/uploaded.json'
@@ -85,7 +85,7 @@ print(f"channel      {channel['snippet']['title']} ({handle})")
 print(f"video        {video}, {os.path.getsize(video) / 1e6:.0f} MB")
 print(f"title        {title} ({len(title)} characters)")
 print(f"goes public  {when:%a %d %b %H:%M} UTC, {when + datetime.timedelta(hours=7):%a %d %b %H:%M} in Thailand")
-print(f"AI label     {a.ai}\ntags         {', '.join(tags)}\n\n{description}\n")
+print(f"AI label     {'on' if a.ai == 'yes' else 'off'}\ntags         {', '.join(tags)}\n\n{description}\n")
 if channel['status'].get('longUploadsStatus') != 'allowed':
     print('This channel has not confirmed a phone number (youtube.com/verify), so YouTube may refuse the thumbnail.')
 if wrong:
@@ -95,7 +95,9 @@ if not a.send:
 
 size = os.path.getsize(video)
 about = {'snippet': {'title': title, 'description': description, 'tags': tags, 'categoryId': '27', 'defaultLanguage': 'my', 'defaultAudioLanguage': 'my'},
-         'status': {'privacyStatus': 'private', 'publishAt': a.publish_at, 'selfDeclaredMadeForKids': False, 'containsSyntheticMedia': a.ai == 'yes'}}
+         'status': {'privacyStatus': 'private', 'publishAt': a.publish_at, 'selfDeclaredMadeForKids': False}}
+if a.ai == 'yes':
+    about['status']['containsSyntheticMedia'] = True
 session = call('https://www.googleapis.com/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status', json.dumps(about).encode(),
                Authorization=key, **{'Content-Type': 'application/json; charset=UTF-8', 'X-Upload-Content-Type': 'video/mp4', 'X-Upload-Content-Length': str(size)}).headers['Location']
 STEP, at, tries, done = 32 * 1024 * 1024, 0, 0, None
