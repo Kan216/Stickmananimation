@@ -75,16 +75,19 @@ export type NumberShot = ShotBase & {
 };
 export type WorldShot = ShotBase & {
   type: "world";
-  set: "river" | "pagodas" | "forest" | "underwater" | "glass" | "great-bell" | "foundry" | "crossing" | "canal" | "paya" | "tsar" | "white-pagoda" | "gramophone";
+  set: "river" | "pagodas" | "forest" | "underwater" | "glass" | "great-bell" | "foundry" | "crossing" | "canal" | "paya" | "tsar" | "white-pagoda" | "gramophone"
+    | "house" | "village" | "betel" | "court" | "cell" | "lawbooks";
   /** What a place is doing. great-bell: hung, fall, ground, bare, section, jacks, steel. foundry: offer.
-   *  canal: enter, rise, drain. paya: plain, ghost, build, quake. white-pagoda: plain, quake. */
-  state?: "hung" | "fall" | "ground" | "bare" | "section" | "jacks" | "steel" | "offer" | "enter" | "rise" | "drain" | "plain" | "ghost" | "build" | "quake";
+   *  canal: enter, rise, drain. paya: plain, ghost, build, quake. white-pagoda: plain, quake.
+   *  house: calm, foot (lamp by the bandaged foot), arrive, point, jump, shadows, morning. village: day, arrive, night. court: dock, bench. cell: bars, open, rope. */
+  state?: "hung" | "fall" | "ground" | "bare" | "section" | "jacks" | "steel" | "offer" | "enter" | "rise" | "drain" | "plain" | "ghost" | "build" | "quake"
+    | "calm" | "foot" | "arrive" | "point" | "jump" | "shadows" | "morning" | "day" | "night" | "dock" | "bench" | "bars" | "open" | "rope";
   /** When the thing this shot is about happens: the fall, the pour, the crack. */
   eventAt?: number;
   shake?: { at: number; dur: number; power?: number };
   people?: boolean; // false leaves the figures out
   chip?: boolean; // great-bell: a piece broken from the lip
-  rise?: [number, number]; // canal: how much of the rise this shot shows, 0 to 1
+  rise?: [number, number]; // how much of it this shot shows, 0 to 1. canal: the rising water. village: the night, 10 pm to dawn
   subject?: "boat" | "raft-bell" | "bell" | "none";
   sinkAt?: number;
   /** Keep the light, hide the lamp and its post: for thumbnails where they would sit behind words. */

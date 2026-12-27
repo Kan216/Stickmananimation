@@ -1,0 +1,4542 @@
+{
+ "title": "မိုးမလင်းခင် | ၁၉၁၇ စစ်ကိုင်း မချွန် အမှုမှန်",
+ "burnCaptions": true,
+ "shots": [
+  {
+   "id": "a01",
+   "say": 0,
+   "part": [
+    0,
+    0.5
+   ],
+   "type": "world",
+   "set": "house",
+   "state": "foot",
+   "tone": "warm",
+   "in": "dip",
+   "camera": {
+    "from": [
+     0.12,
+     0.42,
+     1.35
+    ],
+    "to": [
+     0.3,
+     0.36,
+     1.15
+    ],
+    "look": [
+     0.62,
+     0.2,
+     0.1
+    ]
+   },
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "lamp-bed",
+     "at": 0
+    },
+    {
+     "role": "night-insects",
+     "at": 0,
+     "gain": -5
+    }
+   ]
+  },
+  {
+   "id": "a02",
+   "say": 0,
+   "part": [
+    0.5,
+    1
+   ],
+   "type": "world",
+   "set": "village",
+   "state": "arrive",
+   "tone": "warm",
+   "in": "cut",
+   "camera": {
+    "from": [
+     -3.2,
+     1.75,
+     17
+    ],
+    "to": [
+     -2.8,
+     1.8,
+     15.6
+    ],
+    "look": [
+     0.2,
+     2.5,
+     -3
+    ]
+   },
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "earth-steps",
+     "at": 0.1
+    },
+    {
+     "role": "dogs-far",
+     "at": 0.5
+    }
+   ]
+  },
+  {
+   "id": "a03",
+   "say": 1,
+   "type": "kinetic",
+   "in": "cut",
+   "tone": "cold",
+   "lines": [
+    [
+     {
+      "text": "နောက်တစ်နေ့",
+      "at": 0.35
+     }
+    ],
+    [
+     {
+      "text": "မိုးမလင်းခင်",
+      "at": "@မိုးမလင်း-0.2",
+      "hot": true
+     }
+    ]
+   ],
+   "sfx": [
+    {
+     "role": "tick",
+     "at": 0.35
+    },
+    {
+     "role": "low-pulse",
+     "at": "@မိုးမလင်း-0.2"
+    }
+   ]
+  },
+  {
+   "id": "a04",
+   "say": 2,
+   "type": "world",
+   "set": "house",
+   "state": "morning",
+   "tone": "cold",
+   "in": "cut",
+   "hush": 0.7,
+   "eventAt": "@သွေးအေးအေး",
+   "camera": {
+    "from": [
+     -1.3,
+     0.6,
+     2.6
+    ],
+    "to": [
+     -1.0,
+     0.5,
+     2.1
+    ],
+    "look": [
+     0.1,
+     0.25,
+     -0.3
+    ]
+   },
+   "text": [
+    {
+     "text": "အမေဖြစ်သူ ကိုယ်တိုင်",
+     "at": "@မိခင်ကိုယ်တိုင်",
+     "hot": true
+    }
+   ],
+   "textPos": "upper-left",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "sub-hit",
+     "at": "@မိခင်ကိုယ်တိုင်"
+    },
+    {
+     "role": "lamp-out",
+     "at": "@သွေးအေးအေး"
+    }
+   ]
+  },
+  {
+   "id": "a05",
+   "say": 3,
+   "part": [
+    0,
+    0.42
+   ],
+   "type": "world",
+   "set": "house",
+   "state": "shadows",
+   "tone": "cold",
+   "in": "cut",
+   "camera": {
+    "from": [
+     1.6,
+     1.35,
+     3.4
+    ],
+    "to": [
+     1.0,
+     1.4,
+     2.6
+    ],
+    "look": [
+     0.2,
+     1.65,
+     -2.6
+    ]
+   },
+   "evidence": "record",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "stick-air",
+     "at": 0.7
+    },
+    {
+     "role": "muffled-thud",
+     "at": 0.95
+    },
+    {
+     "role": "stick-air",
+     "at": 2.4
+    },
+    {
+     "role": "muffled-thud",
+     "at": 2.65
+    },
+    {
+     "role": "lamp-bed",
+     "at": 0
+    }
+   ]
+  },
+  {
+   "id": "a06",
+   "say": 3,
+   "part": [
+    0.42,
+    1
+   ],
+   "type": "kinetic",
+   "in": "cut",
+   "tone": "warm",
+   "lines": [
+    [
+     {
+      "text": "ရွာသားတွေတင် မကဘူး",
+      "at": "@ရွာသားတွေတင်"
+     }
+    ],
+    [
+     {
+      "text": "သမီးရဲ့ ချစ်သူပါ",
+      "at": "@ချစ်သူ-0.3",
+      "hot": true
+     }
+    ]
+   ],
+   "evidence": "record",
+   "sfx": [
+    {
+     "role": "tick",
+     "at": "@ရွာသားတွေတင်"
+    },
+    {
+     "role": "sub-hit",
+     "at": "@ချစ်သူ-0.3",
+     "gain": -3
+    }
+   ]
+  },
+  {
+   "id": "a07",
+   "say": 4,
+   "part": [
+    0,
+    0.5
+   ],
+   "type": "world",
+   "set": "house",
+   "state": "shadows",
+   "tone": "cold",
+   "in": "cut",
+   "camera": {
+    "from": [
+     -1.7,
+     1.0,
+     2.2
+    ],
+    "to": [
+     -1.35,
+     1.1,
+     1.6
+    ],
+    "look": [
+     0.5,
+     1.55,
+     -2.6
+    ]
+   },
+   "evidence": "record",
+   "text": [
+    {
+     "text": "“ဘာမကောင်းဆိုးဝါးမှ",
+     "at": "@ဘာမကောင်း"
+    },
+    {
+     "text": "ပူးမနေပါဘူး”",
+     "at": "@ပူးမနေ",
+     "hot": true
+    }
+   ],
+   "textPos": "upper-left",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "lamp-bed",
+     "at": 0
+    },
+    {
+     "role": "low-pulse",
+     "at": "@ပူးမနေ"
+    }
+   ]
+  },
+  {
+   "id": "a08",
+   "say": 4,
+   "part": [
+    0.5,
+    1
+   ],
+   "type": "world",
+   "set": "village",
+   "state": "night",
+   "tone": "cold",
+   "in": "cut",
+   "rise": [
+    0.18,
+    0.26
+   ],
+   "camera": {
+    "from": [
+     4.6,
+     1.1,
+     9.2
+    ],
+    "to": [
+     3.7,
+     1.2,
+     8.0
+    ],
+    "look": [
+     0.6,
+     2.7,
+     -2.4
+    ]
+   },
+   "text": [
+    {
+     "text": "ဘာကြောင့်လဲ?",
+     "at": "@ဘာကြောင့်",
+     "hot": true
+    }
+   ],
+   "textPos": "upper-left",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "night-insects",
+     "at": 0
+    },
+    {
+     "role": "dogs-far",
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "id": "b01",
+   "say": 5,
+   "part": [
+    0,
+    0.42
+   ],
+   "type": "clip",
+   "src": "mystery/ma-chun/title-sting.mp4",
+   "natural": true,
+   "credit": " ",
+   "in": "dip",
+   "hush": 0.5,
+   "sfx": [
+    {
+     "role": "whoosh",
+     "at": 1.2
+    },
+    {
+     "role": "bell-toll",
+     "at": 1.6
+    }
+   ]
+  },
+  {
+   "id": "b02",
+   "say": 5,
+   "part": [
+    0.42,
+    1
+   ],
+   "type": "map",
+   "detail": "10m",
+   "from": [
+    90,
+    9,
+    103,
+    29
+   ],
+   "to": [
+    95.3,
+    21.5,
+    96.7,
+    22.4
+   ],
+   "in": "whip",
+   "evidence": "record",
+   "rivers": [
+    [
+     [
+      97.35,
+      25.4
+     ],
+     [
+      97.2,
+      24.8
+     ],
+     [
+      97.25,
+      24.3
+     ],
+     [
+      96.85,
+      24.22
+     ],
+     [
+      96.35,
+      24.1
+     ],
+     [
+      96.1,
+      23.75
+     ],
+     [
+      95.98,
+      23.3
+     ],
+     [
+      96.0,
+      22.75
+     ],
+     [
+      95.97,
+      22.5
+     ],
+     [
+      95.98,
+      22.3
+     ],
+     [
+      96.03,
+      22.15
+     ],
+     [
+      96.047,
+      22.05
+     ],
+     [
+      96.055,
+      21.98
+     ],
+     [
+      96.03,
+      21.91
+     ],
+     [
+      95.99,
+      21.873
+     ],
+     [
+      95.93,
+      21.862
+     ],
+     [
+      95.82,
+      21.87
+     ],
+     [
+      95.65,
+      21.85
+     ],
+     [
+      95.45,
+      21.75
+     ],
+     [
+      95.25,
+      21.55
+     ],
+     [
+      95.12,
+      21.35
+     ],
+     [
+      94.95,
+      21.15
+     ],
+     [
+      94.85,
+      20.9
+     ],
+     [
+      94.83,
+      20.5
+     ],
+     [
+      94.95,
+      20.1
+     ],
+     [
+      95.1,
+      19.6
+     ],
+     [
+      95.22,
+      19.1
+     ],
+     [
+      95.2,
+      18.6
+     ]
+    ]
+   ],
+   "pins": [
+    {
+     "lon": 95.975,
+     "lat": 21.88,
+     "label": "စစ်ကိုင်း",
+     "at": "@စစ်ကိုင်း-0.1",
+     "hot": true,
+     "side": "left"
+    },
+    {
+     "lon": 96.09,
+     "lat": 21.98,
+     "label": "မန္တလေး",
+     "at": "@စစ်ကိုင်း+0.7",
+     "side": "right"
+    }
+   ],
+   "sfx": [
+    {
+     "role": "whoosh",
+     "at": 0
+    },
+    {
+     "role": "sub-hit",
+     "at": "@စစ်ကိုင်း-0.1",
+     "gain": -3
+    }
+   ]
+  },
+  {
+   "id": "b03",
+   "say": 6,
+   "type": "world",
+   "set": "house",
+   "state": "calm",
+   "tone": "warm",
+   "in": "dip",
+   "camera": {
+    "from": [
+     0.9,
+     0.85,
+     3.1
+    ],
+    "to": [
+     0.7,
+     0.8,
+     2.5
+    ],
+    "look": [
+     0.45,
+     0.72,
+     -0.4
+    ]
+   },
+   "evidence": "record",
+   "text": [
+    {
+     "text": "အသက် ၄၅ ကျော်",
+     "at": "@၄၅"
+    },
+    {
+     "text": "မချွန်",
+     "at": "@မချွန်",
+     "hot": true
+    }
+   ],
+   "textPos": "upper-left",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "lamp-bed",
+     "at": 0
+    },
+    {
+     "role": "night-insects",
+     "at": 0,
+     "gain": -5
+    }
+   ]
+  },
+  {
+   "id": "b04",
+   "say": 7,
+   "type": "document",
+   "kind": "report",
+   "masthead": "အကျဉ်းချုပ်",
+   "headline": "တရားရုံး မှတ်တမ်းအရ",
+   "in": "cut",
+   "evidence": "record",
+   "quote": "မချွန်ဟာ ခန္ဓာကိုယ် ချည့်နဲ့ပြီး အားနည်းသူ ဖြစ်တယ်။",
+   "mark": {
+    "text": "အားနည်းသူ",
+    "at": "@အားနည်းတဲ့"
+   },
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "paper-slide",
+     "at": 0
+    },
+    {
+     "role": "marker",
+     "at": "@အားနည်းတဲ့"
+    }
+   ]
+  },
+  {
+   "id": "b05",
+   "say": 8,
+   "type": "world",
+   "set": "house",
+   "state": "foot",
+   "tone": "warm",
+   "in": "cut",
+   "camera": {
+    "from": [
+     1.35,
+     0.62,
+     1.35
+    ],
+    "to": [
+     1.15,
+     0.5,
+     1.2
+    ],
+    "look": [
+     0.55,
+     0.2,
+     0.05
+    ]
+   },
+   "evidence": "record",
+   "text": [
+    {
+     "text": "သမီး မမယ်တေ",
+     "at": "@မမယ်တေ"
+    }
+   ],
+   "textPos": "upper-left",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "lamp-bed",
+     "at": 0
+    },
+    {
+     "role": "cloth",
+     "at": "@အနာတစ်ခု"
+    }
+   ]
+  },
+  {
+   "id": "b06",
+   "say": 9,
+   "part": [
+    0,
+    0.52
+   ],
+   "type": "timeline",
+   "in": "cut",
+   "evidence": "record",
+   "events": [
+    {
+     "year": "၁၉၁၇",
+     "title": "မမယ်တေရဲ့ အနာ",
+     "at": 0.3
+    },
+    {
+     "year": "၁၉၂၈",
+     "title": "ပထမဆုံး ပဋိဇီဝဆေး တွေ့ရှိ",
+     "at": "@ပဋိဇီဝ-0.2",
+     "hot": true
+    }
+   ],
+   "sfx": [
+    {
+     "role": "tick",
+     "at": 0.3
+    },
+    {
+     "role": "sub-hit",
+     "at": "@ပဋိဇီဝ-0.2",
+     "gain": -5
+    }
+   ]
+  },
+  {
+   "id": "b07",
+   "say": 9,
+   "part": [
+    0.52,
+    1
+   ],
+   "type": "world",
+   "set": "village",
+   "state": "day",
+   "tone": "warm",
+   "in": "cut",
+   "camera": {
+    "from": [
+     -9,
+     3.4,
+     25
+    ],
+    "to": [
+     -7.4,
+     3.1,
+     22
+    ],
+    "look": [
+     0,
+     3.4,
+     -4
+    ]
+   },
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "birds",
+     "at": 0.2
+    },
+    {
+     "role": "wind",
+     "at": 0
+    }
+   ]
+  },
+  {
+   "id": "c01",
+   "say": 10,
+   "part": [
+    0,
+    0.48
+   ],
+   "type": "chapter",
+   "number": "အခန်း ၁",
+   "title": "ခရီးသွား ပယောဂဆရာ",
+   "in": "lantern",
+   "sfx": [
+    {
+     "role": "paper-unfold",
+     "at": 0.1
+    }
+   ]
+  },
+  {
+   "id": "c02",
+   "say": 10,
+   "part": [
+    0.48,
+    1
+   ],
+   "type": "world",
+   "set": "village",
+   "state": "day",
+   "tone": "warm",
+   "in": "cut",
+   "camera": {
+    "from": [
+     -3.4,
+     1.3,
+     13
+    ],
+    "to": [
+     -2.7,
+     1.4,
+     11
+    ],
+    "look": [
+     0.8,
+     2.9,
+     -3
+    ]
+   },
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "birds",
+     "at": 0.3
+    },
+    {
+     "role": "wind",
+     "at": 0
+    }
+   ]
+  },
+  {
+   "id": "c03",
+   "say": [
+    11,
+    12
+   ],
+   "part": [
+    0,
+    0.42
+   ],
+   "type": "world",
+   "set": "house",
+   "state": "arrive",
+   "tone": "warm",
+   "in": "cut",
+   "eventAt": -1.2,
+   "camera": {
+    "from": [
+     0.6,
+     1.15,
+     2.3
+    ],
+    "to": [
+     -0.1,
+     1.2,
+     1.5
+    ],
+    "look": [
+     -2.7,
+     1.2,
+     -2.2
+    ]
+   },
+   "evidence": "record",
+   "text": [
+    {
+     "text": "ငဖိုးသာ",
+     "at": "@ငဖိုးသာ",
+     "hot": true
+    }
+   ],
+   "textPos": "lower-right",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "low-pulse",
+     "at": "@ငဖိုးသာ"
+    },
+    {
+     "role": "wood-creak",
+     "at": 1.5
+    }
+   ]
+  },
+  {
+   "id": "c04",
+   "say": [
+    11,
+    12
+   ],
+   "part": [
+    0.42,
+    1
+   ],
+   "type": "kinetic",
+   "in": "cut",
+   "tone": "warm",
+   "lines": [
+    [
+     {
+      "text": "“ဆရာတစ်ဆူ” လို့",
+      "at": "@ဆရာတစ်ဆူ"
+     }
+    ],
+    [
+     {
+      "text": "ကိုယ့်ကိုယ်ကိုယ် ကြွေးကြော်",
+      "at": "@ကိုယ့်ကိုယ်ကိုယ်",
+      "hot": true
+     }
+    ]
+   ],
+   "evidence": "claim",
+   "sfx": [
+    {
+     "role": "tick",
+     "at": "@ဆရာတစ်ဆူ"
+    },
+    {
+     "role": "low-pulse",
+     "at": "@ကိုယ့်ကိုယ်ကိုယ်"
+    }
+   ]
+  },
+  {
+   "id": "c05",
+   "say": 13,
+   "type": "world",
+   "set": "house",
+   "state": "calm",
+   "tone": "warm",
+   "in": "cut",
+   "camera": {
+    "from": [
+     -0.2,
+     1.0,
+     3.3
+    ],
+    "to": [
+     -0.1,
+     0.95,
+     2.7
+    ],
+    "look": [
+     0.35,
+     0.72,
+     -0.4
+    ]
+   },
+   "evidence": "record",
+   "text": [
+    {
+     "text": "အနာကို ကုဖို့ပဲ",
+     "at": "@ကုသပေးဖို့",
+     "hot": true
+    }
+   ],
+   "textPos": "upper-left",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "lamp-bed",
+     "at": 0
+    },
+    {
+     "role": "night-insects",
+     "at": 0,
+     "gain": -4
+    }
+   ]
+  },
+  {
+   "id": "c06",
+   "say": [
+    14,
+    15
+   ],
+   "type": "world",
+   "set": "house",
+   "state": "arrive",
+   "tone": "warm",
+   "in": "cut",
+   "hush": 0.6,
+   "eventAt": 0.3,
+   "camera": {
+    "from": [
+     1.1,
+     1.25,
+     4.6
+    ],
+    "to": [
+     0.7,
+     1.25,
+     3.8
+    ],
+    "look": [
+     -0.7,
+     1.05,
+     -1.2
+    ]
+   },
+   "evidence": "record",
+   "text": [
+    {
+     "text": "တစ်ယောက်တည်း မဟုတ်ဘူး",
+     "at": "@တစ်ယောက်တည်း",
+     "hot": true
+    }
+   ],
+   "textPos": "upper-left",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "wood-creak",
+     "at": 0.6
+    },
+    {
+     "role": "floor-steps",
+     "at": 1.0
+    },
+    {
+     "role": "floor-steps",
+     "at": 2.4
+    },
+    {
+     "role": "wood-creak",
+     "at": 3.4
+    }
+   ]
+  },
+  {
+   "id": "c07",
+   "say": 16,
+   "type": "board",
+   "in": "cut",
+   "evidence": "record",
+   "items": [
+    {
+     "id": "a",
+     "x": 0.2,
+     "y": 0.5,
+     "w": 640,
+     "title": "ငဖိုးသာ",
+     "note": "ပယောဂဆရာ",
+     "at": 0.1
+    },
+    {
+     "id": "b",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 640,
+     "title": "ငရွှေပြန်",
+     "note": "ရွာသား",
+     "at": "@ငရွှေပြန်-0.1"
+    },
+    {
+     "id": "c",
+     "x": 0.8,
+     "y": 0.5,
+     "w": 640,
+     "title": "ငပြိုင်",
+     "note": "ရွာသား",
+     "at": "@ငပြိုင်-0.1"
+    }
+   ],
+   "links": [
+    {
+     "a": "a",
+     "b": "b",
+     "at": "@ငရွှေပြန်+0.3"
+    },
+    {
+     "a": "b",
+     "b": "c",
+     "at": "@ငပြိုင်+0.3"
+    }
+   ],
+   "focus": [
+    {
+     "at": 0,
+     "x": 0.32,
+     "y": 0.5,
+     "zoom": 0.8
+    },
+    {
+     "at": "@ငရွှေပြန်-0.6",
+     "x": 0.5,
+     "y": 0.5,
+     "zoom": 0.68
+    }
+   ],
+   "sfx": [
+    {
+     "role": "card-place",
+     "at": 0.1
+    },
+    {
+     "role": "card-place",
+     "at": "@ငရွှေပြန်-0.1"
+    },
+    {
+     "role": "card-place",
+     "at": "@ငပြိုင်-0.1"
+    }
+   ]
+  },
+  {
+   "id": "c08",
+   "say": 17,
+   "type": "world",
+   "set": "house",
+   "state": "point",
+   "tone": "warm",
+   "in": "cut",
+   "eventAt": 60,
+   "camera": {
+    "from": [
+     -0.4,
+     1.35,
+     1.4
+    ],
+    "to": [
+     -0.9,
+     1.4,
+     0.9
+    ],
+    "look": [
+     -3.0,
+     1.45,
+     -1.2
+    ]
+   },
+   "text": [
+    {
+     "text": "ငရွှေပြန်",
+     "at": "@ငရွှေပြန်",
+     "hot": true
+    }
+   ],
+   "textPos": "lower-right",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "night-insects",
+     "at": 0,
+     "gain": -4
+    },
+    {
+     "role": "low-pulse",
+     "at": "@ငရွှေပြန်"
+    }
+   ]
+  },
+  {
+   "id": "c09",
+   "say": 18,
+   "type": "board",
+   "in": "cut",
+   "evidence": "record",
+   "hush": 0.5,
+   "items": [
+    {
+     "id": "a",
+     "x": 0.27,
+     "y": 0.5,
+     "w": 780,
+     "title": "မမယ်တေ",
+     "note": "အနာပေါက်နေတဲ့ သမီး",
+     "at": 0.1
+    },
+    {
+     "id": "b",
+     "x": 0.73,
+     "y": 0.5,
+     "w": 780,
+     "title": "ငရွှေပြန်",
+     "note": "သူ့ရဲ့ ချစ်သူ",
+     "at": "@ချစ်သူ-0.1",
+     "hot": true
+    }
+   ],
+   "links": [
+    {
+     "a": "a",
+     "b": "b",
+     "at": "@ချစ်သူ+0.2"
+    }
+   ],
+   "focus": [
+    {
+     "at": 0,
+     "x": 0.5,
+     "y": 0.5,
+     "zoom": 0.7
+    }
+   ],
+   "sfx": [
+    {
+     "role": "card-place",
+     "at": 0.1
+    },
+    {
+     "role": "sub-hit",
+     "at": "@ချစ်သူ-0.1",
+     "gain": -3
+    },
+    {
+     "role": "thread",
+     "at": "@ချစ်သူ+0.2"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "say": [
+    19,
+    20
+   ],
+   "type": "world",
+   "set": "house",
+   "state": "arrive",
+   "tone": "warm",
+   "in": "cut",
+   "eventAt": -1.4,
+   "camera": {
+    "from": [
+     1.9,
+     1.2,
+     4.1
+    ],
+    "to": [
+     1.2,
+     1.25,
+     3.0
+    ],
+    "look": [
+     -1.7,
+     1.2,
+     -1
+    ]
+   },
+   "evidence": "record",
+   "text": [
+    {
+     "text": "မမယ်တင်",
+     "at": "@မမယ်တင်",
+     "hot": true
+    },
+    {
+     "text": "“နတ်ဝင်သည်”",
+     "at": "@မမယ်တင်+0.5"
+    }
+   ],
+   "textPos": "upper-left",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "floor-steps",
+     "at": 0.4
+    },
+    {
+     "role": "wood-creak",
+     "at": 1.7
+    },
+    {
+     "role": "low-pulse",
+     "at": "@မမယ်တင်"
+    }
+   ]
+  },
+  {
+   "id": "d01",
+   "say": 21,
+   "part": [
+    0,
+    0.31
+   ],
+   "type": "world",
+   "set": "house",
+   "state": "foot",
+   "tone": "warm",
+   "in": "cut",
+   "camera": {
+    "from": [
+     0.12,
+     0.42,
+     1.35
+    ],
+    "to": [
+     0.3,
+     0.36,
+     1.15
+    ],
+    "look": [
+     0.62,
+     0.2,
+     0.1
+    ]
+   },
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "lamp-bed",
+     "at": 0
+    },
+    {
+     "role": "cloth",
+     "at": 0.8
+    }
+   ]
+  },
+  {
+   "id": "d02",
+   "say": 21,
+   "part": [
+    0.31,
+    0.56
+   ],
+   "type": "kinetic",
+   "in": "cut",
+   "tone": "warm",
+   "lines": [
+    [
+     {
+      "text": "ဆေးမြစ် မစစ်ဘူး",
+      "at": "@ဘာဆေးမြစ်"
+     }
+    ],
+    [
+     {
+      "text": "ဆေးစွမ်း မစစ်ဘူး",
+      "at": "@ဘာဆေးစွမ်း",
+      "hot": true
+     }
+    ]
+   ],
+   "evidence": "record",
+   "sfx": [
+    {
+     "role": "tick",
+     "at": "@ဘာဆေးမြစ်"
+    },
+    {
+     "role": "low-pulse",
+     "at": "@ဘာဆေးစွမ်း"
+    }
+   ]
+  },
+  {
+   "id": "d03",
+   "say": 21,
+   "part": [
+    0.56,
+    1
+   ],
+   "type": "world",
+   "sequence": "test",
+   "set": "house",
+   "state": "point",
+   "tone": "cold",
+   "in": "cut",
+   "eventAt": 60,
+   "camera": {
+    "from": [
+     1.0,
+     1.0,
+     1.7
+    ],
+    "to": [
+     0.5,
+     1.05,
+     1.0
+    ],
+    "look": [
+     -2.6,
+     1.35,
+     -1.2
+    ]
+   },
+   "evidence": "record",
+   "text": [
+    {
+     "text": "“မကောင်းဆိုးဝါး",
+     "at": "@မကောင်းဆိုးဝါး"
+    },
+    {
+     "text": "ဝင်ပူးနေတာ”",
+     "at": "@ဝင်ပူးနေတာ",
+     "hot": true
+    }
+   ],
+   "textPos": "upper-left",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "sub-hit",
+     "at": "@မကောင်းဆိုးဝါး",
+     "gain": -3
+    },
+    {
+     "role": "night-insects",
+     "at": 0,
+     "gain": -4
+    }
+   ]
+  },
+  {
+   "id": "d04",
+   "say": [
+    22,
+    23
+   ],
+   "type": "world",
+   "sequence": "test",
+   "set": "betel",
+   "tone": "warm",
+   "in": "lantern",
+   "camera": {
+    "from": [
+     0.2,
+     2.1,
+     3.0
+    ],
+    "to": [
+     -0.1,
+     1.95,
+     2.7
+    ],
+    "look": [
+     -0.62,
+     0.34,
+     0
+    ]
+   },
+   "evidence": "record",
+   "text": [
+    {
+     "text": "ကွမ်းရွက် တစ်ရွက်",
+     "at": "@ကွမ်းရွက်",
+     "hot": true
+    }
+   ],
+   "textPos": "upper-left",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "tick",
+     "at": 0.3
+    },
+    {
+     "role": "leaf",
+     "at": "@ကွမ်းရွက်"
+    },
+    {
+     "role": "lamp-bed",
+     "at": 0
+    }
+   ]
+  },
+  {
+   "id": "d05",
+   "say": 24,
+   "type": "world",
+   "sequence": "test",
+   "set": "betel",
+   "tone": "warm",
+   "in": "cut",
+   "eventAt": "@စပ်တယ်",
+   "camera": {
+    "from": [
+     -1.0,
+     1.75,
+     2.6
+    ],
+    "to": [
+     -0.9,
+     1.6,
+     2.35
+    ],
+    "look": [
+     -0.62,
+     0.4,
+     0
+    ]
+   },
+   "evidence": "record",
+   "text": [
+    {
+     "text": "“စပ်တယ်”",
+     "at": "@စပ်တယ်",
+     "hot": true
+    }
+   ],
+   "textPos": "upper-left",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "leaf",
+     "at": 0.4
+    },
+    {
+     "role": "sub-hit",
+     "at": "@စပ်တယ်",
+     "gain": -1
+    }
+   ]
+  },
+  {
+   "id": "d06",
+   "say": 25,
+   "type": "kinetic",
+   "in": "cut",
+   "tone": "cold",
+   "lines": [
+    [
+     {
+      "text": "“ရိုက်နှက်ပြီး",
+      "at": "@ရိုက်နှက်ပြီး"
+     }
+    ],
+    [
+     {
+      "text": "နှင်ထုတ်မှ ရမယ်”",
+      "at": "@နှင်ထုတ်မှ",
+      "hot": true
+     }
+    ]
+   ],
+   "evidence": "record",
+   "sfx": [
+    {
+     "role": "low-pulse",
+     "at": "@ရိုက်နှက်ပြီး"
+    },
+    {
+     "role": "sub-hit",
+     "at": "@နှင်ထုတ်မှ",
+     "gain": -3
+    }
+   ]
+  },
+  {
+   "id": "d07",
+   "say": 26,
+   "type": "world",
+   "set": "house",
+   "state": "shadows",
+   "tone": "warm",
+   "in": "cut",
+   "camera": {
+    "from": [
+     -1.7,
+     1.0,
+     2.2
+    ],
+    "to": [
+     -1.35,
+     1.1,
+     1.6
+    ],
+    "look": [
+     0.5,
+     1.55,
+     -2.6
+    ]
+   },
+   "evidence": "record",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "lamp-bed",
+     "at": 0
+    },
+    {
+     "role": "stick-air",
+     "at": 1.5
+    },
+    {
+     "role": "muffled-thud",
+     "at": 1.75
+    },
+    {
+     "role": "stick-air",
+     "at": 3.2
+    },
+    {
+     "role": "muffled-thud",
+     "at": 3.45
+    }
+   ]
+  },
+  {
+   "id": "d08",
+   "say": 27,
+   "part": [
+    0,
+    0.47
+   ],
+   "type": "world",
+   "set": "village",
+   "state": "night",
+   "tone": "cold",
+   "in": "cut",
+   "rise": [
+    0,
+    0.05
+   ],
+   "camera": {
+    "from": [
+     -9,
+     3.4,
+     25
+    ],
+    "to": [
+     -7.4,
+     3.1,
+     22
+    ],
+    "look": [
+     0,
+     3.4,
+     -4
+    ]
+   },
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "night-insects",
+     "at": 0
+    },
+    {
+     "role": "dogs-far",
+     "at": 0.6
+    }
+   ]
+  },
+  {
+   "id": "d09",
+   "say": 27,
+   "part": [
+    0.47,
+    1
+   ],
+   "type": "chapter",
+   "number": "အခန်း ၂",
+   "title": "အလှည့်အပြောင်း",
+   "tone": "cold",
+   "in": "lantern",
+   "hush": 0.5,
+   "sfx": [
+    {
+     "role": "paper-unfold",
+     "at": 0.1
+    },
+    {
+     "role": "sub-hit",
+     "at": "@အလှည့်အပြောင်း",
+     "gain": -4
+    }
+   ]
+  },
+  {
+   "id": "e01",
+   "say": 28,
+   "part": [
+    0,
+    0.5
+   ],
+   "type": "world",
+   "set": "house",
+   "state": "point",
+   "tone": "warm",
+   "in": "cut",
+   "eventAt": 60,
+   "people": false,
+   "camera": {
+    "from": [
+     -1.5,
+     0.75,
+     1.9
+    ],
+    "to": [
+     -1.15,
+     0.8,
+     1.4
+    ],
+    "look": [
+     0.0,
+     0.78,
+     -0.8
+    ]
+   },
+   "evidence": "record",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "lamp-bed",
+     "at": 0
+    },
+    {
+     "role": "muffled-thud",
+     "at": 0.9
+    },
+    {
+     "role": "muffled-thud",
+     "at": 2.8
+    }
+   ]
+  },
+  {
+   "id": "e02",
+   "say": 28,
+   "part": [
+    0.5,
+    1
+   ],
+   "type": "world",
+   "set": "house",
+   "state": "point",
+   "tone": "warm",
+   "in": "cut",
+   "eventAt": 60,
+   "people": false,
+   "camera": {
+    "from": [
+     1.6,
+     0.95,
+     2.0
+    ],
+    "to": [
+     1.15,
+     0.9,
+     1.35
+    ],
+    "look": [
+     -0.05,
+     0.8,
+     -0.8
+    ]
+   },
+   "text": [
+    {
+     "text": "ရှိုက်ကြီးတငင်",
+     "at": "@ရှိုက်ကြီးတငင်",
+     "hot": true
+    }
+   ],
+   "textPos": "upper-left",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "lamp-bed",
+     "at": 0
+    },
+    {
+     "role": "low-pulse",
+     "at": "@ရှိုက်ကြီးတငင်"
+    }
+   ]
+  },
+  {
+   "id": "e03",
+   "say": [
+    29,
+    30
+   ],
+   "type": "kinetic",
+   "in": "cut",
+   "tone": "warm",
+   "lines": [
+    [
+     {
+      "text": "အမေတစ်ယောက် ငိုတာ",
+      "at": "@အမေတစ်ယောက်"
+     }
+    ],
+    [
+     {
+      "text": "သဘာဝ မဟုတ်လား?",
+      "at": "@သဘာဝပဲ",
+      "hot": true
+     }
+    ]
+   ],
+   "sfx": [
+    {
+     "role": "tick",
+     "at": "@အမေတစ်ယောက်"
+    },
+    {
+     "role": "low-pulse",
+     "at": "@သဘာဝပဲ"
+    }
+   ]
+  },
+  {
+   "id": "e04",
+   "say": 31,
+   "type": "world",
+   "sequence": "leap",
+   "set": "house",
+   "state": "point",
+   "tone": "cold",
+   "in": "cut",
+   "eventAt": "@လက်ညှိုး",
+   "camera": {
+    "from": [
+     1.5,
+     1.1,
+     3.6
+    ],
+    "to": [
+     0.9,
+     1.1,
+     2.7
+    ],
+    "look": [
+     -1.0,
+     0.95,
+     -0.9
+    ]
+   },
+   "evidence": "record",
+   "text": [
+    {
+     "text": "“ဟော...”",
+     "at": "@ဟော-1.0",
+     "hot": true
+    }
+   ],
+   "textPos": "upper-left",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "stick-air",
+     "at": "@လက်ညှိုး+0.3"
+    },
+    {
+     "role": "sub-hit",
+     "at": "@လက်ညှိုး+0.5"
+    }
+   ]
+  },
+  {
+   "id": "e05",
+   "say": 32,
+   "type": "world",
+   "sequence": "leap",
+   "set": "house",
+   "state": "jump",
+   "tone": "cold",
+   "in": "cut",
+   "eventAt": "@မမယ်တေ",
+   "camera": {
+    "from": [
+     0.9,
+     1.0,
+     3.6
+    ],
+    "to": [
+     0.8,
+     1.05,
+     2.9
+    ],
+    "look": [
+     0.7,
+     0.95,
+     -0.7
+    ]
+   },
+   "evidence": "claim",
+   "text": [
+    {
+     "text": "သမီးဆီကနေ",
+     "at": "@မမယ်တေ"
+    },
+    {
+     "text": "အမေ့ဆီကို",
+     "at": "@သူ့အမေ",
+     "hot": true
+    }
+   ],
+   "textPos": "upper-left",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "rise-air",
+     "at": "@မမယ်တေ+0.6"
+    },
+    {
+     "role": "low-pulse",
+     "at": "@သူ့အမေ"
+    }
+   ]
+  },
+  {
+   "id": "e06",
+   "say": [
+    33,
+    34
+   ],
+   "part": [
+    0,
+    0.4
+   ],
+   "type": "world",
+   "sequence": "leap",
+   "set": "house",
+   "state": "point",
+   "tone": "cold",
+   "in": "cut",
+   "eventAt": -1,
+   "camera": {
+    "from": [
+     0.2,
+     1.2,
+     1.2
+    ],
+    "to": [
+     -0.3,
+     1.25,
+     0.8
+    ],
+    "look": [
+     -3.0,
+     1.4,
+     -1.0
+    ]
+   },
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "night-insects",
+     "at": 0,
+     "gain": -4
+    },
+    {
+     "role": "wood-creak",
+     "at": 1
+    }
+   ]
+  },
+  {
+   "id": "e07",
+   "say": [
+    33,
+    34
+   ],
+   "part": [
+    0.4,
+    1
+   ],
+   "type": "board",
+   "in": "cut",
+   "tone": "cold",
+   "evidence": "record",
+   "items": [
+    {
+     "id": "a",
+     "x": 0.22,
+     "y": 0.34,
+     "w": 720,
+     "title": "ငရွှေပြန်",
+     "note": "သမီးရဲ့ ချစ်သူ",
+     "at": 0.1
+    },
+    {
+     "id": "b",
+     "x": 0.22,
+     "y": 0.7,
+     "w": 720,
+     "title": "ရွာသားတွေ",
+     "note": "အိမ်ထဲက လူတွေ",
+     "at": "@တခြားရွာသား-0.1"
+    },
+    {
+     "id": "c",
+     "x": 0.74,
+     "y": 0.52,
+     "w": 860,
+     "title": "ငဖိုးသာရဲ့ စကား",
+     "note": "မျက်စိစုံမှိတ် ယုံကြည်",
+     "at": "@မျက်စိစုံမှိတ်-0.2",
+     "hot": true
+    }
+   ],
+   "links": [
+    {
+     "a": "a",
+     "b": "c",
+     "at": "@မျက်စိစုံမှိတ်+0.1"
+    },
+    {
+     "a": "b",
+     "b": "c",
+     "at": "@မျက်စိစုံမှိတ်+0.4"
+    }
+   ],
+   "focus": [
+    {
+     "at": 0,
+     "x": 0.5,
+     "y": 0.52,
+     "zoom": 0.66
+    }
+   ],
+   "sfx": [
+    {
+     "role": "card-place",
+     "at": 0.1
+    },
+    {
+     "role": "card-place",
+     "at": "@တခြားရွာသား-0.1"
+    },
+    {
+     "role": "card-place",
+     "at": "@မျက်စိစုံမှိတ်-0.2"
+    },
+    {
+     "role": "thread",
+     "at": "@မျက်စိစုံမှိတ်+0.1"
+    }
+   ]
+  },
+  {
+   "id": "e08",
+   "say": 35,
+   "type": "world",
+   "set": "betel",
+   "tone": "cold",
+   "in": "cut",
+   "eventAt": "@ကွမ်းရွက်+0.4",
+   "camera": {
+    "from": [
+     0.5,
+     1.75,
+     2.7
+    ],
+    "to": [
+     0.25,
+     1.6,
+     2.45
+    ],
+    "look": [
+     -0.6,
+     0.38,
+     0
+    ]
+   },
+   "evidence": "record",
+   "text": [
+    {
+     "text": "မချွန်ကိုလည်း",
+     "at": "@မချွန်ကိုလည်း",
+     "hot": true
+    }
+   ],
+   "textPos": "upper-left",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "leaf",
+     "at": "@ကွမ်းရွက်"
+    },
+    {
+     "role": "low-pulse",
+     "at": "@ကွမ်းရွက်+0.7"
+    }
+   ]
+  },
+  {
+   "id": "e09",
+   "say": 36,
+   "type": "world",
+   "set": "village",
+   "state": "night",
+   "tone": "cold",
+   "in": "dip",
+   "rise": [
+    0.02,
+    0.1
+   ],
+   "camera": {
+    "from": [
+     4.6,
+     1.1,
+     9.2
+    ],
+    "to": [
+     3.7,
+     1.2,
+     8.0
+    ],
+    "look": [
+     0.6,
+     2.7,
+     -2.4
+    ]
+   },
+   "evidence": "record",
+   "text": [
+    {
+     "text": "ည ၁၀ နာရီ",
+     "at": "@၁၀-0.2",
+     "hot": true
+    }
+   ],
+   "textPos": "upper-left",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "night-insects",
+     "at": 0
+    },
+    {
+     "role": "bell-toll",
+     "at": "@၁၀-0.2",
+     "gain": -5
+    },
+    {
+     "role": "dogs-far",
+     "at": 2.6
+    }
+   ]
+  },
+  {
+   "id": "e10",
+   "say": 37,
+   "part": [
+    0,
+    0.7
+   ],
+   "type": "kinetic",
+   "in": "cut",
+   "tone": "cold",
+   "lines": [
+    [
+     {
+      "text": "“ပူးမနေပါဘူး",
+      "at": "@ပူးမနေ"
+     }
+    ],
+    [
+     {
+      "text": "မရိုက်ကြပါနဲ့”",
+      "at": "@မရိုက်ကြပါနဲ့-0.2",
+      "hot": true
+     }
+    ]
+   ],
+   "evidence": "record",
+   "sfx": [
+    {
+     "role": "tick",
+     "at": "@ပူးမနေ"
+    },
+    {
+     "role": "low-pulse",
+     "at": "@မရိုက်ကြပါနဲ့-0.2"
+    }
+   ]
+  },
+  {
+   "id": "e11",
+   "say": 37,
+   "part": [
+    0.7,
+    1
+   ],
+   "type": "world",
+   "set": "village",
+   "state": "night",
+   "tone": "cold",
+   "in": "cut",
+   "rise": [
+    0.12,
+    0.18
+   ],
+   "camera": {
+    "from": [
+     3.0,
+     2.6,
+     4.2
+    ],
+    "to": [
+     2.7,
+     2.7,
+     2.9
+    ],
+    "look": [
+     1.6,
+     3.05,
+     -2.4
+    ]
+   },
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "night-insects",
+     "at": 0
+    },
+    {
+     "role": "muffled-thud",
+     "at": 0.9,
+     "gain": -3
+    }
+   ]
+  },
+  {
+   "id": "e12",
+   "say": 38,
+   "type": "kinetic",
+   "in": "cut",
+   "tone": "cold",
+   "lines": [
+    [
+     {
+      "text": "လုံးဝ",
+      "at": "@လုံးဝ"
+     }
+    ],
+    [
+     {
+      "text": "သဘောမတူခဲ့ဘူး",
+      "at": "@သဘောမတူ",
+      "hot": true
+     }
+    ]
+   ],
+   "evidence": "record",
+   "sfx": [
+    {
+     "role": "sub-hit",
+     "at": "@သဘောမတူ",
+     "gain": -2
+    }
+   ]
+  },
+  {
+   "id": "e13",
+   "say": 39,
+   "part": [
+    0,
+    0.45
+   ],
+   "type": "world",
+   "set": "house",
+   "state": "shadows",
+   "tone": "cold",
+   "in": "cut",
+   "camera": {
+    "from": [
+     1.6,
+     1.35,
+     3.4
+    ],
+    "to": [
+     1.0,
+     1.4,
+     2.6
+    ],
+    "look": [
+     0.2,
+     1.65,
+     -2.6
+    ]
+   },
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "lamp-bed",
+     "at": 0
+    },
+    {
+     "role": "stick-air",
+     "at": 1.1
+    },
+    {
+     "role": "muffled-thud",
+     "at": 1.35
+    }
+   ]
+  },
+  {
+   "id": "e14",
+   "say": 39,
+   "part": [
+    0.45,
+    1
+   ],
+   "type": "board",
+   "in": "cut",
+   "tone": "cold",
+   "evidence": "claim",
+   "items": [
+    {
+     "id": "a",
+     "x": 0.27,
+     "y": 0.5,
+     "w": 780,
+     "title": "မချွန်ရဲ့ အော်သံ",
+     "note": "တကယ့် နာကျင်မှု",
+     "at": 0.1
+    },
+    {
+     "id": "b",
+     "x": 0.73,
+     "y": 0.5,
+     "w": 780,
+     "title": "သူတို့ ကြားတာ",
+     "note": "“သရဲ လိမ်ပြောနေတာ”",
+     "at": "@လိမ်ပြော-0.3",
+     "hot": true
+    }
+   ],
+   "links": [
+    {
+     "a": "a",
+     "b": "b",
+     "at": "@လိမ်ပြော"
+    }
+   ],
+   "focus": [
+    {
+     "at": 0,
+     "x": 0.5,
+     "y": 0.5,
+     "zoom": 0.7
+    }
+   ],
+   "sfx": [
+    {
+     "role": "card-place",
+     "at": 0.1
+    },
+    {
+     "role": "card-place",
+     "at": "@လိမ်ပြော-0.3"
+    },
+    {
+     "role": "thread",
+     "at": "@လိမ်ပြော"
+    }
+   ]
+  },
+  {
+   "id": "f01",
+   "say": 40,
+   "type": "world",
+   "set": "village",
+   "state": "night",
+   "tone": "cold",
+   "in": "dip",
+   "rise": [
+    0.1,
+    0.3
+   ],
+   "camera": {
+    "from": [
+     -3.1,
+     0.55,
+     7.6
+    ],
+    "to": [
+     -2.7,
+     0.7,
+     6.2
+    ],
+    "look": [
+     0.5,
+     3.1,
+     -2.4
+    ]
+   },
+   "sequence": "night",
+   "text": [
+    {
+     "text": "ည ၁၀ နာရီ",
+     "at": "@၁၀"
+    }
+   ],
+   "textPos": "upper-left",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "night-insects",
+     "at": 0
+    },
+    {
+     "role": "tick",
+     "at": "@၁၀"
+    }
+   ]
+  },
+  {
+   "id": "f02",
+   "say": 41,
+   "type": "number",
+   "value": 7,
+   "unit": "နာရီနီးပါး",
+   "label": "တစ်ညလုံး၊ မနားတမ်း",
+   "tone": "cold",
+   "in": "cut",
+   "evidence": "record",
+   "sfx": [
+    {
+     "role": "sub-hit",
+     "at": "@၇-0.1"
+    },
+    {
+     "role": "clock",
+     "at": 0.2
+    }
+   ]
+  },
+  {
+   "id": "f03",
+   "say": 42,
+   "part": [
+    0,
+    0.5
+   ],
+   "type": "world",
+   "set": "village",
+   "state": "night",
+   "tone": "cold",
+   "in": "cut",
+   "rise": [
+    0.45,
+    0.7
+   ],
+   "camera": {
+    "from": [
+     -9,
+     3.4,
+     25
+    ],
+    "to": [
+     -7.4,
+     3.1,
+     22
+    ],
+    "look": [
+     0,
+     3.4,
+     -4
+    ]
+   },
+   "sequence": "night",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "night-insects",
+     "at": 0
+    },
+    {
+     "role": "wind",
+     "at": 0
+    }
+   ]
+  },
+  {
+   "id": "f04",
+   "say": 42,
+   "part": [
+    0.5,
+    1
+   ],
+   "type": "world",
+   "sequence": "night",
+   "set": "house",
+   "state": "morning",
+   "tone": "cold",
+   "in": "cut",
+   "hush": 1.0,
+   "eventAt": "@အသက်ထွက်",
+   "camera": {
+    "from": [
+     -1.3,
+     0.6,
+     2.6
+    ],
+    "to": [
+     -1.0,
+     0.5,
+     2.1
+    ],
+    "look": [
+     0.1,
+     0.25,
+     -0.3
+    ]
+   },
+   "evidence": "record",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "lamp-out",
+     "at": "@အသက်ထွက်"
+    },
+    {
+     "role": "sub-hit",
+     "at": "@အသက်ထွက်",
+     "gain": -4
+    }
+   ]
+  },
+  {
+   "id": "f05",
+   "say": 43,
+   "part": [
+    0,
+    0.42
+   ],
+   "type": "world",
+   "sequence": "night",
+   "set": "village",
+   "state": "night",
+   "tone": "cold",
+   "in": "dip",
+   "rise": [
+    0.86,
+    1
+   ],
+   "camera": {
+    "from": [
+     4.6,
+     1.1,
+     9.2
+    ],
+    "to": [
+     3.7,
+     1.2,
+     8.0
+    ],
+    "look": [
+     0.6,
+     2.7,
+     -2.4
+    ]
+   },
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "birds",
+     "at": 0.5
+    },
+    {
+     "role": "wind",
+     "at": 0
+    }
+   ]
+  },
+  {
+   "id": "f06",
+   "say": 43,
+   "part": [
+    0.42,
+    1
+   ],
+   "type": "world",
+   "set": "lawbooks",
+   "tone": "warm",
+   "in": "cut",
+   "eventAt": 0.5,
+   "camera": {
+    "from": [
+     -1.6,
+     1.3,
+     4.0
+    ],
+    "to": [
+     -0.8,
+     1.2,
+     3.4
+    ],
+    "look": [
+     -0.2,
+     0.72,
+     0.2
+    ]
+   },
+   "text": [
+    {
+     "text": "တရားရုံး မှတ်တမ်းထဲက",
+     "at": "@တရားရုံးမှတ်တမ်း"
+    }
+   ],
+   "textPos": "upper-left",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "book-slide",
+     "at": 0.5
+    }
+   ]
+  },
+  {
+   "id": "f07",
+   "say": 44,
+   "type": "document",
+   "kind": "report",
+   "masthead": "အကျဉ်းချုပ်",
+   "headline": "ဆေးစစ်ချက်",
+   "in": "cut",
+   "evidence": "record",
+   "quote": "ဦးခေါင်းနဲ့ ခန္ဓာကိုယ် တစ်ခုလုံးမှာ အညိုအမည်း ဒဏ်ရာများ။",
+   "mark": {
+    "text": "တစ်ခုလုံးမှာ",
+    "at": "@တစ်ခုလုံး"
+   },
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "paper-slide",
+     "at": 0
+    },
+    {
+     "role": "marker",
+     "at": "@တစ်ခုလုံး"
+    }
+   ]
+  },
+  {
+   "id": "f08",
+   "say": 45,
+   "type": "board",
+   "in": "cut",
+   "evidence": "record",
+   "items": [
+    {
+     "id": "a",
+     "x": 0.27,
+     "y": 0.5,
+     "w": 780,
+     "title": "လည်ကုပ်ကနေ",
+     "note": "ပေါင်ခြံအထိ",
+     "at": 0.15
+    },
+    {
+     "id": "b",
+     "x": 0.73,
+     "y": 0.5,
+     "w": 780,
+     "title": "ပခုံးဆစ်ကနေ",
+     "note": "တံတောင်ဆစ်အထိ၊ နှစ်ဖက်လုံး",
+     "at": "@ပခုံးဆစ်-0.2",
+     "hot": true
+    }
+   ],
+   "focus": [
+    {
+     "at": 0,
+     "x": 0.36,
+     "y": 0.5,
+     "zoom": 0.8
+    },
+    {
+     "at": "@ပခုံးဆစ်-0.7",
+     "x": 0.5,
+     "y": 0.5,
+     "zoom": 0.7
+    }
+   ],
+   "sfx": [
+    {
+     "role": "card-place",
+     "at": 0.15
+    },
+    {
+     "role": "card-place",
+     "at": "@ပခုံးဆစ်-0.2"
+    }
+   ]
+  },
+  {
+   "id": "g01",
+   "say": 46,
+   "part": [
+    0,
+    0.5
+   ],
+   "type": "chapter",
+   "number": "အခန်း ၃",
+   "title": "တရားခွင်",
+   "in": "lantern",
+   "sfx": [
+    {
+     "role": "paper-unfold",
+     "at": 0.1
+    }
+   ]
+  },
+  {
+   "id": "g02",
+   "say": 46,
+   "part": [
+    0.5,
+    1
+   ],
+   "type": "world",
+   "set": "court",
+   "state": "dock",
+   "tone": "warm",
+   "in": "cut",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "court-room",
+     "at": 0
+    },
+    {
+     "role": "floor-steps",
+     "at": 0.4
+    }
+   ]
+  },
+  {
+   "id": "g03",
+   "say": 47,
+   "part": [
+    0,
+    0.52
+   ],
+   "type": "number",
+   "prefix": "ပုဒ်မ",
+   "value": 302,
+   "unit": "လူသတ်မှု",
+   "label": "ပထမ စစ်ဆေးတဲ့ စက်ရှင်တရားရုံး",
+   "tone": "warm",
+   "in": "cut",
+   "evidence": "record",
+   "sfx": [
+    {
+     "role": "sub-hit",
+     "at": "@၃၀၂-0.1",
+     "gain": -3
+    }
+   ]
+  },
+  {
+   "id": "g04",
+   "say": 47,
+   "part": [
+    0.52,
+    1
+   ],
+   "type": "world",
+   "set": "cell",
+   "state": "rope",
+   "tone": "cold",
+   "in": "cut",
+   "evidence": "record",
+   "text": [
+    {
+     "text": "ငဖိုးသာ",
+     "at": "@ငဖိုးသာ"
+    },
+    {
+     "text": "သေဒဏ်",
+     "at": "@သေဒဏ်",
+     "hot": true
+    }
+   ],
+   "textPos": "upper-left",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "rope-strain",
+     "at": 0.5
+    },
+    {
+     "role": "sub-hit",
+     "at": "@သေဒဏ်"
+    }
+   ]
+  },
+  {
+   "id": "g05",
+   "say": 48,
+   "part": [
+    0,
+    0.43
+   ],
+   "type": "world",
+   "set": "cell",
+   "state": "bars",
+   "tone": "cold",
+   "in": "cut",
+   "evidence": "record",
+   "text": [
+    {
+     "text": "ငရွှေပြန် · ငပြိုင်",
+     "at": "@ငရွှေပြန်"
+    },
+    {
+     "text": "တစ်သက်တစ်ကျွန်း",
+     "at": "@တစ်သက်တစ်ကျွန်း",
+     "hot": true
+    }
+   ],
+   "textPos": "upper-left",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "cell-lock",
+     "at": "@တစ်သက်တစ်ကျွန်း"
+    }
+   ]
+  },
+  {
+   "id": "g06",
+   "say": 48,
+   "part": [
+    0.43,
+    1
+   ],
+   "type": "board",
+   "in": "cut",
+   "evidence": "record",
+   "items": [
+    {
+     "id": "a",
+     "x": 0.2,
+     "y": 0.5,
+     "w": 660,
+     "title": "မမယ်တင်",
+     "note": "ပုဒ်မ ၃၂၃",
+     "at": "@မမယ်တင်-0.1"
+    },
+    {
+     "id": "b",
+     "x": 0.52,
+     "y": 0.5,
+     "w": 620,
+     "title": "ငွေဒဏ်",
+     "note": "၅၀ ကျပ်",
+     "at": "@ငွေဒဏ်-0.1",
+     "hot": true
+    },
+    {
+     "id": "c",
+     "x": 0.83,
+     "y": 0.5,
+     "w": 620,
+     "title": "သို့မဟုတ်",
+     "note": "ထောင် ၃ လ",
+     "at": "@ထောင်ဒဏ်-0.1"
+    }
+   ],
+   "focus": [
+    {
+     "at": 0,
+     "x": 0.5,
+     "y": 0.5,
+     "zoom": 0.68
+    }
+   ],
+   "sfx": [
+    {
+     "role": "card-place",
+     "at": "@မမယ်တင်-0.1"
+    },
+    {
+     "role": "coins",
+     "at": "@ငွေဒဏ်-0.1"
+    },
+    {
+     "role": "card-place",
+     "at": "@ထောင်ဒဏ်-0.1"
+    }
+   ]
+  },
+  {
+   "id": "g07",
+   "say": 49,
+   "type": "map",
+   "detail": "10m",
+   "from": [
+    95.6,
+    21.65,
+    96.4,
+    22.2
+   ],
+   "to": [
+    95.82,
+    21.78,
+    96.24,
+    22.07
+   ],
+   "in": "whip",
+   "evidence": "record",
+   "rivers": [
+    [
+     [
+      97.35,
+      25.4
+     ],
+     [
+      97.2,
+      24.8
+     ],
+     [
+      97.25,
+      24.3
+     ],
+     [
+      96.85,
+      24.22
+     ],
+     [
+      96.35,
+      24.1
+     ],
+     [
+      96.1,
+      23.75
+     ],
+     [
+      95.98,
+      23.3
+     ],
+     [
+      96.0,
+      22.75
+     ],
+     [
+      95.97,
+      22.5
+     ],
+     [
+      95.98,
+      22.3
+     ],
+     [
+      96.03,
+      22.15
+     ],
+     [
+      96.047,
+      22.05
+     ],
+     [
+      96.055,
+      21.98
+     ],
+     [
+      96.03,
+      21.91
+     ],
+     [
+      95.99,
+      21.873
+     ],
+     [
+      95.93,
+      21.862
+     ],
+     [
+      95.82,
+      21.87
+     ],
+     [
+      95.65,
+      21.85
+     ],
+     [
+      95.45,
+      21.75
+     ],
+     [
+      95.25,
+      21.55
+     ],
+     [
+      95.12,
+      21.35
+     ],
+     [
+      94.95,
+      21.15
+     ],
+     [
+      94.85,
+      20.9
+     ],
+     [
+      94.83,
+      20.5
+     ],
+     [
+      94.95,
+      20.1
+     ],
+     [
+      95.1,
+      19.6
+     ],
+     [
+      95.22,
+      19.1
+     ],
+     [
+      95.2,
+      18.6
+     ]
+    ]
+   ],
+   "pins": [
+    {
+     "lon": 95.975,
+     "lat": 21.88,
+     "label": "စစ်ကိုင်း",
+     "at": 0.2,
+     "side": "left"
+    },
+    {
+     "lon": 96.09,
+     "lat": 21.98,
+     "label": "မန္တလေး",
+     "at": "@မန္တလေး-0.1",
+     "hot": true,
+     "side": "right"
+    }
+   ],
+   "route": {
+    "points": [
+     [
+      95.975,
+      21.88
+     ],
+     [
+      96.02,
+      21.9
+     ],
+     [
+      96.06,
+      21.94
+     ],
+     [
+      96.09,
+      21.98
+     ]
+    ],
+    "at": 0.5,
+    "dur": 1.4
+   },
+   "text": [
+    {
+     "text": "အယူခံ",
+     "at": "@အယူခံ",
+     "hot": true
+    }
+   ],
+   "textPos": "upper-left",
+   "sfx": [
+    {
+     "role": "whoosh",
+     "at": 0
+    },
+    {
+     "role": "tick",
+     "at": "@မန္တလေး-0.1"
+    },
+    {
+     "role": "low-pulse",
+     "at": "@အယူခံ"
+    }
+   ]
+  },
+  {
+   "id": "g08",
+   "say": [
+    50,
+    51
+   ],
+   "type": "world",
+   "set": "court",
+   "state": "dock",
+   "tone": "warm",
+   "in": "cut",
+   "camera": {
+    "from": [
+     -2.2,
+     1.55,
+     6.4
+    ],
+    "to": [
+     -1.5,
+     1.6,
+     5.8
+    ],
+    "look": [
+     0.6,
+     1.75,
+     -1
+    ]
+   },
+   "evidence": "claim",
+   "text": [
+    {
+     "text": "“သတ်ချင်တဲ့ စိတ်",
+     "at": "@သတ်ချင်တဲ့"
+    },
+    {
+     "text": "မရှိပါဘူး”",
+     "at": "@လုံးဝမရှိ",
+     "hot": true
+    }
+   ],
+   "textPos": "upper-left",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "court-room",
+     "at": 0
+    },
+    {
+     "role": "wood-creak",
+     "at": 0.6
+    },
+    {
+     "role": "low-pulse",
+     "at": "@လုံးဝမရှိ"
+    }
+   ]
+  },
+  {
+   "id": "g09",
+   "say": 52,
+   "type": "kinetic",
+   "in": "cut",
+   "tone": "cold",
+   "lines": [
+    [
+     {
+      "text": "“စေတနာနဲ့",
+      "at": "@စေတနာနဲ့"
+     }
+    ],
+    [
+     {
+      "text": "မတော်တဆ”",
+      "at": "@မတော်တဆ",
+      "hot": true
+     }
+    ]
+   ],
+   "evidence": "claim",
+   "sfx": [
+    {
+     "role": "tick",
+     "at": "@စေတနာနဲ့"
+    },
+    {
+     "role": "low-pulse",
+     "at": "@မတော်တဆ"
+    }
+   ]
+  },
+  {
+   "id": "h01",
+   "say": 53,
+   "part": [
+    0,
+    0.45
+   ],
+   "type": "kinetic",
+   "in": "cut",
+   "tone": "warm",
+   "lines": [
+    [
+     {
+      "text": "၁၉၁၇ နိုဝင်ဘာလ",
+      "at": "@၁၉၁၇"
+     }
+    ],
+    [
+     {
+      "text": "၂၇ ရက်",
+      "at": "@၂၇-0.3",
+      "hot": true
+     }
+    ]
+   ],
+   "evidence": "record",
+   "size": 150,
+   "hush": 0.5,
+   "sfx": [
+    {
+     "role": "tick",
+     "at": 0.1
+    },
+    {
+     "role": "sub-hit",
+     "at": "@၂၇-0.3",
+     "gain": -3
+    }
+   ]
+  },
+  {
+   "id": "h02",
+   "say": 53,
+   "part": [
+    0.45,
+    1
+   ],
+   "type": "world",
+   "set": "court",
+   "state": "bench",
+   "tone": "warm",
+   "in": "cut",
+   "camera": {
+    "from": [
+     1.5,
+     2.5,
+     3.6
+    ],
+    "to": [
+     1.1,
+     2.55,
+     2.4
+    ],
+    "look": [
+     -0.15,
+     2.5,
+     -3.2
+    ]
+   },
+   "evidence": "record",
+   "text": [
+    {
+     "text": "တရားရေးမင်းကြီး",
+     "at": "@တရားရေးမင်းကြီး"
+    },
+    {
+     "text": "အယ်လ်အိပ်ချ် ဆောင်ဒါစ်",
+     "at": "@အယ်လ်အိပ်ချ်",
+     "hot": true
+    }
+   ],
+   "textPos": "upper-left",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "court-room",
+     "at": 0
+    },
+    {
+     "role": "paper-slide",
+     "at": 0.8
+    }
+   ]
+  },
+  {
+   "id": "h03",
+   "say": 54,
+   "part": [
+    0,
+    0.52
+   ],
+   "type": "document",
+   "kind": "report",
+   "masthead": "အကျဉ်းချုပ်",
+   "headline": "တရားရေးမင်းကြီးရဲ့ အဆုံးအဖြတ်",
+   "in": "cut",
+   "evidence": "record",
+   "quote": "မချွန်ဟာ သဘောမတူဘဲ အတင်း ငြင်းဆန်နေခဲ့တယ်။",
+   "mark": {
+    "text": "သဘောမတူဘဲ",
+    "at": "@သဘောမတူ"
+   },
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "paper-slide",
+     "at": 0
+    },
+    {
+     "role": "marker",
+     "at": "@သဘောမတူ"
+    }
+   ]
+  },
+  {
+   "id": "h04",
+   "say": 54,
+   "part": [
+    0.52,
+    1
+   ],
+   "type": "kinetic",
+   "in": "cut",
+   "tone": "cold",
+   "lines": [
+    [
+     {
+      "text": "ပုဒ်မ ၃၀၄-က",
+      "at": "@၃၀၄"
+     }
+    ],
+    [
+     {
+      "text": "လွတ်မြောက်ခွင့် မရှိ",
+      "at": "@လွတ်မြောက်ခွင့်",
+      "hot": true
+     }
+    ]
+   ],
+   "evidence": "record",
+   "sfx": [
+    {
+     "role": "tick",
+     "at": "@၃၀၄"
+    },
+    {
+     "role": "sub-hit",
+     "at": "@လွတ်မြောက်ခွင့်",
+     "gain": -3
+    }
+   ]
+  },
+  {
+   "id": "h05",
+   "say": [
+    55,
+    56
+   ],
+   "part": [
+    0,
+    0.24
+   ],
+   "type": "world",
+   "set": "court",
+   "state": "bench",
+   "tone": "cold",
+   "in": "cut",
+   "eventAt": 1.4,
+   "people": false,
+   "camera": {
+    "from": [
+     -3.1,
+     2.75,
+     -0.3
+    ],
+    "to": [
+     -2.75,
+     2.7,
+     -0.75
+    ],
+    "look": [
+     -1.3,
+     2.55,
+     -2.4
+    ]
+   },
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "chain",
+     "at": 1.4,
+     "gain": -3
+    },
+    {
+     "role": "court-room",
+     "at": 0
+    }
+   ]
+  },
+  {
+   "id": "h06",
+   "say": [
+    55,
+    56
+   ],
+   "part": [
+    0.24,
+    0.54
+   ],
+   "type": "board",
+   "in": "cut",
+   "evidence": "record",
+   "items": [
+    {
+     "id": "a",
+     "x": 0.27,
+     "y": 0.5,
+     "w": 780,
+     "title": "သတ်ချင်စိတ်",
+     "note": "အဓိက မဟုတ်",
+     "at": 0.1
+    },
+    {
+     "id": "b",
+     "x": 0.73,
+     "y": 0.5,
+     "w": 780,
+     "title": "နှင်ထုတ်ချင်စိတ်",
+     "note": "အဓိက ဖြစ်နေခဲ့",
+     "at": "@နှင်ထုတ်ချင်-0.2",
+     "hot": true
+    }
+   ],
+   "focus": [
+    {
+     "at": 0,
+     "x": 0.5,
+     "y": 0.5,
+     "zoom": 0.7
+    }
+   ],
+   "sfx": [
+    {
+     "role": "card-place",
+     "at": 0.1
+    },
+    {
+     "role": "card-place",
+     "at": "@နှင်ထုတ်ချင်-0.2"
+    }
+   ]
+  },
+  {
+   "id": "h07",
+   "say": [
+    55,
+    56
+   ],
+   "part": [
+    0.54,
+    0.79
+   ],
+   "type": "world",
+   "set": "house",
+   "state": "morning",
+   "tone": "cold",
+   "in": "cut",
+   "eventAt": -3,
+   "camera": {
+    "from": [
+     -2.2,
+     0.7,
+     2.4
+    ],
+    "to": [
+     -1.8,
+     0.6,
+     2.1
+    ],
+    "look": [
+     -0.5,
+     0.1,
+     0.5
+    ]
+   },
+   "text": [
+    {
+     "text": "တစ်ချက်ချင်းစီကို ကြည့်ရင်",
+     "at": 0.2
+    }
+   ],
+   "textPos": "upper-left",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "wood-tap",
+     "at": 0.5
+    },
+    {
+     "role": "wind",
+     "at": 0
+    }
+   ]
+  },
+  {
+   "id": "h08",
+   "say": [
+    55,
+    56
+   ],
+   "part": [
+    0.79,
+    1
+   ],
+   "type": "world",
+   "set": "village",
+   "state": "night",
+   "tone": "cold",
+   "in": "cut",
+   "rise": [
+    0.2,
+    0.75
+   ],
+   "camera": {
+    "from": [
+     4.6,
+     1.1,
+     9.2
+    ],
+    "to": [
+     3.7,
+     1.2,
+     8.0
+    ],
+    "look": [
+     0.6,
+     2.7,
+     -2.4
+    ]
+   },
+   "evidence": "record",
+   "text": [
+    {
+     "text": "တစ်ညလုံး",
+     "at": "@တစ်ညလုံး",
+     "hot": true
+    }
+   ],
+   "textPos": "upper-left",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "night-insects",
+     "at": 0
+    },
+    {
+     "role": "low-pulse",
+     "at": "@တစ်ညလုံး"
+    }
+   ]
+  },
+  {
+   "id": "h09",
+   "say": 57,
+   "part": [
+    0,
+    0.39
+   ],
+   "type": "board",
+   "in": "whip",
+   "evidence": "record",
+   "items": [
+    {
+     "id": "a",
+     "x": 0.27,
+     "y": 0.5,
+     "w": 780,
+     "title": "ပုဒ်မ ၃၀၂",
+     "note": "လူသတ်မှု",
+     "at": "@၃၀၂-0.1"
+    },
+    {
+     "id": "b",
+     "x": 0.73,
+     "y": 0.5,
+     "w": 780,
+     "title": "၃၀၄ အပိုင်း ၂",
+     "note": "လူသေစေမှု",
+     "at": "@၃၀၄-0.1",
+     "hot": true
+    }
+   ],
+   "links": [
+    {
+     "a": "a",
+     "b": "b",
+     "at": "@၃၀၄+0.2"
+    }
+   ],
+   "focus": [
+    {
+     "at": 0,
+     "x": 0.5,
+     "y": 0.5,
+     "zoom": 0.7
+    }
+   ],
+   "sfx": [
+    {
+     "role": "card-place",
+     "at": "@၃၀၂-0.1"
+    },
+    {
+     "role": "sub-hit",
+     "at": "@၃၀၄-0.1",
+     "gain": -4
+    },
+    {
+     "role": "thread",
+     "at": "@၃၀၄+0.2"
+    }
+   ]
+  },
+  {
+   "id": "h10",
+   "say": 57,
+   "part": [
+    0.39,
+    0.69
+   ],
+   "type": "world",
+   "set": "cell",
+   "state": "rope",
+   "tone": "cold",
+   "in": "cut",
+   "eventAt": "@ပယ်ဖျက်",
+   "evidence": "record",
+   "text": [
+    {
+     "text": "သေဒဏ်",
+     "at": "@သေဒဏ်"
+    },
+    {
+     "text": "ပယ်ဖျက်",
+     "at": "@ပယ်ဖျက်",
+     "hot": true
+    }
+   ],
+   "textPos": "upper-left",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "rope-strain",
+     "at": 0.3
+    },
+    {
+     "role": "rope-fall",
+     "at": "@ပယ်ဖျက်+0.6"
+    }
+   ]
+  },
+  {
+   "id": "h11",
+   "say": 57,
+   "part": [
+    0.69,
+    1
+   ],
+   "type": "world",
+   "set": "cell",
+   "state": "open",
+   "tone": "warm",
+   "in": "cut",
+   "eventAt": 0.4,
+   "evidence": "record",
+   "text": [
+    {
+     "text": "ငရွှေပြန် · ငပြိုင်",
+     "at": 0.2
+    },
+    {
+     "text": "ထောင် ၂ နှစ်စီသာ",
+     "at": "@၂-0.2",
+     "hot": true
+    }
+   ],
+   "textPos": "upper-left",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "cell-door",
+     "at": 0.5
+    },
+    {
+     "role": "sub-hit",
+     "at": "@၂-0.2",
+     "gain": -4
+    }
+   ]
+  },
+  {
+   "id": "i01",
+   "say": 58,
+   "type": "chapter",
+   "number": "အခန်း ၄",
+   "title": "စဉ်းစားစရာ နှစ်ချက်",
+   "tone": "cold",
+   "in": "lantern",
+   "sfx": [
+    {
+     "role": "paper-unfold",
+     "at": 0.1
+    }
+   ]
+  },
+  {
+   "id": "i02",
+   "say": [
+    59,
+    60
+   ],
+   "part": [
+    0,
+    0.74
+   ],
+   "type": "board",
+   "in": "cut",
+   "evidence": "record",
+   "items": [
+    {
+     "id": "a",
+     "x": 0.27,
+     "y": 0.5,
+     "w": 860,
+     "title": "မကောင်းဆိုးဝါး ထုတ်ဖို့",
+     "note": "ခေါ်ခဲ့တာ မဟုတ်ဘူး",
+     "at": "@မကောင်းဆိုးဝါး-0.1"
+    },
+    {
+     "id": "b",
+     "x": 0.74,
+     "y": 0.5,
+     "w": 820,
+     "title": "သမီးရဲ့ အနာ ကုဖို့",
+     "note": "ခေါ်ခဲ့တာ",
+     "at": "@သမီးခြေထောက်-1.3",
+     "hot": true
+    }
+   ],
+   "focus": [
+    {
+     "at": 0,
+     "x": 0.32,
+     "y": 0.5,
+     "zoom": 0.8
+    },
+    {
+     "at": "@သမီးခြေထောက်-1.8",
+     "x": 0.5,
+     "y": 0.5,
+     "zoom": 0.68
+    }
+   ],
+   "sfx": [
+    {
+     "role": "card-place",
+     "at": "@မကောင်းဆိုးဝါး-0.1"
+    },
+    {
+     "role": "card-place",
+     "at": "@သမီးခြေထောက်-1.3"
+    }
+   ]
+  },
+  {
+   "id": "i03",
+   "say": [
+    59,
+    60
+   ],
+   "part": [
+    0.74,
+    1
+   ],
+   "type": "world",
+   "set": "house",
+   "state": "foot",
+   "tone": "warm",
+   "in": "cut",
+   "camera": {
+    "from": [
+     1.35,
+     0.62,
+     1.35
+    ],
+    "to": [
+     1.15,
+     0.5,
+     1.2
+    ],
+    "look": [
+     0.55,
+     0.2,
+     0.05
+    ]
+   },
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "lamp-bed",
+     "at": 0
+    },
+    {
+     "role": "night-insects",
+     "at": 0,
+     "gain": -4
+    }
+   ]
+  },
+  {
+   "id": "i04",
+   "say": 61,
+   "part": [
+    0,
+    0.5
+   ],
+   "type": "kinetic",
+   "in": "cut",
+   "tone": "cold",
+   "lines": [
+    [
+     {
+      "text": "အယူသီးမှု",
+      "at": "@အယူသီးမှု"
+     }
+    ],
+    [
+     {
+      "text": "စိတ် လှည့်စားမှု",
+      "at": "@လှည့်စားမှု",
+      "hot": true
+     }
+    ]
+   ],
+   "sfx": [
+    {
+     "role": "low-pulse",
+     "at": "@အယူသီးမှု"
+    },
+    {
+     "role": "low-pulse",
+     "at": "@လှည့်စားမှု"
+    }
+   ]
+  },
+  {
+   "id": "i05",
+   "say": 61,
+   "part": [
+    0.5,
+    1
+   ],
+   "type": "world",
+   "set": "house",
+   "state": "shadows",
+   "tone": "cold",
+   "in": "cut",
+   "camera": {
+    "from": [
+     -1.7,
+     1.0,
+     2.2
+    ],
+    "to": [
+     -1.35,
+     1.1,
+     1.6
+    ],
+    "look": [
+     0.5,
+     1.55,
+     -2.6
+    ]
+   },
+   "text": [
+    {
+     "text": "ကိုယ့်ချစ်သူရဲ့",
+     "at": "@ကိုယ့်ချစ်သူ"
+    },
+    {
+     "text": "အမေ ကိုယ်တိုင်",
+     "at": "@အမေကိုယ်တိုင်",
+     "hot": true
+    }
+   ],
+   "textPos": "upper-left",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "lamp-bed",
+     "at": 0
+    },
+    {
+     "role": "low-pulse",
+     "at": "@အမေကိုယ်တိုင်"
+    }
+   ]
+  },
+  {
+   "id": "i06",
+   "say": [
+    62,
+    63
+   ],
+   "part": [
+    0,
+    0.45
+   ],
+   "type": "world",
+   "set": "lawbooks",
+   "tone": "warm",
+   "in": "dip",
+   "eventAt": 1.6,
+   "camera": {
+    "from": [
+     2.0,
+     1.4,
+     4.2
+    ],
+    "to": [
+     0.9,
+     1.25,
+     3.3
+    ],
+    "look": [
+     0.1,
+     0.72,
+     0.2
+    ]
+   },
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "book-slide",
+     "at": 1.6
+    }
+   ]
+  },
+  {
+   "id": "i07",
+   "say": [
+    62,
+    63
+   ],
+   "part": [
+    0.45,
+    1
+   ],
+   "type": "document",
+   "kind": "report",
+   "masthead": "UPPER BURMA RULINGS",
+   "headline": "NGA PO THA v. EMPEROR",
+   "in": "cut",
+   "evidence": "record",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "paper-unfold",
+     "at": 0
+    },
+    {
+     "role": "low-pulse",
+     "at": "@ပျောက်ကွယ်မသွား"
+    }
+   ]
+  },
+  {
+   "id": "i08",
+   "say": 64,
+   "part": [
+    0,
+    0.62
+   ],
+   "type": "timeline",
+   "in": "cut",
+   "evidence": "record",
+   "events": [
+    {
+     "year": "၁၉၁၇",
+     "title": "စီရင်ချက် ချမှတ်",
+     "at": 0.2
+    },
+    {
+     "year": "၁၉၁၈",
+     "title": "ဥပဒေစီရင်ထုံးထဲ ရောက်",
+     "at": "@၁၉၁၈-0.1",
+     "hot": true
+    }
+   ],
+   "sfx": [
+    {
+     "role": "tick",
+     "at": 0.2
+    },
+    {
+     "role": "sub-hit",
+     "at": "@၁၉၁၈-0.1",
+     "gain": -4
+    }
+   ]
+  },
+  {
+   "id": "i09",
+   "say": 64,
+   "part": [
+    0.62,
+    1
+   ],
+   "type": "number",
+   "value": 100,
+   "unit": "နှစ်ကျော်အထိ",
+   "label": "တရားသူကြီးတွေ ပြန်ကိုးကားနေဆဲ",
+   "tone": "warm",
+   "in": "cut",
+   "evidence": "record",
+   "sfx": [
+    {
+     "role": "sub-hit",
+     "at": "@၁၀၀-0.1",
+     "gain": -3
+    }
+   ]
+  },
+  {
+   "id": "i10",
+   "say": 65,
+   "part": [
+    0,
+    0.46
+   ],
+   "type": "timeline",
+   "in": "cut",
+   "evidence": "record",
+   "events": [
+    {
+     "year": "၁၉၆၃",
+     "title": "မဒရပ်စ်",
+     "at": "@၁၉၆၃-0.1"
+    },
+    {
+     "year": "၁၉၈၇",
+     "title": "ပန်ဂျပ်",
+     "at": "@၁၉၈၇-0.1"
+    },
+    {
+     "year": "၂၀၀၅",
+     "title": "ထပ်မံ ကိုးကား",
+     "at": "@၂၀၀၅-0.1"
+    },
+    {
+     "year": "၂၀၂၀",
+     "title": "အိုဒီရှာ",
+     "at": "@၂၀၂၀-0.1",
+     "hot": true
+    }
+   ],
+   "sfx": [
+    {
+     "role": "tick",
+     "at": "@၁၉၆၃-0.1"
+    },
+    {
+     "role": "tick",
+     "at": "@၁၉၈၇-0.1"
+    },
+    {
+     "role": "tick",
+     "at": "@၂၀၀၅-0.1"
+    },
+    {
+     "role": "sub-hit",
+     "at": "@၂၀၂၀-0.1",
+     "gain": -4
+    }
+   ]
+  },
+  {
+   "id": "i11",
+   "say": 65,
+   "part": [
+    0.46,
+    1
+   ],
+   "type": "map",
+   "from": [
+    88,
+    16,
+    102,
+    28
+   ],
+   "to": [
+    68,
+    5,
+    102,
+    34
+   ],
+   "in": "whip",
+   "evidence": "record",
+   "pins": [
+    {
+     "lon": 95.975,
+     "lat": 21.88,
+     "label": "စစ်ကိုင်း",
+     "at": 0.1,
+     "hot": true,
+     "side": "right"
+    },
+    {
+     "lon": 85.88,
+     "lat": 20.46,
+     "label": "အိုဒီရှာ",
+     "at": 1.2,
+     "side": "bottom"
+    },
+    {
+     "lon": 80.27,
+     "lat": 13.08,
+     "label": "မဒရပ်စ်",
+     "at": 1.9,
+     "side": "right"
+    },
+    {
+     "lon": 76.78,
+     "lat": 30.73,
+     "label": "ပန်ဂျပ်",
+     "at": 2.6,
+     "side": "left"
+    }
+   ],
+   "sfx": [
+    {
+     "role": "whoosh",
+     "at": 0
+    },
+    {
+     "role": "tick",
+     "at": 1.2
+    },
+    {
+     "role": "tick",
+     "at": 1.9
+    },
+    {
+     "role": "tick",
+     "at": 2.6
+    }
+   ]
+  },
+  {
+   "id": "i13",
+   "say": 66,
+   "part": [
+    0,
+    0.36
+   ],
+   "type": "world",
+   "set": "house",
+   "state": "calm",
+   "tone": "warm",
+   "in": "dip",
+   "camera": {
+    "from": [
+     0.9,
+     0.85,
+     3.1
+    ],
+    "to": [
+     0.7,
+     0.8,
+     2.5
+    ],
+    "look": [
+     0.45,
+     0.72,
+     -0.4
+    ]
+   },
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "lamp-bed",
+     "at": 0
+    },
+    {
+     "role": "night-insects",
+     "at": 0,
+     "gain": -4
+    }
+   ]
+  },
+  {
+   "id": "i14",
+   "say": 66,
+   "part": [
+    0.36,
+    0.62
+   ],
+   "type": "world",
+   "set": "house",
+   "state": "morning",
+   "tone": "cold",
+   "in": "cut",
+   "eventAt": "@အသက်ပါ",
+   "camera": {
+    "from": [
+     -1.3,
+     0.6,
+     2.6
+    ],
+    "to": [
+     -1.0,
+     0.5,
+     2.1
+    ],
+    "look": [
+     0.1,
+     0.25,
+     -0.3
+    ]
+   },
+   "text": [
+    {
+     "text": "အသက်ပါ ပေးလိုက်ရ",
+     "at": "@အသက်ပါ",
+     "hot": true
+    }
+   ],
+   "textPos": "upper-left",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "lamp-out",
+     "at": "@အသက်ပါ"
+    }
+   ]
+  },
+  {
+   "id": "i15",
+   "say": 66,
+   "part": [
+    0.62,
+    1
+   ],
+   "type": "kinetic",
+   "in": "cut",
+   "tone": "cold",
+   "lines": [
+    [
+     {
+      "text": "ရင်နင့်စရာ",
+      "at": "@ရင်နင့်စရာ"
+     }
+    ],
+    [
+     {
+      "text": "သတိပေးချက်",
+      "at": "@သတိပေးချက်",
+      "hot": true
+     }
+    ]
+   ],
+   "sfx": [
+    {
+     "role": "low-pulse",
+     "at": "@ရင်နင့်စရာ"
+    }
+   ]
+  },
+  {
+   "id": "j01",
+   "say": [
+    67,
+    68
+   ],
+   "part": [
+    0,
+    0.49
+   ],
+   "type": "kinetic",
+   "in": "cut",
+   "tone": "cold",
+   "lines": [
+    [
+     {
+      "text": "သတ်လိုစိတ် မရှိဘူး",
+      "at": "@သတ်လိုတဲ့"
+     }
+    ],
+    [
+     {
+      "text": "၇ နာရီကြာ ရိုက်ခဲ့",
+      "at": "@၇-0.5",
+      "hot": true
+     }
+    ]
+   ],
+   "sfx": [
+    {
+     "role": "tick",
+     "at": "@သတ်လိုတဲ့"
+    },
+    {
+     "role": "low-pulse",
+     "at": "@၇-0.5"
+    }
+   ]
+  },
+  {
+   "id": "j02",
+   "say": [
+    67,
+    68
+   ],
+   "part": [
+    0.49,
+    0.7
+   ],
+   "type": "world",
+   "set": "court",
+   "state": "bench",
+   "tone": "warm",
+   "in": "cut",
+   "eventAt": 1.2,
+   "people": false,
+   "camera": {
+    "from": [
+     -3.1,
+     2.75,
+     -0.3
+    ],
+    "to": [
+     -2.75,
+     2.7,
+     -0.75
+    ],
+    "look": [
+     -1.3,
+     2.55,
+     -2.4
+    ]
+   },
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "chain",
+     "at": 1.2,
+     "gain": -3
+    },
+    {
+     "role": "court-room",
+     "at": 0
+    }
+   ]
+  },
+  {
+   "id": "j03",
+   "say": [
+    67,
+    68
+   ],
+   "part": [
+    0.7,
+    1
+   ],
+   "type": "kinetic",
+   "in": "cut",
+   "tone": "cold",
+   "lines": [
+    [
+     {
+      "text": "တရားမျှတတယ်လို့",
+      "at": "@တရားမျှတ"
+     }
+    ],
+    [
+     {
+      "text": "ထင်ပါသလား?",
+      "at": "@ထင်ပါသလား",
+      "hot": true
+     }
+    ]
+   ],
+   "hush": 0.6,
+   "sfx": [
+    {
+     "role": "low-pulse",
+     "at": "@တရားမျှတ"
+    },
+    {
+     "role": "sub-hit",
+     "at": "@ထင်ပါသလား",
+     "gain": -4
+    }
+   ]
+  },
+  {
+   "id": "j04",
+   "say": 69,
+   "type": "world",
+   "set": "village",
+   "state": "day",
+   "tone": "warm",
+   "in": "cut",
+   "camera": {
+    "from": [
+     -3.4,
+     1.7,
+     17
+    ],
+    "to": [
+     -3.0,
+     1.8,
+     16
+    ],
+    "look": [
+     0.4,
+     2.8,
+     -3
+    ]
+   },
+   "text": [
+    {
+     "text": "ကွန်မန့်မှာ",
+     "at": "@ကွန်မန့်မှာ"
+    },
+    {
+     "text": "ဆွေးနွေးကြပါ",
+     "at": "@ဝင်ဆွေးနွေး",
+     "hot": true
+    }
+   ],
+   "textPos": "upper-left",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "wind",
+     "at": 0
+    },
+    {
+     "role": "birds",
+     "at": 0.6
+    }
+   ]
+  },
+  {
+   "id": "j05",
+   "dur": 6,
+   "type": "world",
+   "set": "village",
+   "state": "night",
+   "tone": "cold",
+   "in": "lantern",
+   "rise": [
+    0,
+    0.12
+   ],
+   "camera": {
+    "from": [
+     -3.2,
+     1.5,
+     14
+    ],
+    "to": [
+     -3.8,
+     1.9,
+     17
+    ],
+    "look": [
+     0.4,
+     2.8,
+     -3
+    ]
+   },
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "bell-toll",
+     "at": 0.3
+    },
+    {
+     "role": "night-insects",
+     "at": 0
+    },
+    {
+     "role": "wind",
+     "at": 0
+    }
+   ]
+  }
+ ],
+ "music": [
+  {
+   "role": "music-dread",
+   "from": "a01",
+   "to": "a08",
+   "gain": 0,
+   "offset": 0
+  },
+  {
+   "role": "music-investigate",
+   "from": "b01",
+   "to": "b07",
+   "gain": 0,
+   "offset": 0
+  },
+  {
+   "role": "music-theory",
+   "from": "c01",
+   "to": "c10",
+   "gain": 0,
+   "offset": 0
+  },
+  {
+   "role": "music-dread",
+   "from": "d01",
+   "to": "d08",
+   "gain": 0,
+   "offset": 26
+  },
+  {
+   "role": "music-dread",
+   "from": "d09",
+   "to": "e08",
+   "gain": 0,
+   "offset": 64
+  },
+  {
+   "role": "music-dread",
+   "from": "e09",
+   "to": "f05",
+   "gain": 0,
+   "offset": 8
+  },
+  {
+   "role": "music-investigate",
+   "from": "f06",
+   "to": "f08",
+   "gain": 0,
+   "offset": 60
+  },
+  {
+   "role": "music-investigate",
+   "from": "g01",
+   "to": "g09",
+   "gain": 0,
+   "offset": 90
+  },
+  {
+   "role": "music-theory",
+   "from": "h01",
+   "to": "h11",
+   "gain": 0,
+   "offset": 40
+  },
+  {
+   "role": "music-theory",
+   "from": "i01",
+   "to": "i05",
+   "gain": 0,
+   "offset": 8
+  },
+  {
+   "role": "music-reveal",
+   "from": "i06",
+   "to": "i15",
+   "gain": 0,
+   "offset": 0
+  },
+  {
+   "role": "music-reveal",
+   "from": "j01",
+   "to": "j05",
+   "gain": 0,
+   "offset": 70
+  }
+ ]
+}

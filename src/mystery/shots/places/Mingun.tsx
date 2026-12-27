@@ -114,7 +114,7 @@ export const GreatBell = ({ green = 0.12, words = false }: { green?: number; wor
   );
 };
 
-const useGrain = () =>
+export const useGrain = () =>
   useMemo(() => {
     const [W, H] = [64, 256];
     const data = new Uint8Array(W * H * 4);
@@ -153,11 +153,11 @@ const CutBell = ({ at, open }: { at: number; open: number }) => {
   );
 };
 
-const Wood = ({ color = "#77583F" }: { color?: string }) => {
+export const Wood = ({ color = "#77583F" }: { color?: string }) => {
   const grain = useGrain();
   return <meshStandardMaterial map={grain} bumpMap={grain} bumpScale={1.2} color={color} roughness={0.94} />;
 };
-const Log = ({ a, b, r = 0.3, color }: { a: P3; b: P3; r?: number; color?: string }) => {
+export const Log = ({ a, b, r = 0.3, color }: { a: P3; b: P3; r?: number; color?: string }) => {
   const [A, B] = [new THREE.Vector3(...a), new THREE.Vector3(...b)];
   const q = new THREE.Quaternion().setFromUnitVectors(new THREE.Vector3(0, 1, 0), B.clone().sub(A).normalize());
   return <mesh position={A.clone().add(B).multiplyScalar(0.5)} quaternion={q}><cylinderGeometry args={[r * 0.94, r, A.distanceTo(B), 14]} /><Wood color={color} /></mesh>;
@@ -183,7 +183,7 @@ const Man = ({ at, turn, to = [0, 0], pose = "stand", s = 1 }: { at: P3; turn?: 
 };
 
 /** Soft shadow on the ground, so things stand on it. */
-const Shade = ({ at, size, k = 0.7 }: { at: P3; size: number; k?: number }) => {
+export const Shade = ({ at, size, k = 0.7 }: { at: P3; size: number; k?: number }) => {
   const map = useGlow();
   return <mesh position={at} rotation={[-Math.PI / 2, 0, 0]} renderOrder={1}><planeGeometry args={[size, size]} /><meshBasicMaterial color="#000000" alphaMap={undefined} map={null} transparent opacity={k} depthWrite={false} onBeforeCompile={(sh) => {
     sh.uniforms.uM = { value: map };
@@ -193,7 +193,7 @@ const Shade = ({ at, size, k = 0.7 }: { at: P3; size: number; k?: number }) => {
 };
 
 /** Sky: light at the horizon, a few long clouds, dark overhead. */
-const Sky = ({ cold }: { cold: boolean }) => {
+export const Sky = ({ cold }: { cold: boolean }) => {
   const map = useMemo(() => {
     const [W, H] = [1024, 512];
     const c = document.createElement("canvas");
@@ -234,7 +234,7 @@ const Sky = ({ cold }: { cold: boolean }) => {
 };
 
 /** Toddy palm, the tree of Upper Burma. */
-const Palm = ({ at, h = 9, seed = 1, color = "#0E0B09" }: { at: P3; h?: number; seed?: number; color?: string }) => (
+export const Palm = ({ at, h = 9, seed = 1, color = "#0E0B09" }: { at: P3; h?: number; seed?: number; color?: string }) => (
   <group position={at} rotation={[0, seed, (rnd(seed) - 0.5) * 0.12]}>
     <mesh position={[0, h / 2, 0]}><cylinderGeometry args={[0.14, 0.24, h, 8]} /><meshStandardMaterial color={color} roughness={1} /></mesh>
     {Array.from({ length: 22 }, (_, i) => {
@@ -249,7 +249,7 @@ const Palm = ({ at, h = 9, seed = 1, color = "#0E0B09" }: { at: P3; h?: number; 
 );
 
 /** Earth or brick: rows of slightly different colour, with grain. */
-const useRows = (dark: [number, number, number], light: [number, number, number], rows: number, bricks: number, repeat: [number, number]) =>
+export const useRows = (dark: [number, number, number], light: [number, number, number], rows: number, bricks: number, repeat: [number, number]) =>
   useMemo(() => {
     const N = 256;
     const data = new Uint8Array(N * N * 4);
@@ -281,7 +281,7 @@ const useRows = (dark: [number, number, number], light: [number, number, number]
 const pal = (cold: boolean) => (cold ? { fog: "#10252B", sky: "#7FB4BC", sun: "#A9D2D6", glow: "#8FC0C6", haze: "#8FC0C6", ground: "#141A17" } : { fog: "#2A150D", sky: "#C99A72", sun: "#FFC48C", glow: "#FF8A3A", haze: "#D9803F", ground: "#20130D" });
 
 /** Low sun behind haze, hills and palms: the west bank at the end of the day. */
-const Evening = ({ cold, near = 14, far = 90, sun = [-16, 9, -80] as P3, hills = true, size = 60 }: { cold: boolean; near?: number; far?: number; sun?: P3; hills?: boolean; size?: number }) => {
+export const Evening = ({ cold, near = 14, far = 90, sun = [-16, 9, -80] as P3, hills = true, size = 60 }: { cold: boolean; near?: number; far?: number; sun?: P3; hills?: boolean; size?: number }) => {
   const c = pal(cold);
   return (
     <>
@@ -313,7 +313,7 @@ const Dust = ({ s, color = "#C98E5C", r = 3, n = 30, reach = 7, y = 0.3 }: { s: 
   );
 
 /** Many small upright things, drawn in one go. */
-const useField = (n: number, place: (i: number) => { at: P3; s: P3; tilt?: number } | null, geometry: THREE.BufferGeometry, color: string) =>
+export const useField = (n: number, place: (i: number) => { at: P3; s: P3; tilt?: number } | null, geometry: THREE.BufferGeometry, color: string) =>
   useMemo(() => {
     const mesh = new THREE.InstancedMesh(geometry, new THREE.MeshStandardMaterial({ color, roughness: 1, side: THREE.DoubleSide }), n);
     const o = new THREE.Object3D();

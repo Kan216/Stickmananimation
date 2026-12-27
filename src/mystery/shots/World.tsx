@@ -8,6 +8,8 @@ import { fontsReady } from "../theme";
 import type { WorldShot } from "../types";
 import { Forest, Pagodas, River, Underwater } from "./places/Basics";
 import { BellFrame, Canal, Crossing, Foundry, Glass, Gramophone, Paya, Tsar, WhitePagoda } from "./places/Mingun";
+import { Cell, Court, LawBooks } from "./places/Court";
+import { Betel, House, Village } from "./places/Village";
 import type { P3, SetProps } from "./places/parts";
 
 // Built places lit by one lamp. To add one: write it in a file in places/ using the pieces in
@@ -26,6 +28,12 @@ const SETS: Record<WorldShot["set"], { El: (p: SetProps) => JSX.Element; from: P
   tsar: { El: Tsar, from: [-3.5, 2.6, 17], to: [-2, 2.8, 14.5], look: [0, 2.9, 0], fov: 42 },
   "white-pagoda": { El: WhitePagoda, from: [-8, 3, 27], to: [-5.5, 3.2, 24], look: [0, 4.6, 0], fov: 42 },
   gramophone: { El: Gramophone, from: [-1.6, 2.6, 4.2], to: [-1.1, 2, 3.4], look: [0.1, 0, 0], fov: 40 },
+  house: { El: House, from: [1.9, 1.35, 5.4], to: [1.2, 1.3, 4.6], look: [0.1, 1.05, -1], fov: 44 },
+  village: { El: Village, from: [-3.4, 1.7, 17], to: [-2.4, 1.9, 14.5], look: [0.4, 2.6, -3], fov: 44 },
+  betel: { El: Betel, from: [0.7, 2.1, 3.1], to: [0.3, 1.9, 2.6], look: [0, 0.32, 0], fov: 38 },
+  court: { El: Court, from: [2.6, 1.9, 9], to: [1.7, 2, 7.8], look: [-0.2, 2.1, -3], fov: 44 },
+  cell: { El: Cell, from: [1.5, 1.7, 5.4], to: [0.9, 1.65, 4.6], look: [-0.1, 1.7, -1], fov: 44 },
+  lawbooks: { El: LawBooks, from: [1.8, 1.5, 4.4], to: [0.9, 1.3, 3.4], look: [0.1, 0.95, 0], fov: 38 },
   paya: { El: Paya, from: [-9, 1.4, 27], to: [-6, 1.8, 23], look: [0, 6, 0], fov: 42 },
 };
 

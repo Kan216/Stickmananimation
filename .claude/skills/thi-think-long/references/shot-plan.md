@@ -93,6 +93,12 @@ build stops when a phrase comes so late in its shot that nobody could read it: m
 | `paya` | An unfinished giant brick pagoda | `state`: plain, build, ghost (gold outline of the planned height), quake |
 | `white-pagoda` | A white terraced pagoda | `state`: plain, quake |
 | `tsar`, `gramophone`, `glass` | A cracking bell in a fire; a record playing; a drinking glass that shatters | `eventAt` |
+| `house` | Inside a bamboo house at night, 1900s | `state`: calm (mother, daughter, lamp), foot (close on a bandaged foot), arrive (men at the door), point (one points at `eventAt`), jump (a shadow crosses at `eventAt`), shadows (figures on the wall only), morning (empty) |
+| `village` | Stilt houses among toddy palms | `state`: day, arrive (walkers), night (`rise` [a, b]: 0 is 10 pm, 1 is dawn; figures move in the lit door) |
+| `betel` | A betel leaf on a lacquer tray | turns red at `eventAt` |
+| `court`, `cell`, `lawbooks` | A colonial courtroom; a cell or a noose; a shelf of law reports | `state`: dock, bench (scales tip at `eventAt`); bars (opens at `eventAt`), rope (falls at `eventAt`); a volume slides out at `eventAt` |
+
+People in these places have no faces, so keep the lamp behind them: they read as outlines. Lit from the front they look like dolls.
 
 `eventAt` is when the thing happens; a negative number means it has already happened. `rise`,
 `eventAt` and the camera let one place carry a whole sequence. Try a camera by drawing single
