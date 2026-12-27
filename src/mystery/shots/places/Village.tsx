@@ -619,7 +619,7 @@ export const Betel = ({ shot, t }: SetProps) => {
       <hemisphereLight args={["#D9A070", "#1A0806", 0.55]} />
       <directionalLight position={[-3, 4.5, -2.5]} color="#FFE2B8" intensity={2.4} />
       <directionalLight position={[3, 2, 3]} color="#A6D8CE" intensity={0.7} />
-      <mesh rotation={[-Math.PI / 2, 0, 0]}><planeGeometry args={[30, 30]} /><meshStandardMaterial color="#190504" roughness={0.6} metalness={0.05} /></mesh>
+      <mesh rotation={[-Math.PI / 2, 0, 0]}><planeGeometry args={[30, 30]} /><meshLambertMaterial color="#1C0604" /></mesh>
       <group position={[0, 0.03, 0]}>
         <mesh><cylinderGeometry args={[1.5, 1.35, 0.07, 80]} />{flat("#5E130C", 0.32)}</mesh>
         {[1.47, 1.18, 1.12].map((r) => <mesh key={r} position={[0, 0.04, 0]} rotation={[Math.PI / 2, 0, 0]}><torusGeometry args={[r, 0.012, 8, 100]} />{flat("#D9A03A", 0.35)}</mesh>)}
