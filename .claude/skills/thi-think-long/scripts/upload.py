@@ -17,6 +17,7 @@ ap.add_argument('--channel', required=True, help='handle the sign-in must belong
 add_arguments(ap)
 ap.add_argument('--publish-at', default='', help='UTC, ending in Z')
 ap.add_argument('--ai', choices=['yes', 'no'], default='no', help="YouTube's AI label; the user wants it off, so nothing is sent about it unless this is yes")
+ap.add_argument('--soon', action='store_true', help='allow a publish time under 20 minutes away; HD may not be ready by then, so only when the user has accepted that')
 ap.add_argument('--send', action='store_true')
 ap.add_argument('--status', action='store_true')
 ap.add_argument('--thumbnail', action='store_true')
@@ -76,7 +77,7 @@ if len(description.encode()) > 5000: wrong.append(f'the description has {len(des
 if re.search('[<>]', title + description): wrong.append('YouTube refuses < and > in the title and description')
 if sum(len(t) + 2 * (' ' in t) + 1 for t in tags) > 500: wrong.append('the tags are over 500 characters')
 if os.path.getsize(picture) > 2 * 1024 * 1024: wrong.append('the thumbnail is over 2 MB')
-if when < datetime.datetime.now(datetime.timezone.utc) + datetime.timedelta(minutes=20): wrong.append('the publish time is past, or too close to upload in time')
+if when < datetime.datetime.now(datetime.timezone.utc) + datetime.timedelta(minutes=3 if a.soon else 20): wrong.append('the publish time is past, or too close to upload in time')
 if os.path.exists(receipt): wrong.append(f'already uploaded: {open(receipt).read()}')
 
 print(f"channel      {channel['snippet']['title']} ({handle})")
