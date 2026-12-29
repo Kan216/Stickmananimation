@@ -33,6 +33,8 @@ export type PhotoShot = ShotBase & {
   natural?: boolean; // keep the photo's own colour
 };
 export type ClipShot = ShotBase & { type: "clip"; src: string; startFrom?: number; natural?: boolean };
+/** A spot of a scan (0 to 1 across and down) and how wide the whole page is drawn, in screens. */
+export type Spot = { x: number; y: number; wide: number };
 export type DocumentShot = ShotBase & {
   type: "document";
   kind?: "report" | "newspaper" | "letter";
@@ -42,6 +44,8 @@ export type DocumentShot = ShotBase & {
   quote?: string; // real words only; every other line is drawn as unreadable strokes
   mark?: { text: string; at: number };
   scan?: string; // a real scan replaces the drawn page
+  view?: [Spot, Spot]; // the camera on a scan: from one spot to another
+  marks?: { x: number; y: number; w: number; h: number; at: number }[]; // lines of the scan to mark, as parts of its size
 };
 export type MapShot = ShotBase & {
   type: "map";

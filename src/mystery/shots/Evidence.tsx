@@ -79,7 +79,39 @@ const Strokes = ({ rows, seed, width }: { rows: number; seed: number; width: num
   </div>
 );
 
-export const Document = ({ shot }: { shot: DocumentShot }) => {
+/** A real page: the camera goes from one spot to another while a marker runs along the lines that matter. */
+const Scan = ({ shot }: { shot: DocumentShot }) => {
+  const { t, dur } = useShot();
+  const [a, b] = shot.view!;
+  const inK = ramp(t, 0, 0.8);
+  const go = ramp(t, 0.1, Math.max(1.4, Math.min(dur * 0.6, 2.6)), INOUT);
+  const [x, y] = [mix(a.x, b.x, go), mix(a.y, b.y, go)];
+  const width = 1920 * mix(a.wide, b.wide, go) * (1 + 0.012 * t);
+  return (
+    <AbsoluteFill>
+      <Lacquer tone={shot.tone} light={[0.55, 0.35]} />
+      <AbsoluteFill style={{ perspective: 2400 }}>
+        <div
+          style={{
+            position: "absolute", left: 960, top: 390, width, transformOrigin: `${x * 100}% ${y * 100}%`,
+            transform: `translate(${-x * 100}%, ${-y * 100}%) translateY(${mix(260, 0, inK)}px) rotateX(${mix(26, 5, inK)}deg) rotateZ(${mix(-3.2, -1.4, go)}deg)`,
+            backgroundImage: `url(${staticFile("mystery-kit/paper.webp")})`, backgroundSize: "100% 100%", boxShadow: "0 70px 120px rgba(0,0,0,0.7)",
+          }}
+        >
+          <Img src={staticFile(shot.scan!)} style={{ width: "100%", display: "block", mixBlendMode: "multiply", opacity: 0.93 }} />
+          {(shot.marks ?? []).map((m, i) => (
+            <div key={i} style={{ position: "absolute", left: `${m.x * 100}%`, top: `${m.y * 100}%`, width: `${m.w * 100 * ramp(t, m.at, 0.7, INOUT)}%`, height: `${m.h * 100}%`, borderRadius: 6, background: "rgba(226,70,28,0.42)", mixBlendMode: "multiply" }} />
+          ))}
+        </div>
+      </AbsoluteFill>
+      <AbsoluteFill style={{ background: "radial-gradient(75% 70% at 50% 38%, rgba(12,4,2,0) 40%, rgba(12,4,2,0.62) 100%), linear-gradient(180deg, transparent 44%, rgba(12,4,2,0.9) 66%, rgba(12,4,2,0.97) 84%)" }} />
+    </AbsoluteFill>
+  );
+};
+
+export const Document = ({ shot }: { shot: DocumentShot }) => (shot.scan && shot.view ? <Scan shot={shot} /> : <Page shot={shot} />);
+
+const Page = ({ shot }: { shot: DocumentShot }) => {
   const { t, dur } = useShot();
   const inK = ramp(t, 0, 0.9);
   const push = ramp(t, shot.mark ? Math.max(0.6, shot.mark.at - 0.8) : dur * 0.4, 1.6, INOUT);

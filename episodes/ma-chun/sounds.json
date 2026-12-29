@@ -180,7 +180,7 @@
   "rate": 0.55,
   "hall": 1.2,
   "wet": 0.2,
-  "gain": -3
+  "gain": -5
  },
  "lamp-bed": {
   "file": ".cache/mystery-sounds/world/public/sounds/opengameart/campfire-1.mp3",
@@ -209,7 +209,7 @@
   "lowpass": 1100,
   "hall": 2.6,
   "wet": 0.65,
-  "gain": -9
+  "gain": -12
  },
  "birds": {
   "file": ".cache/mystery-sounds/world/public/sounds/opengameart/bird-1.mp3",

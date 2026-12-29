@@ -331,6 +331,17 @@ const swing = (t: number, p: number, every = 2.6) => { // slow lift, quick fall
   return u < 0.68 ? INOUT(u / 0.68) : 1 - INOUT((u - 0.68) / 0.32);
 };
 
+/** The outline of a betel leaf, stalk at the bottom. */
+const LEAF = (() => {
+  const s = new THREE.Shape();
+  s.moveTo(0, -0.62);
+  s.bezierCurveTo(-0.16, -0.95, -0.72, -0.86, -0.74, -0.3);
+  s.bezierCurveTo(-0.76, 0.22, -0.3, 0.52, 0, 1.12);
+  s.bezierCurveTo(0.3, 0.52, 0.76, 0.22, 0.74, -0.3);
+  s.bezierCurveTo(0.72, -0.86, 0.16, -0.95, 0, -0.62);
+  return s;
+})();
+
 export const House = ({ shot, t, dur }: SetProps) => {
   const state = shot.state ?? "calm";
   const T = shot.eventAt ?? 1.2;
@@ -372,7 +383,7 @@ export const House = ({ shot, t, dur }: SetProps) => {
         <>
           {crowd && <Sitting at={[1.75, 0, -0.3]} turn={-1.15} dress={DAUGHTER} leg />}
           {crowd && <Sitting at={[0.35, 0, -0.95]} turn={-1.1} dress={MOTHER} />}
-          {[0, 1, 2, 3].map((i) => <Person key={i} at={come(i)} turn={0.75 + i * 0.06} s={i === 3 ? 0.93 : 1.02 - i * 0.02} dress={i === 0 ? { skirt: "#1C1110", top: "#241513" } : i === 3 ? { skirt: "#3C100D", top: "#54201A" } : MEN} bun={i === 3 ? "back" : "top"} up={i === 0 ? [0.12, 0.7] : undefined} stick={i === 0 ? 1.15 : 0} />)}
+          {[0, 1, 2, 3].map((i) => <Person key={i} at={come(i)} turn={0.75 + i * 0.06} s={i === 3 ? 0.93 : 1.02 - i * 0.02} dress={i === 0 ? { skirt: "#1C1110", top: "#241513" } : i === 3 ? { skirt: "#3C100D", top: "#54201A" } : MEN} bun={i === 3 ? "back" : "top"} />)}
         </>
       )}
       {(state === "point" || state === "jump") && (
@@ -396,15 +407,18 @@ export const House = ({ shot, t, dur }: SetProps) => {
             const base = 470;
             const r = (p: number, every?: number) => 1.1 + 1.75 * swing(t, p, every);
             shadowOf(g, base, { x: 520, s: 1.35, sit: true, bun: "back", a: 2.3, b: 2.2, lean: 0.28, cover: 0.9 });
-            shadowOf(g, base, { x: 300, s: 2.0, face: 1, b: r(0), a: 0.5, stick: 74, lean: 0.06 + 0.08 * (1 - swing(t, 0)) });
-            shadowOf(g, base, { x: 745, s: 1.95, face: -1, b: r(1.2, 2.9), a: 0.4, stick: 70, lean: 0.06 + 0.08 * (1 - swing(t, 1.2, 2.9)) });
+            shadowOf(g, base, { x: 300, s: 2.0, face: 1, b: r(0), a: 0.5, lean: 0.06 + 0.08 * (1 - swing(t, 0)) });
+            shadowOf(g, base, { x: 745, s: 1.95, face: -1, b: r(1.2, 2.9), a: 0.4, lean: 0.06 + 0.08 * (1 - swing(t, 1.2, 2.9)) });
             shadowOf(g, base, { x: 905, s: 1.75, face: -1, a: 0.3, b: 0.9 });
           }}
         />
       )}
       {state === "morning" && (
         <>
-          {([[-0.9, 0.5, 0.5], [-0.35, 0.95, -0.35], [1.95, 0.05, 1.25]] as const).map(([x, z, a], i) => <mesh key={i} position={[x, 0.035, z]} rotation={[Math.PI / 2, 0, a]}><cylinderGeometry args={[0.018, 0.026, 1.25, 8]} />{flat("#8A6A40")}</mesh>)}
+          {/* what the night left: the betel leaves of the two tests. The court heard of fists and heels, never of sticks. */}
+          {([[-0.9, 0.5, 0.5, 1], [-0.42, 0.98, -0.6, 0.8], [-0.62, 0.72, 2.2, 0.7], [1.9, 0.1, 1.25, 0.9]] as const).map(([x, z, a, k], i) => (
+            <mesh key={i} position={[x, 0.03, z]} rotation={[-Math.PI / 2 + 0.12, 0.1, a]} scale={0.17 * k}><shapeGeometry args={[LEAF, 24]} />{flat("#4C5A2A")}</mesh>
+          ))}
           <mesh position={[0.15, 0.05, -0.45]} rotation={[-0.1, 0.4, 0]} scale={[0.52, 0.05, 0.24]}><sphereGeometry args={[1, 26, 14]} />{flat("#8C7A62")}</mesh>
           <Mist t={t} color="#FFC48C" n={7} y={0.4} spread={3} z0={-1} z1={-2.3} size={2.4} opacity={0.06 * dawn} />
         </>
@@ -475,8 +489,8 @@ const Hut = ({ at, turn = 0, s = 1, lit = 0, t = 0, seed = 1, inside = false }: 
               <WallShadows at={[0.1, 0.86, 1.83]} size={[3.4, 1.7]} k={0.9} blur={5} draw={(g) => {
                 g.beginPath(); g.rect(53, 0, 286, 512); g.rect(685, 60, 256, 214); g.clip();
                 const m = 0.5 + 0.5 * Math.sin(t * 0.5);
-                shadowOf(g, 520, { x: 150 + 60 * m, s: 2.1, face: 1, b: 1.1 + 1.7 * swing(t, 0.4), a: 0.4, stick: 70 });
-                shadowOf(g, 560, { x: 790 - 40 * m, s: 2.2, face: -1, b: 1.0 + 1.6 * swing(t, 1.7, 3.1), a: 0.4, stick: 66 });
+                shadowOf(g, 520, { x: 150 + 60 * m, s: 2.1, face: 1, b: 1.1 + 1.7 * swing(t, 0.4), a: 0.4 });
+                shadowOf(g, 560, { x: 790 - 40 * m, s: 2.2, face: -1, b: 1.0 + 1.6 * swing(t, 1.7, 3.1), a: 0.4 });
               }} />
             )}
             <pointLight position={[-0.7, 0.9, 3]} color="#FF9A45" intensity={16 * lit * flicker(t)} distance={14} decay={1.7} />
@@ -561,7 +575,7 @@ export const Village = ({ shot, t, dur }: SetProps) => {
       {([[-7, -34, 7], [16, -38, 8], [-28, -30, 7.5], [34, -30, 7]] as const).map(([x, z, r]) => <mesh key={x} position={[x, 1.5, z]} scale={[r, r * 0.55, 4]}><sphereGeometry args={[1, 18, 12]} />{flat(day ? "#20130C" : "#081113")}</mesh>)}
       {state === "arrive" && [0, 1, 2, 3].map((i) => {
         const z = mix(15.5, 5.2, walk) + i * 1.25 + (i === 2 ? 0.5 : 0);
-        return <Person key={i} at={[-1.55 + (i % 2 ? 0.55 : -0.25) + 0.05 * (z - 5), 0.03 * Math.abs(Math.sin(t * 4.4 + i * 1.7)), z]} turn={Math.PI - 0.05} s={i === 3 ? 0.93 : 1} dress={i === 3 ? { skirt: "#3C100D", top: "#54201A" } : MEN} bun={i === 3 ? "back" : "top"} stick={i === 0 ? 1.2 : 0} up={[0.12 + 0.2 * Math.sin(t * 4.4 + i), i === 0 ? 0.6 : 0.12 - 0.2 * Math.sin(t * 4.4 + i)]} />;
+        return <Person key={i} at={[-1.55 + (i % 2 ? 0.55 : -0.25) + 0.05 * (z - 5), 0.03 * Math.abs(Math.sin(t * 4.4 + i * 1.7)), z]} turn={Math.PI - 0.05} s={i === 3 ? 0.93 : 1} dress={i === 3 ? { skirt: "#3C100D", top: "#54201A" } : MEN} bun={i === 3 ? "back" : "top"} up={[0.12 + 0.2 * Math.sin(t * 4.4 + i), 0.12 - 0.2 * Math.sin(t * 4.4 + i)]} />;
       })}
       <Mist t={t} color={day ? "#FFB070" : dawn > 0.4 ? "#FFC8A0" : "#7FB0BC"} n={14} y={0.6} spread={24} z0={0} z1={-32} size={11} opacity={day ? 0.09 : 0.07 + 0.07 * dawn} />
     </>
@@ -574,13 +588,7 @@ export const Village = ({ shot, t, dur }: SetProps) => {
 export const Betel = ({ shot, t }: SetProps) => {
   const k = shot.eventAt === undefined ? 0 : ramp(t, shot.eventAt, 1.1, INOUT);
   const { geo, veins, back } = useMemo(() => {
-    const s = new THREE.Shape();
-    s.moveTo(0, -0.62);
-    s.bezierCurveTo(-0.16, -0.95, -0.72, -0.86, -0.74, -0.3);
-    s.bezierCurveTo(-0.76, 0.22, -0.3, 0.52, 0, 1.12);
-    s.bezierCurveTo(0.3, 0.52, 0.76, 0.22, 0.74, -0.3);
-    s.bezierCurveTo(0.72, -0.86, 0.16, -0.95, 0, -0.62);
-    const outline = s.getPoints(40);
+    const outline = LEAF.getPoints(40);
     // a fan of small triangles, so the leaf can bend
     const rings = 14, pos: number[] = [], uv: number[] = [], idx: number[] = [], n = outline.length;
     for (let r = 0; r <= rings; r++) for (const p of outline) {
@@ -619,7 +627,7 @@ export const Betel = ({ shot, t }: SetProps) => {
       <hemisphereLight args={["#D9A070", "#1A0806", 0.55]} />
       <directionalLight position={[-3, 4.5, -2.5]} color="#FFE2B8" intensity={2.4} />
       <directionalLight position={[3, 2, 3]} color="#A6D8CE" intensity={0.7} />
-      <mesh rotation={[-Math.PI / 2, 0, 0]}><planeGeometry args={[30, 30]} /><meshStandardMaterial color="#190504" roughness={0.6} metalness={0.05} /></mesh>
+      <mesh rotation={[-Math.PI / 2, 0, 0]}><planeGeometry args={[30, 30]} /><meshLambertMaterial color="#1C0604" /></mesh>
       <group position={[0, 0.03, 0]}>
         <mesh><cylinderGeometry args={[1.5, 1.35, 0.07, 80]} />{flat("#5E130C", 0.32)}</mesh>
         {[1.47, 1.18, 1.12].map((r) => <mesh key={r} position={[0, 0.04, 0]} rotation={[Math.PI / 2, 0, 0]}><torusGeometry args={[r, 0.012, 8, 100]} />{flat("#D9A03A", 0.35)}</mesh>)}

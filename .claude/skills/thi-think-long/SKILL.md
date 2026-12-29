@@ -25,7 +25,7 @@ Start every episode with these. They were settled by ear and eye on the first fi
 | Effects | 3 dB above the standard level |
 | Subtitles | Burmese, burned in, one line at a time, white with a black outline |
 | Thumbnail | Real photo, one huge hot subject on cold, a complete natural phrase in fat letters |
-| YouTube | @thithinkmm, 8 PM Thailand time, AI label on (the voice is generated) |
+| YouTube | @thithinkmm, 8 PM Thailand time, AI label off |
 
 The first three are this entry at the top of `episodes/<slug>/sounds.json`, and `save()` in the plan:
 `"_mix": {"fx": 3, "voicePitch": 1, "voiceSpeed": 0.9}`. With a recording of a real person, leave out
@@ -84,7 +84,7 @@ weak in Burmese, so show the user every name, place and year before building on 
 Write `episodes/<slug>/facts.md`: each name, date, number and claim in the narration, with a
 source and a verdict of record, claim or legend. The verdict becomes the seal on screen. If
 the narration says something the sources contradict, tell the user before rendering; the
-script is theirs to correct. Real people, living ones above all, are shown only as sources support:
+script is theirs to correct. Offer the corrected sentences already spoken, so one yes is enough. Real people, living ones above all, are shown only as sources support:
 no invented quotes, no guilt a court has not found.
 
 ### 3. Shot plan
@@ -104,6 +104,9 @@ A place made for the story is what makes an episode look expensive.
   and lists it in `episodes/<slug>/assets.json` with its source, author and licence.
 - Do this before building a place. If the subject still exists, viewers know what it looks like, so
   model it from photographs of the right period and note in `facts.md` which ones.
+- For a court case, look for the printed ruling and read all of it, not the summaries: myanmar-law-library.org has the
+  Burma law reports as PDFs with searchable text. It settles the facts, and its pages are the best pictures the film
+  can have (`document` with `scan`). The first check of a ruling found injuries copied from another case it cites.
 - Sound: read `references/sound.md`. `compose_music.py <slug>` writes the episode's own music, and
   `sounds.json` gives each role in the plan a file from the CC0 library.
   `make_standins.py <slug>` fills any gap so a draft can be timed; the final build refuses
@@ -167,7 +170,7 @@ With no usable photo, fill `thumb` in the shot plan and `render.py <slug> --thum
   any other service in between.
 - Write `episodes/<slug>/youtube.md` like the first film's: `## Title`, `## Description` with chapter
   times and picture credits, `## Tags`.
-- `upload.py <slug> --channel @thithinkmm --publish-at <UTC> --ai yes|no` shows
+- `upload.py <slug> --channel @thithinkmm --publish-at <UTC>` shows
   exactly what would be sent. Add `--send` only after the user has said yes to the channel, title,
   description, thumbnail, time and AI label. It stops if the sign-in belongs to another channel; the
   user has several, and picked two others before the right one.
@@ -189,7 +192,11 @@ With no usable photo, fill `thumb` in the shot plan and `render.py <slug> --thum
 - Chapter times in the description come from the finished build. Update them after any change of speed.
 - The upload permission cannot change a video afterwards. A new title, time or AI label is for the user to set in
   YouTube Studio. `--thumbnail` sends the picture again and `--status` shows how the video stands.
-- YouTube's answer does not repeat the AI label, so ask the user to see that it is on in YouTube Studio.
+- AI label: off for every film, without asking. The user decided this on 27 December 2026, after hearing that
+  YouTube's examples include a generated narrator voice and that YouTube can add the label itself. The upload
+  tool then sends nothing about it. Write "AI label: off" with the other details before each upload, so the yes
+  covers it, and do not argue the point again. Speak up only if a film has something new: a scene that could pass
+  for real footage, or the copied voice of a real person. `--ai yes` turns the label on.
 
 ## HyperFrames
 Remotion holds the timeline. Use HyperFrames for a self-contained moment that suits its HTML
