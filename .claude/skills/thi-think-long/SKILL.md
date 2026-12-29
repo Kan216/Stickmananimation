@@ -167,14 +167,19 @@ With no usable photo, fill `thumb` in the shot plan and `render.py <slug> --thum
   any other service in between.
 - Write `episodes/<slug>/youtube.md` like the first film's: `## Title`, `## Description` with chapter
   times and picture credits, `## Tags`.
-- `upload.py <slug> --channel @thithinkmm --secret <client json> --publish-at <UTC> --ai yes|no` shows
+- `upload.py <slug> --channel @thithinkmm --publish-at <UTC> --ai yes|no` shows
   exactly what would be sent. Add `--send` only after the user has said yes to the channel, title,
   description, thumbnail, time and AI label. It stops if the sign-in belongs to another channel; the
   user has several, and picked two others before the right one.
-- The sign-in lasts 7 days and is not kept between sessions. `sign_in.py --secret <client json>` prints a
-  link; the user picks the channel and pastes back the address of the last page, and `--address` finishes
-  it. In a new session ask the user to send the client JSON file again. Tell them the channel name it prints.
-  It is stored apart from the stickman channel's sign-in. Never repeat or commit the JSON or the token.
+- The user wants to upload from any session without sending the client JSON again. `google_client.py`
+  explains where the client and the sign-in are kept. First look at `get_environment`: a network secret for
+  `oauth2.googleapis.com` means that the client is saved, and `YOUTUBE_CLIENT_ID` holds its id. If it is
+  missing, ask for it with `request_credential` (type basic: client id and client secret), not for the file.
+- `sign_in.py` prints a link; the user picks the channel and pastes back the address of the last page, and
+  `--address` finishes it. Tell them the channel name it prints. This is needed once a session, unless the
+  user has saved the sign-in themselves as `THITHINK_YOUTUBE_SIGNIN`. It lasts 7 days while the Google app is
+  in testing. It is stored apart from the stickman channel's sign-in. Never repeat or commit the client's
+  secret or the token.
 - A channel without a confirmed phone number (youtube.com/verify) cannot have its own thumbnails.
 - Show the title (100 characters at most, counted), description with the credits from
   `public/mystery/<slug>/credits.txt`, tags, thumbnail and time, and wait for a yes before every upload.

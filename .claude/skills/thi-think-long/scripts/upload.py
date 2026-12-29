@@ -1,19 +1,20 @@
 # Uploads a finished episode to the mystery channel, private until its publish time.
-#   python3 .claude/skills/thi-think-long/scripts/upload.py <slug> --channel @handle --secret <client json> \
+#   python3 .claude/skills/thi-think-long/scripts/upload.py <slug> --channel @handle \
 #       --publish-at 2026-12-27T13:00:00Z --ai yes            shows what would be sent, and sends nothing
 #   ... --send                                                uploads; only after the user has said yes to all of it
-#   upload.py <slug> --channel @handle --secret <client json> --status       how the uploaded video stands
-#   upload.py <slug> --channel @handle --secret <client json> --thumbnail    sends the approved picture again
+#   upload.py <slug> --channel @handle --status       how the uploaded video stands
+#   upload.py <slug> --channel @handle --thumbnail    sends the approved picture again
 #
 # Title, description and tags come from episodes/<slug>/youtube.md, the picture from
 # out/mystery/<slug>/thumbnail.png. It stops if the sign-in belongs to another channel.
+# The Google client and the sign-in come from the environment or from files: see google_client.py.
 import argparse, datetime, json, os, re, sys, time, urllib.error, urllib.parse, urllib.request
+from google_client import Client, add_arguments
 
 ap = argparse.ArgumentParser()
 ap.add_argument('slug')
 ap.add_argument('--channel', required=True, help='handle the sign-in must belong to')
-ap.add_argument('--secret', required=True)
-ap.add_argument('--token', default='/root/.config/burmese-mystery-youtube/token.json')
+add_arguments(ap)
 ap.add_argument('--publish-at', default='', help='UTC, ending in Z')
 ap.add_argument('--ai', choices=['yes', 'no'], help="the user's answer on YouTube's altered or synthetic content label")
 ap.add_argument('--send', action='store_true')
@@ -28,8 +29,7 @@ out = f'out/mystery/{a.slug}'
 video, picture, receipt = f'{out}/{a.slug}.mp4', f'{out}/thumbnail.png', f'{out}/uploaded.json'
 notes = open(f'episodes/{a.slug}/youtube.md', encoding='utf-8').read()
 part = lambda name: re.search(rf'^## {name}\n(.*?)(?=^## |\Z)', notes, re.M | re.S)[1].strip()
-client = json.load(open(a.secret))
-client = client.get('web') or client['installed']
+client = Client(a)
 
 
 def call(url, data=None, method=None, **headers):
@@ -37,9 +37,7 @@ def call(url, data=None, method=None, **headers):
 
 
 def token():
-    form = {'client_id': client['client_id'], 'client_secret': client['client_secret'], 'grant_type': 'refresh_token',
-            'refresh_token': json.load(open(a.token))['refresh_token']}
-    return 'Bearer ' + json.load(call(client['token_uri'], urllib.parse.urlencode(form).encode()))['access_token']
+    return 'Bearer ' + client.access_token()
 
 
 key = token()
