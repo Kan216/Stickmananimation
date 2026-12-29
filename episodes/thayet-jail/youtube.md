@@ -1,6 +1,6 @@
 # YouTube: Thayetmyo jail, 1881
 
-The user approved the title, description, and tags; AI label off, as for every new film. Tuesday 29 December 2026, 8 PM Thailand time, passed before the sign-in was ready: ask for a new time. Not uploaded yet.
+The user approved the title, description, and tags; AI label off, as for every new film. Uploaded 29 December 2026: https://youtu.be/FRwMorPrYoU, public at 9:30 PM Thailand time (14:30 UTC) the same day.
 Thumbnail: the user chose C, the jail well (`python3 episodes/thayet-jail/thumbs.py frames`, then `C`, copied to `thumbnail.png`).
 
 ## Title
