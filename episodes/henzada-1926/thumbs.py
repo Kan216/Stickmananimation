@@ -4,7 +4,7 @@ import sys; sys.path.insert(0, '.claude/skills/thi-think-long/scripts')
 from thumb_kit import *
 kit = Kit('henzada-1926')
 if 'frames' in sys.argv:
-    kit.frames(('attack','f08',3.2,still([3.4,1.9,2.4],[.2,3.0,-4],eventAt=1.3)), ('file','b06',4,still([-.35,2.0,1.75],[-1.05,.1,-.05],eventAt=50,tone='warm')),
+    kit.frames(('attack','f08',3.2,still([3.4,1.9,2.4],[.2,3.0,-4],eventAt=1.3)), ('file','b06',4,still([-.35,2.0,1.75],[-1.05,.1,-.05],state='file',eventAt=50,tone='warm')),
                ('gang','g03',4.5,still([-1.2,1.0,-3.0],[-2.6,1.75,-9])))
     raise SystemExit
 
