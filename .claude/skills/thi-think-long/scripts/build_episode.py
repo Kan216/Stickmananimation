@@ -225,6 +225,7 @@ def subtitle_lines(s):
                 cost += -0.5 * (words[j - 1][-1] in '၊။?') - 0.5 * paused[j] + 2 * bool(re.search('[၀-၉]$', words[j - 1])) + words[j].startswith('ကျော်')
                 before = ' '.join(words[:j])
                 cost += 2 * bool(re.search('(တန်|နှစ်|ပေ|ကြေး|ဂဏန်း)$', before) and re.match('[၀-၉]', words[j]))  # "90" stays with "tons"
+                cost += 2 * bool(re.search('[A-Za-z]$', words[j - 1]) and re.match('[A-Za-z]', words[j]))  # an English name or title stays whole
                 cost += 2 * (before.count('“') > before.count('”')) + bool(re.search('[’”]$', before))  # a quotation stays whole
             if j not in best or cost < best[j][0]:
                 best[j] = (cost, i)

@@ -68,5 +68,10 @@
   "source": "https://archive.org/details/government-of-burma-report-on-the-police-administration-of-burma-1920 (p. 14)",
   "author": "Government of Burma, Report on the Police Administration of Burma for the Year 1920, Rangoon 1921",
   "licence": "Public domain"
+ },
+ "title-sting.mp4": {
+  "source": "made with title_sting.py",
+  "author": "this channel",
+  "licence": "own work"
  }
 }

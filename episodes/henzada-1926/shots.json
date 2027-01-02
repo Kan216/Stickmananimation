@@ -1,0 +1,4756 @@
+{
+ "title": "ဟင်္သာတ \"လူသတ်ဇုန်\" ၁၉၂၆ | ရဲက သိရက်နဲ့ ဘာလို့ မဖမ်းနိုင်ခဲ့တာလဲ",
+ "burnCaptions": true,
+ "shots": [
+  {
+   "id": "a01",
+   "say": 0,
+   "part": [
+    0,
+    0.45
+   ],
+   "type": "world",
+   "set": "court",
+   "state": "bench",
+   "in": "dip",
+   "tone": "cold",
+   "camera": {
+    "from": [
+     2.6,
+     1.9,
+     9
+    ],
+    "to": [
+     1.9,
+     2,
+     8
+    ],
+    "look": [
+     -0.2,
+     2.1,
+     -3
+    ]
+   },
+   "sequence": "open",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "court-room",
+     "at": 0
+    },
+    {
+     "role": "bell-toll",
+     "at": 0.4,
+     "gain": -5
+    }
+   ]
+  },
+  {
+   "id": "a02",
+   "say": 0,
+   "part": [
+    0.45,
+    1
+   ],
+   "type": "world",
+   "set": "court",
+   "state": "box",
+   "in": "cut",
+   "tone": "cold",
+   "camera": {
+    "from": [
+     3.4,
+     1.6,
+     5.4
+    ],
+    "to": [
+     2.9,
+     1.6,
+     4.6
+    ],
+    "look": [
+     0.6,
+     1.9,
+     -4
+    ]
+   },
+   "sequence": "open",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "court-room",
+     "at": 0
+    },
+    {
+     "role": "heart",
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "id": "a03",
+   "say": 1,
+   "part": [
+    0,
+    0.42
+   ],
+   "type": "world",
+   "set": "court",
+   "state": "attack",
+   "in": "cut",
+   "tone": "cold",
+   "camera": {
+    "from": [
+     -2.6,
+     1.8,
+     6
+    ],
+    "to": [
+     -2.2,
+     1.8,
+     5.4
+    ],
+    "look": [
+     1.6,
+     3,
+     -4
+    ]
+   },
+   "eventAt": 1.1,
+   "sequence": "open",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "court-room",
+     "at": 0
+    },
+    {
+     "role": "cell-door",
+     "at": 1.0
+    },
+    {
+     "role": "floor-steps",
+     "at": 1.5
+    },
+    {
+     "role": "sub-hit",
+     "at": 2.1,
+     "gain": -2
+    }
+   ]
+  },
+  {
+   "id": "a04",
+   "say": 1,
+   "part": [
+    0.42,
+    0.74
+   ],
+   "type": "world",
+   "set": "outpost",
+   "state": "desk",
+   "in": "cut",
+   "tone": "warm",
+   "camera": {
+    "from": [
+     1.9,
+     1.8,
+     2.9
+    ],
+    "to": [
+     1.5,
+     1.7,
+     2.2
+    ],
+    "look": [
+     -0.1,
+     1.3,
+     -2.4
+    ]
+   },
+   "sequence": "open",
+   "text": [
+    {
+     "text": "ကိုလိုနီ အရာရှိရဲ့ ရေးသားချက်",
+     "at": "@ကိုလိုနီ-0.1"
+    }
+   ],
+   "textPos": "upper-left",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "room",
+     "at": 0
+    },
+    {
+     "role": "pen",
+     "at": 0.2
+    }
+   ]
+  },
+  {
+   "id": "a05",
+   "say": 1,
+   "part": [
+    0.74,
+    1
+   ],
+   "type": "kinetic",
+   "in": "cut",
+   "tone": "cold",
+   "lines": [
+    [
+     {
+      "text": "ခင်ဗျား",
+      "at": 0.1
+     }
+    ],
+    [
+     {
+      "text": "ယုံနိုင်ပါ့မလား?",
+      "at": "@ယုံနိုင်-0.1",
+      "hot": true
+     }
+    ]
+   ],
+   "sfx": [
+    {
+     "role": "sub-hit",
+     "at": "@ယုံနိုင်-0.1",
+     "gain": -2
+    }
+   ]
+  },
+  {
+   "id": "a06",
+   "say": 2,
+   "type": "world",
+   "set": "records",
+   "state": "shelves",
+   "in": "cut",
+   "tone": "warm",
+   "camera": {
+    "from": [
+     0.9,
+     1.2,
+     4.6
+    ],
+    "to": [
+     0.6,
+     1.3,
+     1.4
+    ],
+    "look": [
+     -0.2,
+     2.2,
+     -12
+    ]
+   },
+   "text": [
+    {
+     "text": "ရုပ်ရှင်ဇာတ်လမ်း မဟုတ်ဘူး",
+     "at": "@ရုပ်ရှင်-0.1",
+     "hot": true
+    }
+   ],
+   "textPos": "upper-left",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "room",
+     "at": 0
+    }
+   ]
+  },
+  {
+   "id": "b01",
+   "say": 3,
+   "part": [
+    0,
+    0.4
+   ],
+   "type": "map",
+   "from": [
+    88,
+    9,
+    105,
+    29
+   ],
+   "to": [
+    93.4,
+    15.6,
+    98.4,
+    19.6
+   ],
+   "in": "whip",
+   "tone": "cold",
+   "evidence": "record",
+   "rivers": [
+    [
+     [
+      97.35,
+      25.4
+     ],
+     [
+      97.2,
+      24.8
+     ],
+     [
+      97.25,
+      24.3
+     ],
+     [
+      96.85,
+      24.22
+     ],
+     [
+      96.35,
+      24.1
+     ],
+     [
+      96.1,
+      23.75
+     ],
+     [
+      95.98,
+      23.3
+     ],
+     [
+      96.0,
+      22.75
+     ],
+     [
+      95.97,
+      22.5
+     ],
+     [
+      95.98,
+      22.3
+     ],
+     [
+      96.03,
+      22.15
+     ],
+     [
+      96.047,
+      22.05
+     ],
+     [
+      96.055,
+      21.98
+     ],
+     [
+      96.03,
+      21.91
+     ],
+     [
+      95.99,
+      21.873
+     ],
+     [
+      95.93,
+      21.862
+     ],
+     [
+      95.82,
+      21.87
+     ],
+     [
+      95.65,
+      21.85
+     ],
+     [
+      95.45,
+      21.75
+     ],
+     [
+      95.25,
+      21.55
+     ],
+     [
+      95.12,
+      21.35
+     ],
+     [
+      94.95,
+      21.15
+     ],
+     [
+      94.85,
+      20.9
+     ],
+     [
+      94.83,
+      20.5
+     ],
+     [
+      94.95,
+      20.1
+     ],
+     [
+      95.1,
+      19.6
+     ],
+     [
+      95.19,
+      19.32
+     ],
+     [
+      95.22,
+      19.1
+     ],
+     [
+      95.2,
+      18.8
+     ],
+     [
+      95.25,
+      18.5
+     ],
+     [
+      95.3,
+      18.1
+     ],
+     [
+      95.52,
+      17.7
+     ],
+     [
+      95.4,
+      17.2
+     ],
+     [
+      95.0,
+      16.6
+     ],
+     [
+      94.9,
+      16.0
+     ]
+    ]
+   ],
+   "pins": [
+    {
+     "lon": 95.46,
+     "lat": 17.65,
+     "label": "ဟင်္သာတ",
+     "at": 1.9,
+     "side": "left",
+     "hot": true
+    },
+    {
+     "lon": 96.16,
+     "lat": 16.8,
+     "label": "ရန်ကုန်",
+     "at": 1.1,
+     "side": "right"
+    }
+   ],
+   "sfx": [
+    {
+     "role": "whoosh",
+     "at": 0.1
+    },
+    {
+     "role": "low-pulse",
+     "at": 1.9
+    }
+   ]
+  },
+  {
+   "id": "b02",
+   "say": 3,
+   "part": [
+    0.4,
+    0.7
+   ],
+   "type": "kinetic",
+   "in": "cut",
+   "tone": "cold",
+   "lines": [
+    [
+     {
+      "text": "ဟင်္သာတရဲ့",
+      "at": 0.1
+     }
+    ],
+    [
+     {
+      "text": "\"လူသတ်ဇုန်\"",
+      "at": "@လူသတ်ဇုန်-0.1",
+      "hot": true
+     }
+    ]
+   ],
+   "hush": 0.3,
+   "sfx": [
+    {
+     "role": "sub-hit",
+     "at": "@လူသတ်ဇုန်-0.1"
+    }
+   ]
+  },
+  {
+   "id": "b03",
+   "say": 3,
+   "part": [
+    0.7,
+    1
+   ],
+   "type": "photo",
+   "src": "mystery/henzada-1926/dry-village.jpg",
+   "credit": "ဓာတ်ပုံ Ferrars · ၁၉၀၀",
+   "mode": "full",
+   "focus": [
+    0.42,
+    0.6
+   ],
+   "zoom": [
+    1.05,
+    1.18
+   ],
+   "in": "cut",
+   "tone": "warm",
+   "sfx": [
+    {
+     "role": "birds",
+     "at": 0,
+     "gain": -3
+    }
+   ]
+  },
+  {
+   "id": "b04",
+   "say": 4,
+   "part": [
+    0,
+    0.5
+   ],
+   "type": "world",
+   "set": "records",
+   "state": "stack",
+   "in": "cut",
+   "tone": "cold",
+   "camera": {
+    "from": [
+     1.4,
+     2,
+     3.9
+    ],
+    "to": [
+     1,
+     1.8,
+     3.2
+    ],
+    "look": [
+     -0.1,
+     0.6,
+     -0.3
+    ]
+   },
+   "rise": [
+    0,
+    1
+   ],
+   "evidence": "record",
+   "sequence": "files",
+   "text": [
+    {
+     "text": "လူသတ်မှု ၅၀ ကျော်",
+     "at": "@၅၀-0.2",
+     "hot": true
+    }
+   ],
+   "textPos": "upper-left",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "room",
+     "at": 0
+    },
+    {
+     "role": "card-place",
+     "at": 0.5
+    },
+    {
+     "role": "card-place",
+     "at": 1.2
+    },
+    {
+     "role": "card-place",
+     "at": 1.9
+    }
+   ]
+  },
+  {
+   "id": "b05",
+   "say": 4,
+   "part": [
+    0.5,
+    1
+   ],
+   "type": "world",
+   "set": "delta",
+   "state": "gang",
+   "in": "cut",
+   "tone": "cold",
+   "sequence": "files",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "night-insects",
+     "at": 0,
+     "gain": -3
+    },
+    {
+     "role": "dogs-far",
+     "at": 0.5,
+     "gain": -2
+    }
+   ]
+  },
+  {
+   "id": "b06",
+   "say": 5,
+   "type": "world",
+   "set": "records",
+   "state": "stamp",
+   "in": "cut",
+   "tone": "cold",
+   "camera": {
+    "from": [
+     0.9,
+     2.6,
+     2.6
+    ],
+    "to": [
+     0.6,
+     2.3,
+     2.1
+    ],
+    "look": [
+     -0.05,
+     0.3,
+     0.1
+    ]
+   },
+   "eventAt": "@တရားခံမပေါ်သေး",
+   "evidence": "record",
+   "hush": 0.3,
+   "sequence": "files",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "room",
+     "at": 0
+    },
+    {
+     "role": "seal",
+     "at": "@တရားခံမပေါ်သေး"
+    },
+    {
+     "role": "sub-hit",
+     "at": "@တရားခံမပေါ်သေး",
+     "gain": -3
+    }
+   ]
+  },
+  {
+   "id": "b07",
+   "say": 6,
+   "type": "kinetic",
+   "in": "cut",
+   "tone": "cold",
+   "lines": [
+    [
+     {
+      "text": "တကယ့်",
+      "at": 0.1
+     }
+    ],
+    [
+     {
+      "text": "လျှို့ဝှက်ချက်က...",
+      "at": "@လျှို့ဝှက်-0.1",
+      "hot": true
+     }
+    ]
+   ],
+   "sfx": [
+    {
+     "role": "tick",
+     "at": 0.1
+    }
+   ]
+  },
+  {
+   "id": "b08",
+   "say": 7,
+   "type": "world",
+   "set": "hamlet",
+   "state": "police",
+   "in": "cut",
+   "tone": "cold",
+   "camera": {
+    "from": [
+     1.9,
+     1.5,
+     5.6
+    ],
+    "to": [
+     1.5,
+     1.5,
+     4.2
+    ],
+    "look": [
+     -0.8,
+     1.6,
+     -9
+    ]
+   },
+   "evidence": "record",
+   "text": [
+    {
+     "text": "ရဲတွေ သိနေခဲ့တယ်",
+     "at": "@တကယ်သိ-0.3",
+     "hot": true
+    }
+   ],
+   "textPos": "upper-left",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "wind",
+     "at": 0,
+     "gain": -4
+    },
+    {
+     "role": "earth-steps",
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "id": "b09",
+   "say": 8,
+   "type": "kinetic",
+   "in": "cut",
+   "tone": "cold",
+   "lines": [
+    [
+     {
+      "text": "သိနေလျက်နဲ့",
+      "at": 0.1
+     }
+    ],
+    [
+     {
+      "text": "ဘာကြောင့်လဲ?",
+      "at": "@ဘာကြောင့်-0.1",
+      "hot": true
+     }
+    ]
+   ],
+   "hush": 0.3,
+   "sfx": [
+    {
+     "role": "sub-hit",
+     "at": "@ဘာကြောင့်-0.1"
+    }
+   ]
+  },
+  {
+   "id": "c01",
+   "say": 9,
+   "part": [
+    0,
+    0.64
+   ],
+   "type": "clip",
+   "src": "mystery/henzada-1926/title-sting.mp4",
+   "natural": true,
+   "credit": " ",
+   "in": "dip",
+   "hush": 0.5,
+   "sfx": [
+    {
+     "role": "whoosh",
+     "at": 1.2
+    },
+    {
+     "role": "bell-toll",
+     "at": 1.6
+    }
+   ]
+  },
+  {
+   "id": "c02",
+   "say": 9,
+   "part": [
+    0.64,
+    1
+   ],
+   "type": "photo",
+   "src": "mystery/henzada-1926/river-front.jpg",
+   "credit": "ဓာတ်ပုံ Ferrars · ၁၉၀၀",
+   "mode": "full",
+   "focus": [
+    0.4,
+    0.66
+   ],
+   "zoom": [
+    1.02,
+    1.12
+   ],
+   "in": "dip",
+   "tone": "warm",
+   "text": [
+    {
+     "text": "၁၉၂၀ ပြည့်လွန်နှစ်များ",
+     "at": 0.2
+    }
+   ],
+   "textPos": "upper-left",
+   "sfx": [
+    {
+     "role": "water",
+     "at": 0,
+     "gain": -2
+    }
+   ]
+  },
+  {
+   "id": "c03",
+   "say": 10,
+   "part": [
+    0,
+    0.36
+   ],
+   "type": "document",
+   "scan": "mystery/henzada-1926/map-1923.jpg",
+   "view": [
+    {
+     "x": 0.5,
+     "y": 0.45,
+     "wide": 0.72
+    },
+    {
+     "x": 0.58,
+     "y": 0.55,
+     "wide": 1.25
+    }
+   ],
+   "marks": [],
+   "credit": "ဟင်္သာတခရိုင်မြေပုံ · ၁၉၂၃",
+   "recreated": false,
+   "tone": "warm",
+   "in": "cut",
+   "evidence": "record",
+   "text": [
+    {
+     "text": "ဟင်္သာတခရိုင်",
+     "at": 1.2,
+     "hot": true
+    }
+   ],
+   "sfx": [
+    {
+     "role": "paper-slide",
+     "at": 0
+    }
+   ]
+  },
+  {
+   "id": "c04",
+   "say": 10,
+   "part": [
+    0.36,
+    0.68
+   ],
+   "type": "photo",
+   "src": "mystery/henzada-1926/reapers.jpg",
+   "credit": "ဓာတ်ပုံ Ferrars · ၁၉၀၀",
+   "mode": "full",
+   "focus": [
+    0.5,
+    0.68
+   ],
+   "zoom": [
+    1.04,
+    1.2
+   ],
+   "in": "cut",
+   "tone": "warm",
+   "evidence": "record",
+   "text": [
+    {
+     "text": "စပါး",
+     "at": "@စပါး-0.1",
+     "hot": true
+    }
+   ],
+   "textPos": "upper-left",
+   "sfx": [
+    {
+     "role": "birds",
+     "at": 0,
+     "gain": -3
+    }
+   ]
+  },
+  {
+   "id": "c05",
+   "say": 10,
+   "part": [
+    0.68,
+    1
+   ],
+   "type": "photo",
+   "src": "mystery/henzada-1926/harvest.jpg",
+   "credit": "ဓာတ်ပုံ Ferrars · ၁၉၀၀",
+   "mode": "full",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "in": "cut",
+   "tone": "warm",
+   "sfx": [
+    {
+     "role": "birds",
+     "at": 0,
+     "gain": -3
+    }
+   ]
+  },
+  {
+   "id": "c06",
+   "say": 11,
+   "type": "world",
+   "set": "delta",
+   "state": "field",
+   "in": "cut",
+   "tone": "warm",
+   "sequence": "delta",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "birds",
+     "at": 0,
+     "gain": -3
+    }
+   ]
+  },
+  {
+   "id": "c07",
+   "say": 12,
+   "part": [
+    0,
+    0.52
+   ],
+   "type": "world",
+   "set": "delta",
+   "state": "gang",
+   "in": "cut",
+   "tone": "cold",
+   "sequence": "delta",
+   "camera": {
+    "from": [
+     -0.4,
+     1,
+     5.2
+    ],
+    "to": [
+     -0.4,
+     1.1,
+     3.6
+    ],
+    "look": [
+     0.3,
+     1.7,
+     -16
+    ]
+   },
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "night-insects",
+     "at": 0,
+     "gain": -3
+    },
+    {
+     "role": "dogs-far",
+     "at": 0.4,
+     "gain": -2
+    }
+   ]
+  },
+  {
+   "id": "c08",
+   "say": 12,
+   "part": [
+    0.52,
+    1
+   ],
+   "type": "world",
+   "set": "hamlet",
+   "state": "ring",
+   "in": "cut",
+   "tone": "cold",
+   "sequence": "delta",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "wind",
+     "at": 0,
+     "gain": -4
+    },
+    {
+     "role": "low-pulse",
+     "at": 0.2
+    }
+   ]
+  },
+  {
+   "id": "c09",
+   "say": 13,
+   "part": [
+    0,
+    0.46
+   ],
+   "type": "map",
+   "from": [
+    84,
+    6,
+    110,
+    31
+   ],
+   "to": [
+    88,
+    9,
+    105,
+    29
+   ],
+   "in": "whip",
+   "tone": "cold",
+   "evidence": "record",
+   "rivers": [
+    [
+     [
+      97.35,
+      25.4
+     ],
+     [
+      97.2,
+      24.8
+     ],
+     [
+      97.25,
+      24.3
+     ],
+     [
+      96.85,
+      24.22
+     ],
+     [
+      96.35,
+      24.1
+     ],
+     [
+      96.1,
+      23.75
+     ],
+     [
+      95.98,
+      23.3
+     ],
+     [
+      96.0,
+      22.75
+     ],
+     [
+      95.97,
+      22.5
+     ],
+     [
+      95.98,
+      22.3
+     ],
+     [
+      96.03,
+      22.15
+     ],
+     [
+      96.047,
+      22.05
+     ],
+     [
+      96.055,
+      21.98
+     ],
+     [
+      96.03,
+      21.91
+     ],
+     [
+      95.99,
+      21.873
+     ],
+     [
+      95.93,
+      21.862
+     ],
+     [
+      95.82,
+      21.87
+     ],
+     [
+      95.65,
+      21.85
+     ],
+     [
+      95.45,
+      21.75
+     ],
+     [
+      95.25,
+      21.55
+     ],
+     [
+      95.12,
+      21.35
+     ],
+     [
+      94.95,
+      21.15
+     ],
+     [
+      94.85,
+      20.9
+     ],
+     [
+      94.83,
+      20.5
+     ],
+     [
+      94.95,
+      20.1
+     ],
+     [
+      95.1,
+      19.6
+     ],
+     [
+      95.19,
+      19.32
+     ],
+     [
+      95.22,
+      19.1
+     ],
+     [
+      95.2,
+      18.8
+     ],
+     [
+      95.25,
+      18.5
+     ],
+     [
+      95.3,
+      18.1
+     ],
+     [
+      95.52,
+      17.7
+     ],
+     [
+      95.4,
+      17.2
+     ],
+     [
+      95.0,
+      16.6
+     ],
+     [
+      94.9,
+      16.0
+     ]
+    ]
+   ],
+   "pins": [
+    {
+     "lon": 95.46,
+     "lat": 17.65,
+     "label": "ဟင်္သာတ",
+     "at": 2.2,
+     "side": "left"
+    }
+   ],
+   "text": [
+    {
+     "text": "၁၉၂၄ – ၁၉၂၅",
+     "at": 0.3,
+     "hot": true
+    }
+   ],
+   "textPos": "upper-left",
+   "sfx": [
+    {
+     "role": "whoosh",
+     "at": 0.1
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "say": 13,
+   "part": [
+    0.46,
+    0.78
+   ],
+   "type": "number",
+   "value": 1937,
+   "unit": "မှု",
+   "label": "မြန်မာတစ်ပြည်လုံးက လူသတ်မှု · ၂ နှစ်",
+   "tone": "cold",
+   "in": "cut",
+   "evidence": "record",
+   "sfx": [
+    {
+     "role": "sub-hit",
+     "at": 0.25,
+     "gain": -2
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "say": 13,
+   "part": [
+    0.78,
+    1
+   ],
+   "type": "world",
+   "set": "records",
+   "state": "shelves",
+   "in": "cut",
+   "tone": "warm",
+   "evidence": "record",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "room",
+     "at": 0
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "say": 14,
+   "type": "kinetic",
+   "in": "cut",
+   "tone": "cold",
+   "lines": [
+    [
+     {
+      "text": "တစ်နှစ်ကို",
+      "at": 0.1
+     }
+    ],
+    [
+     {
+      "text": "အမှု တစ်ထောင်နီးပါး",
+      "at": "@တစ်ထောင်-0.3",
+      "hot": true
+     }
+    ]
+   ],
+   "evidence": "record",
+   "sfx": [
+    {
+     "role": "low-pulse",
+     "at": "@တစ်ထောင်-0.3"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "say": 15,
+   "part": [
+    0,
+    0.34
+   ],
+   "type": "photo",
+   "src": "mystery/henzada-1926/approach.jpg",
+   "credit": "ဓာတ်ပုံ Ferrars · ၁၉၀၀",
+   "mode": "full",
+   "focus": [
+    0.55,
+    0.5
+   ],
+   "zoom": [
+    1.03,
+    1.16
+   ],
+   "in": "cut",
+   "tone": "warm",
+   "sfx": [
+    {
+     "role": "water",
+     "at": 0,
+     "gain": -4
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "say": 15,
+   "part": [
+    0.34,
+    0.66
+   ],
+   "type": "document",
+   "scan": "mystery/henzada-1926/report-p14.jpg",
+   "view": [
+    {
+     "x": 0.45,
+     "y": 0.74,
+     "wide": 1.3
+    },
+    {
+     "x": 0.46,
+     "y": 0.8,
+     "wide": 1.5
+    }
+   ],
+   "marks": [
+    {
+     "x": 0.53,
+     "y": 0.797,
+     "w": 0.243,
+     "h": 0.018,
+     "at": 0.5
+    },
+    {
+     "x": 0.138,
+     "y": 0.812,
+     "w": 0.43,
+     "h": 0.018,
+     "at": 1.1
+    }
+   ],
+   "credit": "မြန်မာပြည်ရဲ အစီရင်ခံစာ · ၁၉၂၀",
+   "recreated": false,
+   "tone": "warm",
+   "in": "cut",
+   "evidence": "record",
+   "text": [
+    {
+     "text": "၁၉၂၀ မှာကတည်းက",
+     "at": 0.2
+    },
+    {
+     "text": "လူသတ်မှု အများဆုံး ခရိုင်",
+     "at": 1.0,
+     "hot": true
+    }
+   ],
+   "sfx": [
+    {
+     "role": "paper-slide",
+     "at": 0
+    },
+    {
+     "role": "marker",
+     "at": 0.5
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "say": 15,
+   "part": [
+    0.66,
+    1
+   ],
+   "type": "kinetic",
+   "in": "cut",
+   "tone": "cold",
+   "lines": [
+    [
+     {
+      "text": "ဟင်္သာတ လူသတ်ဇုန်",
+      "at": 0.15,
+      "hot": true
+     }
+    ],
+    [
+     {
+      "text": "MURDER ZONE",
+      "at": "@Murder-0.1"
+     }
+    ]
+   ],
+   "hush": 0.3,
+   "sfx": [
+    {
+     "role": "sub-hit",
+     "at": 0.15
+    }
+   ]
+  },
+  {
+   "id": "d01",
+   "say": 16,
+   "part": [
+    0,
+    0.27
+   ],
+   "type": "chapter",
+   "number": "အခန်း ၁",
+   "title": "လျှို့ဝှက် ဖိုင်တွဲ",
+   "tone": "cold",
+   "in": "lantern",
+   "sfx": [
+    {
+     "role": "paper-unfold",
+     "at": 0.1
+    }
+   ]
+  },
+  {
+   "id": "d02",
+   "say": 16,
+   "part": [
+    0.27,
+    0.5
+   ],
+   "type": "world",
+   "set": "outpost",
+   "state": "day",
+   "in": "cut",
+   "tone": "warm",
+   "evidence": "record",
+   "sequence": "file",
+   "text": [
+    {
+     "text": "၁၉၂၆ စက်တင်ဘာ",
+     "at": 0.2
+    }
+   ],
+   "textPos": "upper-left",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "wind",
+     "at": 0,
+     "gain": -4
+    },
+    {
+     "role": "earth-steps",
+     "at": 0.4
+    }
+   ]
+  },
+  {
+   "id": "d03",
+   "say": 16,
+   "part": [
+    0.5,
+    0.72
+   ],
+   "type": "world",
+   "set": "outpost",
+   "state": "desk",
+   "in": "cut",
+   "tone": "warm",
+   "camera": {
+    "from": [
+     -1.9,
+     1.5,
+     2.4
+    ],
+    "to": [
+     -1.5,
+     1.5,
+     1.7
+    ],
+    "look": [
+     0.5,
+     1.3,
+     -2.4
+    ]
+   },
+   "evidence": "record",
+   "sequence": "file",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "room",
+     "at": 0
+    },
+    {
+     "role": "pen",
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "id": "d04",
+   "say": 16,
+   "part": [
+    0.72,
+    1
+   ],
+   "type": "world",
+   "set": "records",
+   "state": "file",
+   "in": "cut",
+   "tone": "warm",
+   "camera": {
+    "from": [
+     0.9,
+     2.6,
+     2.6
+    ],
+    "to": [
+     0.6,
+     2.3,
+     2.1
+    ],
+    "look": [
+     -0.15,
+     0.2,
+     0
+    ]
+   },
+   "evidence": "record",
+   "sequence": "file",
+   "text": [
+    {
+     "text": "\"ဟင်္သာတခရိုင် လူသတ်ဇုန်သမိုင်း\"",
+     "at": 0.3,
+     "hot": true
+    }
+   ],
+   "textPos": "upper-left",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "room",
+     "at": 0
+    },
+    {
+     "role": "paper-slide",
+     "at": 0.1
+    }
+   ]
+  },
+  {
+   "id": "d05",
+   "say": 17,
+   "part": [
+    0,
+    0.34
+   ],
+   "type": "world",
+   "set": "records",
+   "state": "shelves",
+   "in": "cut",
+   "tone": "warm",
+   "evidence": "record",
+   "sequence": "file",
+   "text": [
+    {
+     "text": "မြန်မာအမျိုးသား မော်ကွန်းတိုက်",
+     "at": "@မော်ကွန်း-0.6"
+    }
+   ],
+   "textPos": "upper-left",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "room",
+     "at": 0
+    }
+   ]
+  },
+  {
+   "id": "d06",
+   "say": 17,
+   "part": [
+    0.34,
+    0.66
+   ],
+   "type": "world",
+   "set": "records",
+   "state": "stack",
+   "in": "cut",
+   "tone": "warm",
+   "camera": {
+    "from": [
+     -2,
+     1.3,
+     3.6
+    ],
+    "to": [
+     -1.5,
+     1.3,
+     3
+    ],
+    "look": [
+     0,
+     0.7,
+     -0.3
+    ]
+   },
+   "rise": [
+    0.2,
+    1
+   ],
+   "evidence": "record",
+   "sequence": "file",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "room",
+     "at": 0
+    },
+    {
+     "role": "card-place",
+     "at": 0.4
+    },
+    {
+     "role": "card-place",
+     "at": 1.2
+    },
+    {
+     "role": "card-place",
+     "at": 2
+    }
+   ]
+  },
+  {
+   "id": "d07",
+   "say": 17,
+   "part": [
+    0.66,
+    1
+   ],
+   "type": "world",
+   "set": "delta",
+   "state": "gang",
+   "in": "cut",
+   "tone": "cold",
+   "camera": {
+    "from": [
+     -6,
+     4.6,
+     9
+    ],
+    "to": [
+     -4.6,
+     4.1,
+     6.6
+    ],
+    "look": [
+     2,
+     0.9,
+     -18
+    ]
+   },
+   "sequence": "file",
+   "text": [
+    {
+     "text": "လက်နက်ကိုင် ဓားပြဂိုဏ်းများ",
+     "at": 0.3
+    }
+   ],
+   "textPos": "upper-left",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "night-insects",
+     "at": 0,
+     "gain": -3
+    },
+    {
+     "role": "dogs-far",
+     "at": 0.8,
+     "gain": -3
+    }
+   ]
+  },
+  {
+   "id": "d08",
+   "say": 18,
+   "type": "kinetic",
+   "in": "cut",
+   "tone": "cold",
+   "lines": [
+    [
+     {
+      "text": "တကယ့်ပဟေဠိက",
+      "at": 0.2
+     }
+    ],
+    [
+     {
+      "text": "အဲ့ဒီမှာ စတာပဲ",
+      "at": 1.3,
+      "hot": true
+     }
+    ]
+   ],
+   "hush": 0.4,
+   "sfx": [
+    {
+     "role": "low-pulse",
+     "at": 1.3
+    }
+   ]
+  },
+  {
+   "id": "e01",
+   "say": 19,
+   "part": [
+    0,
+    0.45
+   ],
+   "type": "document",
+   "scan": "mystery/henzada-1926/report-p6.jpg",
+   "view": [
+    {
+     "x": 0.42,
+     "y": 0.55,
+     "wide": 1.25
+    },
+    {
+     "x": 0.45,
+     "y": 0.62,
+     "wide": 1.5
+    }
+   ],
+   "marks": [
+    {
+     "x": 0.318,
+     "y": 0.6085,
+     "w": 0.432,
+     "h": 0.019,
+     "at": 1.2
+    }
+   ],
+   "credit": "မြန်မာပြည်ရဲ အစီရင်ခံစာ · ၁၉၂၀",
+   "recreated": false,
+   "tone": "warm",
+   "in": "cut",
+   "evidence": "record",
+   "text": [
+    {
+     "text": "၁၉၂၀ အစီရင်ခံစာ",
+     "at": 0.2
+    },
+    {
+     "text": "၄ မှုမှာ ၃ မှု တရားခံမပေါ်",
+     "at": 1.2,
+     "hot": true
+    }
+   ],
+   "sfx": [
+    {
+     "role": "paper-slide",
+     "at": 0
+    },
+    {
+     "role": "marker",
+     "at": 1.2
+    }
+   ]
+  },
+  {
+   "id": "e02",
+   "say": 19,
+   "part": [
+    0.45,
+    1
+   ],
+   "type": "world",
+   "set": "records",
+   "state": "stamp",
+   "in": "cut",
+   "tone": "cold",
+   "camera": {
+    "from": [
+     0.9,
+     2.6,
+     2.6
+    ],
+    "to": [
+     0.6,
+     2.3,
+     2.1
+    ],
+    "look": [
+     -0.05,
+     0.3,
+     0.1
+    ]
+   },
+   "eventAt": "@Undetected",
+   "evidence": "record",
+   "text": [
+    {
+     "text": "တရားခံ မပေါ်သေး",
+     "at": "@တရားခံ-0.1",
+     "hot": true
+    }
+   ],
+   "textPos": "upper-left",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "room",
+     "at": 0
+    },
+    {
+     "role": "seal",
+     "at": "@Undetected"
+    },
+    {
+     "role": "sub-hit",
+     "at": "@Undetected",
+     "gain": -3
+    }
+   ]
+  },
+  {
+   "id": "e03",
+   "say": 20,
+   "part": [
+    0,
+    0.55
+   ],
+   "type": "world",
+   "set": "outpost",
+   "state": "desk",
+   "in": "cut",
+   "tone": "cold",
+   "camera": {
+    "from": [
+     1.9,
+     1.8,
+     2.9
+    ],
+    "to": [
+     1.5,
+     1.7,
+     2.2
+    ],
+    "look": [
+     -0.1,
+     1.3,
+     -2.4
+    ]
+   },
+   "evidence": "record",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "room",
+     "at": 0
+    },
+    {
+     "role": "page",
+     "at": 0.5
+    },
+    {
+     "role": "page",
+     "at": 2
+    }
+   ]
+  },
+  {
+   "id": "e04",
+   "say": 20,
+   "part": [
+    0.55,
+    1
+   ],
+   "type": "kinetic",
+   "in": "cut",
+   "tone": "cold",
+   "lines": [
+    [
+     {
+      "text": "ထူးဆန်းတဲ့",
+      "at": 0.1
+     }
+    ],
+    [
+     {
+      "text": "အမှန်တရား တစ်ခု",
+      "at": 0.8,
+      "hot": true
+     }
+    ]
+   ],
+   "sfx": [
+    {
+     "role": "low-pulse",
+     "at": 0.8
+    }
+   ]
+  },
+  {
+   "id": "e05",
+   "say": 21,
+   "type": "board",
+   "in": "cut",
+   "items": [
+    {
+     "id": "a",
+     "x": 0.27,
+     "y": 0.5,
+     "w": 640,
+     "title": "ရဲ",
+     "note": "အတွင်းရေး မှတ်ချက်",
+     "at": 0.1
+    },
+    {
+     "id": "b",
+     "x": 0.73,
+     "y": 0.5,
+     "w": 700,
+     "title": "လူသတ်သမား",
+     "note": "ဘယ်သူလဲ ဆိုတာ သိနေတယ်",
+     "at": "@ဘယ်သူ-0.1",
+     "hot": true
+    }
+   ],
+   "links": [
+    {
+     "a": "a",
+     "b": "b",
+     "at": "@သိနေ-0.2"
+    }
+   ],
+   "focus": [
+    {
+     "at": 0,
+     "x": 0.5,
+     "y": 0.52,
+     "zoom": 0.86
+    }
+   ],
+   "evidence": "record",
+   "sfx": [
+    {
+     "role": "card-place",
+     "at": 0.1
+    },
+    {
+     "role": "card-place",
+     "at": "@ဘယ်သူ-0.1"
+    }
+   ]
+  },
+  {
+   "id": "e06",
+   "say": 22,
+   "type": "world",
+   "set": "court",
+   "state": "bench",
+   "in": "cut",
+   "tone": "cold",
+   "camera": {
+    "from": [
+     -1.6,
+     1.9,
+     4.6
+    ],
+    "to": [
+     -1.2,
+     2,
+     3.4
+    ],
+    "look": [
+     -0.2,
+     2.2,
+     -4
+    ]
+   },
+   "sequence": "silent",
+   "text": [
+    {
+     "text": "တရားရုံးမှာ အပြစ်ပေးဖို့...",
+     "at": "@တရားရုံး-0.1"
+    }
+   ],
+   "textPos": "upper-left",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "court-room",
+     "at": 0
+    }
+   ]
+  },
+  {
+   "id": "e07",
+   "say": 23,
+   "type": "world",
+   "set": "outpost",
+   "state": "chair",
+   "in": "cut",
+   "tone": "cold",
+   "camera": {
+    "from": [
+     2.2,
+     1.8,
+     3.2
+    ],
+    "to": [
+     1.9,
+     1.7,
+     2.7
+    ],
+    "look": [
+     -0.2,
+     1.2,
+     -1.8
+    ]
+   },
+   "eventAt": -9,
+   "evidence": "record",
+   "sequence": "silent",
+   "text": [
+    {
+     "text": "သက်သေ မရှိဘူး",
+     "at": "@သက်သေ-0.1",
+     "hot": true
+    }
+   ],
+   "textPos": "upper-left",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "room",
+     "at": 0
+    },
+    {
+     "role": "low-pulse",
+     "at": "@သက်သေ-0.1"
+    }
+   ]
+  },
+  {
+   "id": "e08",
+   "say": 24,
+   "type": "world",
+   "set": "hamlet",
+   "state": "empty",
+   "in": "cut",
+   "tone": "warm",
+   "sequence": "silent",
+   "text": [
+    {
+     "text": "စဉ်းစားကြည့်ပါဦး...",
+     "at": 0.1
+    }
+   ],
+   "textPos": "upper-left",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "wind",
+     "at": 0,
+     "gain": -4
+    },
+    {
+     "role": "tick",
+     "at": 0.1
+    }
+   ]
+  },
+  {
+   "id": "e09",
+   "say": 25,
+   "part": [
+    0,
+    0.46
+   ],
+   "type": "world",
+   "set": "hamlet",
+   "state": "ring",
+   "in": "cut",
+   "tone": "warm",
+   "camera": {
+    "from": [
+     -1.6,
+     0.9,
+     6.4
+    ],
+    "to": [
+     -1,
+     1,
+     4.8
+    ],
+    "look": [
+     0.3,
+     1.8,
+     -10
+    ]
+   },
+   "sequence": "silent",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "wind",
+     "at": 0,
+     "gain": -4
+    },
+    {
+     "role": "crowd",
+     "at": 0,
+     "gain": -6
+    },
+    {
+     "role": "muffled-thud",
+     "at": 0.4,
+     "gain": -3
+    }
+   ]
+  },
+  {
+   "id": "e10",
+   "say": 25,
+   "part": [
+    0.46,
+    1
+   ],
+   "type": "world",
+   "set": "hamlet",
+   "state": "police",
+   "in": "cut",
+   "tone": "cold",
+   "sequence": "silent",
+   "text": [
+    {
+     "text": "တစ်ရွာလုံး နှုတ်ဆိတ်နေတယ်",
+     "at": "@နှုတ်ဆိတ်-0.3",
+     "hot": true
+    }
+   ],
+   "textPos": "upper-left",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "wind",
+     "at": 0,
+     "gain": -4
+    },
+    {
+     "role": "earth-steps",
+     "at": 0.2
+    }
+   ]
+  },
+  {
+   "id": "e11",
+   "say": 26,
+   "part": [
+    0,
+    0.3
+   ],
+   "type": "document",
+   "scan": "mystery/henzada-1926/report-p8.jpg",
+   "view": [
+    {
+     "x": 0.46,
+     "y": 0.86,
+     "wide": 1.3
+    },
+    {
+     "x": 0.46,
+     "y": 0.895,
+     "wide": 1.5
+    }
+   ],
+   "marks": [
+    {
+     "x": 0.25,
+     "y": 0.8965,
+     "w": 0.532,
+     "h": 0.0125,
+     "at": 0.5
+    },
+    {
+     "x": 0.14,
+     "y": 0.907,
+     "w": 0.272,
+     "h": 0.0125,
+     "at": 1.1
+    }
+   ],
+   "credit": "မြန်မာပြည်ရဲ အစီရင်ခံစာ · ၁၉၂၀",
+   "recreated": false,
+   "tone": "warm",
+   "in": "cut",
+   "evidence": "record",
+   "text": [
+    {
+     "text": "၁၉၂၀ အစီရင်ခံစာ",
+     "at": 0.2
+    },
+    {
+     "text": "ရွာသားတွေ ဖုံးထားတယ်",
+     "at": 0.5,
+     "hot": true
+    }
+   ],
+   "sfx": [
+    {
+     "role": "paper-slide",
+     "at": 0
+    },
+    {
+     "role": "marker",
+     "at": 0.5
+    }
+   ]
+  },
+  {
+   "id": "e12",
+   "say": 26,
+   "part": [
+    0.3,
+    1
+   ],
+   "type": "board",
+   "in": "cut",
+   "items": [
+    {
+     "id": "a",
+     "x": 0.27,
+     "y": 0.3,
+     "w": 760,
+     "title": "သက်သေဖျောက်ဖျက်မှု",
+     "note": "ဖုံးကွယ်ထားတယ်",
+     "at": 0.1
+    },
+    {
+     "id": "b",
+     "x": 0.73,
+     "y": 0.3,
+     "w": 760,
+     "title": "အမှုမတိုင်ရဲမှု",
+     "note": "လက်တုံ့ပြန်ခံရမှာ ကြောက်လို့",
+     "at": "@အမှုမတိုင်-0.3"
+    },
+    {
+     "id": "c",
+     "x": 0.5,
+     "y": 0.62,
+     "w": 760,
+     "title": "လာဘ်ထိုးမှု",
+     "note": "သက်သေတွေကို ငွေပေးတယ်",
+     "at": "@သက်သေတွေကို-0.1",
+     "hot": true
+    }
+   ],
+   "focus": [
+    {
+     "at": 0,
+     "x": 0.5,
+     "y": 0.52,
+     "zoom": 0.8
+    }
+   ],
+   "evidence": "record",
+   "sfx": [
+    {
+     "role": "card-place",
+     "at": 0.1
+    },
+    {
+     "role": "card-place",
+     "at": "@အမှုမတိုင်-0.3"
+    },
+    {
+     "role": "card-place",
+     "at": "@သက်သေတွေကို-0.1"
+    }
+   ]
+  },
+  {
+   "id": "f01",
+   "say": 27,
+   "part": [
+    0,
+    0.36
+   ],
+   "type": "kinetic",
+   "in": "cut",
+   "tone": "cold",
+   "lines": [
+    [
+     {
+      "text": "ဘယ်လောက်အထိ",
+      "at": 0.3
+     }
+    ],
+    [
+     {
+      "text": "ဆိုးရွားခဲ့သလဲ?",
+      "at": "@ဆိုးရွား-0.1",
+      "hot": true
+     }
+    ]
+   ],
+   "sfx": [
+    {
+     "role": "low-pulse",
+     "at": "@ဆိုးရွား-0.1"
+    }
+   ]
+  },
+  {
+   "id": "f02",
+   "say": 27,
+   "part": [
+    0.36,
+    1
+   ],
+   "type": "document",
+   "kind": "report",
+   "masthead": "Contemporary Review",
+   "date": "1939",
+   "headline": "Cleaning up Burma's Murder Zone",
+   "quote": "F. Bigg-Wither",
+   "mark": {
+    "text": "Bigg-Wither",
+    "at": "@ဘစ်ဂ်ဝစ်သာ"
+   },
+   "in": "cut",
+   "evidence": "record",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "paper-slide",
+     "at": 0
+    },
+    {
+     "role": "marker",
+     "at": "@ဘစ်ဂ်ဝစ်သာ"
+    }
+   ]
+  },
+  {
+   "id": "f03",
+   "say": 28,
+   "type": "world",
+   "set": "delta",
+   "state": "wide",
+   "in": "cut",
+   "tone": "cold",
+   "camera": {
+    "from": [
+     -6,
+     4.6,
+     9
+    ],
+    "to": [
+     -4.6,
+     4.1,
+     6.6
+    ],
+    "look": [
+     2,
+     0.9,
+     -18
+    ]
+   },
+   "text": [
+    {
+     "text": "ဘယ်နေရာ? ဘယ်နှစ်?",
+     "at": 0.2,
+     "hot": true
+    }
+   ],
+   "textPos": "upper-left",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "birds",
+     "at": 0,
+     "gain": -3
+    }
+   ]
+  },
+  {
+   "id": "f04",
+   "say": 29,
+   "type": "timeline",
+   "in": "cut",
+   "evidence": "record",
+   "events": [
+    {
+     "year": "၁၉၂၆",
+     "title": "လူသတ်ဇုန် ဖိုင်တွဲ",
+     "at": 0.2
+    },
+    {
+     "year": "၁၉၃၉",
+     "title": "ဆောင်းပါး",
+     "at": 1.0
+    },
+    {
+     "year": "၁၉၄၀",
+     "title": "ရဲအစီရင်ခံစာ · ဟင်္သာတ",
+     "at": "@၁၉၄၀-0.1",
+     "hot": true
+    }
+   ],
+   "sfx": [
+    {
+     "role": "low-pulse",
+     "at": 0.2
+    },
+    {
+     "role": "low-pulse",
+     "at": 1.0
+    },
+    {
+     "role": "low-pulse",
+     "at": "@၁၉၄၀-0.1"
+    }
+   ]
+  },
+  {
+   "id": "f05",
+   "say": 30,
+   "type": "world",
+   "set": "court",
+   "state": "bench",
+   "in": "cut",
+   "tone": "cold",
+   "camera": {
+    "from": [
+     0.4,
+     1,
+     7
+    ],
+    "to": [
+     0.2,
+     1.1,
+     5.8
+    ],
+    "look": [
+     -0.2,
+     2.6,
+     -4
+    ]
+   },
+   "evidence": "claim",
+   "hush": 0.5,
+   "sequence": "trial",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "court-room",
+     "at": 0
+    },
+    {
+     "role": "clock",
+     "at": 0
+    }
+   ]
+  },
+  {
+   "id": "f06",
+   "say": 31,
+   "type": "world",
+   "set": "court",
+   "state": "box",
+   "in": "cut",
+   "tone": "cold",
+   "camera": {
+    "from": [
+     3.4,
+     1.6,
+     5.4
+    ],
+    "to": [
+     2.9,
+     1.6,
+     4.6
+    ],
+    "look": [
+     0.6,
+     1.9,
+     -4
+    ]
+   },
+   "evidence": "claim",
+   "sequence": "trial",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "court-room",
+     "at": 0
+    },
+    {
+     "role": "breath",
+     "at": 1
+    }
+   ]
+  },
+  {
+   "id": "f07",
+   "say": 32,
+   "part": [
+    0,
+    0.36
+   ],
+   "type": "world",
+   "set": "court",
+   "state": "box",
+   "in": "cut",
+   "tone": "cold",
+   "camera": {
+    "from": [
+     -1.6,
+     1.9,
+     4.6
+    ],
+    "to": [
+     -1.2,
+     2,
+     3.4
+    ],
+    "look": [
+     -0.2,
+     2.2,
+     -4
+    ]
+   },
+   "evidence": "claim",
+   "sequence": "trial",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "court-room",
+     "at": 0
+    },
+    {
+     "role": "heart",
+     "at": 0.2
+    }
+   ]
+  },
+  {
+   "id": "f08",
+   "say": 32,
+   "part": [
+    0.36,
+    1
+   ],
+   "type": "world",
+   "set": "court",
+   "state": "attack",
+   "in": "cut",
+   "tone": "cold",
+   "camera": {
+    "from": [
+     -3.4,
+     1.5,
+     7.2
+    ],
+    "to": [
+     -2.8,
+     1.6,
+     6.2
+    ],
+    "look": [
+     1.2,
+     3.2,
+     -4
+    ]
+   },
+   "eventAt": 1.3,
+   "evidence": "claim",
+   "sequence": "trial",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "court-room",
+     "at": 0
+    },
+    {
+     "role": "cell-door",
+     "at": 1.2
+    },
+    {
+     "role": "floor-steps",
+     "at": 1.7
+    },
+    {
+     "role": "sub-hit",
+     "at": "@သတ်ပစ်",
+     "gain": -1
+    }
+   ]
+  },
+  {
+   "id": "f09",
+   "say": 33,
+   "type": "kinetic",
+   "in": "cut",
+   "tone": "cold",
+   "lines": [
+    [
+     {
+      "text": "တရားရုံးခန်းထဲမှာတောင်",
+      "at": 0.1
+     }
+    ],
+    [
+     {
+      "text": "မလုံခြုံတော့ဘူး",
+      "at": "@လုံခြုံ-0.1",
+      "hot": true
+     }
+    ]
+   ],
+   "hush": 0.3,
+   "sfx": [
+    {
+     "role": "low-pulse",
+     "at": "@လုံခြုံ-0.1"
+    }
+   ]
+  },
+  {
+   "id": "f10",
+   "say": 34,
+   "part": [
+    0,
+    0.42
+   ],
+   "type": "photo",
+   "src": "mystery/henzada-1926/farmhouse.jpg",
+   "credit": "ဓာတ်ပုံ Ferrars · ၁၉၀၀",
+   "mode": "full",
+   "focus": [
+    0.62,
+    0.5
+   ],
+   "zoom": [
+    1.03,
+    1.16
+   ],
+   "in": "cut",
+   "tone": "warm",
+   "text": [
+    {
+     "text": "သာမန် လယ်သမား",
+     "at": "@သာမန်-0.1"
+    }
+   ],
+   "textPos": "upper-left",
+   "sfx": [
+    {
+     "role": "birds",
+     "at": 0,
+     "gain": -3
+    }
+   ]
+  },
+  {
+   "id": "f11",
+   "say": 34,
+   "part": [
+    0.42,
+    1
+   ],
+   "type": "world",
+   "set": "outpost",
+   "state": "dare",
+   "in": "cut",
+   "tone": "cold",
+   "eventAt": 2.6,
+   "sequence": "fear",
+   "text": [
+    {
+     "text": "သက်သေ လိုက်ပေးရဲမလား?",
+     "at": "@သက်သေ-0.1",
+     "hot": true
+    }
+   ],
+   "textPos": "lower-left",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "night-insects",
+     "at": 0,
+     "gain": -3
+    },
+    {
+     "role": "earth-steps",
+     "at": 0.2
+    }
+   ]
+  },
+  {
+   "id": "g01",
+   "say": 35,
+   "type": "world",
+   "set": "delta",
+   "state": "walk",
+   "in": "cut",
+   "tone": "cold",
+   "sequence": "fear",
+   "text": [
+    {
+     "text": "ကျေးရွာသူကြီး",
+     "at": "@ကျေးရွာ-0.1"
+    }
+   ],
+   "textPos": "upper-left",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "night-insects",
+     "at": 0,
+     "gain": -3
+    },
+    {
+     "role": "earth-steps",
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "id": "g02",
+   "say": 36,
+   "part": [
+    0,
+    0.45
+   ],
+   "type": "world",
+   "set": "hamlet",
+   "state": "porch",
+   "in": "cut",
+   "tone": "cold",
+   "sequence": "fear",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "night-insects",
+     "at": 0,
+     "gain": -3
+    },
+    {
+     "role": "breath",
+     "at": 0.5
+    }
+   ]
+  },
+  {
+   "id": "g03",
+   "say": 36,
+   "part": [
+    0.45,
+    1
+   ],
+   "type": "world",
+   "set": "hamlet",
+   "state": "torches",
+   "in": "cut",
+   "tone": "cold",
+   "sequence": "fear",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "fire",
+     "at": 0,
+     "gain": -4
+    },
+    {
+     "role": "dogs-far",
+     "at": 0.1
+    }
+   ]
+  },
+  {
+   "id": "g04",
+   "say": 37,
+   "part": [
+    0,
+    0.45
+   ],
+   "type": "world",
+   "set": "hamlet",
+   "state": "shut",
+   "in": "cut",
+   "tone": "cold",
+   "eventAt": 0.4,
+   "sequence": "fear",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "night-insects",
+     "at": 0,
+     "gain": -3
+    },
+    {
+     "role": "lamp-out",
+     "at": 0.5
+    },
+    {
+     "role": "lamp-out",
+     "at": 1.3
+    },
+    {
+     "role": "lamp-out",
+     "at": 2.1
+    }
+   ]
+  },
+  {
+   "id": "g05",
+   "say": 37,
+   "part": [
+    0.45,
+    1
+   ],
+   "type": "kinetic",
+   "in": "cut",
+   "tone": "cold",
+   "lines": [
+    [
+     {
+      "text": "အသက်ရှင်ဖို့",
+      "at": 0.2
+     }
+    ],
+    [
+     {
+      "text": "တစ်ခုတည်းသော နည်းလမ်း",
+      "at": "@တစ်ခုတည်း-0.1",
+      "hot": true
+     }
+    ]
+   ],
+   "sfx": [
+    {
+     "role": "low-pulse",
+     "at": "@တစ်ခုတည်း-0.1"
+    }
+   ]
+  },
+  {
+   "id": "g06",
+   "say": 38,
+   "type": "world",
+   "set": "court",
+   "state": "witness",
+   "in": "cut",
+   "tone": "cold",
+   "eventAt": 2.2,
+   "evidence": "record",
+   "text": [
+    {
+     "text": "ထွက်ဆိုချက်ကို ပြန်ရုပ်သိမ်း",
+     "at": "@ပြန်ရုပ်-0.4",
+     "hot": true
+    }
+   ],
+   "textPos": "upper-left",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "court-room",
+     "at": 0
+    },
+    {
+     "role": "floor-steps",
+     "at": 2.6
+    }
+   ]
+  },
+  {
+   "id": "g07",
+   "say": [
+    39,
+    40
+   ],
+   "part": [
+    0,
+    0.32
+   ],
+   "type": "photo",
+   "src": "mystery/henzada-1926/dogs.jpg",
+   "credit": "ဓာတ်ပုံ Ferrars · ၁၉၀၀",
+   "mode": "full",
+   "focus": [
+    0.5,
+    0.6
+   ],
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "in": "cut",
+   "tone": "warm",
+   "text": [
+    {
+     "text": "၁၉၂၂ · ဟင်္သာတ",
+     "at": "@၁၉၂၂-0.2",
+     "hot": true
+    }
+   ],
+   "textPos": "upper-left",
+   "sfx": [
+    {
+     "role": "dogs-far",
+     "at": 0.4,
+     "gain": -2
+    }
+   ]
+  },
+  {
+   "id": "g08",
+   "say": [
+    39,
+    40
+   ],
+   "part": [
+    0.32,
+    0.64
+   ],
+   "type": "world",
+   "set": "hamlet",
+   "state": "ring",
+   "in": "cut",
+   "tone": "cold",
+   "camera": {
+    "from": [
+     0.3,
+     3.6,
+     8
+    ],
+    "to": [
+     0.2,
+     3.1,
+     6
+    ],
+    "look": [
+     0,
+     0.9,
+     -9
+    ]
+   },
+   "evidence": "record",
+   "sequence": "hide",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "wind",
+     "at": 0,
+     "gain": -4
+    },
+    {
+     "role": "low-pulse",
+     "at": 0.2
+    }
+   ]
+  },
+  {
+   "id": "g09",
+   "say": [
+    39,
+    40
+   ],
+   "part": [
+    0.64,
+    1
+   ],
+   "type": "world",
+   "set": "outpost",
+   "state": "desk",
+   "in": "cut",
+   "tone": "cold",
+   "camera": {
+    "from": [
+     -1.9,
+     1.5,
+     2.4
+    ],
+    "to": [
+     -1.5,
+     1.5,
+     1.7
+    ],
+    "look": [
+     0.5,
+     1.3,
+     -2.4
+    ]
+   },
+   "evidence": "record",
+   "sequence": "hide",
+   "text": [
+    {
+     "text": "သက်သေကို ဖုံးကွယ်ထားတယ်",
+     "at": 0.3,
+     "hot": true
+    }
+   ],
+   "textPos": "upper-left",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "room",
+     "at": 0
+    },
+    {
+     "role": "pen",
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "id": "g10",
+   "say": 41,
+   "type": "board",
+   "in": "cut",
+   "items": [
+    {
+     "id": "a",
+     "x": 0.27,
+     "y": 0.5,
+     "w": 700,
+     "title": "ရဲစခန်းမှာ",
+     "note": "သက်သေ ထွက်ဆိုတယ်",
+     "at": 0.1
+    },
+    {
+     "id": "b",
+     "x": 0.73,
+     "y": 0.5,
+     "w": 700,
+     "title": "တရားရုံးမှာ",
+     "note": "ပြောင်းလဲသွားတယ်",
+     "at": "@တရားရုံး-0.1",
+     "hot": true
+    }
+   ],
+   "links": [
+    {
+     "a": "a",
+     "b": "b",
+     "at": "@တရားရုံး+0.3"
+    }
+   ],
+   "focus": [
+    {
+     "at": 0,
+     "x": 0.5,
+     "y": 0.52,
+     "zoom": 0.86
+    }
+   ],
+   "evidence": "record",
+   "sfx": [
+    {
+     "role": "card-place",
+     "at": 0.1
+    },
+    {
+     "role": "card-place",
+     "at": "@တရားရုံး-0.1"
+    }
+   ]
+  },
+  {
+   "id": "h01",
+   "say": 42,
+   "type": "timeline",
+   "in": "cut",
+   "evidence": "record",
+   "events": [
+    {
+     "year": "၁၉၂၂",
+     "title": "သက်သေဖျောက်မှု",
+     "at": 0.2
+    },
+    {
+     "year": "၁၉၂၆",
+     "title": "လူသတ်ဇုန် ဖိုင်တွဲ",
+     "at": 0.8
+    },
+    {
+     "year": "၁၉၄၀",
+     "title": "ထပ်ဖြစ်ပြန်တယ်",
+     "at": 2.6,
+     "hot": true
+    }
+   ],
+   "sfx": [
+    {
+     "role": "low-pulse",
+     "at": 0.2
+    },
+    {
+     "role": "low-pulse",
+     "at": 0.8
+    },
+    {
+     "role": "low-pulse",
+     "at": 2.6
+    }
+   ]
+  },
+  {
+   "id": "h02",
+   "say": 43,
+   "part": [
+    0,
+    0.5
+   ],
+   "type": "world",
+   "set": "pwe",
+   "state": "show",
+   "in": "cut",
+   "tone": "warm",
+   "evidence": "record",
+   "sequence": "pwe",
+   "text": [
+    {
+     "text": "၁၉၄၀ · ရွာပွဲခင်း",
+     "at": "@၁၉၄၀-0.1"
+    }
+   ],
+   "textPos": "upper-left",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "crowd",
+     "at": 0,
+     "gain": -6
+    },
+    {
+     "role": "cloth",
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "id": "h03",
+   "say": 43,
+   "part": [
+    0.5,
+    1
+   ],
+   "type": "world",
+   "set": "pwe",
+   "state": "dark",
+   "in": "cut",
+   "tone": "cold",
+   "eventAt": 0.7,
+   "evidence": "record",
+   "sequence": "pwe",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "crowd",
+     "at": 0,
+     "gain": -6
+    },
+    {
+     "role": "lamp-out",
+     "at": 0.7
+    },
+    {
+     "role": "sub-hit",
+     "at": 0.8
+    }
+   ]
+  },
+  {
+   "id": "h04",
+   "say": 44,
+   "part": [
+    0,
+    0.42
+   ],
+   "type": "world",
+   "set": "pwe",
+   "state": "after",
+   "in": "cut",
+   "tone": "cold",
+   "sequence": "pwe",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "wind",
+     "at": 0
+    }
+   ]
+  },
+  {
+   "id": "h05",
+   "say": 44,
+   "part": [
+    0.42,
+    1
+   ],
+   "type": "world",
+   "set": "outpost",
+   "state": "night",
+   "in": "cut",
+   "tone": "cold",
+   "evidence": "record",
+   "sequence": "pwe",
+   "text": [
+    {
+     "text": "နောက်ထပ် အစီရင်ခံစာတစ်ခု",
+     "at": 0.3
+    }
+   ],
+   "textPos": "upper-left",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "night-insects",
+     "at": 0,
+     "gain": -3
+    }
+   ]
+  },
+  {
+   "id": "i01",
+   "say": [
+    45,
+    46
+   ],
+   "part": [
+    0,
+    0.36
+   ],
+   "type": "chapter",
+   "number": "အခန်း ၂",
+   "title": "ဘာကြောင့် အားမကိုးသလဲ",
+   "tone": "cold",
+   "in": "lantern",
+   "sfx": [
+    {
+     "role": "paper-unfold",
+     "at": 0.1
+    }
+   ]
+  },
+  {
+   "id": "i02",
+   "say": [
+    45,
+    46
+   ],
+   "part": [
+    0.36,
+    1
+   ],
+   "type": "world",
+   "set": "outpost",
+   "state": "dare",
+   "in": "cut",
+   "tone": "cold",
+   "camera": {
+    "from": [
+     4.6,
+     1.4,
+     7.4
+    ],
+    "to": [
+     3.8,
+     1.5,
+     6
+    ],
+    "look": [
+     -0.4,
+     2.6,
+     -7
+    ]
+   },
+   "eventAt": 3,
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "night-insects",
+     "at": 0,
+     "gain": -3
+    },
+    {
+     "role": "earth-steps",
+     "at": 0.2
+    }
+   ]
+  },
+  {
+   "id": "i03",
+   "say": 47,
+   "part": [
+    0,
+    0.3
+   ],
+   "type": "world",
+   "set": "outpost",
+   "state": "desk",
+   "in": "cut",
+   "tone": "warm",
+   "camera": {
+    "from": [
+     1.9,
+     1.8,
+     2.9
+    ],
+    "to": [
+     1.5,
+     1.7,
+     2.2
+    ],
+    "look": [
+     -0.1,
+     1.3,
+     -2.4
+    ]
+   },
+   "text": [
+    {
+     "text": "ဗြိတိသျှ အရာရှိတွေရဲ့ အမြင်",
+     "at": 0.3
+    }
+   ],
+   "textPos": "upper-left",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "room",
+     "at": 0
+    },
+    {
+     "role": "pen",
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "id": "i04",
+   "say": 47,
+   "part": [
+    0.3,
+    0.72
+   ],
+   "type": "document",
+   "scan": "mystery/henzada-1926/report-p8.jpg",
+   "view": [
+    {
+     "x": 0.46,
+     "y": 0.77,
+     "wide": 1.3
+    },
+    {
+     "x": 0.46,
+     "y": 0.815,
+     "wide": 1.5
+    }
+   ],
+   "marks": [
+    {
+     "x": 0.358,
+     "y": 0.8055,
+     "w": 0.424,
+     "h": 0.0125,
+     "at": 0.7
+    },
+    {
+     "x": 0.14,
+     "y": 0.816,
+     "w": 0.418,
+     "h": 0.0125,
+     "at": 1.5
+    }
+   ],
+   "credit": "မြန်မာပြည်ရဲ အစီရင်ခံစာ · ၁၉၂၀",
+   "recreated": false,
+   "tone": "cold",
+   "in": "cut",
+   "evidence": "record",
+   "text": [
+    {
+     "text": "\"short-sighted selfishness\"",
+     "at": 0.7
+    },
+    {
+     "text": "အမြော်အမြင်မဲ့ အတ္တစိတ်",
+     "at": 1.5,
+     "hot": true
+    }
+   ],
+   "sfx": [
+    {
+     "role": "paper-slide",
+     "at": 0
+    },
+    {
+     "role": "marker",
+     "at": 0.7
+    }
+   ]
+  },
+  {
+   "id": "i05",
+   "say": 47,
+   "part": [
+    0.72,
+    1
+   ],
+   "type": "photo",
+   "src": "mystery/henzada-1926/dry-village.jpg",
+   "credit": "ဓာတ်ပုံ Ferrars · ၁၉၀၀",
+   "mode": "full",
+   "focus": [
+    0.35,
+    0.62
+   ],
+   "zoom": [
+    1.1,
+    1.24
+   ],
+   "in": "cut",
+   "tone": "warm",
+   "sfx": [
+    {
+     "role": "birds",
+     "at": 0,
+     "gain": -3
+    }
+   ]
+  },
+  {
+   "id": "i06",
+   "say": 48,
+   "part": [
+    0,
+    0.45
+   ],
+   "type": "world",
+   "set": "lawbooks",
+   "in": "cut",
+   "tone": "warm",
+   "eventAt": 1.4,
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "room",
+     "at": 0
+    },
+    {
+     "role": "book-slide",
+     "at": 1.4
+    }
+   ]
+  },
+  {
+   "id": "i07",
+   "say": 48,
+   "part": [
+    0.45,
+    1
+   ],
+   "type": "document",
+   "kind": "report",
+   "masthead": "Journal of Imperial and Commonwealth History",
+   "date": "2022",
+   "headline": "Bringing Murderers to Justice in Late Colonial Burma",
+   "quote": "Ian Brown",
+   "mark": {
+    "text": "Ian Brown",
+    "at": "@အီယန်ဘရောင်း"
+   },
+   "in": "cut",
+   "evidence": "record",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "paper-slide",
+     "at": 0
+    },
+    {
+     "role": "marker",
+     "at": "@အီယန်ဘရောင်း"
+    }
+   ]
+  },
+  {
+   "id": "i08",
+   "say": 49,
+   "type": "photo",
+   "src": "mystery/henzada-1926/causeway.jpg",
+   "credit": "ဓာတ်ပုံ Ferrars · ၁၉၀၀",
+   "mode": "full",
+   "focus": [
+    0.6,
+    0.45
+   ],
+   "zoom": [
+    1.03,
+    1.18
+   ],
+   "in": "cut",
+   "tone": "warm",
+   "evidence": "record",
+   "text": [
+    {
+     "text": "ခိုင်လုံတဲ့ အကြောင်းပြချက်",
+     "at": "@ခိုင်လုံ-0.1",
+     "hot": true
+    }
+   ],
+   "textPos": "upper-left",
+   "sfx": [
+    {
+     "role": "birds",
+     "at": 0,
+     "gain": -3
+    }
+   ]
+  },
+  {
+   "id": "j01",
+   "say": 50,
+   "type": "world",
+   "set": "records",
+   "state": "stack",
+   "in": "cut",
+   "tone": "cold",
+   "camera": {
+    "from": [
+     1.4,
+     2,
+     3.9
+    ],
+    "to": [
+     1,
+     1.8,
+     3.2
+    ],
+    "look": [
+     -0.1,
+     0.6,
+     -0.3
+    ]
+   },
+   "rise": [
+    0.4,
+    1
+   ],
+   "evidence": "record",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "room",
+     "at": 0
+    },
+    {
+     "role": "card-place",
+     "at": 0.3
+    },
+    {
+     "role": "card-place",
+     "at": 1
+    }
+   ]
+  },
+  {
+   "id": "j02",
+   "say": 51,
+   "type": "number",
+   "value": 1937,
+   "unit": "မှု",
+   "label": "လူသတ်မှု · ၁၉၂၄ – ၁၉၂၅",
+   "tone": "cold",
+   "in": "cut",
+   "evidence": "record",
+   "sfx": [
+    {
+     "role": "sub-hit",
+     "at": 0.25,
+     "gain": -2
+    }
+   ]
+  },
+  {
+   "id": "j03",
+   "say": 52,
+   "type": "number",
+   "value": 21,
+   "unit": "%",
+   "label": "အပြစ်ရှိကြောင်း ဆုံးဖြတ်နိုင်တာ ၄၁၁ မှု",
+   "tone": "warm",
+   "in": "cut",
+   "evidence": "record",
+   "sfx": [
+    {
+     "role": "sub-hit",
+     "at": 0.25,
+     "gain": -2
+    }
+   ]
+  },
+  {
+   "id": "j04",
+   "say": 53,
+   "type": "world",
+   "set": "cell",
+   "state": "rope",
+   "in": "cut",
+   "tone": "cold",
+   "evidence": "record",
+   "hush": 0.3,
+   "text": [
+    {
+     "text": "ကြိုးပေးခံရသူ ၁၅၅ ဦး",
+     "at": "@၁၅၅-0.3",
+     "hot": true
+    }
+   ],
+   "textPos": "upper-left",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "room",
+     "at": 0
+    },
+    {
+     "role": "rope-strain",
+     "at": 0.2
+    }
+   ]
+  },
+  {
+   "id": "j05",
+   "say": 54,
+   "type": "kinetic",
+   "in": "cut",
+   "tone": "cold",
+   "lines": [
+    [
+     {
+      "text": "အမှု ၁၀၀ မှာ",
+      "at": "@၁၀၀-0.2"
+     }
+    ],
+    [
+     {
+      "text": "ကြိုးစင်တက်ရသူ ၈ ယောက်",
+      "at": "@၈-0.5",
+      "hot": true
+     }
+    ]
+   ],
+   "evidence": "record",
+   "sfx": [
+    {
+     "role": "low-pulse",
+     "at": "@၈-0.5"
+    }
+   ]
+  },
+  {
+   "id": "j06",
+   "say": 55,
+   "type": "world",
+   "set": "court",
+   "state": "scales",
+   "in": "cut",
+   "tone": "cold",
+   "eventAt": 1.6,
+   "evidence": "record",
+   "sequence": "you",
+   "text": [
+    {
+     "text": "၅ မှုမှာ ၄ မှုလောက်",
+     "at": "@၄-0.5",
+     "hot": true
+    },
+    {
+     "text": "အပြစ်မပေးနိုင်ခဲ့ဘူး",
+     "at": "@အပြစ်-0.1"
+    }
+   ],
+   "textPos": "upper-left",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "court-room",
+     "at": 0
+    },
+    {
+     "role": "metal-chip",
+     "at": 1.7
+    }
+   ]
+  },
+  {
+   "id": "k01",
+   "say": [
+    56,
+    57
+   ],
+   "type": "world",
+   "set": "hamlet",
+   "state": "day",
+   "in": "cut",
+   "tone": "warm",
+   "camera": {
+    "from": [
+     1.9,
+     1.5,
+     5.6
+    ],
+    "to": [
+     1.5,
+     1.5,
+     4.2
+    ],
+    "look": [
+     -0.8,
+     1.6,
+     -9
+    ]
+   },
+   "sequence": "you",
+   "text": [
+    {
+     "text": "ခင်ဗျားသာ ရွာသား ဖြစ်နေရင်...",
+     "at": "@ခင်ဗျားသာ-0.1",
+     "hot": true
+    }
+   ],
+   "textPos": "upper-left",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "wind",
+     "at": 0,
+     "gain": -4
+    },
+    {
+     "role": "tick",
+     "at": 0.1
+    }
+   ]
+  },
+  {
+   "id": "k02",
+   "say": 58,
+   "type": "world",
+   "set": "outpost",
+   "state": "dare",
+   "in": "cut",
+   "tone": "cold",
+   "eventAt": 2.9,
+   "sequence": "you",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "night-insects",
+     "at": 0,
+     "gain": -3
+    },
+    {
+     "role": "earth-steps",
+     "at": 0.2
+    }
+   ]
+  },
+  {
+   "id": "k03",
+   "say": 59,
+   "part": [
+    0,
+    0.5
+   ],
+   "type": "world",
+   "set": "hamlet",
+   "state": "torches",
+   "in": "cut",
+   "tone": "cold",
+   "camera": {
+    "from": [
+     -1.6,
+     0.9,
+     6.4
+    ],
+    "to": [
+     -1,
+     1,
+     4.8
+    ],
+    "look": [
+     0.3,
+     1.8,
+     -10
+    ]
+   },
+   "sequence": "you",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "fire",
+     "at": 0,
+     "gain": -4
+    },
+    {
+     "role": "dogs-far",
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "id": "k04",
+   "say": 59,
+   "part": [
+    0.5,
+    1
+   ],
+   "type": "kinetic",
+   "in": "cut",
+   "tone": "cold",
+   "lines": [
+    [
+     {
+      "text": "ဒီစနစ်ကို",
+      "at": 0.1
+     }
+    ],
+    [
+     {
+      "text": "ယုံကြည်ရဲပါ့မလား?",
+      "at": "@ယုံကြည်-0.1",
+      "hot": true
+     }
+    ]
+   ],
+   "hush": 0.3,
+   "sfx": [
+    {
+     "role": "sub-hit",
+     "at": "@ယုံကြည်-0.1"
+    }
+   ]
+  },
+  {
+   "id": "k05",
+   "say": 60,
+   "type": "world",
+   "set": "delta",
+   "state": "birds",
+   "in": "cut",
+   "tone": "cold",
+   "eventAt": 1,
+   "sequence": "cycle",
+   "text": [
+    {
+     "text": "ကြောက်စရာ သံသရာ",
+     "at": "@သံသရာ-0.3",
+     "hot": true
+    }
+   ],
+   "textPos": "upper-left",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "birds",
+     "at": 0,
+     "gain": -3
+    },
+    {
+     "role": "cloth",
+     "at": 1
+    }
+   ]
+  },
+  {
+   "id": "k06",
+   "say": 61,
+   "type": "world",
+   "set": "court",
+   "state": "bench",
+   "in": "cut",
+   "tone": "cold",
+   "camera": {
+    "from": [
+     2.6,
+     1.9,
+     9
+    ],
+    "to": [
+     1.9,
+     2,
+     8
+    ],
+    "look": [
+     -0.2,
+     2.1,
+     -3
+    ]
+   },
+   "sequence": "cycle",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "court-room",
+     "at": 0
+    },
+    {
+     "role": "low-pulse",
+     "at": 0.2
+    }
+   ]
+  },
+  {
+   "id": "k07",
+   "say": 62,
+   "part": [
+    0,
+    0.42
+   ],
+   "type": "world",
+   "set": "outpost",
+   "state": "night",
+   "in": "cut",
+   "tone": "cold",
+   "camera": {
+    "from": [
+     4.6,
+     1.4,
+     7.4
+    ],
+    "to": [
+     3.8,
+     1.5,
+     6
+    ],
+    "look": [
+     -0.4,
+     2.6,
+     -7
+    ]
+   },
+   "sequence": "cycle",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "night-insects",
+     "at": 0,
+     "gain": -3
+    }
+   ]
+  },
+  {
+   "id": "k08",
+   "say": 62,
+   "part": [
+    0.42,
+    1
+   ],
+   "type": "kinetic",
+   "in": "cut",
+   "tone": "cold",
+   "lines": [
+    [
+     {
+      "text": "ကိုယ်တိုင် လက်စားချေခြင်း",
+      "at": 0.2,
+      "hot": true
+     }
+    ],
+    [
+     {
+      "text": "Self-help justice",
+      "at": "@Self-0.1"
+     }
+    ]
+   ],
+   "evidence": "record",
+   "sfx": [
+    {
+     "role": "low-pulse",
+     "at": "@Self-0.1"
+    }
+   ]
+  },
+  {
+   "id": "k09",
+   "say": 63,
+   "type": "world",
+   "set": "hamlet",
+   "state": "feud",
+   "in": "cut",
+   "tone": "cold",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "fire",
+     "at": 0,
+     "gain": -4
+    },
+    {
+     "role": "heart",
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "id": "k10",
+   "say": 64,
+   "part": [
+    0,
+    0.5
+   ],
+   "type": "board",
+   "in": "cut",
+   "items": [
+    {
+     "id": "a",
+     "x": 0.24,
+     "y": 0.3,
+     "w": 600,
+     "title": "သတ်တယ်",
+     "note": "မိသားစုဝင် ဆုံးရှုံး",
+     "at": 0.1
+    },
+    {
+     "id": "b",
+     "x": 0.76,
+     "y": 0.3,
+     "w": 600,
+     "title": "လက်စားချေတယ်",
+     "note": "ကိုယ်တိုင် ပြန်သတ်",
+     "at": 0.9
+    },
+    {
+     "id": "c",
+     "x": 0.5,
+     "y": 0.62,
+     "w": 600,
+     "title": "ပြန်သတ်တယ်",
+     "note": "ဂိုဏ်းက လက်တုံ့ပြန်",
+     "at": 1.7,
+     "hot": true
+    }
+   ],
+   "links": [
+    {
+     "a": "a",
+     "b": "b",
+     "at": 1.1
+    },
+    {
+     "a": "b",
+     "b": "c",
+     "at": 1.9
+    },
+    {
+     "a": "c",
+     "b": "a",
+     "at": 2.6
+    }
+   ],
+   "focus": [
+    {
+     "at": 0,
+     "x": 0.5,
+     "y": 0.52,
+     "zoom": 0.8
+    }
+   ],
+   "evidence": "claim",
+   "sfx": [
+    {
+     "role": "card-place",
+     "at": 0.1
+    },
+    {
+     "role": "card-place",
+     "at": 0.9
+    },
+    {
+     "role": "card-place",
+     "at": 1.7
+    }
+   ]
+  },
+  {
+   "id": "k11",
+   "say": 64,
+   "part": [
+    0.5,
+    1
+   ],
+   "type": "world",
+   "set": "hamlet",
+   "state": "ring",
+   "in": "cut",
+   "tone": "cold",
+   "camera": {
+    "from": [
+     0.3,
+     3.6,
+     8
+    ],
+    "to": [
+     0.2,
+     3.1,
+     6
+    ],
+    "look": [
+     0,
+     0.9,
+     -9
+    ]
+   },
+   "evidence": "claim",
+   "sequence": "names",
+   "text": [
+    {
+     "text": "လူသတ်ဇုန်",
+     "at": "@လူသတ်ဇုန်-0.1",
+     "hot": true
+    }
+   ],
+   "textPos": "upper-left",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "wind",
+     "at": 0,
+     "gain": -4
+    },
+    {
+     "role": "sub-hit",
+     "at": "@လူသတ်ဇုန်-0.1",
+     "gain": -3
+    }
+   ]
+  },
+  {
+   "id": "l01",
+   "say": 65,
+   "part": [
+    0,
+    0.3
+   ],
+   "type": "world",
+   "set": "records",
+   "state": "pull",
+   "in": "cut",
+   "tone": "warm",
+   "eventAt": 1.4,
+   "evidence": "record",
+   "sequence": "names",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "room",
+     "at": 0
+    },
+    {
+     "role": "book-slide",
+     "at": 1.4
+    }
+   ]
+  },
+  {
+   "id": "l02",
+   "say": 65,
+   "part": [
+    0.3,
+    0.52
+   ],
+   "type": "world",
+   "set": "records",
+   "state": "file",
+   "in": "cut",
+   "tone": "warm",
+   "camera": {
+    "from": [
+     -1.3,
+     1.6,
+     2.6
+    ],
+    "to": [
+     -0.9,
+     1.5,
+     2
+    ],
+    "look": [
+     0,
+     0.15,
+     0
+    ]
+   },
+   "evidence": "record",
+   "sequence": "names",
+   "text": [
+    {
+     "text": "နာမည်တွေ ဒီထဲမှာပဲ",
+     "at": 0.3,
+     "hot": true
+    }
+   ],
+   "textPos": "upper-left",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "room",
+     "at": 0
+    }
+   ]
+  },
+  {
+   "id": "l03",
+   "say": 65,
+   "part": [
+    0.52,
+    0.76
+   ],
+   "type": "world",
+   "set": "records",
+   "state": "shelves",
+   "in": "cut",
+   "tone": "cold",
+   "camera": {
+    "from": [
+     0.9,
+     1.2,
+     4.6
+    ],
+    "to": [
+     0.6,
+     1.3,
+     1.4
+    ],
+    "look": [
+     -0.2,
+     2.2,
+     -12
+    ]
+   },
+   "evidence": "record",
+   "sequence": "names",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "room",
+     "at": 0
+    }
+   ]
+  },
+  {
+   "id": "l04",
+   "say": 65,
+   "part": [
+    0.76,
+    1
+   ],
+   "type": "world",
+   "set": "records",
+   "state": "back",
+   "in": "cut",
+   "tone": "cold",
+   "eventAt": 0.9,
+   "evidence": "record",
+   "sequence": "names",
+   "text": [
+    {
+     "text": "နှစ်ပေါင်း ၁၀၀",
+     "at": 0.2,
+     "hot": true
+    }
+   ],
+   "textPos": "upper-left",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "room",
+     "at": 0
+    },
+    {
+     "role": "book-slide",
+     "at": 1.2
+    },
+    {
+     "role": "muffled-thud",
+     "at": 2.1
+    }
+   ]
+  },
+  {
+   "id": "l05",
+   "say": 66,
+   "part": [
+    0,
+    0.52
+   ],
+   "type": "photo",
+   "src": "mystery/henzada-1926/clouds.jpg",
+   "credit": "ဓာတ်ပုံ Ferrars · ၁၉၀၀",
+   "mode": "full",
+   "focus": [
+    0.5,
+    0.6
+   ],
+   "zoom": [
+    1.02,
+    1.14
+   ],
+   "in": "dip",
+   "tone": "warm",
+   "sfx": [
+    {
+     "role": "wind",
+     "at": 0
+    }
+   ]
+  },
+  {
+   "id": "l06",
+   "say": 66,
+   "part": [
+    0.52,
+    1
+   ],
+   "type": "world",
+   "set": "records",
+   "state": "file",
+   "in": "cut",
+   "tone": "warm",
+   "camera": {
+    "from": [
+     0.9,
+     2.6,
+     2.6
+    ],
+    "to": [
+     0.6,
+     2.3,
+     2.1
+    ],
+    "look": [
+     -0.15,
+     0.2,
+     0
+    ]
+   },
+   "sequence": "last",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "room",
+     "at": 0
+    }
+   ]
+  },
+  {
+   "id": "l07",
+   "say": 67,
+   "type": "world",
+   "set": "court",
+   "state": "bench",
+   "in": "cut",
+   "tone": "cold",
+   "camera": {
+    "from": [
+     0.4,
+     1,
+     7
+    ],
+    "to": [
+     0.2,
+     1.1,
+     5.8
+    ],
+    "look": [
+     -0.2,
+     2.6,
+     -4
+    ]
+   },
+   "sequence": "last",
+   "text": [
+    {
+     "text": "ဥပဒေက မကာကွယ်နိုင်တဲ့အခါ...",
+     "at": 0.5
+    }
+   ],
+   "textPos": "upper-left",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "court-room",
+     "at": 0
+    }
+   ]
+  },
+  {
+   "id": "l08",
+   "say": 68,
+   "part": [
+    0,
+    0.42
+   ],
+   "type": "world",
+   "set": "hamlet",
+   "state": "shut",
+   "in": "cut",
+   "tone": "cold",
+   "eventAt": 0.2,
+   "sequence": "last",
+   "text": [
+    {
+     "text": "သက်သေတွေ နှုတ်ဆိတ်သွားတယ်",
+     "at": 0.2,
+     "hot": true
+    }
+   ],
+   "textPos": "upper-left",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "night-insects",
+     "at": 0,
+     "gain": -3
+    },
+    {
+     "role": "lamp-out",
+     "at": 0.3
+    },
+    {
+     "role": "lamp-out",
+     "at": 1.1
+    }
+   ]
+  },
+  {
+   "id": "l09",
+   "say": 68,
+   "part": [
+    0.42,
+    1
+   ],
+   "type": "world",
+   "set": "court",
+   "state": "attack",
+   "in": "cut",
+   "tone": "cold",
+   "camera": {
+    "from": [
+     -3.4,
+     1.5,
+     7.2
+    ],
+    "to": [
+     -2.8,
+     1.6,
+     6.2
+    ],
+    "look": [
+     1.2,
+     3.2,
+     -4
+    ]
+   },
+   "eventAt": 0.9,
+   "sequence": "last",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "court-room",
+     "at": 0
+    },
+    {
+     "role": "cell-door",
+     "at": 0.8
+    },
+    {
+     "role": "sub-hit",
+     "at": 1.8,
+     "gain": -3
+    }
+   ]
+  },
+  {
+   "id": "m01",
+   "say": 69,
+   "type": "world",
+   "set": "delta",
+   "state": "field",
+   "in": "dip",
+   "tone": "warm",
+   "sequence": "last",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "birds",
+     "at": 0,
+     "gain": -3
+    }
+   ]
+  },
+  {
+   "id": "m02",
+   "say": 70,
+   "part": [
+    0,
+    0.5
+   ],
+   "type": "kinetic",
+   "in": "cut",
+   "tone": "cold",
+   "lines": [
+    [
+     {
+      "text": "တရားခံတွေ",
+      "at": "@တရားခံ-0.1"
+     }
+    ],
+    [
+     {
+      "text": "ဘာကြောင့် လွတ်သွားသလဲ?",
+      "at": 1.7,
+      "hot": true
+     }
+    ]
+   ],
+   "sfx": [
+    {
+     "role": "low-pulse",
+     "at": 1.7
+    }
+   ]
+  },
+  {
+   "id": "m03",
+   "say": 70,
+   "part": [
+    0.5,
+    1
+   ],
+   "type": "world",
+   "set": "hamlet",
+   "state": "police",
+   "in": "cut",
+   "tone": "cold",
+   "camera": {
+    "from": [
+     1.9,
+     1.5,
+     5.6
+    ],
+    "to": [
+     1.5,
+     1.5,
+     4.2
+    ],
+    "look": [
+     -0.8,
+     1.6,
+     -9
+    ]
+   },
+   "sequence": "ask",
+   "text": [
+    {
+     "text": "ရွာသားတွေကြောင့်လား?",
+     "at": 0.3,
+     "hot": true
+    }
+   ],
+   "textPos": "upper-left",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "wind",
+     "at": 0,
+     "gain": -4
+    }
+   ]
+  },
+  {
+   "id": "m04",
+   "say": 71,
+   "type": "world",
+   "set": "outpost",
+   "state": "night",
+   "in": "cut",
+   "tone": "cold",
+   "sequence": "ask",
+   "text": [
+    {
+     "text": "အစိုးရကြောင့်လား?",
+     "at": "@အစိုးရ-0.1",
+     "hot": true
+    }
+   ],
+   "textPos": "upper-left",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "night-insects",
+     "at": 0,
+     "gain": -3
+    }
+   ]
+  },
+  {
+   "id": "m05",
+   "say": 72,
+   "type": "world",
+   "set": "delta",
+   "state": "birds",
+   "in": "cut",
+   "tone": "warm",
+   "eventAt": 0.6,
+   "sequence": "ask",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "birds",
+     "at": 0,
+     "gain": -3
+    },
+    {
+     "role": "bell-toll",
+     "at": 1.2,
+     "gain": -6
+    }
+   ]
+  }
+ ],
+ "music": [
+  {
+   "role": "music-dread",
+   "from": "a01",
+   "to": "b09",
+   "gain": 0,
+   "offset": 0
+  },
+  {
+   "role": "music-investigate",
+   "from": "c01",
+   "to": "c05",
+   "gain": 0,
+   "offset": 0
+  },
+  {
+   "role": "music-dread",
+   "from": "c06",
+   "to": "c15",
+   "gain": 0,
+   "offset": 40
+  },
+  {
+   "role": "music-investigate",
+   "from": "d01",
+   "to": "d08",
+   "gain": 0,
+   "offset": 30
+  },
+  {
+   "role": "music-theory",
+   "from": "e01",
+   "to": "e07",
+   "gain": 0,
+   "offset": 0
+  },
+  {
+   "role": "music-dread",
+   "from": "e08",
+   "to": "e12",
+   "gain": 0,
+   "offset": 70
+  },
+  {
+   "role": "music-theory",
+   "from": "f01",
+   "to": "f04",
+   "gain": 0,
+   "offset": 30
+  },
+  {
+   "role": "music-dread",
+   "from": "f05",
+   "to": "f11",
+   "gain": 0,
+   "offset": 20
+  },
+  {
+   "role": "music-dread",
+   "from": "g01",
+   "to": "g10",
+   "gain": 0,
+   "offset": 60
+  },
+  {
+   "role": "music-investigate",
+   "from": "h01",
+   "to": "h05",
+   "gain": 0,
+   "offset": 0
+  },
+  {
+   "role": "music-theory",
+   "from": "i01",
+   "to": "i08",
+   "gain": 0,
+   "offset": 20
+  },
+  {
+   "role": "music-investigate",
+   "from": "j01",
+   "to": "j06",
+   "gain": 0,
+   "offset": 50
+  },
+  {
+   "role": "music-dread",
+   "from": "k01",
+   "to": "k11",
+   "gain": 0,
+   "offset": 0
+  },
+  {
+   "role": "music-reveal",
+   "from": "l01",
+   "to": "l09",
+   "gain": 0,
+   "offset": 0
+  },
+  {
+   "role": "music-theory",
+   "from": "m01",
+   "to": "m05",
+   "gain": 0,
+   "offset": 0
+  }
+ ]
+}
