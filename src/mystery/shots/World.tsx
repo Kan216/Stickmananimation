@@ -1,3 +1,5 @@
+import { Delta, Hamlet, Outpost, PweGround, Records } from "./places/Delta";
+import { Cantonment, Deserted, HillCemetery, HillField, HillPath, Ravine, RubyMine } from "./places/Hills";
 import { useEffect, useState } from "react";
 import { AbsoluteFill, continueRender, delayRender } from "remotion";
 import { ThreeCanvas } from "@remotion/three";
@@ -65,6 +67,18 @@ const SETS: Record<WorldShot["set"], { El: (p: SetProps) => JSX.Element; from: P
   kawhmu: { El: Kawhmu, from: [-4, 2.2, 8], to: [-2.8, 2, 6.2], look: [1, 0.8, -4], fov: 46 },
   hospital: { El: Hospital, from: [1.5, 2.3, 7.4], to: [0.8, 2.1, 5.4], look: [0, 1.3, -6], fov: 50 },
   hut: { El: Hut, from: [2.6, 1.6, 5], to: [1.8, 1.5, 3.9], look: [0, 1.2, -2.4], fov: 42 },
+  delta: { El: Delta, from: [-3.6, 2.2, 7.4], to: [-2.6, 2.1, 5.6], look: [1.6, 1.4, -14], fov: 44 },
+  hamlet: { El: Hamlet, from: [0.4, 1.9, 7.4], to: [0.2, 1.8, 5.4], look: [0, 1.5, -10], fov: 46 },
+  outpost: { El: Outpost, from: [-3.4, 1.7, 6.4], to: [-2.4, 1.7, 5], look: [0.6, 2.4, -7], fov: 46 },
+  records: { El: Records, from: [0.5, 2, 5.6], to: [0.3, 1.9, 2.6], look: [-0.1, 1.8, -12], fov: 50 },
+  pwe: { El: PweGround, from: [-2.6, 2.1, 6], to: [-1.8, 2, 4.8], look: [0.2, 2.1, -9], fov: 46 },
+  "hill-path": { El: HillPath, from: [-0.3, 2, 7], to: [-0.1, 1.9, 5.4], look: [-0.8, 2, -12], fov: 44 },
+  cantonment: { El: Cantonment, from: [-4.6, 2.3, 8], to: [-3.4, 2.2, 6.2], look: [0.6, 2.4, -14], fov: 48 },
+  deserted: { El: Deserted, from: [-2.6, 1.6, 6.6], to: [-1.8, 1.5, 4.8], look: [0.6, 1.7, -10], fov: 46 },
+  ravine: { El: Ravine, from: [-1.3, 3.1, 5.6], to: [-0.8, 2.8, 4], look: [0.7, 0.9, -5], fov: 46 },
+  "hill-field": { El: HillField, from: [-2.6, 2.1, 6], to: [-1.8, 2.1, 4.4], look: [0.8, 2.6, -10], fov: 44 },
+  "hill-cemetery": { El: HillCemetery, from: [-3.4, 1.6, 6.4], to: [-2.4, 1.5, 4.6], look: [0.8, 1, -7], fov: 44 },
+  "ruby-mine": { El: RubyMine, from: [-4, 2.4, 8.4], to: [-2.8, 2.3, 6.6], look: [0.6, 1.8, -8], fov: 46 },
   paya: { El: Paya, from: [-9, 1.4, 27], to: [-6, 1.8, 23], look: [0, 6, 0], fov: 42 },
 };
 

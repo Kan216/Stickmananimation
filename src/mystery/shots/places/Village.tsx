@@ -8,7 +8,7 @@ import { Log, Shade, useField, useRows, Wood } from "./Mingun";
 // oil lamp. One unit is one metre. People are outlines without faces, and violence is only ever a
 // shadow on the wall.
 
-const paint = (w: number, h: number, draw: (g: CanvasRenderingContext2D) => void, repeat?: [number, number]) => {
+export const paint = (w: number, h: number, draw: (g: CanvasRenderingContext2D) => void, repeat?: [number, number]) => {
   const c = document.createElement("canvas");
   c.width = w; c.height = h;
   draw(c.getContext("2d")!);
@@ -20,7 +20,7 @@ const paint = (w: number, h: number, draw: (g: CanvasRenderingContext2D) => void
 };
 
 /** Bamboo matting: flat strips woven two over, two under. */
-const useMat = (repeat: [number, number]) =>
+export const useMat = (repeat: [number, number]) =>
   useMemo(() => paint(512, 512, (g) => {
     const n = 16, s = 512 / n;
     g.fillStyle = "#2A1A0F";
@@ -151,7 +151,7 @@ export const Sitting = ({ at, turn = 0, dress, bow = 0, leg = false, weep = fals
 type Pose = { x: number; s: number; face?: 1 | -1; a?: number; b?: number; stick?: number; lean?: number; sit?: boolean; bun?: "top" | "back"; cover?: number };
 
 /** One person as a shadow. Angles in radians: 0 hangs down, 1.57 straight ahead, 2.8 overhead. */
-const shadowOf = (g: CanvasRenderingContext2D, base: number, { x, s, face = 1, a = 0.1, b = 0.1, stick = 0, lean = 0, sit = false, bun = "top", cover = 0 }: Pose) => {
+export const shadowOf = (g: CanvasRenderingContext2D, base: number, { x, s, face = 1, a = 0.1, b = 0.1, stick = 0, lean = 0, sit = false, bun = "top", cover = 0 }: Pose) => {
   g.save();
   g.translate(x, base);
   g.scale(s * face, s);
@@ -181,7 +181,7 @@ const shadowOf = (g: CanvasRenderingContext2D, base: number, { x, s, face = 1, a
 };
 
 /** What the lamp throws on the back wall. Drawn afresh for each frame. */
-const WallShadows = ({ at, size, draw, k = 0.8, blur = 7 }: { at: P3; size: [number, number]; draw: (g: CanvasRenderingContext2D) => void; k?: number; blur?: number }) => {
+export const WallShadows = ({ at, size, draw, k = 0.8, blur = 7 }: { at: P3; size: [number, number]; draw: (g: CanvasRenderingContext2D) => void; k?: number; blur?: number }) => {
   const { c, map } = useMemo(() => {
     const c = document.createElement("canvas");
     c.width = 1024; c.height = 512;
@@ -447,7 +447,7 @@ const useFan = () => useMemo(() => {
 }, []);
 
 /** A toddy palm, the tree of dry Upper Burma. */
-const Toddy = ({ at, h, seed, color, t }: { at: P3; h: number; seed: number; color: string; t: number }) => {
+export const Toddy = ({ at, h, seed, color, t }: { at: P3; h: number; seed: number; color: string; t: number }) => {
   const map = useFan();
   const sway = 0.02 * Math.sin(t * 0.8 + seed);
   return (
@@ -463,7 +463,7 @@ const Toddy = ({ at, h, seed, color, t }: { at: P3; h: number; seed: number; col
   );
 };
 
-const Hut = ({ at, turn = 0, s = 1, lit = 0, t = 0, seed = 1, inside = false }: { at: P3; turn?: number; s?: number; lit?: number; t?: number; seed?: number; inside?: boolean }) => {
+export const Hut = ({ at, turn = 0, s = 1, lit = 0, t = 0, seed = 1, inside = false }: { at: P3; turn?: number; s?: number; lit?: number; t?: number; seed?: number; inside?: boolean }) => {
   const mat = useMat([0.5, 0.5]);
   const side = useMat([1.75, 1]);
   const thatch = useRows([30, 20, 11], [104, 78, 44], 22, 0, [2, 2]);
@@ -504,7 +504,7 @@ const Hut = ({ at, turn = 0, s = 1, lit = 0, t = 0, seed = 1, inside = false }: 
   );
 };
 
-const useStars = () => useMemo(() => {
+export const useStars = () => useMemo(() => {
   const n = 420, p = new Float32Array(n * 3);
   for (let i = 0; i < n; i++) {
     const [a, y] = [rnd(i + 1) * Math.PI * 2, 14 + 78 * rnd(i + 900) ** 1.2];
@@ -513,7 +513,7 @@ const useStars = () => useMemo(() => {
   return new THREE.BufferGeometry().setAttribute("position", new THREE.BufferAttribute(p, 3));
 }, []);
 
-const Dome = ({ cols, k, order }: { cols: string[]; k: number; order: number }) => {
+export const Dome = ({ cols, k, order }: { cols: string[]; k: number; order: number }) => {
   const map = useMemo(() => paint(1024, 512, (g) => {
     const d = g.createLinearGradient(0, 0, 0, 512);
     cols.forEach((c, i) => d.addColorStop(i / (cols.length - 1), c));

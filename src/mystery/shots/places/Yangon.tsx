@@ -12,7 +12,7 @@ export const flat = (color: string, rough = 0.95) => <meshStandardMaterial color
 
 // ---------------------------------------------------------------- crowds, drawn in one go
 
-const bit = (g: THREE.BufferGeometry, color: string, at: P3 = [0, 0, 0], rot: P3 = [0, 0, 0], s: P3 = [1, 1, 1]) => {
+export const bit = (g: THREE.BufferGeometry, color: string, at: P3 = [0, 0, 0], rot: P3 = [0, 0, 0], s: P3 = [1, 1, 1]) => {
   const q = g.index ? g.toNonIndexed() : g;
   q.applyMatrix4(new THREE.Matrix4().compose(new THREE.Vector3(...at), new THREE.Quaternion().setFromEuler(new THREE.Euler(...rot)), new THREE.Vector3(...s)));
   const c = new THREE.Color(color), n = q.attributes.position.count, a = new Float32Array(n * 3);
@@ -21,9 +21,9 @@ const bit = (g: THREE.BufferGeometry, color: string, at: P3 = [0, 0, 0], rot: P3
   q.deleteAttribute("uv");
   return q;
 };
-const cyl = (r0: number, r1: number, h: number, n = 12) => new THREE.CylinderGeometry(r0, r1, h, n);
-const ball = (r: number, a = 16, b = 12) => new THREE.SphereGeometry(r, a, b);
-const box = (x: number, y: number, z: number) => new THREE.BoxGeometry(x, y, z);
+export const cyl = (r0: number, r1: number, h: number, n = 12) => new THREE.CylinderGeometry(r0, r1, h, n);
+export const ball = (r: number, a = 16, b = 12) => new THREE.SphereGeometry(r, a, b);
+export const box = (x: number, y: number, z: number) => new THREE.BoxGeometry(x, y, z);
 /** An arm from the shoulder: `up` 0 hangs, 1.5 points ahead, 2.8 is overhead. */
 const arm = (side: number, up: number, bend: number, color: string, skin: string) => {
   const sh = new THREE.Vector3(side * 0.2, 1.36, 0);
@@ -98,33 +98,79 @@ const suited = (up: boolean, carry = false): Part[] => {
     { geo: mergeGeometries([...head().slice(0, 3), ...l.bare, ...r.bare]) },
   ];
 };
+/** Hill people of about 1888: a turban, a shoulder bag, a wrapped skirt. `basket` is carried on the back from a strap over the head. */
+const hill = (up: [number, number], bend: [number, number], basket: boolean, stick = 0): Part[] => {
+  const [l, r] = [arm(-1, up[0], bend[0], "#FFFFFF", SKIN), arm(1, up[1], bend[1], "#FFFFFF", SKIN)];
+  const w = new THREE.Vector3(...[r.ha.x, r.ha.y, r.ha.z] as P3);
+  return [
+    { by: "b", geo: bit(skirt(), "#FFFFFF", [0, 0, 0], [0, 0, 0], [1.06, 0.94, 0.76]) },
+    { by: "a", geo: mergeGeometries([bit(torso(), "#FFFFFF", [0, 0, 0], [0, 0, 0], [1.1, 1, 0.74]), ...l.sleeve, ...r.sleeve]) },
+    { geo: mergeGeometries([...head(), ...l.bare, ...r.bare,
+      bit(new THREE.TorusGeometry(0.115, 0.05, 10, 24), "#2A2030", [0, 1.755, -0.01], [Math.PI / 2 - 0.1, 0, 0], [1, 1.04, 0.95]), bit(ball(0.11), "#1E1824", [0, 1.79, -0.015], [0, 0, 0], [1, 0.55, 1]),
+      bit(box(0.2, 0.22, 0.06), "#6A2A1C", [-0.25, 0.86, 0.02], [0, 0.3, 0]), bit(new THREE.TorusGeometry(0.3, 0.014, 6, 30), "#6A2A1C", [0, 1.14, 0], [0, 0.1, 0.72], [0.72, 1.28, 0.7]),
+      ...(basket ? [bit(cyl(0.25, 0.15, 0.56, 16), "#8A6A3C", [0, 1.08, -0.34], [0.1, 0, 0]), ...[0.02, 0.2, 0.34].map((y) => bit(new THREE.TorusGeometry(0.19 + y * 0.17, 0.014, 6, 22), "#4E3A1E", [0, 0.92 + y, -0.34 - 0.05 * y], [Math.PI / 2 + 0.1, 0, 0])),
+        ...Array.from({ length: 11 }, (_, i) => bit(ball(0.062, 10, 8), "#A08050", [0.15 * Math.cos(i * 2.4) * Math.sqrt(i / 11), 1.36 + 0.03 * (i % 3), -0.36 + 0.15 * Math.sin(i * 2.4) * Math.sqrt(i / 11)], [i, i, 0], [1.25, 0.9, 1]))] : []),
+      ...(stick ? [bit(cyl(0.018, 0.028, stick, 8), "#6A4C2C", [w.x, w.y + stick * 0.3, w.z - stick * 0.16], [-0.55, 0, 0])] : []),
+    ]) },
+  ];
+};
+/** A British private of 1888: khaki drill, a cork helmet, a Martini-Henry. */
+const longRifle = (at: P3, rot: P3) => {
+  const m = new THREE.Matrix4().compose(new THREE.Vector3(...at), new THREE.Quaternion().setFromEuler(new THREE.Euler(...rot)), new THREE.Vector3(1, 1, 1));
+  return mergeGeometries([bit(cyl(0.012, 0.014, 0.86), "#15181A", [0, 0.012, 0.42], [Math.PI / 2, 0, 0]), bit(box(0.042, 0.05, 0.62), "#3A2214", [0, -0.012, 0.28]), bit(box(0.05, 0.085, 0.16), "#1A1C1E", [0, -0.005, -0.06]), bit(box(0.042, 0.105, 0.34), "#3A2214", [0, -0.05, -0.29], [0.2, 0, 0]), bit(new THREE.TorusGeometry(0.034, 0.008, 6, 16), "#15181A", [0, -0.07, -0.07], [0, Math.PI / 2, 0])]).applyMatrix4(m);
+};
+const tommy = (way: "sling" | "aim" | "reach" | "none"): Part[] => {
+  const PALE = "#5A3A2A";
+  const [l, r] = way === "aim" ? [arm(-1, 1.25, 0.45, "#FFFFFF", PALE), arm(1, 0.9, 1.1, "#FFFFFF", PALE)] : way === "reach" ? [arm(-1, 0.2, 0.5, "#FFFFFF", PALE), arm(1, 1.25, 0.25, "#FFFFFF", PALE)] : [arm(-1, 0.15, 0.3, "#FFFFFF", PALE), arm(1, way === "none" ? 0.15 : 0.5, way === "none" ? 0.3 : 1.7, "#FFFFFF", PALE)];
+  return [
+    { by: "a", geo: mergeGeometries([bit(torso(), "#FFFFFF", [0, 0, 0], [0, 0, 0], [1.06, 1, 0.78]), ...l.sleeve, ...r.sleeve, bit(cyl(0.215, 0.215, 0.06, 20), "#6A5A44", [0, 1.0, 0], [0, 0, 0], [1, 1, 0.78]), bit(new THREE.LatheGeometry([V(0.2, 1.0), V(0.25, 0.86), V(0.255, 0.78)], 20), "#FFFFFF", [0, 0, 0], [0, 0, 0], [1, 1, 0.78])]) },
+    { by: "a", leg: -1, geo: leg(-1) }, { by: "a", leg: 1, geo: leg(1) },
+    { geo: mergeGeometries([...head().slice(0, 2), ...l.bare, ...r.bare,
+      bit(new THREE.LatheGeometry([V(0.215, 1.69), V(0.2, 1.715), V(0.135, 1.735), V(0.132, 1.8), V(0.1, 1.875), V(0.03, 1.91), V(0, 1.915)], 26), "#B8A888", [0, 0, -0.02], [0, 0, 0], [0.92, 1, 1.16]), bit(ball(0.02, 8, 6), "#B8A888", [0, 1.92, -0.02]),
+      ...(way === "aim" ? [longRifle([0.1, 1.38, 0.3], [0, -0.06, 0])] : way === "sling" ? [longRifle([0.17, 1.38, -0.02], [-1.25, 0, 0])] : way === "reach" ? [longRifle([-0.24, 0.95, 0.2], [0.5, 0, 0])] : [])]) },
+  ];
+};
+/** A Burma policeman of the 1920s: khaki shirt, shorts, puttees, a round cap. */
+const constable = (): Part[] => {
+  const [l, r] = [arm(-1, 0.15, 0.3, "#FFFFFF", SKIN), arm(1, 0.15, 0.3, "#FFFFFF", SKIN)];
+  const shin = (side: 1 | -1) => mergeGeometries([bit(cyl(0.11, 0.135, 0.42), "#FFFFFF", [side * 0.1, -0.16, 0]), bit(cyl(0.062, 0.05, 0.42), "#6A5A3C", [side * 0.1, -0.62, 0]), bit(box(0.1, 0.09, 0.26), "#16120E", [side * 0.1, -0.87, 0.05])]);
+  return [
+    { by: "a", geo: mergeGeometries([bit(torso(), "#FFFFFF", [0, 0, 0], [0, 0, 0], [1.02, 1, 0.72]), ...l.sleeve, ...r.sleeve, bit(cyl(0.205, 0.205, 0.06, 20), "#2A1A10", [0, 1.0, 0], [0, 0, 0], [1, 1, 0.76])]) },
+    { by: "a", leg: -1, geo: shin(-1) }, { by: "a", leg: 1, geo: shin(1) },
+    { geo: mergeGeometries([...head().slice(0, 3), ...l.bare, ...r.bare, bit(cyl(0.135, 0.118, 0.1, 22), "#1E1A16", [0, 1.79, -0.015]), bit(box(0.16, 0.012, 0.1), "#0C0A08", [0, 1.745, 0.13], [0.25, 0, 0])]) },
+  ];
+};
 const KINDS = {
+  hill: () => hill([0.35, 0.3], [0.5, 0.5], false), hillload: () => hill([1.1, 1.1], [1.5, 1.5], true), hillstick: () => hill([2.2, 2.5], [0.5, 0.4], false, 1.5), hillback: () => hill([0.9, 1.1], [1.2, 0.3], false),
+  tommy: () => tommy("sling"), tommyaim: () => tommy("aim"), tommyreach: () => tommy("reach"), tommybare: () => tommy("none"), constable,
   suit: () => suited(false), band: () => suited(true), carry: () => suited(false, true),
   film: filming,
   walk: () => civilian([0.35, 0.3], [0.4, 0.5]), shout: () => civilian([0.3, 2.5], [0.5, 0.35]), run: () => civilian([0.9, 0.5], [1.3, 1.4]), stand: () => civilian([0.1, 0.1], [0.15, 0.2]),
   both: () => civilian([1.3, 1.3], [0.5, 0.5]), monk, soldier: () => soldier(false), aim: () => soldier(true),
 };
-export type Pose = { at: P3; turn: number; lean?: number; step?: number; s?: number } | null;
+/** `bow` bends the upper body at the hips and leaves a longyi standing. */
+export type Pose = { at: P3; turn: number; lean?: number; step?: number; s?: number; bow?: number } | null;
 /** Many people of one kind. `a` and `b` colour the top and the skirt (or the robe, or the uniform). */
 export const Crowd = ({ kind, n, pose, a, b, shade }: { kind: keyof typeof KINDS; n: number; pose: (i: number) => Pose; a: (i: number) => string; b?: (i: number) => string; shade?: boolean }) => {
   const meshes = useMemo(() => KINDS[kind]().map((p) => {
     const m = new THREE.InstancedMesh(p.geo, new THREE.MeshStandardMaterial({ vertexColors: true, roughness: 0.95, side: THREE.DoubleSide }), n);
     if (p.by) for (let i = 0; i < n; i++) m.setColorAt(i, new THREE.Color((p.by === "a" ? a : b ?? a)(i)));
     m.frustumCulled = false;
-    return { m, leg: p.leg };
+    return { m, leg: p.leg, skirt: p.by === "b" && !p.leg };
   }), []);
   const o = new THREE.Object3D(), q = new THREE.Object3D();
   o.add(q);
   const hips = meshes.some((m) => m.leg); // someone in trousers bends at the hips, a longyi leans from the ground
   for (let i = 0; i < n; i++) {
     const p = pose(i);
-    for (const { m, leg: l } of meshes) {
+    for (const { m, leg: l, skirt: still } of meshes) {
       o.position.set(...(p?.at ?? [0, -60, 0]));
       o.rotation.set(0, p?.turn ?? 0, 0);
       o.scale.setScalar(p ? p.s ?? 1 : 0.001);
       const lean = p?.lean ?? 0;
       q.position.set(0, l ? 0.92 : hips ? 0.92 * (1 - Math.cos(lean)) : 0, !l && hips ? -0.92 * Math.sin(lean) : 0);
       q.rotation.set(l ? 0.15 * lean + l * 0.5 * (p?.step ?? 0) : lean, 0, l ? 0 : 0.03 * (p?.step ?? 0));
+      if (p?.bow && !l && !still) { const b = lean + p.bow; q.position.set(0, 0.92 * (Math.cos(lean) - Math.cos(b)), 0.92 * (Math.sin(lean) - Math.sin(b))); q.rotation.x = b; }
       o.updateMatrixWorld(true);
       m.setMatrixAt(i, q.matrixWorld);
     }

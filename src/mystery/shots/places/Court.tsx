@@ -4,7 +4,7 @@ import { INOUT, mix, ramp, rnd } from "../../lib";
 import { F } from "../../theme";
 import { flicker, Glow, Lamp, Mist, type P3, type SetProps } from "./parts";
 import { Log, Shade, useRows, Wood } from "./Mingun";
-import { Person } from "./Village";
+import { Person, shadowOf, WallShadows } from "./Village";
 
 // Courts and prisons of British Burma, and the law reports. Drawn from the period in general, not
 // from one building.
@@ -69,7 +69,8 @@ const Scales = ({ t, tip }: { t: number; tip: number }) => {
   );
 };
 
-/** state: dock (the accused seen from behind, facing the bench), bench (the judge's seat), scales (close, tipping at `eventAt`). */
+/** state: dock (the accused seen from behind, facing the bench), bench (the judge's seat), scales (close, tipping at `eventAt`), witness (one person in the witness box; at `eventAt` they turn and walk out),
+ *  attack (at `eventAt` the door opens behind the witness and an armed shadow climbs the wall; only shadows, and it ends there). */
 export const Court = ({ shot, t }: SetProps) => {
   const cold = shot.tone === "cold";
   const light = cold ? "#9FD0D8" : "#FFC98A";
@@ -134,6 +135,31 @@ export const Court = ({ shot, t }: SetProps) => {
           {shot.people !== false && [-1.15, 0.05, 1.2].map((x, i) => <Person key={x} at={[x, 0, 0]} turn={Math.PI + (i - 1) * 0.06} s={1.02 - i * 0.02} dress={{ skirt: "#140C0A", top: i === 0 ? "#170E0C" : "#20150F", skin: "#1E130D" }} up={[0.55, 0.55]} bend={[0.9, 0.9]} />)}
         </group>
       )}
+      {(shot.state === "witness" || shot.state === "attack" || shot.state === "box") && (() => {
+        const T = shot.eventAt ?? 99, s = t - T, attack = shot.state === "attack";
+        const away = shot.state === "witness" ? ramp(t, T, 0.7, INOUT) : 0, walk = shot.state === "witness" ? Math.max(0, s - 0.5) : 0;
+        const open = attack ? ramp(t, T, 0.35) : 0, come = attack ? Math.max(0, s - 0.25) : 0;
+        return (
+          <>
+            <group position={[2.7, 0, 0.9]}>
+              {[-1, 1].map((d) => <mesh key={d} position={[d * 0.72, 0.56, 0]}><boxGeometry args={[0.07, 1.12, 1.3]} /><Wood color="#5A3520" /></mesh>)}
+              <mesh position={[0, 0.56, -0.66]}><boxGeometry args={[1.5, 1.12, 0.07]} /><Wood color="#5A3520" /></mesh>
+              <mesh position={[0, 1.14, -0.66]}><boxGeometry args={[1.64, 0.08, 0.16]} /><Wood color="#7E5032" /></mesh>
+              {shot.people !== false && <Person at={[walk * 0.5, 0.14, walk * 1.5]} turn={Math.PI + 0.35 + 2.5 * away} dress={{ skirt: "#1E120E", top: "#3A2A20", skin: "#1E130D" }} up={[0.5, 0.5]} bend={[0.9, 0.9]} lean={0.05 + 0.1 * away} />}
+            </group>
+            {attack && (
+              <>
+                {open > 0 && <><pointLight position={[3.4, 1.5, 7.4]} color={cold ? "#CFEAEE" : "#FFD9A0"} intensity={55 * open} distance={22} decay={1.3} /><Glow at={[4.6, 1.8, 6.5]} size={5 * open} color={light} opacity={0.3} /></>}
+                <WallShadows at={[1, 4.3, -4.7]} size={[13, 8.4]} k={0.86 * Math.min(1, come * 3)} blur={5} draw={(g) => {
+                  const u = Math.min(1, come / 2.2), x = mix(960, 800, u), z = mix(1.7, 2.75, u);
+                  shadowOf(g, 560, { x: 590, s: 1.9, face: 1, a: 0.5 + 1.2 * Math.min(1, come), b: 0.4 + 1.3 * Math.min(1, come), lean: -0.16 * u, bun: "top" });
+                  shadowOf(g, 590, { x, s: z, face: -1, a: 0.5, b: mix(1.2, 2.75, Math.min(1, come / 1.3)), stick: 74, lean: 0.14 * u, bun: "top" });
+                }} />
+              </>
+            )}
+          </>
+        );
+      })()}
       <Mist t={t} color={light} n={7} y={1} spread={6} z0={2} z1={-4} size={5} opacity={0.04} />
     </>
   );
