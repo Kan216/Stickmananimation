@@ -11,6 +11,8 @@ import { BellFrame, Canal, Crossing, Foundry, Glass, Gramophone, Paya, Tsar, Whi
 import { Cell, Court, LawBooks } from "./places/Court";
 import { Desk, Jail, JailWell, JailYard, Ward } from "./places/Prison";
 import { Betel, House, Village } from "./places/Village";
+import { CameraPlace, Monitor, Papers, Tape } from "./places/Nagai";
+import { Street } from "./places/Yangon";
 import type { P3, SetProps } from "./places/parts";
 
 // Built places lit by one lamp. To add one: write it in a file in places/ using the pieces in
@@ -40,6 +42,11 @@ const SETS: Record<WorldShot["set"], { El: (p: SetProps) => JSX.Element; from: P
   ward: { El: Ward, from: [0.9, 2.1, 5.6], to: [0.3, 1.9, 3.6], look: [0, 1.1, -6], fov: 50 },
   "jail-well": { El: JailWell, from: [1.6, 3.4, 3], to: [0.8, 3, 1.9], look: [0, -1, 0], fov: 46 },
   desk: { El: Desk, from: [1, 1.25, 2.5], to: [0.5, 1.05, 2], look: [0, 0.12, 0], fov: 38 },
+  street: { El: Street, from: [-1.6, 2.6, 8.5], to: [-0.8, 2.5, 6], look: [0.3, 3.2, -30], fov: 44 },
+  camcorder: { El: CameraPlace, from: [2.6, 2.4, 5.2], to: [1.9, 1.9, 4.3], look: [0, 0.6, 0], fov: 38 },
+  tape: { El: Tape, from: [-2.4, 3.6, 5.4], to: [-1.4, 3, 4.4], look: [0.3, 0.1, 0], fov: 40 },
+  monitor: { El: Monitor, from: [-1.6, 2.6, 6.6], to: [-0.8, 2.5, 5.2], look: [0, 2.25, -1], fov: 42 },
+  papers: { El: Papers, from: [2, 3.7, 5], to: [1.3, 3.3, 4.2], look: [0, 0.3, 0], fov: 40 },
   paya: { El: Paya, from: [-9, 1.4, 27], to: [-6, 1.8, 23], look: [0, 6, 0], fov: 42 },
 };
 

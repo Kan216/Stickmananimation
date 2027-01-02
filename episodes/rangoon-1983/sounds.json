@@ -3,5 +3,29 @@
   "fx": 3,
   "voicePitch": 1,
   "voiceSpeed": 0.9
+ },
+ "music-dread": {
+  "file": "public/mystery/rangoon-1983/music-dread.wav",
+  "source": "compose_music.py, seed 5",
+  "author": "this channel, on VSCO 2 CE recordings",
+  "licence": "own work, CC0 recordings"
+ },
+ "music-investigate": {
+  "file": "public/mystery/rangoon-1983/music-investigate.wav",
+  "source": "compose_music.py, seed 5",
+  "author": "this channel, on VSCO 2 CE recordings",
+  "licence": "own work, CC0 recordings"
+ },
+ "music-theory": {
+  "file": "public/mystery/rangoon-1983/music-theory.wav",
+  "source": "compose_music.py, seed 5",
+  "author": "this channel, on VSCO 2 CE recordings",
+  "licence": "own work, CC0 recordings"
+ },
+ "music-reveal": {
+  "file": "public/mystery/rangoon-1983/music-reveal.wav",
+  "source": "compose_music.py, seed 5",
+  "author": "this channel, on VSCO 2 CE recordings",
+  "licence": "own work, CC0 recordings"
  }
 }

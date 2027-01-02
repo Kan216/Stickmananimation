@@ -3,5 +3,29 @@
   "fx": 3,
   "voicePitch": 1,
   "voiceSpeed": 0.9
+ },
+ "music-dread": {
+  "file": "public/mystery/u-thant-1974/music-dread.wav",
+  "source": "compose_music.py, seed 7",
+  "author": "this channel, on VSCO 2 CE recordings",
+  "licence": "own work, CC0 recordings"
+ },
+ "music-investigate": {
+  "file": "public/mystery/u-thant-1974/music-investigate.wav",
+  "source": "compose_music.py, seed 7",
+  "author": "this channel, on VSCO 2 CE recordings",
+  "licence": "own work, CC0 recordings"
+ },
+ "music-theory": {
+  "file": "public/mystery/u-thant-1974/music-theory.wav",
+  "source": "compose_music.py, seed 7",
+  "author": "this channel, on VSCO 2 CE recordings",
+  "licence": "own work, CC0 recordings"
+ },
+ "music-reveal": {
+  "file": "public/mystery/u-thant-1974/music-reveal.wav",
+  "source": "compose_music.py, seed 7",
+  "author": "this channel, on VSCO 2 CE recordings",
+  "licence": "own work, CC0 recordings"
  }
 }

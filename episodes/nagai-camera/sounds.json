@@ -3,5 +3,333 @@
   "fx": 3,
   "voicePitch": 1,
   "voiceSpeed": 0.9
+ },
+ "bell-toll": {
+  "file": ".cache/mystery-sounds/world/public/sounds/impact-sounds/impactBell_heavy_001.mp3",
+  "source": "https://www.npmjs.com/package/game-sound-effects",
+  "author": "Kenney, OpenGameArt and FSD50K authors",
+  "licence": "CC0 1.0",
+  "rate": 0.3,
+  "hall": 5.5,
+  "wet": 0.55,
+  "gain": 1
+ },
+ "birds": {
+  "file": ".cache/mystery-sounds/world/public/sounds/opengameart/bird-1.mp3",
+  "source": "https://www.npmjs.com/package/game-sound-effects",
+  "author": "Kenney, OpenGameArt and FSD50K authors",
+  "licence": "CC0 1.0",
+  "hall": 1.6,
+  "wet": 0.35,
+  "gain": -10
+ },
+ "cam-fall": {
+  "file": ".cache/mystery-sounds/world/public/sounds/opengameart/plastic-4.mp3",
+  "source": "https://www.npmjs.com/package/game-sound-effects",
+  "author": "Kenney, OpenGameArt and FSD50K authors",
+  "licence": "CC0 1.0",
+  "rate": 0.7,
+  "hall": 0.8,
+  "wet": 0.2,
+  "gain": -1
+ },
+ "card-place": {
+  "file": ".cache/mystery-sounds/fx/sounds/foley/foley-card-touch.flac",
+  "source": "https://github.com/wyzowl/sfx-kit",
+  "author": "SFX Kit by Wyzowl",
+  "licence": "CC0 1.0",
+  "sync": 0.01,
+  "gain": -5
+ },
+ "city": {
+  "file": ".cache/mystery-sounds/world/public/sounds/opengameart/crowd-1.mp3",
+  "source": "https://www.npmjs.com/package/game-sound-effects",
+  "author": "Kenney, OpenGameArt and FSD50K authors",
+  "licence": "CC0 1.0",
+  "bed": true,
+  "gain": -9,
+  "lowpass": 700
+ },
+ "click": {
+  "file": ".cache/mystery-sounds/fx/sounds/mechanical/mechanical-latch-light.flac",
+  "source": "https://github.com/wyzowl/sfx-kit",
+  "author": "SFX Kit by Wyzowl",
+  "licence": "CC0 1.0",
+  "gain": -7
+ },
+ "clock": {
+  "file": ".cache/mystery-sounds/fx/sounds/time/time-clock.flac",
+  "source": "https://github.com/wyzowl/sfx-kit",
+  "author": "SFX Kit by Wyzowl",
+  "licence": "CC0 1.0",
+  "rate": 0.8,
+  "hall": 1.2,
+  "wet": 0.3,
+  "gain": -9
+ },
+ "cloth": {
+  "file": ".cache/mystery-sounds/world/public/sounds/rpg-audio/cloth1.mp3",
+  "source": "https://www.npmjs.com/package/game-sound-effects",
+  "author": "Kenney, OpenGameArt and FSD50K authors",
+  "licence": "CC0 1.0",
+  "gain": -10
+ },
+ "crowd": {
+  "file": ".cache/mystery-sounds/world/public/sounds/opengameart/crowd-1.mp3",
+  "source": "https://www.npmjs.com/package/game-sound-effects",
+  "author": "Kenney, OpenGameArt and FSD50K authors",
+  "licence": "CC0 1.0",
+  "bed": true,
+  "gain": -2,
+  "lowpass": 3200
+ },
+ "drawer": {
+  "file": ".cache/mystery-sounds/fx/sounds/mechanical/mechanical-slider-heavy.flac",
+  "source": "https://github.com/wyzowl/sfx-kit",
+  "author": "SFX Kit by Wyzowl",
+  "licence": "CC0 1.0",
+  "rate": 0.8,
+  "hall": 0.8,
+  "wet": 0.2,
+  "gain": -2
+ },
+ "earth-steps": {
+  "file": ".cache/mystery-sounds/world/public/sounds/impact-sounds/footstep_grass_000.mp3",
+  "source": "https://www.npmjs.com/package/game-sound-effects",
+  "author": "Kenney, OpenGameArt and FSD50K authors",
+  "licence": "CC0 1.0",
+  "rate": 0.85,
+  "gain": -7
+ },
+ "engine": {
+  "file": ".cache/mystery-sounds/world/public/sounds/sci-fi-sounds/engineCircular_000.mp3",
+  "source": "https://www.npmjs.com/package/game-sound-effects",
+  "author": "Kenney, OpenGameArt and FSD50K authors",
+  "licence": "CC0 1.0",
+  "bed": true,
+  "rate": 0.5,
+  "lowpass": 420,
+  "gain": -3
+ },
+ "gun": {
+  "file": ".cache/mystery-sounds/world/public/sounds/opengameart/gunshot-3.mp3",
+  "source": "https://www.npmjs.com/package/game-sound-effects",
+  "author": "Kenney, OpenGameArt and FSD50K authors",
+  "licence": "CC0 1.0",
+  "hall": 2.2,
+  "wet": 0.3,
+  "gain": 0
+ },
+ "heart": {
+  "source": "https://www.npmjs.com/package/game-sound-effects",
+  "author": "Kenney, OpenGameArt and FSD50K authors",
+  "licence": "CC0 1.0",
+  "file": ".cache/mystery-sounds/world/public/sounds/opengameart/heartbeat-1.mp3",
+  "rate": 0.8,
+  "lowpass": 300,
+  "gain": -3
+ },
+ "hum": {
+  "file": ".cache/mystery-sounds/world/public/sounds/sci-fi-sounds/engineCircular_001.mp3",
+  "source": "https://www.npmjs.com/package/game-sound-effects",
+  "author": "Kenney, OpenGameArt and FSD50K authors",
+  "licence": "CC0 1.0",
+  "bed": true,
+  "rate": 0.6,
+  "lowpass": 260,
+  "gain": -13
+ },
+ "low-pulse": {
+  "file": ".cache/mystery-sounds/fx/sounds/booms-and-bass/boom-drop-soft.flac",
+  "source": "https://github.com/wyzowl/sfx-kit",
+  "author": "SFX Kit by Wyzowl",
+  "licence": "CC0 1.0",
+  "sync": 0.019,
+  "gain": -1
+ },
+ "march": {
+  "source": "https://www.npmjs.com/package/game-sound-effects",
+  "author": "Kenney, OpenGameArt and FSD50K authors",
+  "licence": "CC0 1.0",
+  "file": ".cache/mystery-sounds/world/public/sounds/impact-sounds/footstep_concrete_001.mp3",
+  "rate": 0.8,
+  "hall": 1.0,
+  "wet": 0.25,
+  "gain": -6
+ },
+ "marker": {
+  "file": ".cache/mystery-sounds/fx/sounds/writing-and-drawing/writing-highlighter.flac",
+  "source": "https://github.com/wyzowl/sfx-kit",
+  "author": "SFX Kit by Wyzowl",
+  "licence": "CC0 1.0",
+  "sync": 0,
+  "rate": 0.7,
+  "gain": -6
+ },
+ "message": {
+  "file": ".cache/mystery-sounds/fx/sounds/notifications/notification-message-in-clear.flac",
+  "source": "https://github.com/wyzowl/sfx-kit",
+  "author": "SFX Kit by Wyzowl",
+  "licence": "CC0 1.0",
+  "rate": 0.8,
+  "hall": 1,
+  "wet": 0.3,
+  "gain": -5
+ },
+ "music-dread": {
+  "file": "public/mystery/nagai-camera/music-dread.wav",
+  "source": "compose_music.py, seed 3",
+  "author": "this channel, on VSCO 2 CE recordings",
+  "licence": "own work, CC0 recordings"
+ },
+ "music-investigate": {
+  "file": "public/mystery/nagai-camera/music-investigate.wav",
+  "source": "compose_music.py, seed 3",
+  "author": "this channel, on VSCO 2 CE recordings",
+  "licence": "own work, CC0 recordings"
+ },
+ "music-reveal": {
+  "file": "public/mystery/nagai-camera/music-reveal.wav",
+  "source": "compose_music.py, seed 3",
+  "author": "this channel, on VSCO 2 CE recordings",
+  "licence": "own work, CC0 recordings"
+ },
+ "music-theory": {
+  "file": "public/mystery/nagai-camera/music-theory.wav",
+  "source": "compose_music.py, seed 3",
+  "author": "this channel, on VSCO 2 CE recordings",
+  "licence": "own work, CC0 recordings"
+ },
+ "night-insects": {
+  "file": ".cache/mystery-sounds/world/public/sounds/opengameart/crickets-2.mp3",
+  "source": "https://www.npmjs.com/package/game-sound-effects",
+  "author": "Kenney, OpenGameArt and FSD50K authors",
+  "licence": "CC0 1.0",
+  "bed": true,
+  "gain": 2
+ },
+ "page": {
+  "source": "https://www.npmjs.com/package/game-sound-effects",
+  "author": "Kenney, OpenGameArt and FSD50K authors",
+  "licence": "CC0 1.0",
+  "file": ".cache/mystery-sounds/world/public/sounds/opengameart/page_turn-2.mp3",
+  "rate": 0.85,
+  "gain": -5
+ },
+ "paper-slide": {
+  "file": ".cache/mystery-sounds/fx/sounds/foley/foley-paper-slide.flac",
+  "source": "https://github.com/wyzowl/sfx-kit",
+  "author": "SFX Kit by Wyzowl",
+  "licence": "CC0 1.0",
+  "sync": 0.006,
+  "gain": -4
+ },
+ "paper-unfold": {
+  "file": ".cache/mystery-sounds/fx/sounds/everyday-props/props-page-turn.flac",
+  "source": "https://github.com/wyzowl/sfx-kit",
+  "author": "SFX Kit by Wyzowl",
+  "licence": "CC0 1.0",
+  "sync": 0,
+  "rate": 0.75,
+  "gain": -3
+ },
+ "plane": {
+  "file": ".cache/mystery-sounds/world/public/sounds/opengameart/airplane-1.mp3",
+  "source": "https://www.npmjs.com/package/game-sound-effects",
+  "author": "Kenney, OpenGameArt and FSD50K authors",
+  "licence": "CC0 1.0",
+  "bed": true,
+  "gain": -7,
+  "lowpass": 1800
+ },
+ "room": {
+  "source": "https://www.npmjs.com/package/game-sound-effects",
+  "author": "Kenney, OpenGameArt and FSD50K authors",
+  "licence": "CC0 1.0",
+  "file": ".cache/mystery-sounds/world/public/sounds/opengameart/wind-4.mp3",
+  "bed": true,
+  "gain": -7,
+  "lowpass": 300
+ },
+ "shutter": {
+  "file": ".cache/mystery-sounds/fx/sounds/mechanical/mechanical-shutter-heavy.flac",
+  "source": "https://github.com/wyzowl/sfx-kit",
+  "author": "SFX Kit by Wyzowl",
+  "licence": "CC0 1.0",
+  "hall": 0.9,
+  "wet": 0.25,
+  "gain": -5
+ },
+ "static": {
+  "file": ".cache/mystery-sounds/fx/sounds/digital/digital-static.flac",
+  "source": "https://github.com/wyzowl/sfx-kit",
+  "author": "SFX Kit by Wyzowl",
+  "licence": "CC0 1.0",
+  "gain": -13,
+  "lowpass": 4200
+ },
+ "sub-hit": {
+  "file": ".cache/mystery-sounds/fx/sounds/booms-and-bass/boom-hit-strong.flac",
+  "source": "https://github.com/wyzowl/sfx-kit",
+  "author": "SFX Kit by Wyzowl",
+  "licence": "CC0 1.0",
+  "sync": 0.047,
+  "hall": 2.6,
+  "wet": 0.3,
+  "gain": 2
+ },
+ "tape-run": {
+  "file": ".cache/mystery-sounds/world/public/sounds/sci-fi-sounds/engineCircular_002.mp3",
+  "source": "https://www.npmjs.com/package/game-sound-effects",
+  "author": "Kenney, OpenGameArt and FSD50K authors",
+  "licence": "CC0 1.0",
+  "bed": true,
+  "rate": 0.8,
+  "lowpass": 900,
+  "gain": -16
+ },
+ "tear": {
+  "file": ".cache/mystery-sounds/fx/sounds/everyday-props/props-tape.flac",
+  "source": "https://github.com/wyzowl/sfx-kit",
+  "author": "SFX Kit by Wyzowl",
+  "licence": "CC0 1.0",
+  "rate": 0.75,
+  "hall": 0.6,
+  "wet": 0.15,
+  "gain": -5
+ },
+ "thread": {
+  "file": ".cache/mystery-sounds/fx/sounds/foley/foley-fabric-slide.flac",
+  "source": "https://github.com/wyzowl/sfx-kit",
+  "author": "SFX Kit by Wyzowl",
+  "licence": "CC0 1.0",
+  "sync": 0.006,
+  "gain": -8
+ },
+ "tick": {
+  "file": ".cache/mystery-sounds/fx/sounds/impacts/impact-light-soft.flac",
+  "source": "https://github.com/wyzowl/sfx-kit",
+  "author": "SFX Kit by Wyzowl",
+  "licence": "CC0 1.0",
+  "sync": 0.012,
+  "hall": 1.0,
+  "wet": 0.2,
+  "gain": -6
+ },
+ "whoosh": {
+  "file": ".cache/mystery-sounds/fx/sounds/whooshes/whoosh-medium-soft.flac",
+  "source": "https://github.com/wyzowl/sfx-kit",
+  "author": "SFX Kit by Wyzowl",
+  "licence": "CC0 1.0",
+  "sync": 0.229,
+  "gain": -7
+ },
+ "wind": {
+  "file": ".cache/mystery-sounds/world/public/sounds/opengameart/wind-4.mp3",
+  "source": "https://www.npmjs.com/package/game-sound-effects",
+  "author": "Kenney, OpenGameArt and FSD50K authors",
+  "licence": "CC0 1.0",
+  "bed": true,
+  "lowpass": 900
  }
 }

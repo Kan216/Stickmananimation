@@ -1,0 +1,4847 @@
+{
+ "title": "ကန်ဂျီနာဂါအိရဲ့ ကင်မရာ | ပျောက်ဆုံးနေတဲ့ ၁၉ စက္ကန့်",
+ "burnCaptions": true,
+ "shots": [
+  {
+   "id": "a01",
+   "say": 0,
+   "part": [
+    0,
+    0.4
+   ],
+   "type": "world",
+   "set": "street",
+   "state": "crowd",
+   "in": "dip",
+   "tone": "warm",
+   "camera": {
+    "from": [
+     -1.6,
+     2.6,
+     8.5
+    ],
+    "to": [
+     -0.8,
+     2.5,
+     6
+    ],
+    "look": [
+     0.3,
+     3.2,
+     -30
+    ]
+   },
+   "text": [
+    {
+     "text": "၂၀၀၇ စက်တင်ဘာ",
+     "at": 0.3,
+     "hot": true
+    }
+   ],
+   "textPos": "upper-left",
+   "sequence": "open",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "city",
+     "at": 0
+    },
+    {
+     "role": "crowd",
+     "at": 0
+    }
+   ]
+  },
+  {
+   "id": "a02",
+   "say": 0,
+   "part": [
+    0.4,
+    0.72
+   ],
+   "type": "world",
+   "set": "street",
+   "state": "run",
+   "in": "cut",
+   "tone": "cold",
+   "camera": {
+    "from": [
+     1.4,
+     1.7,
+     8.6
+    ],
+    "to": [
+     0.8,
+     1.7,
+     7.4
+    ],
+    "look": [
+     -0.4,
+     2.0,
+     -20
+    ]
+   },
+   "eventAt": "@သေနတ်-0.9",
+   "sequence": "open",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "city",
+     "at": 0
+    },
+    {
+     "role": "gun",
+     "at": "@သေနတ်-0.9"
+    },
+    {
+     "role": "crowd",
+     "at": 0,
+     "gain": 2
+    }
+   ]
+  },
+  {
+   "id": "a03",
+   "say": 0,
+   "part": [
+    0.72,
+    1
+   ],
+   "type": "world",
+   "set": "camcorder",
+   "state": "road",
+   "in": "cut",
+   "tone": "cold",
+   "camera": {
+    "from": [
+     2.6,
+     2.4,
+     5.2
+    ],
+    "to": [
+     1.9,
+     1.9,
+     4.3
+    ],
+    "look": [
+     0,
+     0.6,
+     0
+    ]
+   },
+   "eventAt": 0.1,
+   "sequence": "open",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "city",
+     "at": 0,
+     "gain": -4
+    },
+    {
+     "role": "cam-fall",
+     "at": 0.94
+    }
+   ]
+  },
+  {
+   "id": "a04",
+   "say": 1,
+   "part": [
+    0,
+    0.52
+   ],
+   "type": "world",
+   "set": "camcorder",
+   "state": "held",
+   "in": "cut",
+   "tone": "cold",
+   "camera": {
+    "from": [
+     -0.5,
+     1.4,
+     6.0
+    ],
+    "to": [
+     -0.3,
+     1.55,
+     5.0
+    ],
+    "look": [
+     0.2,
+     2.3,
+     0
+    ]
+   },
+   "sequence": "open",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "city",
+     "at": 0
+    },
+    {
+     "role": "heart",
+     "at": 0.4
+    },
+    {
+     "role": "heart",
+     "at": 1.8
+    }
+   ]
+  },
+  {
+   "id": "a05",
+   "say": 1,
+   "part": [
+    0.52,
+    1
+   ],
+   "type": "world",
+   "set": "camcorder",
+   "state": "taken",
+   "in": "cut",
+   "tone": "cold",
+   "camera": {
+    "from": [
+     -2.8,
+     0.8,
+     4.6
+    ],
+    "to": [
+     -2.1,
+     0.75,
+     3.9
+    ],
+    "look": [
+     0.2,
+     0.75,
+     0
+    ]
+   },
+   "eventAt": "@ပျောက်ဆုံး-0.6",
+   "sequence": "open",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "city",
+     "at": 0,
+     "gain": -4
+    },
+    {
+     "role": "march",
+     "at": 0.3
+    },
+    {
+     "role": "cloth",
+     "at": "@ပျောက်ဆုံး-0.5"
+    }
+   ]
+  },
+  {
+   "id": "a06",
+   "say": 2,
+   "type": "number",
+   "value": 15,
+   "unit": "နှစ်ကျော်",
+   "label": "ပျောက်နေခဲ့တဲ့ အချိန်",
+   "tone": "cold",
+   "in": "cut",
+   "evidence": "record",
+   "sfx": [
+    {
+     "role": "sub-hit",
+     "at": 0.5
+    }
+   ]
+  },
+  {
+   "id": "a07",
+   "say": 3,
+   "part": [
+    0,
+    0.56
+   ],
+   "type": "map",
+   "from": [
+    90,
+    10,
+    106,
+    24
+   ],
+   "to": [
+    93.5,
+    12.2,
+    103.5,
+    19.6
+   ],
+   "in": "whip",
+   "evidence": "record",
+   "pins": [
+    {
+     "lon": 96.16,
+     "lat": 16.8,
+     "label": "ရန်ကုန်",
+     "at": 0.1,
+     "side": "left"
+    },
+    {
+     "lon": 100.5,
+     "lat": 13.75,
+     "label": "ဘန်ကောက်",
+     "at": "@ထိုင်းနိုင်ငံ-0.2",
+     "side": "right",
+     "hot": true
+    }
+   ],
+   "route": {
+    "points": [
+     [
+      96.16,
+      16.8
+     ],
+     [
+      97.4,
+      16.9
+     ],
+     [
+      98.57,
+      16.71
+     ],
+     [
+      99.4,
+      15.6
+     ],
+     [
+      100.5,
+      13.75
+     ]
+    ],
+    "at": 0.6,
+    "dur": 2.4
+   },
+   "sfx": [
+    {
+     "role": "whoosh",
+     "at": 0.1
+    },
+    {
+     "role": "thread",
+     "at": 0.7
+    },
+    {
+     "role": "low-pulse",
+     "at": "@ထိုင်းနိုင်ငံ-0.2"
+    }
+   ]
+  },
+  {
+   "id": "a08",
+   "say": 3,
+   "part": [
+    0.56,
+    1
+   ],
+   "type": "world",
+   "set": "camcorder",
+   "state": "handover",
+   "in": "cut",
+   "tone": "warm",
+   "camera": {
+    "from": [
+     0,
+     2,
+     8.5
+    ],
+    "to": [
+     0,
+     1.8,
+     7.2
+    ],
+    "look": [
+     0,
+     1.3,
+     -1
+    ]
+   },
+   "evidence": "record",
+   "sequence": "return",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "room",
+     "at": 0
+    },
+    {
+     "role": "shutter",
+     "at": 1.1
+    },
+    {
+     "role": "shutter",
+     "at": 2.1
+    },
+    {
+     "role": "shutter",
+     "at": 3.2
+    }
+   ]
+  },
+  {
+   "id": "a09",
+   "say": 4,
+   "type": "world",
+   "set": "tape",
+   "state": "reels",
+   "in": "cut",
+   "tone": "warm",
+   "camera": {
+    "from": [
+     -2.4,
+     3.6,
+     5.4
+    ],
+    "to": [
+     -1.4,
+     3,
+     4.4
+    ],
+    "look": [
+     0.3,
+     0.1,
+     0
+    ]
+   },
+   "evidence": "record",
+   "sequence": "return",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "tape-run",
+     "at": 0
+    },
+    {
+     "role": "click",
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "id": "a10",
+   "say": 5,
+   "type": "world",
+   "set": "monitor",
+   "in": "cut",
+   "show": "army",
+   "tone": "warm",
+   "camera": {
+    "from": [
+     -1.6,
+     2.6,
+     6.6
+    ],
+    "to": [
+     -0.8,
+     2.5,
+     5.2
+    ],
+    "look": [
+     0,
+     2.25,
+     -1
+    ]
+   },
+   "sequence": "return",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "hum",
+     "at": 0
+    },
+    {
+     "role": "static",
+     "at": 0.05
+    }
+   ]
+  },
+  {
+   "id": "a11",
+   "say": 6,
+   "type": "world",
+   "set": "monitor",
+   "in": "cut",
+   "show": "black",
+   "tone": "cold",
+   "camera": {
+    "from": [
+     1.6,
+     2.3,
+     5.4
+    ],
+    "to": [
+     1.0,
+     2.4,
+     4.2
+    ],
+    "look": [
+     -0.2,
+     2.4,
+     -1
+    ]
+   },
+   "rise": [
+    0,
+    1
+   ],
+   "evidence": "record",
+   "hush": 0.3,
+   "sequence": "return",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "hum",
+     "at": 0
+    },
+    {
+     "role": "static",
+     "at": 0.05
+    },
+    {
+     "role": "sub-hit",
+     "at": "@၁၉-0.1",
+     "gain": -2
+    }
+   ]
+  },
+  {
+   "id": "b01",
+   "say": 7,
+   "part": [
+    0,
+    0.4
+   ],
+   "type": "clip",
+   "src": "mystery/nagai-camera/title-sting.mp4",
+   "natural": true,
+   "credit": " ",
+   "in": "dip",
+   "hush": 0.5,
+   "sfx": [
+    {
+     "role": "whoosh",
+     "at": 1.2
+    },
+    {
+     "role": "bell-toll",
+     "at": 1.6
+    }
+   ]
+  },
+  {
+   "id": "b02",
+   "say": 7,
+   "part": [
+    0.4,
+    1
+   ],
+   "type": "world",
+   "set": "street",
+   "state": "crowd",
+   "in": "cut",
+   "tone": "warm",
+   "camera": {
+    "from": [
+     -5.4,
+     7.5,
+     11
+    ],
+    "to": [
+     -4.4,
+     6.2,
+     8
+    ],
+    "look": [
+     1,
+     1.5,
+     -22
+    ]
+   },
+   "evidence": "record",
+   "text": [
+    {
+     "text": "ရွှေဝါရောင်တော်လှန်ရေး",
+     "at": "@ရွှေဝါရောင်-0.2",
+     "hot": true
+    }
+   ],
+   "textPos": "upper-left",
+   "sequence": "march",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "city",
+     "at": 0
+    },
+    {
+     "role": "crowd",
+     "at": 0
+    }
+   ]
+  },
+  {
+   "id": "b03",
+   "say": 8,
+   "part": [
+    0,
+    0.46
+   ],
+   "type": "world",
+   "set": "street",
+   "state": "crowd",
+   "in": "cut",
+   "tone": "warm",
+   "camera": {
+    "from": [
+     2.4,
+     1.5,
+     7.2
+    ],
+    "to": [
+     1.7,
+     1.55,
+     5.2
+    ],
+    "look": [
+     -0.8,
+     2.6,
+     -20
+    ]
+   },
+   "evidence": "record",
+   "sequence": "march",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "city",
+     "at": 0
+    },
+    {
+     "role": "crowd",
+     "at": 0,
+     "gain": 2
+    }
+   ]
+  },
+  {
+   "id": "b04",
+   "say": 8,
+   "part": [
+    0.46,
+    1
+   ],
+   "type": "world",
+   "set": "camcorder",
+   "state": "table",
+   "in": "cut",
+   "tone": "warm",
+   "camera": {
+    "from": [
+     2.6,
+     2.4,
+     5.2
+    ],
+    "to": [
+     1.9,
+     1.9,
+     4.3
+    ],
+    "look": [
+     0,
+     0.6,
+     0
+    ]
+   },
+   "evidence": "record",
+   "text": [
+    {
+     "text": "ကန်ဂျီနာဂါအိ",
+     "at": "@ကန်ဂျီ-0.2",
+     "hot": true
+    },
+    {
+     "text": "ဂျပန်သတင်းထောက် · အသက် ၅၀",
+     "at": "@ကန်ဂျီ+0.3"
+    }
+   ],
+   "textPos": "upper-left",
+   "sequence": "march",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "room",
+     "at": 0
+    },
+    {
+     "role": "click",
+     "at": 0.5
+    }
+   ]
+  },
+  {
+   "id": "b05",
+   "say": 9,
+   "part": [
+    0,
+    0.38
+   ],
+   "type": "map",
+   "from": [
+    108,
+    18,
+    152,
+    48
+   ],
+   "to": [
+    126,
+    28,
+    146,
+    42
+   ],
+   "in": "whip",
+   "evidence": "record",
+   "pins": [
+    {
+     "lon": 139.69,
+     "lat": 35.69,
+     "label": "တိုကျို · APF News",
+     "at": "@တိုကျို-0.1",
+     "side": "left",
+     "hot": true
+    }
+   ],
+   "sfx": [
+    {
+     "role": "whoosh",
+     "at": 0.1
+    },
+    {
+     "role": "low-pulse",
+     "at": "@တိုကျို-0.1"
+    }
+   ]
+  },
+  {
+   "id": "b06",
+   "say": 9,
+   "part": [
+    0.38,
+    0.74
+   ],
+   "type": "map",
+   "from": [
+    30,
+    14,
+    90,
+    48
+   ],
+   "to": [
+    38,
+    24,
+    78,
+    42
+   ],
+   "in": "cut",
+   "evidence": "record",
+   "pins": [
+    {
+     "lon": 69.2,
+     "lat": 34.5,
+     "label": "အာဖဂန်နစ္စတန်",
+     "at": "@အာဖဂန်-0.2",
+     "side": "top",
+     "hot": true
+    },
+    {
+     "lon": 44.4,
+     "lat": 33.3,
+     "label": "အီရတ်",
+     "at": "@အီရတ်-0.2",
+     "side": "bottom",
+     "hot": true
+    }
+   ],
+   "sfx": [
+    {
+     "role": "low-pulse",
+     "at": "@အာဖဂန်-0.2"
+    },
+    {
+     "role": "low-pulse",
+     "at": "@အီရတ်-0.2"
+    }
+   ]
+  },
+  {
+   "id": "b07",
+   "say": 9,
+   "part": [
+    0.74,
+    1
+   ],
+   "type": "world",
+   "set": "camcorder",
+   "state": "table",
+   "in": "cut",
+   "tone": "warm",
+   "camera": {
+    "from": [
+     2.1,
+     1.0,
+     3.6
+    ],
+    "to": [
+     1.7,
+     0.9,
+     2.9
+    ],
+    "look": [
+     0.25,
+     0.68,
+     0.3
+    ]
+   },
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "room",
+     "at": 0
+    },
+    {
+     "role": "click",
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "id": "b08",
+   "say": 10,
+   "type": "number",
+   "value": 3,
+   "unit": "ရက်",
+   "label": "ရန်ကုန် ရောက်နေတာ",
+   "tone": "warm",
+   "in": "cut",
+   "evidence": "record",
+   "sfx": [
+    {
+     "role": "sub-hit",
+     "at": 0.5,
+     "gain": -3
+    }
+   ]
+  },
+  {
+   "id": "b09",
+   "say": 11,
+   "part": [
+    0,
+    0.44
+   ],
+   "type": "world",
+   "set": "street",
+   "state": "trucks",
+   "in": "cut",
+   "tone": "cold",
+   "camera": {
+    "from": [
+     -2.6,
+     1.2,
+     -4
+    ],
+    "to": [
+     -1.8,
+     1.3,
+     -5.6
+    ],
+    "look": [
+     0.8,
+     2.2,
+     -30
+    ]
+   },
+   "evidence": "record",
+   "sequence": "crackdown",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "city",
+     "at": 0
+    },
+    {
+     "role": "engine",
+     "at": 0
+    },
+    {
+     "role": "low-pulse",
+     "at": 1.2
+    }
+   ]
+  },
+  {
+   "id": "b10",
+   "say": 11,
+   "part": [
+    0.44,
+    0.66
+   ],
+   "type": "world",
+   "set": "street",
+   "state": "line",
+   "in": "cut",
+   "tone": "cold",
+   "camera": {
+    "from": [
+     -3.4,
+     1.1,
+     -3
+    ],
+    "to": [
+     -2.6,
+     1.2,
+     -5.4
+    ],
+    "look": [
+     0.6,
+     2.2,
+     -26
+    ]
+   },
+   "sequence": "crackdown",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "city",
+     "at": 0
+    },
+    {
+     "role": "march",
+     "at": 0.1
+    },
+    {
+     "role": "march",
+     "at": 0.7
+    },
+    {
+     "role": "march",
+     "at": 1.3
+    }
+   ]
+  },
+  {
+   "id": "b11",
+   "say": 11,
+   "part": [
+    0.66,
+    1
+   ],
+   "type": "world",
+   "set": "street",
+   "state": "run",
+   "in": "cut",
+   "tone": "cold",
+   "camera": {
+    "from": [
+     1.4,
+     1.7,
+     8.6
+    ],
+    "to": [
+     0.8,
+     1.7,
+     7.4
+    ],
+    "look": [
+     -0.4,
+     2.0,
+     -20
+    ]
+   },
+   "eventAt": 0.5,
+   "evidence": "record",
+   "sequence": "crackdown",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "city",
+     "at": 0
+    },
+    {
+     "role": "gun",
+     "at": 0.5
+    },
+    {
+     "role": "crowd",
+     "at": 0,
+     "gain": 2
+    }
+   ]
+  },
+  {
+   "id": "b12",
+   "say": 12,
+   "part": [
+    0,
+    0.56
+   ],
+   "type": "world",
+   "set": "camcorder",
+   "state": "road",
+   "in": "cut",
+   "tone": "cold",
+   "camera": {
+    "from": [
+     0.6,
+     5.2,
+     2.6
+    ],
+    "to": [
+     0.3,
+     4.2,
+     2.1
+    ],
+    "look": [
+     0,
+     0.2,
+     0
+    ]
+   },
+   "eventAt": "@တွန်းလှဲ-0.4",
+   "sequence": "crackdown",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "city",
+     "at": 0
+    },
+    {
+     "role": "cam-fall",
+     "at": "@တွန်းလှဲ+0.45"
+    }
+   ]
+  },
+  {
+   "id": "b13",
+   "say": 12,
+   "part": [
+    0.56,
+    1
+   ],
+   "type": "kinetic",
+   "in": "cut",
+   "tone": "cold",
+   "lines": [
+    [
+     {
+      "text": "ကျည်ဆန် ထိမှန်သွားခဲ့တယ်",
+      "at": "@သေနတ်ကျည်ဆန်-0.2",
+      "hot": true
+     }
+    ]
+   ],
+   "evidence": "record",
+   "sfx": [
+    {
+     "role": "gun",
+     "at": "@သေနတ်ကျည်ဆန်-0.25",
+     "gain": -3
+    }
+   ]
+  },
+  {
+   "id": "b14",
+   "say": 13,
+   "type": "board",
+   "in": "cut",
+   "evidence": "record",
+   "items": [
+    {
+     "id": "a",
+     "x": 0.34,
+     "y": 0.5,
+     "w": 800,
+     "title": "အဒရိစ်လာတစ်ဖ်",
+     "note": "ရိုက်တာ ဓာတ်ပုံဆရာ",
+     "at": "@အဒရိစ်-0.3"
+    },
+    {
+     "id": "b",
+     "x": 0.68,
+     "y": 0.5,
+     "w": 820,
+     "title": "တစ်ပုံတည်းသော ဓာတ်ပုံ",
+     "note": "ကမ္ဘာကို ရောက်သွားတယ်",
+     "at": "@အဒရိစ်+0.4",
+     "hot": true
+    }
+   ],
+   "links": [
+    {
+     "a": "a",
+     "b": "b",
+     "at": "@အဒရိစ်+0.7"
+    }
+   ],
+   "focus": [
+    {
+     "at": 0,
+     "x": 0.5,
+     "y": 0.52,
+     "zoom": 0.9
+    }
+   ],
+   "sfx": [
+    {
+     "role": "card-place",
+     "at": "@အဒရိစ်-0.3"
+    },
+    {
+     "role": "card-place",
+     "at": "@အဒရိစ်+0.7"
+    },
+    {
+     "role": "thread",
+     "at": "@အဒရိစ်+0.7"
+    }
+   ]
+  },
+  {
+   "id": "b15",
+   "say": 14,
+   "part": [
+    0,
+    0.46
+   ],
+   "type": "world",
+   "set": "street",
+   "state": "line",
+   "in": "cut",
+   "tone": "cold",
+   "camera": {
+    "from": [
+     2.2,
+     1.3,
+     2
+    ],
+    "to": [
+     1.3,
+     1.35,
+     -1.5
+    ],
+    "look": [
+     -0.6,
+     1.9,
+     -24
+    ]
+   },
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "city",
+     "at": 0
+    },
+    {
+     "role": "march",
+     "at": 0.4
+    },
+    {
+     "role": "march",
+     "at": 1.2
+    },
+    {
+     "role": "march",
+     "at": 2
+    }
+   ]
+  },
+  {
+   "id": "b16",
+   "say": 14,
+   "part": [
+    0.46,
+    1
+   ],
+   "type": "world",
+   "set": "camcorder",
+   "state": "held",
+   "in": "cut",
+   "tone": "cold",
+   "camera": {
+    "from": [
+     -2.9,
+     1.6,
+     4.4
+    ],
+    "to": [
+     -2.3,
+     1.8,
+     3.7
+    ],
+    "look": [
+     0.3,
+     2.3,
+     0
+    ]
+   },
+   "evidence": "record",
+   "text": [
+    {
+     "text": "ကင်မရာကို မလွှတ်ခဲ့ဘူး",
+     "at": "@မလွှတ်-0.2",
+     "hot": true
+    }
+   ],
+   "textPos": "upper-left",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "city",
+     "at": 0
+    },
+    {
+     "role": "heart",
+     "at": 0.3
+    },
+    {
+     "role": "heart",
+     "at": 1.7
+    },
+    {
+     "role": "sub-hit",
+     "at": "@မလွှတ်-0.2",
+     "gain": -4
+    }
+   ]
+  },
+  {
+   "id": "b17",
+   "say": 15,
+   "type": "document",
+   "kind": "report",
+   "masthead": "The Pulitzer Prizes",
+   "date": "2008",
+   "headline": "Breaking News Photography",
+   "quote": "Adrees Latif of Reuters",
+   "mark": {
+    "text": "Adrees Latif of Reuters",
+    "at": "@ပူလစ်ဇာ"
+   },
+   "in": "cut",
+   "evidence": "record",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "paper-slide",
+     "at": 0
+    },
+    {
+     "role": "marker",
+     "at": "@ပူလစ်ဇာ"
+    }
+   ]
+  },
+  {
+   "id": "b18",
+   "say": 16,
+   "type": "kinetic",
+   "in": "cut",
+   "tone": "cold",
+   "lines": [
+    [
+     {
+      "text": "ပြဿနာက",
+      "at": "@ပြဿနာ-0.2"
+     }
+    ],
+    [
+     {
+      "text": "စတာပဲ",
+      "at": "@စတာပဲ-0.1",
+      "hot": true
+     }
+    ]
+   ],
+   "hush": 0.4,
+   "sfx": [
+    {
+     "role": "sub-hit",
+     "at": "@စတာပဲ-0.1"
+    }
+   ]
+  },
+  {
+   "id": "c01",
+   "say": 17,
+   "type": "map",
+   "from": [
+    88,
+    8,
+    150,
+    46
+   ],
+   "to": [
+    92,
+    12,
+    146,
+    42
+   ],
+   "in": "whip",
+   "evidence": "record",
+   "pins": [
+    {
+     "lon": 96.16,
+     "lat": 16.8,
+     "label": "ရန်ကုန်",
+     "at": 0.1,
+     "side": "left"
+    },
+    {
+     "lon": 139.69,
+     "lat": 35.69,
+     "label": "ဂျပန်",
+     "at": "@ဂျပန်-0.1",
+     "side": "top",
+     "hot": true
+    }
+   ],
+   "route": {
+    "points": [
+     [
+      96.16,
+      16.8
+     ],
+     [
+      105,
+      21.5
+     ],
+     [
+      118,
+      27
+     ],
+     [
+      129,
+      32.5
+     ],
+     [
+      139.69,
+      35.69
+     ]
+    ],
+    "at": 0.7,
+    "dur": 2.8
+   },
+   "sfx": [
+    {
+     "role": "whoosh",
+     "at": 0.1
+    },
+    {
+     "role": "plane",
+     "at": 0.5
+    }
+   ]
+  },
+  {
+   "id": "c02",
+   "say": 18,
+   "type": "world",
+   "set": "papers",
+   "state": "notebook",
+   "in": "cut",
+   "tone": "warm",
+   "camera": {
+    "from": [
+     2,
+     3.7,
+     5
+    ],
+    "to": [
+     1.5,
+     3.4,
+     4.4
+    ],
+    "look": [
+     0,
+     0.3,
+     0
+    ]
+   },
+   "evidence": "record",
+   "sequence": "back",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "room",
+     "at": 0
+    },
+    {
+     "role": "page",
+     "at": 0.5
+    }
+   ]
+  },
+  {
+   "id": "c03",
+   "say": 19,
+   "type": "world",
+   "set": "papers",
+   "state": "notebook",
+   "in": "cut",
+   "tone": "cold",
+   "camera": {
+    "from": [
+     -1.9,
+     2.5,
+     3.9
+    ],
+    "to": [
+     -1.3,
+     2.3,
+     3.4
+    ],
+    "look": [
+     0.3,
+     0.2,
+     0
+    ]
+   },
+   "eventAt": "@ဆုတ်ဖြဲ-0.7",
+   "evidence": "record",
+   "sequence": "back",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "room",
+     "at": 0
+    },
+    {
+     "role": "tear",
+     "at": "@ဆုတ်ဖြဲ-0.7"
+    },
+    {
+     "role": "tear",
+     "at": "@ဆုတ်ဖြဲ-0.1"
+    }
+   ]
+  },
+  {
+   "id": "c04",
+   "say": 20,
+   "part": [
+    0,
+    0.58
+   ],
+   "type": "world",
+   "set": "camcorder",
+   "state": "taken",
+   "in": "cut",
+   "tone": "cold",
+   "camera": {
+    "from": [
+     2.6,
+     2.4,
+     5.2
+    ],
+    "to": [
+     1.9,
+     1.9,
+     4.3
+    ],
+    "look": [
+     0,
+     0.6,
+     0
+    ]
+   },
+   "eventAt": "@ကိုင်ထား",
+   "sequence": "back",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "city",
+     "at": 0,
+     "gain": -4
+    },
+    {
+     "role": "cloth",
+     "at": "@ကိုင်ထား"
+    }
+   ]
+  },
+  {
+   "id": "c05",
+   "say": 20,
+   "part": [
+    0.58,
+    1
+   ],
+   "type": "kinetic",
+   "in": "cut",
+   "tone": "cold",
+   "lines": [
+    [
+     {
+      "text": "ကင်မရာကတော့",
+      "at": "@ဗီဒီယိုကင်မရာ-0.1"
+     }
+    ],
+    [
+     {
+      "text": "လုံးဝ ပျောက်သွားတယ်",
+      "at": "@လုံးဝ-0.1",
+      "hot": true
+     }
+    ]
+   ],
+   "evidence": "record",
+   "sfx": [
+    {
+     "role": "sub-hit",
+     "at": "@လုံးဝ-0.1"
+    }
+   ]
+  },
+  {
+   "id": "c06",
+   "say": 21,
+   "part": [
+    0,
+    0.42
+   ],
+   "type": "document",
+   "kind": "report",
+   "masthead": "အကျဉ်းချုပ်",
+   "headline": "အာဏာပိုင်တွေရဲ့ ထုတ်ပြန်ချက်",
+   "quote": "အဝေးကနေ မတော်တဆ ထိမှန်တဲ့ ကျည်ဆန်",
+   "mark": {
+    "text": "မတော်တဆ",
+    "at": 2.4
+   },
+   "in": "cut",
+   "evidence": "claim",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "paper-slide",
+     "at": 0
+    },
+    {
+     "role": "marker",
+     "at": 2.4
+    }
+   ]
+  },
+  {
+   "id": "c07",
+   "say": 21,
+   "part": [
+    0.42,
+    1
+   ],
+   "type": "world",
+   "set": "street",
+   "state": "range",
+   "in": "cut",
+   "tone": "cold",
+   "camera": {
+    "from": [
+     6.6,
+     2.0,
+     4.6
+    ],
+    "to": [
+     7.4,
+     2.2,
+     3.6
+    ],
+    "look": [
+     -0.4,
+     1.4,
+     -6
+    ]
+   },
+   "rise": [
+    0,
+    0.02
+   ],
+   "evidence": "claim",
+   "text": [
+    {
+     "text": "“Stray bullet”",
+     "at": "@ကျည်ဆန်-0.2",
+     "hot": true
+    },
+    {
+     "text": "လမ်းလွဲကျည်ဆန်",
+     "at": "@ကျည်ဆန်+0.3"
+    }
+   ],
+   "textPos": "upper-left",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "city",
+     "at": 0
+    },
+    {
+     "role": "low-pulse",
+     "at": "@ကျည်ဆန်-0.2"
+    }
+   ]
+  },
+  {
+   "id": "c08",
+   "say": 22,
+   "part": [
+    0,
+    0.4
+   ],
+   "type": "world",
+   "set": "street",
+   "state": "range",
+   "in": "cut",
+   "tone": "cold",
+   "camera": {
+    "from": [
+     7.5,
+     2.2,
+     3.5
+    ],
+    "to": [
+     5.0,
+     1.8,
+     1.6
+    ],
+    "look": [
+     0,
+     1.2,
+     -5
+    ],
+    "lookTo": [
+     0,
+     1.25,
+     -1.0
+    ]
+   },
+   "rise": [
+    0,
+    1
+   ],
+   "evidence": "record",
+   "text": [
+    {
+     "text": "ဂျပန်ရဲတပ်ဖွဲ့ရဲ့ စစ်ဆေးချက်",
+     "at": "@ဂျပန်ရဲ-0.1"
+    }
+   ],
+   "textPos": "upper-left",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "city",
+     "at": 0
+    },
+    {
+     "role": "march",
+     "at": 1
+    },
+    {
+     "role": "march",
+     "at": 1.7
+    },
+    {
+     "role": "march",
+     "at": 2.4
+    },
+    {
+     "role": "march",
+     "at": 3.1
+    }
+   ]
+  },
+  {
+   "id": "c09",
+   "say": 22,
+   "part": [
+    0.4,
+    0.6
+   ],
+   "type": "number",
+   "value": 1,
+   "unit": "မီတာလောက်",
+   "label": "အနီးဆုံး စစ်သားနဲ့ အကွာအဝေး",
+   "tone": "warm",
+   "in": "cut",
+   "evidence": "record",
+   "sfx": [
+    {
+     "role": "sub-hit",
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "say": 22,
+   "part": [
+    0.6,
+    1
+   ],
+   "type": "world",
+   "set": "monitor",
+   "in": "cut",
+   "show": "range",
+   "tone": "cold",
+   "camera": {
+    "from": [
+     1.6,
+     2.3,
+     5.4
+    ],
+    "to": [
+     1.0,
+     2.4,
+     4.2
+    ],
+    "look": [
+     -0.2,
+     2.4,
+     -1
+    ]
+   },
+   "eventAt": "@စစ်သားတစ်ယောက်က အနောက်",
+   "evidence": "claim",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "hum",
+     "at": 0
+    },
+    {
+     "role": "static",
+     "at": 0.05
+    },
+    {
+     "role": "low-pulse",
+     "at": "@အနောက်ကနေ"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "say": 23,
+   "part": [
+    0,
+    0.5
+   ],
+   "type": "world",
+   "set": "tape",
+   "state": "reels",
+   "in": "cut",
+   "tone": "cold",
+   "camera": {
+    "from": [
+     2.6,
+     2.2,
+     3.9
+    ],
+    "to": [
+     2.0,
+     1.9,
+     3.2
+    ],
+    "look": [
+     0.1,
+     0.3,
+     0
+    ]
+   },
+   "text": [
+    {
+     "text": "သက်သေအစစ်",
+     "at": "@သက်သေ-0.1",
+     "hot": true
+    }
+   ],
+   "textPos": "upper-left",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "tape-run",
+     "at": 0
+    },
+    {
+     "role": "low-pulse",
+     "at": "@သက်သေ-0.1"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "say": 23,
+   "part": [
+    0.5,
+    1
+   ],
+   "type": "kinetic",
+   "in": "cut",
+   "tone": "cold",
+   "lines": [
+    [
+     {
+      "text": "ကင်မရာနဲ့ တိပ်ခွေ",
+      "at": "@ကင်မရာနဲ့-0.1"
+     }
+    ],
+    [
+     {
+      "text": "ဘယ်မှာလဲ?",
+      "at": "@ဘယ်ရောက်-0.1",
+      "hot": true
+     }
+    ]
+   ],
+   "sfx": [
+    {
+     "role": "tick",
+     "at": "@ကင်မရာနဲ့-0.1"
+    },
+    {
+     "role": "sub-hit",
+     "at": "@ဘယ်ရောက်-0.1",
+     "gain": -2
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "say": 24,
+   "type": "board",
+   "in": "cut",
+   "evidence": "record",
+   "items": [
+    {
+     "id": "a",
+     "x": 0.33,
+     "y": 0.5,
+     "w": 800,
+     "title": "နိုရီကိုအိုဂါဝါ",
+     "note": "ညီမငယ်",
+     "at": "@နိုရီကို-0.2"
+    },
+    {
+     "id": "b",
+     "x": 0.67,
+     "y": 0.5,
+     "w": 820,
+     "title": "အစ်ကို့ ကင်မရာ",
+     "note": "ပြန်ရဖို့ နှစ်ပေါင်းများစွာ",
+     "at": "@ကင်မရာ-0.2",
+     "hot": true
+    }
+   ],
+   "links": [
+    {
+     "a": "a",
+     "b": "b",
+     "at": "@ပြန်ရဖို့"
+    }
+   ],
+   "focus": [
+    {
+     "at": 0,
+     "x": 0.5,
+     "y": 0.52,
+     "zoom": 0.9
+    }
+   ],
+   "sfx": [
+    {
+     "role": "card-place",
+     "at": "@နိုရီကို-0.2"
+    },
+    {
+     "role": "card-place",
+     "at": "@ကင်မရာ-0.2"
+    },
+    {
+     "role": "thread",
+     "at": "@ပြန်ရဖို့"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "say": 25,
+   "part": [
+    0,
+    0.48
+   ],
+   "type": "world",
+   "set": "papers",
+   "state": "petition",
+   "in": "cut",
+   "tone": "warm",
+   "camera": {
+    "from": [
+     2.6,
+     3.9,
+     7.6
+    ],
+    "to": [
+     2.0,
+     3.5,
+     6.6
+    ],
+    "look": [
+     0,
+     0.7,
+     -0.4
+    ]
+   },
+   "rise": [
+    0.1,
+    1
+   ],
+   "evidence": "record",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "room",
+     "at": 0
+    },
+    {
+     "role": "page",
+     "at": 0.3
+    },
+    {
+     "role": "page",
+     "at": 1.1
+    },
+    {
+     "role": "page",
+     "at": 1.9
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "say": 25,
+   "part": [
+    0.48,
+    1
+   ],
+   "type": "number",
+   "value": 130000,
+   "unit": "ကျော်",
+   "label": "မိတ်ဆွေတွေ ကောက်ခံတဲ့ လက်မှတ်",
+   "tone": "warm",
+   "in": "cut",
+   "evidence": "record",
+   "sfx": [
+    {
+     "role": "sub-hit",
+     "at": 0.3,
+     "gain": -2
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "say": 26,
+   "part": [
+    0,
+    0.42
+   ],
+   "type": "map",
+   "from": [
+    126,
+    29,
+    146,
+    42
+   ],
+   "to": [
+    130,
+    31.8,
+    138,
+    36.6
+   ],
+   "in": "whip",
+   "evidence": "record",
+   "pins": [
+    {
+     "lon": 133.0,
+     "lat": 34.07,
+     "label": "အီမာဘာရီ",
+     "at": "@အီမာဘာရီ-0.2",
+     "side": "bottom",
+     "hot": true
+    }
+   ],
+   "sfx": [
+    {
+     "role": "whoosh",
+     "at": 0.1
+    },
+    {
+     "role": "low-pulse",
+     "at": "@အီမာဘာရီ-0.2"
+    }
+   ]
+  },
+  {
+   "id": "c17",
+   "say": 26,
+   "part": [
+    0.42,
+    1
+   ],
+   "type": "world",
+   "set": "camcorder",
+   "state": "stone",
+   "in": "cut",
+   "tone": "warm",
+   "camera": {
+    "from": [
+     4.6,
+     1.7,
+     5.6
+    ],
+    "to": [
+     3.9,
+     1.6,
+     4.4
+    ],
+    "look": [
+     0.6,
+     1.5,
+     -1.6
+    ]
+   },
+   "evidence": "record",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "wind",
+     "at": 0,
+     "gain": -2
+    },
+    {
+     "role": "birds",
+     "at": 0.8
+    }
+   ]
+  },
+  {
+   "id": "c18",
+   "say": [
+    27,
+    28
+   ],
+   "type": "timeline",
+   "in": "dip",
+   "evidence": "record",
+   "events": [
+    {
+     "year": "၂၀၀၇",
+     "title": "ပျောက်ဆုံး",
+     "at": 0.1
+    },
+    {
+     "year": "၂၀၁၀",
+     "title": "လက်မှတ် ၁ သိန်း ၃ သောင်းကျော်",
+     "at": 1.1
+    },
+    {
+     "year": "၂၀၂၃",
+     "title": "၁၆ နှစ်နီးပါး",
+     "at": "@၁၆",
+     "hot": true
+    }
+   ],
+   "sfx": [
+    {
+     "role": "clock",
+     "at": 0.2
+    },
+    {
+     "role": "low-pulse",
+     "at": 1.1
+    },
+    {
+     "role": "low-pulse",
+     "at": "@၁၆"
+    }
+   ]
+  },
+  {
+   "id": "d01",
+   "say": 29,
+   "type": "chapter",
+   "number": "အခန်း ၁",
+   "title": "ပြန်ပေါ်လာတဲ့ ကင်မရာ",
+   "tone": "cold",
+   "in": "lantern",
+   "sfx": [
+    {
+     "role": "paper-unfold",
+     "at": 0.1
+    }
+   ]
+  },
+  {
+   "id": "d02",
+   "say": [
+    30,
+    31
+   ],
+   "part": [
+    0,
+    0.46
+   ],
+   "type": "world",
+   "set": "papers",
+   "state": "message",
+   "in": "cut",
+   "tone": "cold",
+   "camera": {
+    "from": [
+     1.6,
+     2.9,
+     3.6
+    ],
+    "to": [
+     1.1,
+     2.5,
+     3.0
+    ],
+    "look": [
+     0,
+     0.1,
+     0
+    ]
+   },
+   "eventAt": "@လျှို့ဝှက်-0.2",
+   "evidence": "record",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "room",
+     "at": 0
+    },
+    {
+     "role": "message",
+     "at": "@လျှို့ဝှက်-0.2"
+    }
+   ]
+  },
+  {
+   "id": "d03",
+   "say": [
+    30,
+    31
+   ],
+   "part": [
+    0.46,
+    1
+   ],
+   "type": "board",
+   "in": "cut",
+   "evidence": "record",
+   "items": [
+    {
+     "id": "a",
+     "x": 0.33,
+     "y": 0.5,
+     "w": 800,
+     "title": "ရန်ကုန်",
+     "note": "အမည်မဖော်လိုသူ",
+     "at": "@ရန်ကုန်-0.2",
+     "hot": true
+    },
+    {
+     "id": "b",
+     "x": 0.67,
+     "y": 0.5,
+     "w": 820,
+     "title": "DVB",
+     "note": "ပြည်ပရောက် မြန်မာသတင်းဌာန",
+     "at": 0.3
+    }
+   ],
+   "links": [
+    {
+     "a": "a",
+     "b": "b",
+     "at": "@ဆက်သွယ်-0.2"
+    }
+   ],
+   "focus": [
+    {
+     "at": 0,
+     "x": 0.5,
+     "y": 0.52,
+     "zoom": 0.9
+    }
+   ],
+   "sfx": [
+    {
+     "role": "card-place",
+     "at": 0.3
+    },
+    {
+     "role": "card-place",
+     "at": "@ရန်ကုန်-0.2"
+    },
+    {
+     "role": "thread",
+     "at": "@ဆက်သွယ်-0.2"
+    }
+   ]
+  },
+  {
+   "id": "d04",
+   "say": 32,
+   "type": "kinetic",
+   "in": "cut",
+   "tone": "cold",
+   "lines": [
+    [
+     {
+      "text": "“ကင်မရာ",
+      "at": "@ကင်မရာ-0.1"
+     }
+    ],
+    [
+     {
+      "text": "ကျွန်တော်တို့ဆီမှာ ရှိနေတယ်”",
+      "at": "@ကျွန်တော်-0.1",
+      "hot": true
+     }
+    ]
+   ],
+   "evidence": "claim",
+   "sfx": [
+    {
+     "role": "sub-hit",
+     "at": "@ကျွန်တော်-0.1",
+     "gain": -2
+    }
+   ]
+  },
+  {
+   "id": "d05",
+   "say": 33,
+   "part": [
+    0,
+    0.64
+   ],
+   "type": "map",
+   "from": [
+    92,
+    11,
+    104,
+    21
+   ],
+   "to": [
+    94.5,
+    14,
+    101,
+    18.8
+   ],
+   "in": "whip",
+   "evidence": "record",
+   "pins": [
+    {
+     "lon": 96.16,
+     "lat": 16.8,
+     "label": "ရန်ကုန်",
+     "at": 0.1,
+     "side": "left"
+    },
+    {
+     "lon": 98.57,
+     "lat": 16.71,
+     "label": "ထိုင်း-မြန်မာနယ်စပ်",
+     "at": "@ထိုင်း-0.1",
+     "side": "top",
+     "hot": true
+    }
+   ],
+   "route": {
+    "points": [
+     [
+      96.16,
+      16.8
+     ],
+     [
+      96.9,
+      17.1
+     ],
+     [
+      97.5,
+      16.8
+     ],
+     [
+      98.1,
+      16.9
+     ],
+     [
+      98.57,
+      16.71
+     ]
+    ],
+    "at": 1.0,
+    "dur": 2.6
+   },
+   "sfx": [
+    {
+     "role": "whoosh",
+     "at": 0.1
+    },
+    {
+     "role": "thread",
+     "at": 1.1
+    }
+   ]
+  },
+  {
+   "id": "d06",
+   "say": 33,
+   "part": [
+    0.64,
+    1
+   ],
+   "type": "world",
+   "set": "forest",
+   "in": "cut",
+   "tone": "cold",
+   "camera": {
+    "from": [
+     0.4,
+     1.5,
+     4.2
+    ],
+    "to": [
+     -0.1,
+     1.45,
+     1.2
+    ],
+    "look": [
+     0,
+     1.7,
+     -12
+    ]
+   },
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "night-insects",
+     "at": 0
+    },
+    {
+     "role": "earth-steps",
+     "at": 0.5
+    },
+    {
+     "role": "earth-steps",
+     "at": 1.2
+    },
+    {
+     "role": "earth-steps",
+     "at": 1.9
+    }
+   ]
+  },
+  {
+   "id": "d07",
+   "say": 34,
+   "part": [
+    0,
+    0.22
+   ],
+   "type": "kinetic",
+   "in": "dip",
+   "tone": "warm",
+   "lines": [
+    [
+     {
+      "text": "၂၀၂၃ ဧပြီ ၂၆",
+      "at": 0.2,
+      "hot": true
+     }
+    ]
+   ],
+   "evidence": "record",
+   "sfx": [
+    {
+     "role": "sub-hit",
+     "at": 0.2,
+     "gain": -3
+    }
+   ]
+  },
+  {
+   "id": "d08",
+   "say": 34,
+   "part": [
+    0.22,
+    0.46
+   ],
+   "type": "map",
+   "from": [
+    96,
+    9,
+    106,
+    19
+   ],
+   "to": [
+    99.4,
+    12.8,
+    101.8,
+    14.7
+   ],
+   "in": "whip",
+   "evidence": "record",
+   "pins": [
+    {
+     "lon": 100.5,
+     "lat": 13.75,
+     "label": "ဘန်ကောက် · နိုင်ငံခြားသတင်းထောက်များကလပ်",
+     "at": 0.9,
+     "side": "top",
+     "hot": true
+    }
+   ],
+   "sfx": [
+    {
+     "role": "whoosh",
+     "at": 0.1
+    },
+    {
+     "role": "low-pulse",
+     "at": 0.9
+    }
+   ]
+  },
+  {
+   "id": "d09",
+   "say": 34,
+   "part": [
+    0.46,
+    0.74
+   ],
+   "type": "world",
+   "set": "camcorder",
+   "state": "handover",
+   "in": "cut",
+   "tone": "warm",
+   "camera": {
+    "from": [
+     0,
+     2,
+     8.5
+    ],
+    "to": [
+     0,
+     1.8,
+     7.2
+    ],
+    "look": [
+     0,
+     1.3,
+     -1
+    ]
+   },
+   "evidence": "record",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "room",
+     "at": 0
+    },
+    {
+     "role": "shutter",
+     "at": 1.1
+    },
+    {
+     "role": "shutter",
+     "at": 2.1
+    },
+    {
+     "role": "shutter",
+     "at": 3.2
+    }
+   ]
+  },
+  {
+   "id": "d10",
+   "say": 34,
+   "part": [
+    0.74,
+    1
+   ],
+   "type": "world",
+   "set": "camcorder",
+   "state": "handover",
+   "in": "cut",
+   "tone": "warm",
+   "camera": {
+    "from": [
+     -2.2,
+     1.5,
+     5.6
+    ],
+    "to": [
+     -1.5,
+     1.4,
+     4.8
+    ],
+    "look": [
+     0.3,
+     1.0,
+     -0.6
+    ]
+   },
+   "evidence": "record",
+   "text": [
+    {
+     "text": "ပြန်ရောက်ပြီ",
+     "at": "@ပြန်လည်-0.3",
+     "hot": true
+    }
+   ],
+   "textPos": "upper-left",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "room",
+     "at": 0
+    },
+    {
+     "role": "shutter",
+     "at": 1.1
+    },
+    {
+     "role": "shutter",
+     "at": 2.1
+    }
+   ]
+  },
+  {
+   "id": "e01",
+   "say": 35,
+   "type": "chapter",
+   "number": "အခန်း ၂",
+   "title": "ဘယ်သူ့လက်ထဲမှာလဲ",
+   "tone": "cold",
+   "in": "lantern",
+   "sfx": [
+    {
+     "role": "paper-unfold",
+     "at": 0.1
+    }
+   ]
+  },
+  {
+   "id": "e02",
+   "say": [
+    36,
+    37
+   ],
+   "type": "world",
+   "set": "camcorder",
+   "state": "hidden",
+   "in": "cut",
+   "tone": "cold",
+   "camera": {
+    "from": [
+     0.5,
+     3.6,
+     6.4
+    ],
+    "to": [
+     0.3,
+     3.2,
+     5.6
+    ],
+    "look": [
+     0,
+     0.4,
+     0
+    ]
+   },
+   "eventAt": "@ဘယ်သူ့-0.3",
+   "sequence": "hands",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "room",
+     "at": 0
+    },
+    {
+     "role": "drawer",
+     "at": "@ဘယ်သူ့+0.9"
+    }
+   ]
+  },
+  {
+   "id": "e03",
+   "say": 38,
+   "type": "world",
+   "set": "camcorder",
+   "state": "taken",
+   "in": "cut",
+   "tone": "cold",
+   "camera": {
+    "from": [
+     -2.8,
+     0.8,
+     4.6
+    ],
+    "to": [
+     -2.1,
+     0.75,
+     3.9
+    ],
+    "look": [
+     0.2,
+     0.75,
+     0
+    ]
+   },
+   "eventAt": "@သိမ်းဆည်း-0.3",
+   "text": [
+    {
+     "text": "စစ်သားလား?",
+     "at": "@စစ်သား-0.1",
+     "hot": true
+    }
+   ],
+   "textPos": "upper-left",
+   "sequence": "hands",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "city",
+     "at": 0,
+     "gain": -4
+    },
+    {
+     "role": "march",
+     "at": 0.2
+    },
+    {
+     "role": "march",
+     "at": 0.8
+    },
+    {
+     "role": "cloth",
+     "at": "@သိမ်းဆည်း-0.2"
+    }
+   ]
+  },
+  {
+   "id": "e04",
+   "say": 39,
+   "part": [
+    0,
+    0.46
+   ],
+   "type": "world",
+   "set": "camcorder",
+   "state": "road",
+   "in": "cut",
+   "tone": "cold",
+   "camera": {
+    "from": [
+     -2.8,
+     0.8,
+     4.6
+    ],
+    "to": [
+     -2.1,
+     0.75,
+     3.9
+    ],
+    "look": [
+     0.2,
+     0.75,
+     0
+    ]
+   },
+   "text": [
+    {
+     "text": "ပြည်သူတစ်ယောက်လား?",
+     "at": "@ပြည်သူ-0.3",
+     "hot": true
+    }
+   ],
+   "textPos": "upper-left",
+   "sequence": "hands",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "wind",
+     "at": 0,
+     "gain": -3
+    },
+    {
+     "role": "low-pulse",
+     "at": "@ပြည်သူ-0.3"
+    }
+   ]
+  },
+  {
+   "id": "e05",
+   "say": 39,
+   "part": [
+    0.46,
+    1
+   ],
+   "type": "world",
+   "set": "camcorder",
+   "state": "hidden",
+   "in": "cut",
+   "tone": "cold",
+   "camera": {
+    "from": [
+     -2.6,
+     2.9,
+     5.6
+    ],
+    "to": [
+     -2.1,
+     2.6,
+     5.0
+    ],
+    "look": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "eventAt": "@တိတ်တဆိတ်",
+   "sequence": "hands",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "room",
+     "at": 0
+    },
+    {
+     "role": "drawer",
+     "at": "@တိတ်တဆိတ်+1.2"
+    }
+   ]
+  },
+  {
+   "id": "e06",
+   "say": 40,
+   "part": [
+    0,
+    0.3
+   ],
+   "type": "kinetic",
+   "in": "cut",
+   "tone": "cold",
+   "lines": [
+    [
+     {
+      "text": "၂၀၀၇ အောက်တိုဘာ",
+      "at": 0.2
+     }
+    ],
+    [
+     {
+      "text": "ဂျပန်ရုပ်သံ",
+      "at": "@ဂျပန်-0.1",
+      "hot": true
+     }
+    ]
+   ],
+   "evidence": "claim",
+   "sfx": [
+    {
+     "role": "tick",
+     "at": 0.2
+    },
+    {
+     "role": "low-pulse",
+     "at": "@ဂျပန်-0.1"
+    }
+   ]
+  },
+  {
+   "id": "e07",
+   "say": 40,
+   "part": [
+    0.3,
+    1
+   ],
+   "type": "world",
+   "set": "monitor",
+   "in": "cut",
+   "show": "taken",
+   "tone": "cold",
+   "camera": {
+    "from": [
+     -1.6,
+     2.6,
+     6.6
+    ],
+    "to": [
+     -0.8,
+     2.5,
+     5.2
+    ],
+    "look": [
+     0,
+     2.25,
+     -1
+    ]
+   },
+   "eventAt": "@ကင်မရာတစ်လုံး-0.3",
+   "evidence": "claim",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "hum",
+     "at": 0
+    },
+    {
+     "role": "static",
+     "at": 0.05
+    },
+    {
+     "role": "low-pulse",
+     "at": "@ကင်မရာတစ်လုံး-0.3"
+    }
+   ]
+  },
+  {
+   "id": "e08",
+   "say": 41,
+   "type": "kinetic",
+   "in": "cut",
+   "tone": "cold",
+   "lines": [
+    [
+     {
+      "text": "ဘယ်ရောက်သွားသလဲ",
+      "at": "@ဘယ်ရောက်-0.1"
+     }
+    ],
+    [
+     {
+      "text": "ဘယ်သူမှ မသိဘူး",
+      "at": "@ဘယ်သူမှ-0.1",
+      "hot": true
+     }
+    ]
+   ],
+   "evidence": "record",
+   "sfx": [
+    {
+     "role": "tick",
+     "at": "@ဘယ်ရောက်-0.1"
+    },
+    {
+     "role": "sub-hit",
+     "at": "@ဘယ်သူမှ-0.1",
+     "gain": -3
+    }
+   ]
+  },
+  {
+   "id": "e09",
+   "say": 42,
+   "part": [
+    0,
+    0.48
+   ],
+   "type": "world",
+   "set": "camcorder",
+   "state": "handover",
+   "in": "cut",
+   "tone": "cold",
+   "camera": {
+    "from": [
+     0,
+     2,
+     8.5
+    ],
+    "to": [
+     0,
+     1.8,
+     7.2
+    ],
+    "look": [
+     0,
+     1.3,
+     -1
+    ]
+   },
+   "text": [
+    {
+     "text": "လုံခြုံရေးအတွက်",
+     "at": "@အသက်-0.1"
+    }
+   ],
+   "textPos": "upper-left",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "room",
+     "at": 0
+    },
+    {
+     "role": "low-pulse",
+     "at": "@အသက်-0.1"
+    }
+   ]
+  },
+  {
+   "id": "e10",
+   "say": 42,
+   "part": [
+    0.48,
+    1
+   ],
+   "type": "document",
+   "kind": "report",
+   "masthead": "Aye Chan Naing · DVB",
+   "date": "26 April 2023",
+   "quote": "a good citizen who knows what is right and what is wrong",
+   "mark": {
+    "text": "a good citizen",
+    "at": "@လုံးဝ"
+   },
+   "in": "cut",
+   "evidence": "record",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "paper-slide",
+     "at": 0
+    },
+    {
+     "role": "marker",
+     "at": "@လုံးဝ"
+    }
+   ]
+  },
+  {
+   "id": "e11",
+   "say": 43,
+   "type": "world",
+   "set": "camcorder",
+   "state": "table",
+   "in": "cut",
+   "tone": "cold",
+   "camera": {
+    "from": [
+     -3.4,
+     1.5,
+     3.9
+    ],
+    "to": [
+     -2.6,
+     1.35,
+     3.2
+    ],
+    "look": [
+     0,
+     0.6,
+     0
+    ]
+   },
+   "text": [
+    {
+     "text": "လက်ပေါင်းများစွာ",
+     "at": "@လက်ပေါင်း",
+     "hot": true
+    }
+   ],
+   "textPos": "upper-left",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "room",
+     "at": 0
+    },
+    {
+     "role": "low-pulse",
+     "at": "@လက်ပေါင်း"
+    }
+   ]
+  },
+  {
+   "id": "f01",
+   "say": 44,
+   "part": [
+    0,
+    0.55
+   ],
+   "type": "chapter",
+   "number": "အခန်း ၃",
+   "title": "တိပ်ခွေထဲက ၁၉ စက္ကန့်",
+   "tone": "cold",
+   "in": "lantern",
+   "sfx": [
+    {
+     "role": "paper-unfold",
+     "at": 0.1
+    }
+   ]
+  },
+  {
+   "id": "f02",
+   "say": 44,
+   "part": [
+    0.55,
+    1
+   ],
+   "type": "world",
+   "set": "tape",
+   "state": "reels",
+   "in": "cut",
+   "tone": "warm",
+   "camera": {
+    "from": [
+     2.6,
+     2.2,
+     3.9
+    ],
+    "to": [
+     2.0,
+     1.9,
+     3.2
+    ],
+    "look": [
+     0.1,
+     0.3,
+     0
+    ]
+   },
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "tape-run",
+     "at": 0
+    },
+    {
+     "role": "click",
+     "at": 0.2
+    }
+   ]
+  },
+  {
+   "id": "f03",
+   "say": 45,
+   "part": [
+    0,
+    0.58
+   ],
+   "type": "world",
+   "set": "tape",
+   "state": "ribbon",
+   "in": "cut",
+   "tone": "warm",
+   "camera": {
+    "from": [
+     -4.6,
+     2.6,
+     4.6
+    ],
+    "to": [
+     -2.4,
+     2.4,
+     4.2
+    ],
+    "look": [
+     -1.2,
+     0,
+     0
+    ],
+    "lookTo": [
+     0.9,
+     0,
+     0
+    ]
+   },
+   "evidence": "record",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "tape-run",
+     "at": 0
+    },
+    {
+     "role": "thread",
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "id": "f04",
+   "say": 45,
+   "part": [
+    0.58,
+    1
+   ],
+   "type": "kinetic",
+   "in": "cut",
+   "tone": "warm",
+   "lines": [
+    [
+     {
+      "text": "မနက်ပိုင်း၊ မွန်းလွဲပိုင်း",
+      "at": "@မွန်းလွဲ-0.4"
+     }
+    ],
+    [
+     {
+      "text": "ကျန်နေသေးတယ်",
+      "at": "@ကျန်နေ-0.1",
+      "hot": true
+     }
+    ]
+   ],
+   "evidence": "record",
+   "sfx": [
+    {
+     "role": "low-pulse",
+     "at": "@ကျန်နေ-0.1"
+    }
+   ]
+  },
+  {
+   "id": "f05",
+   "say": 46,
+   "part": [
+    0,
+    0.54
+   ],
+   "type": "world",
+   "set": "monitor",
+   "in": "cut",
+   "show": "march",
+   "tone": "warm",
+   "camera": {
+    "from": [
+     -1.6,
+     2.6,
+     6.6
+    ],
+    "to": [
+     -0.8,
+     2.5,
+     5.2
+    ],
+    "look": [
+     0,
+     2.25,
+     -1
+    ]
+   },
+   "evidence": "record",
+   "sequence": "tape",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "hum",
+     "at": 0
+    },
+    {
+     "role": "static",
+     "at": 0.05
+    },
+    {
+     "role": "crowd",
+     "at": 0,
+     "gain": -3
+    }
+   ]
+  },
+  {
+   "id": "f06",
+   "say": 46,
+   "part": [
+    0.54,
+    1
+   ],
+   "type": "world",
+   "set": "monitor",
+   "in": "cut",
+   "show": "police",
+   "tone": "warm",
+   "camera": {
+    "from": [
+     1.6,
+     2.3,
+     5.4
+    ],
+    "to": [
+     1.0,
+     2.4,
+     4.2
+    ],
+    "look": [
+     -0.2,
+     2.4,
+     -1
+    ]
+   },
+   "evidence": "record",
+   "sequence": "tape",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "hum",
+     "at": 0
+    },
+    {
+     "role": "static",
+     "at": 0.05
+    }
+   ]
+  },
+  {
+   "id": "f07",
+   "say": 47,
+   "part": [
+    0,
+    0.48
+   ],
+   "type": "world",
+   "set": "monitor",
+   "in": "cut",
+   "show": "army",
+   "tone": "warm",
+   "camera": {
+    "from": [
+     -1.6,
+     2.6,
+     6.6
+    ],
+    "to": [
+     -0.8,
+     2.5,
+     5.2
+    ],
+    "look": [
+     0,
+     2.25,
+     -1
+    ]
+   },
+   "evidence": "record",
+   "sequence": "tape",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "hum",
+     "at": 0
+    },
+    {
+     "role": "static",
+     "at": 0.05
+    },
+    {
+     "role": "engine",
+     "at": 0,
+     "gain": -5
+    }
+   ]
+  },
+  {
+   "id": "f08",
+   "say": 47,
+   "part": [
+    0.48,
+    1
+   ],
+   "type": "world",
+   "set": "monitor",
+   "in": "cut",
+   "show": "self",
+   "tone": "warm",
+   "camera": {
+    "from": [
+     1.6,
+     2.3,
+     5.4
+    ],
+    "to": [
+     1.0,
+     2.4,
+     4.2
+    ],
+    "look": [
+     -0.2,
+     2.4,
+     -1
+    ]
+   },
+   "evidence": "record",
+   "sequence": "tape",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "hum",
+     "at": 0
+    },
+    {
+     "role": "static",
+     "at": 0.05
+    },
+    {
+     "role": "click",
+     "at": 0.4
+    }
+   ]
+  },
+  {
+   "id": "f09",
+   "say": [
+    48,
+    49
+   ],
+   "part": [
+    0,
+    0.58
+   ],
+   "type": "kinetic",
+   "in": "cut",
+   "tone": "warm",
+   "lines": [
+    [
+     {
+      "text": "“လက်နက်အပြည့်အစုံ",
+      "at": "@လက်နက်-0.1"
+     }
+    ],
+    [
+     {
+      "text": "ကိုင်ထားတဲ့ စစ်တပ်”",
+      "at": "@ကိုင်ထား-0.1",
+      "hot": true
+     }
+    ]
+   ],
+   "evidence": "record",
+   "sfx": [
+    {
+     "role": "low-pulse",
+     "at": "@ကိုင်ထား-0.1"
+    }
+   ]
+  },
+  {
+   "id": "f10",
+   "say": [
+    48,
+    49
+   ],
+   "part": [
+    0.58,
+    1
+   ],
+   "type": "world",
+   "set": "monitor",
+   "in": "cut",
+   "show": "self",
+   "tone": "warm",
+   "camera": {
+    "from": [
+     -0.5,
+     2.45,
+     4.0
+    ],
+    "to": [
+     -0.4,
+     2.45,
+     3.3
+    ],
+    "look": [
+     -0.35,
+     2.42,
+     -1
+    ]
+   },
+   "evidence": "record",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "hum",
+     "at": 0
+    },
+    {
+     "role": "static",
+     "at": 0.05
+    }
+   ]
+  },
+  {
+   "id": "f11",
+   "say": 50,
+   "part": [
+    0,
+    0.5
+   ],
+   "type": "kinetic",
+   "in": "cut",
+   "tone": "warm",
+   "lines": [
+    [
+     {
+      "text": "“အခုတော့",
+      "at": "@အခုတော့-0.1"
+     }
+    ],
+    [
+     {
+      "text": "နောက်ပြန်ဆုတ်ကြစို့”",
+      "at": "@နောက်ပြန်-0.1",
+      "hot": true
+     }
+    ]
+   ],
+   "evidence": "record",
+   "sfx": [
+    {
+     "role": "low-pulse",
+     "at": "@နောက်ပြန်-0.1"
+    }
+   ]
+  },
+  {
+   "id": "f12",
+   "say": 50,
+   "part": [
+    0.5,
+    1
+   ],
+   "type": "world",
+   "set": "camcorder",
+   "state": "held",
+   "in": "cut",
+   "tone": "cold",
+   "camera": {
+    "from": [
+     -0.5,
+     1.4,
+     6.0
+    ],
+    "to": [
+     -0.3,
+     1.55,
+     5.0
+    ],
+    "look": [
+     0.2,
+     2.3,
+     0
+    ]
+   },
+   "text": [
+    {
+     "text": "နောက်ဆုံး အသံ",
+     "at": "@နောက်ဆုံး-0.1"
+    }
+   ],
+   "textPos": "upper-left",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "city",
+     "at": 0
+    },
+    {
+     "role": "heart",
+     "at": 0.3
+    },
+    {
+     "role": "heart",
+     "at": 1.7
+    }
+   ]
+  },
+  {
+   "id": "f13",
+   "say": [
+    51,
+    52
+   ],
+   "type": "kinetic",
+   "in": "cut",
+   "tone": "cold",
+   "lines": [
+    [
+     {
+      "text": "ဒါပေမဲ့",
+      "at": "@ဒါပေမဲ့"
+     }
+    ],
+    [
+     {
+      "text": "ဘာဖြစ်သွားသလဲ?",
+      "at": "@ဘာဖြစ်-0.1",
+      "hot": true
+     }
+    ]
+   ],
+   "hush": 0.9,
+   "sfx": [
+    {
+     "role": "sub-hit",
+     "at": "@ဘာဖြစ်-0.1"
+    }
+   ]
+  },
+  {
+   "id": "f14",
+   "say": 53,
+   "type": "world",
+   "set": "camcorder",
+   "state": "road",
+   "in": "cut",
+   "tone": "cold",
+   "camera": {
+    "from": [
+     2.6,
+     2.4,
+     5.2
+    ],
+    "to": [
+     1.9,
+     1.9,
+     4.3
+    ],
+    "look": [
+     0,
+     0.6,
+     0
+    ]
+   },
+   "eventAt": 0.2,
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "room",
+     "at": 0
+    },
+    {
+     "role": "cam-fall",
+     "at": 1.05
+    }
+   ]
+  },
+  {
+   "id": "f15",
+   "say": 54,
+   "part": [
+    0,
+    0.44
+   ],
+   "type": "world",
+   "set": "monitor",
+   "in": "cut",
+   "show": "black",
+   "tone": "cold",
+   "camera": {
+    "from": [
+     1.6,
+     2.3,
+     5.4
+    ],
+    "to": [
+     1.0,
+     2.4,
+     4.2
+    ],
+    "look": [
+     -0.2,
+     2.4,
+     -1
+    ]
+   },
+   "rise": [
+    0,
+    0.5
+   ],
+   "evidence": "record",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "hum",
+     "at": 0
+    },
+    {
+     "role": "static",
+     "at": 0.05
+    },
+    {
+     "role": "clock",
+     "at": 0.5
+    }
+   ]
+  },
+  {
+   "id": "f16",
+   "say": 54,
+   "part": [
+    0.44,
+    0.72
+   ],
+   "type": "number",
+   "value": 19,
+   "unit": "စက္ကန့်",
+   "label": "သေနတ်သံ ရှေ့နဲ့ နောက်",
+   "tone": "cold",
+   "in": "cut",
+   "evidence": "record",
+   "sfx": [
+    {
+     "role": "sub-hit",
+     "at": "@၁၉-0.1"
+    }
+   ]
+  },
+  {
+   "id": "f17",
+   "say": 54,
+   "part": [
+    0.72,
+    1
+   ],
+   "type": "world",
+   "set": "tape",
+   "state": "ribbon",
+   "in": "cut",
+   "tone": "cold",
+   "camera": {
+    "from": [
+     -1.2,
+     3.2,
+     4.4
+    ],
+    "to": [
+     -0.3,
+     2.7,
+     3.6
+    ],
+    "look": [
+     0.9,
+     0,
+     0
+    ]
+   },
+   "eventAt": 0.5,
+   "evidence": "record",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "tape-run",
+     "at": 0
+    },
+    {
+     "role": "sub-hit",
+     "at": 0.8,
+     "gain": -4
+    }
+   ]
+  },
+  {
+   "id": "f18",
+   "say": 55,
+   "part": [
+    0,
+    0.56
+   ],
+   "type": "world",
+   "set": "camcorder",
+   "state": "stone",
+   "in": "dip",
+   "tone": "warm",
+   "camera": {
+    "from": [
+     2.2,
+     2.1,
+     7.6
+    ],
+    "to": [
+     1.4,
+     1.9,
+     6.2
+    ],
+    "look": [
+     0,
+     1.3,
+     -2
+    ]
+   },
+   "eventAt": 0,
+   "evidence": "record",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "wind",
+     "at": 0,
+     "gain": -2
+    },
+    {
+     "role": "birds",
+     "at": 1.2
+    }
+   ]
+  },
+  {
+   "id": "f19",
+   "say": 55,
+   "part": [
+    0.56,
+    1
+   ],
+   "type": "kinetic",
+   "in": "cut",
+   "tone": "warm",
+   "lines": [
+    [
+     {
+      "text": "ဂျပန်အာဏာပိုင်တွေဆီ",
+      "at": "@ဂျပန်-0.1"
+     }
+    ],
+    [
+     {
+      "text": "သက်သေအဖြစ် အပ်မယ်",
+      "at": "@သက်သေ-0.1",
+      "hot": true
+     }
+    ]
+   ],
+   "evidence": "record",
+   "sfx": [
+    {
+     "role": "low-pulse",
+     "at": "@သက်သေ-0.1"
+    }
+   ]
+  },
+  {
+   "id": "g01",
+   "say": 56,
+   "part": [
+    0,
+    0.36
+   ],
+   "type": "timeline",
+   "in": "cut",
+   "evidence": "record",
+   "events": [
+    {
+     "year": "၂၀၀၇",
+     "title": "ရိုက်ခဲ့",
+     "at": 0
+    },
+    {
+     "year": "၂၀၂၃",
+     "title": "ပြန်ရ",
+     "at": 0.3
+    },
+    {
+     "year": "၂၀၂၅",
+     "title": "စစ်ဆေးချက်",
+     "at": 0.9,
+     "hot": true
+    }
+   ],
+   "sfx": [
+    {
+     "role": "low-pulse",
+     "at": 0.9
+    }
+   ]
+  },
+  {
+   "id": "g02",
+   "say": 56,
+   "part": [
+    0.36,
+    1
+   ],
+   "type": "board",
+   "in": "cut",
+   "evidence": "record",
+   "items": [
+    {
+     "id": "a",
+     "x": 0.2,
+     "y": 0.5,
+     "w": 780,
+     "title": "APF News",
+     "note": "တိုကျို",
+     "at": 0
+    },
+    {
+     "id": "b",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 780,
+     "title": "တိပ်ခွေ ကုမ္ပဏီ",
+     "note": "ထုတ်လုပ်သူ",
+     "at": "@တိပ်ခွေ-0.2"
+    },
+    {
+     "id": "c",
+     "x": 0.8,
+     "y": 0.5,
+     "w": 780,
+     "title": "အသံပညာရှင်",
+     "note": "ဂျပန်",
+     "at": "@အသံ-0.2"
+    }
+   ],
+   "links": [
+    {
+     "a": "a",
+     "b": "b",
+     "at": "@တိပ်ခွေ+0.3"
+    },
+    {
+     "a": "b",
+     "b": "c",
+     "at": "@အသံ+0.3"
+    }
+   ],
+   "focus": [
+    {
+     "at": 0,
+     "x": 0.5,
+     "y": 0.52,
+     "zoom": 0.66
+    }
+   ],
+   "sfx": [
+    {
+     "role": "card-place",
+     "at": 0.1
+    },
+    {
+     "role": "card-place",
+     "at": "@တိပ်ခွေ-0.2"
+    },
+    {
+     "role": "card-place",
+     "at": "@အသံ-0.2"
+    }
+   ]
+  },
+  {
+   "id": "g03",
+   "say": 57,
+   "type": "world",
+   "set": "tape",
+   "state": "ribbon",
+   "in": "cut",
+   "tone": "cold",
+   "camera": {
+    "from": [
+     4.4,
+     1.7,
+     3.6
+    ],
+    "to": [
+     3.4,
+     1.5,
+     3.0
+    ],
+    "look": [
+     0.7,
+     0,
+     0
+    ]
+   },
+   "eventAt": 0.3,
+   "evidence": "claim",
+   "text": [
+    {
+     "text": "အချက်ပြလှိုင်း မတူဘူး",
+     "at": "@မတူတဲ့-0.2",
+     "hot": true
+    }
+   ],
+   "textPos": "upper-left",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "tape-run",
+     "at": 0
+    },
+    {
+     "role": "static",
+     "at": "@မတူတဲ့-0.2"
+    }
+   ]
+  },
+  {
+   "id": "g04",
+   "say": 58,
+   "part": [
+    0,
+    0.6
+   ],
+   "type": "world",
+   "set": "tape",
+   "state": "erase",
+   "in": "cut",
+   "tone": "cold",
+   "camera": {
+    "from": [
+     -1.2,
+     3.2,
+     4.4
+    ],
+    "to": [
+     -0.3,
+     2.7,
+     3.6
+    ],
+    "look": [
+     0.9,
+     0,
+     0
+    ]
+   },
+   "eventAt": 0.8,
+   "evidence": "claim",
+   "hush": 0.6,
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "tape-run",
+     "at": 0
+    },
+    {
+     "role": "click",
+     "at": 0.7
+    },
+    {
+     "role": "low-pulse",
+     "at": 0.9
+    }
+   ]
+  },
+  {
+   "id": "g05",
+   "say": 58,
+   "part": [
+    0.6,
+    1
+   ],
+   "type": "kinetic",
+   "in": "cut",
+   "tone": "cold",
+   "lines": [
+    [
+     {
+      "text": "ထပ်ဆင့် ရိုက်ကူး",
+      "at": "@Overwriting-0.5"
+     }
+    ],
+    [
+     {
+      "text": "ဖျက်ထားတာ",
+      "at": "@Overwriting",
+      "hot": true
+     }
+    ]
+   ],
+   "evidence": "claim",
+   "sfx": [
+    {
+     "role": "sub-hit",
+     "at": "@Overwriting"
+    }
+   ]
+  },
+  {
+   "id": "g06",
+   "say": [
+    59,
+    60
+   ],
+   "part": [
+    0,
+    0.42
+   ],
+   "type": "kinetic",
+   "in": "cut",
+   "tone": "cold",
+   "lines": [
+    [
+     {
+      "text": "ဘာကြောင့်",
+      "at": "@ဘာကြောင့်-0.1"
+     }
+    ],
+    [
+     {
+      "text": "အဲ့ဒီအပိုင်းမှ လဲ?",
+      "at": "@တိပ်ခွေ+0.2",
+      "hot": true
+     }
+    ]
+   ],
+   "sfx": [
+    {
+     "role": "tick",
+     "at": "@ဘာကြောင့်-0.1"
+    },
+    {
+     "role": "sub-hit",
+     "at": "@တိပ်ခွေ+0.2",
+     "gain": -3
+    }
+   ]
+  },
+  {
+   "id": "g07",
+   "say": [
+    59,
+    60
+   ],
+   "part": [
+    0.42,
+    1
+   ],
+   "type": "world",
+   "set": "monitor",
+   "in": "cut",
+   "show": "black",
+   "tone": "cold",
+   "camera": {
+    "from": [
+     -1.6,
+     2.6,
+     6.6
+    ],
+    "to": [
+     -0.8,
+     2.5,
+     5.2
+    ],
+    "look": [
+     0,
+     2.25,
+     -1
+    ]
+   },
+   "rise": [
+    0,
+    1
+   ],
+   "sequence": "who",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "hum",
+     "at": 0
+    },
+    {
+     "role": "static",
+     "at": 0.05
+    },
+    {
+     "role": "clock",
+     "at": 0.6
+    }
+   ]
+  },
+  {
+   "id": "g08",
+   "say": 61,
+   "part": [
+    0,
+    0.46
+   ],
+   "type": "world",
+   "set": "camcorder",
+   "state": "taken",
+   "in": "cut",
+   "tone": "cold",
+   "camera": {
+    "from": [
+     2.6,
+     2.4,
+     5.2
+    ],
+    "to": [
+     1.9,
+     1.9,
+     4.3
+    ],
+    "look": [
+     0,
+     0.6,
+     0
+    ]
+   },
+   "eventAt": 1.6,
+   "evidence": "claim",
+   "sequence": "who",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "city",
+     "at": 0,
+     "gain": -4
+    },
+    {
+     "role": "march",
+     "at": 0.3
+    },
+    {
+     "role": "cloth",
+     "at": 1.7
+    }
+   ]
+  },
+  {
+   "id": "g09",
+   "say": 61,
+   "part": [
+    0.46,
+    1
+   ],
+   "type": "world",
+   "set": "tape",
+   "state": "erase",
+   "in": "cut",
+   "tone": "cold",
+   "camera": {
+    "from": [
+     4.4,
+     1.7,
+     3.6
+    ],
+    "to": [
+     3.4,
+     1.5,
+     3.0
+    ],
+    "look": [
+     0.7,
+     0,
+     0
+    ]
+   },
+   "eventAt": "@သက်သေ-0.3",
+   "evidence": "claim",
+   "text": [
+    {
+     "text": "တမင် ဖျက်တာလား?",
+     "at": "@တမင်-0.3",
+     "hot": true
+    }
+   ],
+   "textPos": "upper-left",
+   "sequence": "who",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "tape-run",
+     "at": 0
+    },
+    {
+     "role": "click",
+     "at": "@သက်သေ-0.3"
+    },
+    {
+     "role": "sub-hit",
+     "at": "@တမင်-0.3",
+     "gain": -4
+    }
+   ]
+  },
+  {
+   "id": "g10",
+   "say": 62,
+   "part": [
+    0,
+    0.5
+   ],
+   "type": "world",
+   "set": "camcorder",
+   "state": "hidden",
+   "in": "cut",
+   "tone": "cold",
+   "camera": {
+    "from": [
+     0.5,
+     3.6,
+     6.4
+    ],
+    "to": [
+     0.3,
+     3.2,
+     5.6
+    ],
+    "look": [
+     0,
+     0.4,
+     0
+    ]
+   },
+   "eventAt": 0.9,
+   "evidence": "claim",
+   "sequence": "who",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "room",
+     "at": 0
+    },
+    {
+     "role": "drawer",
+     "at": 2.1
+    }
+   ]
+  },
+  {
+   "id": "g11",
+   "say": 62,
+   "part": [
+    0.5,
+    1
+   ],
+   "type": "world",
+   "set": "camcorder",
+   "state": "table",
+   "in": "cut",
+   "tone": "cold",
+   "camera": {
+    "from": [
+     2.1,
+     1.0,
+     3.6
+    ],
+    "to": [
+     1.7,
+     0.9,
+     2.9
+    ],
+    "look": [
+     0.25,
+     0.68,
+     0.3
+    ]
+   },
+   "evidence": "claim",
+   "text": [
+    {
+     "text": "မတော်တဆလား?",
+     "at": "@မတော်တဆ-0.1",
+     "hot": true
+    }
+   ],
+   "textPos": "upper-left",
+   "sequence": "who",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "room",
+     "at": 0
+    },
+    {
+     "role": "click",
+     "at": "@ခလုတ်"
+    }
+   ]
+  },
+  {
+   "id": "g12",
+   "say": 63,
+   "type": "kinetic",
+   "in": "cut",
+   "tone": "cold",
+   "lines": [
+    [
+     {
+      "text": "ဘယ်သူ၊ ဘယ်အချိန်",
+      "at": "@ဘယ်သူ"
+     }
+    ],
+    [
+     {
+      "text": "သက်သေမပြနိုင်သေးဘူး",
+      "at": "@သက်သေ-0.1",
+      "hot": true
+     }
+    ]
+   ],
+   "evidence": "record",
+   "sfx": [
+    {
+     "role": "tick",
+     "at": "@ဘယ်သူ"
+    },
+    {
+     "role": "sub-hit",
+     "at": "@သက်သေ-0.1",
+     "gain": -3
+    }
+   ]
+  },
+  {
+   "id": "h01",
+   "say": 64,
+   "part": [
+    0,
+    0.36
+   ],
+   "type": "board",
+   "in": "dip",
+   "evidence": "record",
+   "items": [
+    {
+     "id": "a",
+     "x": 0.34,
+     "y": 0.5,
+     "w": 820,
+     "title": "တိုရူယာမာဂျီ",
+     "note": "APF News အကြီးအကဲ",
+     "at": "@တိုရူယာ-0.3"
+    },
+    {
+     "id": "b",
+     "x": 0.67,
+     "y": 0.5,
+     "w": 780,
+     "title": "၁၉ စက္ကန့်",
+     "note": "ပြန်ရနိုင်မလား?",
+     "at": "@တိုရူယာ+0.4",
+     "hot": true
+    }
+   ],
+   "links": [
+    {
+     "a": "a",
+     "b": "b",
+     "at": "@တိုရူယာ+0.6"
+    }
+   ],
+   "focus": [
+    {
+     "at": 0,
+     "x": 0.5,
+     "y": 0.52,
+     "zoom": 0.9
+    }
+   ],
+   "sfx": [
+    {
+     "role": "card-place",
+     "at": "@တိုရူယာ-0.3"
+    },
+    {
+     "role": "card-place",
+     "at": "@တိုရူယာ+0.4"
+    }
+   ]
+  },
+  {
+   "id": "h02",
+   "say": 64,
+   "part": [
+    0.36,
+    0.68
+   ],
+   "type": "world",
+   "set": "tape",
+   "state": "ribbon",
+   "in": "cut",
+   "tone": "cold",
+   "camera": {
+    "from": [
+     -1.2,
+     3.2,
+     4.4
+    ],
+    "to": [
+     -0.3,
+     2.7,
+     3.6
+    ],
+    "look": [
+     0.9,
+     0,
+     0
+    ]
+   },
+   "eventAt": 1.0,
+   "rise": [
+    1,
+    0.55
+   ],
+   "evidence": "record",
+   "sequence": "ask",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "tape-run",
+     "at": 0
+    },
+    {
+     "role": "static",
+     "at": 1.2
+    }
+   ]
+  },
+  {
+   "id": "h03",
+   "say": 64,
+   "part": [
+    0.68,
+    1
+   ],
+   "type": "world",
+   "set": "tape",
+   "state": "reels",
+   "in": "cut",
+   "tone": "warm",
+   "camera": {
+    "from": [
+     -2.4,
+     3.6,
+     5.4
+    ],
+    "to": [
+     -1.4,
+     3,
+     4.4
+    ],
+    "look": [
+     0.3,
+     0.1,
+     0
+    ]
+   },
+   "evidence": "record",
+   "text": [
+    {
+     "text": "ကျွမ်းကျင်သူတွေကို တောင်းဆိုနေဆဲ",
+     "at": "@တောင်းဆို-0.9",
+     "hot": true
+    }
+   ],
+   "textPos": "upper-left",
+   "sequence": "ask",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "tape-run",
+     "at": 0
+    },
+    {
+     "role": "low-pulse",
+     "at": "@တောင်းဆို-0.9"
+    }
+   ]
+  },
+  {
+   "id": "h04",
+   "say": 65,
+   "type": "world",
+   "set": "camcorder",
+   "state": "table",
+   "in": "cut",
+   "tone": "warm",
+   "camera": {
+    "from": [
+     -3.4,
+     1.5,
+     3.9
+    ],
+    "to": [
+     -2.6,
+     1.35,
+     3.2
+    ],
+    "look": [
+     0,
+     0.6,
+     0
+    ]
+   },
+   "sequence": "ask",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "room",
+     "at": 0
+    },
+    {
+     "role": "click",
+     "at": 0.4
+    }
+   ]
+  },
+  {
+   "id": "h05",
+   "say": 66,
+   "type": "world",
+   "set": "street",
+   "state": "crowd",
+   "in": "cut",
+   "tone": "warm",
+   "camera": {
+    "from": [
+     -1.6,
+     2.6,
+     8.5
+    ],
+    "to": [
+     -0.8,
+     2.5,
+     6
+    ],
+    "look": [
+     0.3,
+     3.2,
+     -30
+    ]
+   },
+   "text": [
+    {
+     "text": "အမှန်တရား",
+     "at": "@အမှန်တရား",
+     "hot": true
+    }
+   ],
+   "textPos": "upper-left",
+   "sequence": "ask",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "city",
+     "at": 0
+    },
+    {
+     "role": "crowd",
+     "at": 0,
+     "gain": -4
+    }
+   ]
+  },
+  {
+   "id": "h06",
+   "say": 67,
+   "type": "world",
+   "set": "monitor",
+   "in": "cut",
+   "show": "black",
+   "tone": "cold",
+   "camera": {
+    "from": [
+     -0.5,
+     2.45,
+     4.0
+    ],
+    "to": [
+     -0.4,
+     2.45,
+     3.3
+    ],
+    "look": [
+     -0.35,
+     2.42,
+     -1
+    ]
+   },
+   "rise": [
+    0,
+    1
+   ],
+   "hush": 0.5,
+   "sequence": "ask",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "hum",
+     "at": 0
+    },
+    {
+     "role": "static",
+     "at": 0.05
+    }
+   ]
+  },
+  {
+   "id": "h07",
+   "say": 68,
+   "type": "world",
+   "set": "camcorder",
+   "state": "road",
+   "in": "cut",
+   "tone": "cold",
+   "camera": {
+    "from": [
+     0.6,
+     5.2,
+     2.6
+    ],
+    "to": [
+     0.3,
+     4.2,
+     2.1
+    ],
+    "look": [
+     0,
+     0.2,
+     0
+    ]
+   },
+   "sequence": "ask",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "wind",
+     "at": 0,
+     "gain": -3
+    }
+   ]
+  },
+  {
+   "id": "h08",
+   "say": [
+    69,
+    70
+   ],
+   "part": [
+    0,
+    0.58
+   ],
+   "type": "board",
+   "in": "cut",
+   "evidence": "claim",
+   "items": [
+    {
+     "id": "a",
+     "x": 0.3,
+     "y": 0.5,
+     "w": 880,
+     "title": "တမင် ဖျောက်ဖျက်တာလား?",
+     "note": "၂၀၀၇ ခုနှစ်တုန်းက",
+     "at": "@၂၀၀၇-0.2",
+     "hot": true
+    },
+    {
+     "id": "b",
+     "x": 0.72,
+     "y": 0.5,
+     "w": 820,
+     "title": "မတော်တဆလား?",
+     "note": "၁၅ နှစ်ကြာ သိမ်းထားရင်း",
+     "at": 0.3
+    }
+   ],
+   "focus": [
+    {
+     "at": 0,
+     "x": 0.5,
+     "y": 0.52,
+     "zoom": 0.78
+    }
+   ],
+   "sfx": [
+    {
+     "role": "card-place",
+     "at": 0.3
+    },
+    {
+     "role": "card-place",
+     "at": "@၂၀၀၇-0.2"
+    }
+   ]
+  },
+  {
+   "id": "h09",
+   "say": [
+    69,
+    70
+   ],
+   "part": [
+    0.58,
+    1
+   ],
+   "type": "world",
+   "set": "camcorder",
+   "state": "held",
+   "in": "cut",
+   "tone": "cold",
+   "camera": {
+    "from": [
+     -2.9,
+     1.6,
+     4.4
+    ],
+    "to": [
+     -2.3,
+     1.8,
+     3.7
+    ],
+    "look": [
+     0.3,
+     2.3,
+     0
+    ]
+   },
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "wind",
+     "at": 0,
+     "gain": -2
+    },
+    {
+     "role": "heart",
+     "at": 0.5
+    },
+    {
+     "role": "heart",
+     "at": 2.0
+    }
+   ]
+  },
+  {
+   "id": "h10",
+   "say": 71,
+   "type": "world",
+   "set": "camcorder",
+   "state": "stone",
+   "in": "dip",
+   "tone": "warm",
+   "camera": {
+    "from": [
+     2.2,
+     2.1,
+     7.6
+    ],
+    "to": [
+     1.4,
+     1.9,
+     6.2
+    ],
+    "look": [
+     0,
+     1.3,
+     -2
+    ]
+   },
+   "eventAt": 0,
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "wind",
+     "at": 0,
+     "gain": -2
+    },
+    {
+     "role": "bell-toll",
+     "at": 0.8,
+     "gain": -6
+    }
+   ]
+  }
+ ],
+ "music": [
+  {
+   "role": "music-dread",
+   "from": "a01",
+   "to": "a11",
+   "gain": 0,
+   "offset": 0
+  },
+  {
+   "role": "music-investigate",
+   "from": "b01",
+   "to": "b18",
+   "gain": 0,
+   "offset": 0
+  },
+  {
+   "role": "music-dread",
+   "from": "c01",
+   "to": "c12",
+   "gain": 0,
+   "offset": 40
+  },
+  {
+   "role": "music-reveal",
+   "from": "c13",
+   "to": "c18",
+   "gain": 0,
+   "offset": 0
+  },
+  {
+   "role": "music-investigate",
+   "from": "d01",
+   "to": "d10",
+   "gain": 0,
+   "offset": 60
+  },
+  {
+   "role": "music-theory",
+   "from": "e01",
+   "to": "e11",
+   "gain": 0,
+   "offset": 0
+  },
+  {
+   "role": "music-investigate",
+   "from": "f01",
+   "to": "f12",
+   "gain": 0,
+   "offset": 20
+  },
+  {
+   "role": "music-dread",
+   "from": "f13",
+   "to": "f17",
+   "gain": 0,
+   "offset": 90
+  },
+  {
+   "role": "music-reveal",
+   "from": "f18",
+   "to": "f19",
+   "gain": 0,
+   "offset": 70
+  },
+  {
+   "role": "music-theory",
+   "from": "g01",
+   "to": "g12",
+   "gain": 0,
+   "offset": 55
+  },
+  {
+   "role": "music-reveal",
+   "from": "h01",
+   "to": "h10",
+   "gain": 0,
+   "offset": 40
+  }
+ ]
+}
