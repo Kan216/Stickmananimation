@@ -88,7 +88,7 @@ export const World = ({ shot, frozenAt, sharp = 0.6 }: { shot: WorldShot; frozen
   if (!ready) return null;
   return (
     <AbsoluteFill>
-      <ThreeCanvas width={1920} height={1080} dpr={sharp} camera={{ fov: set.fov, near: 0.1, far: 320, position: pos }} gl={{ antialias: true, toneMapping: THREE.ACESFilmicToneMapping, toneMappingExposure: 1.5 }}>
+      <ThreeCanvas width={1920} height={1080} dpr={sharp} camera={{ fov: set.fov, near: 0.1, far: 800, position: pos }} gl={{ antialias: true, toneMapping: THREE.ACESFilmicToneMapping, toneMappingExposure: 1.5 }}>
         <Rig pos={pos} look={look} roll={sway(23, 4) * 0.09} />
         <set.El shot={shot} t={t} dur={dur} />
       </ThreeCanvas>

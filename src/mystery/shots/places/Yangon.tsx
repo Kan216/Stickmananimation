@@ -79,7 +79,18 @@ const soldier = (aim: boolean): Part[] => {
       aim ? rifle([0.1, 1.36, 0.32], [0, -0.06, 0]) : rifle([0.02, 1.12, 0.24], [-0.5, -0.9, 0.2])]) },
   ];
 };
+/** A man in shorts and sandals, both hands up with a camera. */
+const filming = (): Part[] => {
+  const [l, r] = [arm(-1, 1.3, 0.5, "#FFFFFF", SKIN), arm(1, 1.3, 0.5, "#FFFFFF", SKIN)];
+  const shin = (side: 1 | -1) => mergeGeometries([bit(new THREE.CapsuleGeometry(0.095, 0.26, 4, 12), "#FFFFFF", [side * 0.1, -0.2, 0]), bit(cyl(0.055, 0.045, 0.44), "#5A3A28", [side * 0.1, -0.6, 0]), bit(box(0.09, 0.05, 0.25), "#3A2A20", [side * 0.1, -0.88, 0.05])]);
+  return [
+    { by: "a", geo: mergeGeometries([bit(torso(), "#FFFFFF", [0, 0, 0], [0, 0, 0], [1, 1, 0.68]), ...l.sleeve, ...r.sleeve]) },
+    { by: "b", leg: -1, geo: shin(-1) }, { by: "b", leg: 1, geo: shin(1) },
+    { geo: mergeGeometries([...head().slice(0, 3), ...l.bare, ...r.bare]) },
+  ];
+};
 const KINDS = {
+  film: filming,
   walk: () => civilian([0.35, 0.3], [0.4, 0.5]), shout: () => civilian([0.3, 2.5], [0.5, 0.35]), run: () => civilian([0.9, 0.5], [1.3, 1.4]), stand: () => civilian([0.1, 0.1], [0.15, 0.2]),
   both: () => civilian([1.3, 1.3], [0.5, 0.5]), monk, soldier: () => soldier(false), aim: () => soldier(true),
 };
@@ -268,7 +279,7 @@ export const Street = ({ shot, t, dur }: SetProps) => {
       )}
       {state === "run" && (
         <>
-          <Crowd kind="run" n={64} a={SHIRTS} b={LONGYIS} pose={(i) => { const v = 2.6 + 1.5 * rnd(i + 3); const z = -11.5 + 17 * rnd(i) + v * t - 3; return z > 9 ? null : { at: [(rnd(i + 30) - 0.5) * 13, 0.09 * Math.abs(walk(i, 2.1)), z], turn: 0.5 * (rnd(i + 60) - 0.5), lean: 0.2, step: 1.5 * walk(i, 2.1), s: 0.92 + 0.13 * rnd(i + 8) }; }} />
+          <Crowd kind="run" n={64} a={SHIRTS} b={LONGYIS} pose={(i) => { const v = 2.6 + 1.5 * rnd(i + 3); const z = -11.5 + 17 * rnd(i) + v * t - 3; const x0 = (rnd(i + 30) - 0.5) * 13, x = x0 + Math.sign(x0 - 1) * 0.42 * Math.max(0, z - 1.5); /* they pass the lens on both sides */ return z > 9 ? null : { at: [x, 0.09 * Math.abs(walk(i, 2.1)), z], turn: 0.5 * (rnd(i + 60) - 0.5), lean: 0.2, step: 1.5 * walk(i, 2.1), s: 0.92 + 0.13 * rnd(i + 8) }; }} />
           {[[-2.6, -14.2], [1.8, -14.2], [4.4, -14.3]].map(([x, z], i) => flash > 0.02 && <Glow key={i} at={[x + 0.1, 1.4, z + 1]} size={2.6 * flash} color="#FFD27A" opacity={Math.min(1, flash)} />)}
           <pointLight position={[0, 2, -12]} color="#FFC37A" intensity={160 * flash} distance={26} decay={1.6} />
           <Smoke at={[-3, 0.2, -8]} s={t + 0.6} n={18} reach={6} color={cold ? "#B8CCCE" : "#D8B890"} opacity={0.2} />
@@ -278,7 +289,8 @@ export const Street = ({ shot, t, dur }: SetProps) => {
         const z = mix(-21, -1.75, near);
         return (
           <>
-            <Crowd kind="both" n={1} a={() => "#8C8474"} b={() => "#4A4438"} pose={() => ({ at: [0, 0, 0], turn: 0, lean: 0.03 })} />
+            <pointLight position={[-3.4, 3.6, -4]} color={cold ? "#BFE6EE" : "#FFC88A"} intensity={90} distance={16} decay={1.6} /><pointLight position={[3.5, 3, 4]} color={cold ? "#9CC8D0" : "#FFC88A"} intensity={26} distance={12} decay={1.6} />
+            <Crowd kind="film" n={1} a={() => "#A39A88"} b={() => "#B8A888"} pose={() => ({ at: [0, 0, 0], turn: 0, lean: 0.03, step: 0.3 })} />
             <group position={[0, 1.36, 0.52]}><mesh><boxGeometry args={[0.1, 0.12, 0.22]} />{flat("#1A1A1C", 0.4)}</mesh><Glow at={[0, 0.05, 0]} size={0.32} color="#FF3A1C" opacity={0.7} /></group>
             <Crowd kind="aim" n={1} a={GREENS} pose={() => ({ at: [0.05, 0, z], turn: 0, lean: 0.03 })} />
             <mesh position={[0, 0.05, (z - 0.1) / 2]}><boxGeometry args={[0.07, 0.03, Math.abs(z) - 0.1]} /><meshBasicMaterial color="#D63A1C" fog={false} /></mesh>

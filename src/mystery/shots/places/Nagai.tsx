@@ -17,7 +17,7 @@ const useRound = (w: number, h: number, d: number, r: number) => useMemo(() => n
 /** A palm-sized tape camcorder of the 2000s, 2.2 units long, lens towards +z, standing on y = 0. `open`: the side screen; `rec`: the red lamp. */
 export const Camcorder = ({ open = 1, rec = 0, screen = 0.25, stone = false }: { open?: number; rec?: number; screen?: number; stone?: boolean }) => {
   const [body, back, lcd, batt] = [useRound(0.86, 1.06, 1.7, 0.16), useRound(0.8, 0.9, 0.5, 0.1), useRound(0.09, 0.74, 1.02, 0.04), useRound(0.62, 0.62, 0.34, 0.06)];
-  const m = (c: string, r?: number, k?: number) => stone ? <meshStandardMaterial color="#8C8C86" roughness={0.95} /> : plastic(c, r, k);
+  const m = (c: string, r?: number, k?: number) => stone ? <meshStandardMaterial color="#C4C4BE" roughness={0.95} /> : plastic(c, r, k);
   return (
     <group position={[0, 0.58, 0]}>
       <mesh geometry={body}>{m("#8A8F94")}</mesh>
@@ -39,6 +39,7 @@ export const Camcorder = ({ open = 1, rec = 0, screen = 0.25, stone = false }: {
       {/* tape door and trim */}
       {!stone && <><mesh position={[0.434, 0.05, 0.1]}><boxGeometry args={[0.008, 0.7, 0.012]} />{plastic("#2A2C2E")}</mesh><mesh position={[0, 0.3, 0.853]}><boxGeometry args={[0.5, 0.02, 0.01]} />{plastic("#D5D8DA")}</mesh>
         <mesh position={[0.3, 0.42, 0.86]}><sphereGeometry args={[0.03, 12, 10]} /><meshBasicMaterial color={new THREE.Color("#3A0D08").lerp(new THREE.Color("#FF2A12"), rec)} /></mesh>{rec > 0.05 && <Glow at={[0.3, 0.42, 0.93]} size={0.9 * rec} color="#FF3A1C" opacity={0.8} />}</>}
+      {!stone && open > 0.3 && <group position={[-0.432, 0, 0]}><mesh><boxGeometry args={[0.012, 0.66, 0.98]} />{plastic("#1E2022", 0.5)}</mesh>{[0, 1, 2, 3, 4].map((i) => <mesh key={i} position={[-0.012, 0.2, -0.32 + i * 0.16]}><boxGeometry args={[0.02, 0.07, 0.1]} />{plastic("#B9BEC2", 0.4)}</mesh>)}<mesh position={[-0.01, -0.1, 0]}><boxGeometry args={[0.012, 0.03, 0.8]} />{plastic("#5A5E62")}</mesh></group>}
       {/* the side screen, hinged at the front */}
       <group position={[-0.46, 0.06, 0.52]} rotation={[0, -1.72 * open, 0]}>
         <mesh geometry={lcd} position={[0, 0, -0.51]}>{m("#9EA3A8")}</mesh>
@@ -58,10 +59,10 @@ const usePage = (seed: number, paper = "#D9CDB0", lines = 20, sign = false) => u
   const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 4; return t;
 }, []);
 
-const Table = ({ cold, color }: { cold: boolean; color?: string }) => (
+const Table = ({ cold, color, from = -2 }: { cold: boolean; color?: string; from?: number }) => (
   <>
     <mesh position={[0, 2.5, -7]}><planeGeometry args={[40, 18]} />{flat(cold ? "#132024" : "#24140D")}</mesh>
-    {[-2, -1, 0, 1, 2, 3, 4].map((i) => <mesh key={i} position={[0, -0.15, i * 1.28]} rotation={[0, Math.PI / 2, 0]}><boxGeometry args={[1.26, 0.3, 16]} /><Wood color={color ?? (cold ? "#3E4A48" : ["#6B4329", "#5E3A24", "#704A2E"][(i + 3) % 3])} /></mesh>)}
+    {[-2, -1, 0, 1, 2, 3, 4].filter((i) => i >= from).map((i) => <mesh key={i} position={[0, -0.15, i * 1.28]} rotation={[0, Math.PI / 2, 0]}><boxGeometry args={[1.26, 0.3, 16]} /><Wood color={color ?? (cold ? "#3E4A48" : ["#6B4329", "#5E3A24", "#704A2E"][(i + 3) % 3])} /></mesh>)}
   </>
 );
 
@@ -83,8 +84,8 @@ export const CameraPlace = ({ shot, t }: SetProps) => {
         <group scale={3} position={[0, 0, -4]}><Road cold={cold} far={240} /></group>
         <pointLight position={[-3, 3.6, 3.4]} color={light} intensity={34} distance={16} decay={1.5} />
         <pointLight position={[4.5, 2.6, -5]} color={cold ? "#8FD0E0" : "#FF9A4A"} intensity={60} distance={18} decay={1.5} />
-        {state !== "held" && <mesh rotation={[-Math.PI / 2, 0, 0]} position={[0, 0.006, 0]}><planeGeometry args={[26, 26]} /><meshStandardMaterial map={useGrit()} bumpMap={useGrit()} bumpScale={2.2} color={cold ? "#56666A" : "#77655A"} roughness={0.55} /></mesh>}
-        {state !== "held" && <mesh rotation={[-Math.PI / 2, 0, 0.16]} position={[2.3, 0.012, -0.6]}><planeGeometry args={[0.95, 14]} />{flat("#A9A08C")}</mesh>}
+        {state !== "held" && <mesh rotation={[-Math.PI / 2, 0, 0]} position={[0, 0.006, 0]}><planeGeometry args={[26, 26]} /><meshStandardMaterial map={useGrit()} alphaMap={useFade()} transparent bumpMap={useGrit()} bumpScale={2.2} color={cold ? "#56666A" : "#77655A"} roughness={0.55} /></mesh>}
+        {state !== "held" && <mesh rotation={[-Math.PI / 2, 0, 0.16]} position={[2.9, 0.012, -2.6]}><planeGeometry args={[0.7, 9]} />{flat("#7C786C")}</mesh>}
         {state !== "held" ? (
           <>
             <group position={[0, drop + lift + 0.02, 0]} rotation={[spin, -1.25 + spin * 0.6, -1.42 + lift * 0.15]}><group position={[-0.52, -0.55, 0]}><Camcorder open={0.62} rec={state === "road" ? 0.5 + 0.5 * Math.sign(Math.sin(t * 5)) : 0} screen={0.5} /></group></group>
@@ -113,21 +114,20 @@ export const CameraPlace = ({ shot, t }: SetProps) => {
       <>
         <color attach="background" args={[cold ? "#0A161B" : "#2A1810"]} />
         <fog attach="fog" args={[cold ? "#2C4C54" : "#8A5532", 10, 90]} />
-        <hemisphereLight args={[cold ? "#A9D2DA" : "#FFD0A0", "#1A120E", 0.8]} />
-        <directionalLight position={[-9, 6, -12]} color={cold ? "#C8E4E8" : "#FFB870"} intensity={2.4} />
+        <hemisphereLight args={[cold ? "#A9D2DA" : "#E6DCD6", "#1A1614", 0.9]} />
+        <directionalLight position={[-9, 6, -12]} color={cold ? "#C8E4E8" : "#FFDCB0"} intensity={2.6} />
         <directionalLight position={[5, 7, 9]} color={light} intensity={0.7} />
         <Sky cold={cold} />
         <Glow at={[-16, 7, -74]} size={60} color={cold ? "#BFE4E8" : "#FFB45A"} opacity={0.5} />
         <mesh rotation={[-Math.PI / 2, 0, 0]} position={[0, -5, -60]}><planeGeometry args={[240, 90]} /><meshStandardMaterial color={cold ? "#1E4048" : "#8A5A3A"} metalness={0.6} roughness={0.25} /></mesh>
         {[[-22, 5, 12], [-6, 3, 8], [9, 6, 14], [26, 4, 12], [38, 7, 16]].map(([x, h, w], i) => <mesh key={i} position={[x, -5, -54 - 3 * (i % 2)]} scale={[w, h, 5]}><sphereGeometry args={[1, 26, 14]} />{flat(cold ? "#14282C" : "#4A2C1E")}</mesh>)}
-        <mesh rotation={[-Math.PI / 2, 0, 0]} position={[0, -0.02, 0]}><planeGeometry args={[40, 16]} />{flat(cold ? "#2C3834" : "#4A3A28")}</mesh>
+        <mesh rotation={[-Math.PI / 2, 0, 0]} position={[0, -0.02, 0]}><planeGeometry args={[40, 16]} />{flat(cold ? "#2C3834" : "#34402A")}</mesh>
         {/* the grave: base, pillar, flowers, and a camera cut from stone */}
-        <mesh position={[-1.5, 0.25, -2.6]}><boxGeometry args={[3.6, 0.5, 3]} />{flat("#8A8880")}</mesh>
-        <mesh position={[-1.5, 0.8, -2.8]}><boxGeometry args={[2.3, 0.6, 2]} />{flat("#77766E")}</mesh>
-        <mesh position={[-1.5, 3, -2.9]}><boxGeometry args={[1.3, 3.8, 1.2]} /><meshStandardMaterial color="#5A5A56" roughness={0.3} metalness={0.15} /></mesh>
+        <mesh position={[-1.5, 0.25, -2.6]}><boxGeometry args={[3.6, 0.5, 3]} />{flat("#B9B8B2")}</mesh>
+        <mesh position={[-1.5, 0.8, -2.8]}><boxGeometry args={[2.3, 0.6, 2]} />{flat("#A3A29C")}</mesh>
+        <mesh position={[-1.5, 2.3, -2.9]}><boxGeometry args={[1.1, 2.4, 1]} /><meshStandardMaterial color="#6E7070" roughness={0.3} metalness={0.15} /></mesh>
         {[-2.9, -0.1].map((x, i) => <group key={i} position={[x, 0.5, -1.5]}><mesh position={[0, 0.3, 0]}><cylinderGeometry args={[0.12, 0.15, 0.6, 16]} />{flat("#66645E")}</mesh>{[0, 1, 2, 3, 4, 5, 6].map((j) => <Log key={`s${j}`} a={[0, 0.5, 0]} b={[0.42 * (rnd(j + i * 20) - 0.5), 1.15, 0.3 * (rnd(j + 60) - 0.5)]} r={0.014} color="#4A5A34" />)}{Array.from({ length: 22 }, (_, j) => <mesh key={j} position={[0.55 * (rnd(j + i * 20) - 0.5), 0.8 + 0.5 * rnd(j + 40), 0.4 * (rnd(j + 60) - 0.5)]}><sphereGeometry args={[0.07, 10, 8]} />{flat(["#E8DCC0", "#D9B24A", "#B5482E", "#4A5A34"][j % 4])}</mesh>)}</group>)}
-        {Array.from({ length: 5 }, (_, i) => { const q = (t * 0.25 + i * 0.2) % 1; return <Glow key={i} at={[-1.5 + 0.2 * Math.sin(q * 5 + i), 1.1 + 2.4 * q, -1.5]} size={0.5 + q} color="#FFF0DA" opacity={0.14 * (1 - q)} />; })}
-        <mesh position={[1.5, 0.45, -1.2]}><boxGeometry args={[2, 0.9, 1.7]} />{flat("#6E6C66")}</mesh>
+        <mesh position={[1.5, 0.45, -1.2]}><boxGeometry args={[2, 0.9, 1.7]} />{flat("#9A9993")}</mesh>
         <group position={[1.5, 0.9, -1.2]} rotation={[0, 0.62, 0]} scale={0.8}><Camcorder stone open={0} /></group>
         {T > -9 && <group position={[-0.2, 0.02 + 1.3 * (1 - down), 1.0]} rotation={[0, 0.9, 0]} scale={0.62}><Camcorder open={0} /><Shade at={[0, 0.02, 0]} size={3} k={0.8 * down} /></group>}
         <Mist t={t} color={light} n={6} y={0.5} spread={10} z0={-6} z1={-20} size={10} opacity={0.08} />
@@ -140,8 +140,8 @@ export const CameraPlace = ({ shot, t }: SetProps) => {
       <color attach="background" args={["#090605"]} />
       <fog attach="fog" args={[cold ? "#0C1A1F" : "#1E100A", 7, 22]} />
       <hemisphereLight args={[cold ? "#7FB0BC" : "#D9A070", "#140906", 0.55]} />
-      <Table cold={cold} />
-      <pointLight position={[-2.4, 4.4, 2.6]} color={light} intensity={(state === "hidden" ? 46 * (1 - 0.72 * shut) : 52) * flicker(t)} distance={15} decay={1.5} />
+      <Table cold={cold} from={state === "handover" ? 0 : -2} />
+      <pointLight position={[-2.4, 4.4, 2.6]} color={light} intensity={(state === "hidden" ? 46 * (1 - 0.3 * shut) : 52) * flicker(t)} distance={15} decay={1.5} />
       <pointLight position={[3.6, 1.6, -2.4]} color={cold ? "#5FA0B0" : "#FF8A3A"} intensity={16 * (1 - shut)} distance={10} decay={1.6} />
       {state === "hidden" ? (
         <group position={[0, 0, -3.1 * shut]}>
@@ -166,6 +166,12 @@ export const CameraPlace = ({ shot, t }: SetProps) => {
     </>
   );
 };
+const useFade = () => useMemo(() => { // solid in the middle, gone at the edge
+  const c = document.createElement("canvas"); c.width = c.height = 256;
+  const g = c.getContext("2d")!, q = g.createRadialGradient(128, 128, 30, 128, 128, 126);
+  q.addColorStop(0, "#fff"); q.addColorStop(1, "#000"); g.fillStyle = q; g.fillRect(0, 0, 256, 256);
+  return new THREE.CanvasTexture(c);
+}, []);
 const gritHolder: { t?: THREE.DataTexture } = {};
 const useGrit = () => useMemo(() => {
   if (gritHolder.t) return gritHolder.t;
@@ -215,7 +221,7 @@ export const Tape = ({ shot, t, dur }: SetProps) => {
         </group>
       ) : (
         <group position={[0, 0.02, 0]} rotation={[0, 0.06, 0]}>
-          <mesh position={[0, 0.02, 0]}><boxGeometry args={[L, 0.02, 0.9]} /><meshStandardMaterial color="#3A2416" roughness={0.25} metalness={0.5} /></mesh>
+          <mesh position={[0, 0.02, 0]}><boxGeometry args={[L, 0.02, 0.9]} /><meshStandardMaterial color="#3A2416" roughness={0.6} metalness={0.15} /></mesh>
           {/* what was recorded: one light for every moment, in gold; the missing ones go out */}
           {Array.from({ length: 76 }, (_, i) => {
             const x = -L / 2 + 0.2 + i * 0.196, inside = Math.abs(x - x0) < w / 2;
