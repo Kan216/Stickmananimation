@@ -104,3 +104,18 @@ def dark_left(o,k,a=1000,b=100): return o*(1-k*sm(a,b,xx))[...,None]
 YELLOW=('#fff36b','#ffb400'); WHITE=('#ffffff','#f1eadc')
 FIRE=[(0,'#1a0300'),(.25,'#a01804'),(.5,'#ff5a0c'),(.75,'#ffb52a'),(1,'#fff6c8')]
 COLD=[(0,'#01060a'),(.35,'#0a2f3c'),(.7,'#2f8494'),(1,'#c4f0f0')]
+
+def cut(a, rect, sure=(), no=(), it=6):
+    """The subject's outline, found from a box round it and a few strokes inside (sure) and outside (no)."""
+    s = .5; im = cv2.resize((a[..., ::-1] * 255 * 1.6).clip(0, 255).astype(np.uint8), None, fx=s, fy=s, interpolation=cv2.INTER_AREA); m = np.full(im.shape[:2], cv2.GC_BGD, np.uint8)
+    x0, y0, x1, y1 = [int(v * s) for v in rect]; m[y0:y1, x0:x1] = cv2.GC_PR_FGD
+    for pts, c in [(p, cv2.GC_FGD) for p in sure] + [(p, cv2.GC_BGD) for p in no]: cv2.fillPoly(m, [(np.array(pts) * s).astype(np.int32)], c)
+    cv2.grabCut(im, m, None, np.zeros((1, 65)), np.zeros((1, 65)), it, cv2.GC_INIT_WITH_MASK)
+    g = ((m == 1) | (m == 3)).astype(np.uint8); g = cv2.morphologyEx(g, cv2.MORPH_OPEN, np.ones((5, 5), np.uint8)); n, lab, st, _ = cv2.connectedComponentsWithStats(g); g = (lab == 1 + int(np.argmax(st[1:, 4]))).astype(np.float32)
+    return sm(.35, .65, blur(cv2.resize(g, (W, H), interpolation=cv2.INTER_LINEAR), 2.2))
+
+def shape(*polys, r=1.5):
+    """A soft-edged mask from outlines, given in pixels of the 1920 x 1080 picture."""
+    m = np.zeros((H, W), np.uint8)
+    for p in polys: cv2.fillPoly(m, [np.array(p, np.int32)], 255, cv2.LINE_AA)
+    return blur(m / 255, r)

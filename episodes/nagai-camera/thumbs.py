@@ -8,15 +8,6 @@ if 'frames' in sys.argv:
                ('reels','f02',3,still([-1.3,3.5,4.6],[-1.9,.25,0],tone='warm')), ('lens','b07',3,still([1.3,.9,2.7],[-.55,.72,.2],tone='cold')))
     raise SystemExit
 
-def cut(a, rect, sure=(), no=(), it=6):
-    """The subject's outline, found from a box round it and a few strokes inside (sure) and outside (no)."""
-    s = .5; im = cv2.resize((a[..., ::-1] * 255 * 1.6).clip(0, 255).astype(np.uint8), None, fx=s, fy=s, interpolation=cv2.INTER_AREA); m = np.full(im.shape[:2], cv2.GC_BGD, np.uint8)
-    x0, y0, x1, y1 = [int(v * s) for v in rect]; m[y0:y1, x0:x1] = cv2.GC_PR_FGD
-    for pts, c in [(p, cv2.GC_FGD) for p in sure] + [(p, cv2.GC_BGD) for p in no]: cv2.fillPoly(m, [(np.array(pts) * s).astype(np.int32)], c)
-    cv2.grabCut(im, m, None, np.zeros((1, 65)), np.zeros((1, 65)), it, cv2.GC_INIT_WITH_MASK)
-    g = ((m == 1) | (m == 3)).astype(np.uint8); g = cv2.morphologyEx(g, cv2.MORPH_OPEN, np.ones((5, 5), np.uint8)); n, lab, st, _ = cv2.connectedComponentsWithStats(g); g = (lab == 1 + int(np.argmax(st[1:, 4]))).astype(np.float32)
-    return sm(.35, .65, blur(cv2.resize(g, (W, H), interpolation=cv2.INTER_LINEAR), 2.2))
-
 def A():
     """The hand keeps the camera up; the soldiers are cold shapes behind it."""
     a = kit.take('held'); L = lum(a)
