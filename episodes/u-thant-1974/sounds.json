@@ -67,7 +67,7 @@
   "author": "Kenney, OpenGameArt and FSD50K authors",
   "licence": "CC0 1.0",
   "bed": true,
-  "gain": -2,
+  "gain": -5,
   "lowpass": 3200
  },
  "debris": {
@@ -282,6 +282,7 @@
   "author": "Kenney, OpenGameArt and FSD50K authors",
   "licence": "CC0 1.0",
   "bed": true,
-  "lowpass": 900
+  "lowpass": 900,
+  "gain": -2
  }
 }

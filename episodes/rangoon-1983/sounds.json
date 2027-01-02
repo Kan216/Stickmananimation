@@ -459,7 +459,8 @@
   "source": "https://www.npmjs.com/package/game-sound-effects",
   "author": "Kenney, OpenGameArt and FSD50K authors",
   "licence": "CC0 1.0",
-  "bed": true
+  "bed": true,
+  "gain": -3
  },
  "water-drop": {
   "file": ".cache/mystery-sounds/fx/sounds/everyday-props/props-drip.flac",
@@ -495,7 +496,8 @@
   "author": "Kenney, OpenGameArt and FSD50K authors",
   "licence": "CC0 1.0",
   "bed": true,
-  "lowpass": 900
+  "lowpass": 900,
+  "gain": -2
  },
  "wood-creak": {
   "file": ".cache/mystery-sounds/world/public/sounds/rpg-audio/creak2.mp3",
