@@ -112,13 +112,20 @@ build stops when a phrase comes so late in its shot that nobody could read it: m
 | `pagoda-road`, `harbour` | The road under the Shwedagon; the Yangon river | pagoda-road: pass, window, motorcade, city. harbour: sea, dock, sneak, blocked, wait |
 | `creek`, `kawhmu` | A jetty and drinks shop at night; river bank and rice fields | creek: shop, still, swim, crowd, wade, surround, grenade (`eventAt`), caught. kawhmu: dawn, dollars, row, slip, police, blast (`eventAt`), paddy, hide, cordon, rush (`eventAt`), after |
 | `hospital`, `hut` | A large old ward; a nipa hut, a flyover, a nunnery | hospital: busy, still, theatre. hut: hut, bridge, nun, empty |
-| `court`, `cell`, `lawbooks` | A colonial courtroom; a cell or a noose; a shelf of law reports | `state`: dock, bench (scales tip at `eventAt`); bars (opens at `eventAt`), rope (falls at `eventAt`); a volume slides out at `eventAt`; its spine: `gazette`, `prisons`, or by default Upper Burma Rulings |
+| `court`, `cell`, `lawbooks` | A colonial courtroom; a cell or a noose; a shelf of law reports | `state`: dock (three men), box (one man), witness (leaves the box at `eventAt`), bench, scales (tip at `eventAt`), attack (shadows on the wall, `eventAt`); bars, open (`eventAt`), rope (falls at `eventAt`); a volume slides out at `eventAt`; its spine: `gazette`, `prisons`, or by default Upper Burma Rulings |
+| `delta`, `hamlet` | Rice fields and a stilt village, 1900s-1920s | delta: field (reapers, ox cart), wide, gang (torches at night), walk (one man), birds (fly up at `eventAt`). hamlet: day, police, ring (people round something unseen), night, shut (lights go out from `eventAt`), torches, porch, feud, empty |
+| `outpost`, `records` | A wooden police station; an archive and its files | outpost: day, night, dare (a man stops at the steps at `eventAt`), desk, chair (empty at `eventAt`). records: shelves, file and stamp (the cover says HENZADA 1926; stamped UNDETECTED at `eventAt`), stack (`rise`), pull and back (`eventAt`), three (Crown 1888, Appeal 1890, Crown 1890) |
+| `pwe` | A village theatre at night | show, dark and scatter (`eventAt`), after |
+| `hill-path`, `ravine`, `deserted` | A mountain path above Mogok; a gully; an abandoned village | hill-path: walk (a mother, daughter and son), empty, soldier, patrol, meet, reach, stick, shot, basket, rifle (each at `eventAt`), flee, mules, pair. ravine: quiet (leaves lie there), leaves (they fall from `eventAt`), search, edge. deserted: empty, hide, run |
+| `cantonment`, `hill-field`, `hill-cemetery`, `ruby-mine` | A hill station; potato terraces; soldiers' graves; the mines | cantonment: day, parade, night, return, search, build, gone. hill-field: work, birds (`eventAt`), stop, evening. hill-cemetery: today, basket. ruby-mine: dig, guard, ruby (stones on a brass tray) |
 
 People in these places have no faces, so keep the lamp behind them: they read as outlines. Lit from the front they look like dolls.
 
 `eventAt` is when the thing happens; a negative number means it has already happened. `rise`,
 `eventAt` and the camera let one place carry a whole sequence. Try a camera by drawing single
 frames, not by guessing: `frames.py <slug> --shots f06 --at 0.2,0.9`.
+
+A `full` photo is cut to the middle of the screen's shape before `focus` applies, so crop a tall picture to 16:9 first. `number` takes its `value` as plain figures; the screen shows Burmese ones.
 
 `src`, `front` and `scan` are paths inside `public/`. `x` and `y` run from 0 to 1.
 

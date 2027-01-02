@@ -83,5 +83,20 @@
   "source": "made with title_sting.py",
   "author": "this channel",
   "licence": "own work"
+ },
+ "caravan-wide.jpg": {
+  "source": "https://archive.org/details/silkeneastareco01ocogoog (The Caravan)",
+  "author": "V. C. Scott O'Connor, The Silken East, vol. 2, 1904",
+  "licence": "Public domain"
+ },
+ "pony-wide.jpg": {
+  "source": "https://archive.org/details/pacificationofbu00crosrich (Climbing up the steep Chin Hills, facing p. 268)",
+  "author": "Sir Charles Crosthwaite, The Pacification of Burma, 1912",
+  "licence": "Public domain"
+ },
+ "ruby-mine-wide.jpg": {
+  "source": "https://archive.org/details/silkeneastareco01ocogoog (The Company's Mine)",
+  "author": "V. C. Scott O'Connor, The Silken East, vol. 2, 1904",
+  "licence": "Public domain"
  }
 }

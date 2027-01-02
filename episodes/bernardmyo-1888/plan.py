@@ -11,7 +11,7 @@ MDY, MGK, BMY, TBK, MMT, YGN = (96.08, 21.98), (96.50, 22.92), (96.45, 23.0), (9
 RIV = [[[97.35,25.4],[97.2,24.8],[97.25,24.3],[96.85,24.22],[96.35,24.1],[96.1,23.75],[95.98,23.3],[96.0,22.75],[95.97,22.5],[95.98,22.3],[96.03,22.15],[96.047,22.05],[96.055,21.98],[96.03,21.91],[95.99,21.873],[95.93,21.862],[95.82,21.87],[95.65,21.85],[95.45,21.75],[95.25,21.55],[95.12,21.35],[94.95,21.15],[94.85,20.9],[94.83,20.5],[94.95,20.1],[95.1,19.6],[95.19,19.32],[95.22,19.1],[95.2,18.8],[95.25,18.5],[95.3,18.1],[95.52,17.7],[95.4,17.2],[95.0,16.6],[94.9,16.0]]]
 def pin(p, label, at, side='right', hot=False): return {'lon': p[0], 'lat': p[1], 'label': label, 'at': at, 'side': side, **({'hot': True} if hot else {})}
 BEDS = {'hill-path': [('wind', 0, -4), ('birds', 0, -8)], 'cantonment': [('wind', 0, -3)], 'deserted': [('wind', 0, -2)], 'ravine': [('wind', 0, -5)], 'hill-field': [('birds', 0, -4)], 'hill-cemetery': [('wind', 0, -2)],
-        'ruby-mine': [('stone-work', 0, -6)], 'records': [('room', 0)], 'court': [('court-room', 0)], 'cell': [('room', 0)], 'lawbooks': [('room', 0)], 'desk': [('room', 0)], 'pagodas': [('wind', 0, -4)]}
+        'ruby-mine': [('stone-work', 0, -6)], 'records': [('room', 0)], 'court': [('court-room', 0)], 'cell': [('room', 0)], 'lawbooks': [('room', 0)], 'desk': [('room', 0)], 'kandawmin': [('wind', 0, -4)]}
 def card(id, x, title, note, at, y=.5, w=780, hot=False, **k):
     return {'id': id, 'x': x, 'y': y, 'w': w, 'title': title, 'note': note, 'at': at, **({'hot': True} if hot else {}), **k}
 def board(id, s, part, cards, links=(), zoom=.9, **k):
@@ -82,8 +82,8 @@ photo('b01',11,[.53,1],'polo',(.3,.4),(1.03,1.15),credit=SOC,in_='dip',text=(['�
 photo('b02',12,[0,.52],'king-and-queen',(.72,.3),(1.02,1.14),credit="ပန်းချီ · Thibaw's Queen · ၁၈၉၉",text=(['၁၈၈၅','@၁၈၈၅-0.1',True],),textPos='lower-left',evidence='record',sfx=[('low-pulse',.2)])
 photo('b03',12,[.52,1],'palace',(.5,.42),(1.05,1.2),credit=CRO,evidence='record',sfx=[('march',0,-4)])
 place('b04',13,[0,.3],'hill-path','patrol',**WARM,**REC,text=(['၁၈၈၆ နှောင်းပိုင်း','@၁၈၈၆-0.1'],),sfx=[('march',0,-2)])
-photo('b05',13,[.3,.56],'ruby-mine',(.55,.55),(1.03,1.16),credit=SOC,sfx=[('stone-work',0,-4)])
-scan('b06',13,[.56,.78],'map-1923',[at(.66,.72,1.6),at(.8,.79,2.3)],[mark(.798,.79,.075,.015,.7)],(['Ruby Mines District',.3,True],),credit=MAP)
+photo('b05',13,[.3,.56],'ruby-mine-wide',(.5,.5),(1.0,1.08),credit=SOC,sfx=[('stone-work',0,-4)])
+scan('b06',13,[.56,.78],'map-1923',[at(.66,.72,1.6),at(.8,.79,2.3)],[],(['Ruby Mines District',.3,True],),credit=MAP)
 photo('b07',13,[.78,1],'mine-women',(.4,.5),(1.02,1.12),credit=SOC,sfx=[('water',0,-2)])
 scan('b08',14,[0,.38],'map-1923',[at(.79,.76,2.4),at(.775,.745,3)],[mark(.7565,.7335,.063,.0115,.9)],(['"Benanmyo"',.9],['ဘားနတ်မြို့',1.2,True]),credit=MAP)
 num('b09',14,[.38,.66],6000,'ပေ','ပင်လယ်ရေမျက်နှာပြင်အထက်','warm',**REC)
@@ -95,7 +95,7 @@ sh('b14',18,'map',[0,.33],detail='10m',from_=[94.6,21.4,98.4,24.4],to=[95.6,22.4
    pins=[pin(TBK,'သပိတ်ကျင်း','@သပိတ်ကျင်း-0.2','left'),pin(BMY,'ဘားနတ်မြို့',2.4,'top',True),pin(MGK,'မိုးကုတ်',.3,'right')],route={'points':[list(TBK),[96.1,22.86],[96.22,22.93],[96.34,22.92],list(BMY)],'at':1.5,'dur':1.2},sfx=[('whoosh',.1),('low-pulse',2.4)])
 photo('b15',18,[.33,.64],'jungle-camp',(.5,.72),(1.03,1.16),credit=CRO,text=(['ငှက်ဖျား',.3,True],),tone='cold',sfx=[('night-insects',0)])
 place('b16',18,[.64,1],'hill-path','mules',**WARM,**REC,text=(['နောက်ဆုံး မိုင် ၂၀',.2,True],),sfx=[('earth-steps',.1)])
-photo('b17',19,None,'pony',(.5,.45),(1.02,1.14),credit='ချင်းတောင် · Crosthwaite · ၁၉၁၂',text=(['လှည်းလမ်း · ၁၈၉၀','@၁၈၉၀-0.1',True],),evidence='claim')
+photo('b17',19,None,'pony-wide',(.5,.5),(1.0,1.08),credit='ချင်းတောင် · Crosthwaite · ၁၉၁၂',text=(['လှည်းလမ်း · ၁၈၉၀','@၁၈၉၀-0.1',True],),textPos='lower-left',evidence='claim')
 place('b18',20,None,'cantonment','night',**COLD,bed=[('wind',0),('night-insects',0,-5)],sequence='camp',sfx=[('breath',.5)])
 place('b19',21,[0,.34],'cantonment','parade',**WARM,**REC,sequence='camp',sfx=[('march',.2)])
 place('b20',21,[.34,.6],'ruby-mine','guard',**WARM,**REC,sequence='camp',text=(['ပတ္တမြားတွင်း အစောင့်','@ပတ္တမြားတွင်း-0.1'],))
@@ -105,10 +105,10 @@ place('b22',21,[.82,1],'cantonment','day',**WARM,camera=cam([1.6,1.5,6],[1.3,1.5
 # --- 15 September 1888
 chapter('c02',22,[0,.45],1,'တောင်ပေါ်လမ်း')
 say('c03',22,[.45,1],['၁၈၈၈ ခုနှစ်',.1],['စက်တင်ဘာ ၁၅','@စက်တင်ဘာ-0.2',True],**REC,sfx=[('sub-hit','@စက်တင်ဘာ-0.2')])
-photo('c04',23,[0,.5],'lisu',(.5,.42),(1.02,1.14),credit='လီဆူးရွာသားများ · Scott · ၁၉၂၁',text=(['လီဆူး တိုင်းရင်းသားများ',.2],),evidence='record')
+photo('c04',23,[0,.5],'lisu',(.5,.42),(1.02,1.14),credit='လီဆူးရွာသားများ · Scott · ၁၉၂၁',text=(['လီဆူး တိုင်းရင်းသားများ',.2],),textPos='lower-left',evidence='record')
 place('c05',23,[.5,1],'hill-path','walk',**WARM,**REC,sequence='path',text=(['အာလူး သွားရောင်းဖို့',.2],),sfx=[('earth-steps',.1)])
 place('c06',24,None,'hill-path','walk',**WARM,camera=H_WALK,**REC,sequence='path',sfx=[('earth-steps',.1)])
-board('c07',25,None,[card('a',.28,'စောဖူးမာ','Saw Phoo Mah','@စောဖူးမာ-0.1',w=620),card('b',.72,'စောလေးမိုင်','Saw Lay Mai','@စောလေးမိုင်-0.1',w=620)],zoom=.9,**REC)
+board('c07',25,None,[card('a',.3,'စောဖူးမာ','Saw Phoo Mah','@စောဖူးမာ-0.1',w=720),card('b',.7,'စောလေးမိုင်','Saw Lay Mai','@စောလေးမိုင်-0.1',w=720)],zoom=.9,**REC)
 place('c08',26,None,'hill-path','soldier',**COLD,**REC,sequence='meet',bed=TENSE,sfx=[('low-pulse','@ရိုင်ဖယ်')])
 sh('c09',27,'document',None,kind='newspaper',masthead='Rangoon Gazette',date='30 November 1888',in_='cut',tone='cold',evidence='record',text=T(['ရန်ကုန်ဂေဇက်','@ရန်ကုန်ဂေဇက်-0.1',True]),sfx=[('paper-slide',0)])
 place('c10',28,None,'hill-path','reach',**COLD,camera=H_REACH,eventAt='@ဆွဲကိုင်',**REC,sequence='attack',bed=TENSE,sfx=[('heart',.2),('coins','@ပိုက်ဆံ')])
@@ -126,16 +126,16 @@ say('c21',39,None,['၆ မိနစ်ကနေ ၇ မိနစ်',.1,True],[
 
 # --- who he was
 chapter('d01',40,None,2,'စစ်သားက ဘယ်သူလဲ?')
-say('d02',41,None,['ဂျွန် ဝီလျံ ဂရိန်း','@ဂျွန်-0.1',True],['John William Grange',.9],**REC)
-place('d03',42,None,'cantonment','parade',**WARM,camera=cam([-3.4,1.5,1.4],[-2.6,1.5,.6],[1.2,1.4,-6]),**REC,text=(['ချက်ရှာတပ်ရင်း','@ချက်ရှာ-0.1',True],),sfx=[('march',0)])
+say('d02',41,None,['သူ့နာမည်က',.05],['ဂျွန် ဝီလျံ ဂရိန်း','@ဂျွန်-0.1',True],**REC)
+place('d03',42,None,'cantonment','parade',**WARM,camera=cam([-3.4,1.5,1.4],[-2.6,1.5,.6],[1.2,1.4,-6]),**REC,text=(['ချက်ရှာတပ်ရင်း','@ချက်ရှာ-0.1',True],['Cheshire Regiment',.9]),sfx=[('march',0)])
 board('d04',43,None,[card('a',.27,'၅ ပေ ၃ လက်မ','အရပ်','@အရပ်-0.1',y=.3,w=600),card('b',.73,'မီးခိုးရောင်','မျက်လုံး','@မီးခိုးရောင်-0.1',y=.3,w=600),card('c',.5,'အမာရွတ် ၂ ခု','ညာမျက်လုံးအထက်','@အမာရွတ်-0.3',y=.62,w=600)],zoom=.8,**REC)
 say('d05',44,None,['စာမရေးတတ်',.05],['မဖတ်တတ်တဲ့သူ','@မဖတ်တတ်-0.1',True],**REC)
-years('d06',[45,46],None,('၁၈၈၇','နိုဝင်ဘာ · မြန်မာပြည် ရောက်',.3,False),('၁၈၈၈','စက်တင်ဘာ · တစ်နှစ် မပြည့်သေး',3.6,True))
+years('d06',[45,46],None,('၁၈၈၇','နိုဝင်ဘာ · မြန်မာပြည် ရောက်',.3,False),('၁၈၈၈','တစ်နှစ်တောင် မပြည့်သေး',3.6,True))
 place('d07',47,None,'court','box',**COLD,camera=C_BOX,**CLAIM,text=(['သူ ပြောတာကတော့...',.1],),sequence='hide')
 place('d08',48,[0,.32],'hill-path','soldier',**COLD,camera=cam([1.2,1.3,-1],[1,1.3,-1.8],[-.4,1.7,-9]),**CLAIM,sequence='hide',text=(['တောဝက် ပစ်ဖို့','@တောဝက်-0.1'],),sfx=[('earth-steps',.2)])
-place('d09',48,[.32,.68],'ravine','quiet',**COLD,**CLAIM,sequence='hide',shake={'at':.4,'dur':1.6,'power':.6},text=(['မမှတ်မိတော့ဘူး','@မမှတ်မိ-0.2',True],),sfx=[('heart',.1),('low-pulse',.4)])
+place('d09',48,[.32,.68],'hill-path','empty',**COLD,camera=H_REACH,**CLAIM,sequence='hide',bed=TENSE,shake={'at':.4,'dur':1.6,'power':.6},text=(['မမှတ်မိတော့ဘူး','@မမှတ်မိ-0.2',True],),sfx=[('heart',.1),('low-pulse',.4)])
 place('d10',48,[.68,1],'hill-path','basket',**COLD,camera=H_BASKET2,eventAt=-9,**CLAIM,sequence='hide',bed=TENSE)
-place('d11',49,None,'ravine','quiet',**COLD,**REC,camera=V_SEARCH,sequence='hide')
+place('d11',49,None,'ravine','leaves',**COLD,eventAt=20,**REC,sequence='hide')
 place('d12',50,None,'ravine','leaves',**COLD,eventAt=.3,**REC,sequence='hide',text=(['ငှက်ပျောရွက်တွေနဲ့ ဖုံး','@ဖုံးအုပ်-0.9',True],),sfx=[('leaf',.3),('leaf',1.1)])
 place('d13',51,None,'cantonment','return',**WARM,**REC,sequence='hide',text=(['ဆွင်ဒယ် · Swindels','@ဆွင်ဒယ်-0.1'],),sfx=[('earth-steps',.2)])
 board('d14',52,None,[card('a',.27,'ဂရိန်း','လူသတ်မိပြီ လို့ ဝန်ခံတယ်',.1,w=680,hot=True),card('b',.73,'ဆွင်ဒယ်','သိသွားတဲ့ စစ်သား',.9,w=640)],[('a','b',1.2)],zoom=.86,**REC)
@@ -145,7 +145,7 @@ place('d17',55,None,'hill-path','pair',**COLD,**REC,sequence='secret',sfx=[('ear
 place('d18',56,[0,.55],'cantonment','search',**COLD,**REC,sequence='secret',bed=[('wind',0),('night-insects',0,-4)],sfx=[('dogs-far',.4)])
 place('d19',56,[.55,1],'ravine','search',**COLD,camera=V_SEARCH,**REC,sequence='secret',sfx=[('low-pulse',.2)])
 place('d20',57,[0,.5],'cell','bars',**COLD,**REC,sequence='secret',sfx=[('cell-lock',.3)])
-place('d21',57,[.5,1],'court','dock',**COLD,**REC,sequence='secret',text=(['ရန်ကုန်တရားရုံး',.1],))
+place('d21',57,[.5,1],'court','box',**COLD,camera=C_WIDE,**REC,sequence='secret',text=(['ရန်ကုန်တရားရုံး',.1],))
 
 # --- what justice was worth
 chapter('e01',58,None,3,'ဘယ်သူ့အတွက် တရားလဲ?')
@@ -159,19 +159,19 @@ photo('e08',63,[.55,.77],'mogok-lane',(.45,.55),(1.03,1.15),credit=SOC)
 place('e09',63,[.77,1],'cantonment','parade',**COLD,**REC,text=(['စစ်တပ်ရဲ့ သြဇာ',.2,True],),sfx=[('march',0)])
 board('e10',64,None,[card('a',.27,'Elizabeth Kolsky','Colonial Justice in British India · 2010','@အဲလိဇဘက်ကိုလ်စကီး-0.1',w=720),card('b',.73,'Jonathan Saha','Law, Disorder and the Colonial State · 2013','@ဂျိုနသန်ဆာဟာ-0.1',w=720)],zoom=.86,tone='cold',**CLAIM)
 place('e11',65,[0,.34],'lawbooks',None,**WARM,eventAt=1.2,**CLAIM,sequence='law',sfx=[('book-slide',1.2)])
-place('e12',65,[.34,.66],'court','dock',**COLD,**CLAIM,sequence='law')
+place('e12',65,[.34,.66],'cantonment','day',**COLD,**CLAIM,sequence='law')
 place('e13',65,[.66,1],'court','scales',**COLD,camera=C_LOW,eventAt=.8,**CLAIM,sequence='law',text=(['အပြစ်ပေးခံရဖို့ ခဲယဉ်းတယ်','@အပြစ်ပေး-0.2',True],),sfx=[('metal-chip',.9)])
 
 # --- the Rangoon outrage, 1899
 say('e14',66,None,['ဥပမာတစ်ခု',.05],['၁၈၉၉ · ရန်ကုန်',.7,True],tone='warm')
 years('e15',67,[0,.2],('၁၈၈၈','ဘားနတ်မြို့',.2,False),('၁၈၉၉','အီစတာ တနင်္ဂနွေ',1.4,True))
-place('e16',67,[.2,.4],'pagodas',None,**WARM,**REC,text=(['ရွှေတိဂုံဘုရားက အပြန်',.2],),sfx=[('bell-toll',.4,-6)])
+place('e16',67,[.2,.4],'kandawmin','plot',**WARM,camera=cam([1,2,-18],[2,2.1,-21],[7,15,-62]),**REC,text=(['ရွှေတိဂုံဘုရားက အပြန်',.2],),sfx=[('bell-toll',.4,-6)])
 say('e17',67,[.4,.56],['မဂွမ်း',.2,True],['Ma Gun',.5],tone='warm',**REC)
 place('e18',67,[.56,.78],'cantonment','night',**COLD,**REC,bed=[('night-insects',0),('wind',0,-5)],text=(['West Kent တပ်ရင်း','@West-0.2',True],),sfx=[('low-pulse','@West')])
 say('e19',67,[.78,1],['"Rangoon Outrage"',.2,True],['ရန်ကုန်ရဲ့ အရှက်ရစရာ အမှု',1.0],**REC,sfx=[('sub-hit',.2)])
 place('e20',68,None,'court','witness',**COLD,eventAt=20,**REC,sequence='outrage',text=(['မျက်မြင်သက်သေ ရှိတယ်','@မျက်မြင်-0.1'],))
-place('e21',69,None,'desk','order',**COLD,**REC,sequence='outrage',text=(['အမှုကို ဖုံးဖိဖို့','@ဖုံးဖိ-0.2',True],),sfx=[('paper-slide',.4),('paper-slide',1.4),('paper-slide',2.3)])
-place('e22',70,None,'court','dock',**COLD,camera=C_WIDE,**REC,sequence='outrage',text=(['တရားစွဲနိုင်တာ တစ်ယောက်','@စစ်သားတစ်ယောက်-0.5'],))
+place('e21',69,None,'desk','order',**COLD,eventAt=.7,**REC,sequence='outrage',text=(['အမှုကို ဖုံးဖိဖို့','@ဖုံးဖိ-0.2',True],),sfx=[('paper-slide',.4),('paper-slide',1.4),('paper-slide',2.3)])
+place('e22',70,None,'court','box',**COLD,camera=C_WIDE,**REC,sequence='outrage',text=(['တရားစွဲနိုင်တာ တစ်ယောက်','@စစ်သားတစ်ယောက်-0.5'],))
 place('e23',71,None,'court','bench',**COLD,camera=C_JUDGE,**REC,sequence='outrage',text=(['အပြစ်မရှိ','@အပြစ်မရှိ-0.1',True],),sfx=[('sub-hit','@အပြစ်မရှိ-0.1')])
 sh('e24',72,'map',None,from_=[88,10,104,24],to=[40,-2,102,34],in_='whip',tone='cold',evidence='record',pins=[pin(YGN,'ရန်ကုန်',.3,'right'),pin((45.03,12.79),'အာဒန်','@အာဒန်မြို့-0.2','top',True)],route={'points':[list(YGN),[95,13],[88,8.5],[79,5],[68,8],[55,11.5],[45.03,12.79]],'at':2.2,'dur':2.8},text=T(['လော့ဒ်ကာဇန်','@လော့ဒ်ကာဇန်-0.1']),textPos='upper-left',sfx=[('whoosh',.1),('water',2.2,-3),('low-pulse','@အာဒန်မြို့-0.2')])
 
@@ -185,8 +185,8 @@ say('f06',78,None,['ဇာတ်လမ်းက',.2],['မပြီးသေး�
 place('f07',79,None,'records','three',**WARM,camera=R_THREE2,**REC,sequence='appeal',text=(['အယူခံ','@အယူခံ-0.1',True],),sfx=[('paper-slide',.1)])
 place('f08',80,None,'lawbooks',None,**WARM,eventAt=1,**REC,sequence='appeal',text=(['လုပ်ထုံးလုပ်နည်း တရားဝင်ရဲ့လား?','@လုပ်ထုံး-0.2'],),sfx=[('book-slide',1)])
 place('f09',81,None,'court','bench',**COLD,camera=C_LOW,**REC,sequence='appeal',text=(['တရားဝင်တယ်','@တရားဝင်-0.1',True],),sfx=[('low-pulse','@တရားဝင်-0.1')])
-sh('f10',82,'map',None,from_=[90,12,102,24],to=[84,11,101,26.5],in_='whip',tone='cold',evidence='record',rivers=RIV,pins=[pin(YGN,'ရန်ကုန်',.4,'right'),pin((88.36,22.57),'ကာလကတ္တား',4.4,'left',True)],route={'points':[list(YGN),[94.6,15.4],[92,17.5],[89.5,20.5],[88.36,22.57]],'at':2.2,'dur':2},text=T(['၁၈၉၀ မတ်လ','@၁၈၉၀-0.1',True]),textPos='upper-left',sfx=[('whoosh',.1),('water',2.2,-3),('low-pulse',4.4)])
-years('f11',[83,84],[0,.45],('၁၈၈၈','သေဒဏ်',.2,False),('၁၈၉၀','ဧပြီ',1.2,True))
+sh('f10',82,'map',None,from_=[90,12,102,24],to=[84,11,101,26.5],in_='whip',tone='cold',evidence='record',rivers=RIV,pins=[pin(YGN,'ရန်ကုန်',.4,'right'),pin((88.36,22.57),'ကာလကတ္တား',4.0,'left',True)],route={'points':[list(YGN),[94.6,15.4],[92,17.5],[89.5,20.5],[88.36,22.57]],'at':2.2,'dur':2},text=T(['၁၈၉၀ မတ်လ','@၁၈၉၀-0.1',True]),textPos='lower-left',sfx=[('whoosh',.1),('water',2.2,-3),('low-pulse',4.4)])
+years('f11',[83,84],[0,.45],('၁၈၈၈','သေဒဏ်',.2,False),('၁၈၉၀','ဧပြီ · လျှော့ပေး',1.2,True))
 place('f12',[83,84],[.45,1],'cell','bars',**COLD,**REC,sequence='life',text=(['တစ်သက်တစ်ကျွန်း','@တစ်သက်တစ်ကျွန်း-0.1',True],),sfx=[('cell-door',.3),('sub-hit','@တစ်သက်တစ်ကျွန်း-0.1',-3)])
 place('f13',85,None,'cell','rope',**COLD,**REC,hush=.4,sequence='life',sfx=[('rope-strain',.2)])
 
@@ -201,7 +201,7 @@ place('g07',92,None,'records','shelves',**COLD,camera=R_HALL,sequence='son',text
 
 # --- the camp today
 place('h01',[93,94],[0,.34],'cantonment','night',**COLD,**REC,in_='dip',sequence='son',bed=[('wind',0),('night-insects',0,-5)])
-photo('h02',[93,94],[.34,.6],'caravan',(.45,.6),(1.03,1.15),credit=SOC)
+photo('h02',[93,94],[.34,.6],'caravan-wide',(.45,.5),(1.0,1.08),credit=SOC)
 place('h03',[93,94],[.6,1],'cantonment','gone',**COLD,**REC,sequence='gone',text=(['၁၉၀၀ ဝန်းကျင်',.3,True],))
 scan('h04',95,[0,.34],'map-1923',[at(.8,.77,2.2),at(.785,.75,2.8)],[mark(.7565,.7335,.063,.0115,.6)],(['ယနေ့ · ရွာသာယာ','@ရွာသာယာ-0.2',True],),credit=MAP)
 place('h05',95,[.34,.66],'hill-cemetery','today',**WARM,**REC,sequence='graves')

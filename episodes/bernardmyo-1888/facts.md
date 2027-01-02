@@ -34,3 +34,10 @@ case ended. The British Library has the files, so `script-my.txt` tells what the
 5. Hansard, June, July and October 1899, June and July 1900. https://api.parliament.uk/historic-hansard/
 6. Queen's Own Royal West Kent Regiment, Wikipedia (for Curzon and Aden).
 7. "Forgotten Resting Place", The Irrawaddy. https://www.irrawaddy.com/culture/forgotten-resting-place.html
+
+## What is on screen
+- The British Library's picture of the case file was offline, so the three files are drawn; "Crown 1888, Appeal 1890, Crown 1890" stand for the three file numbers in [1].
+- District maps of Burma, 1923 (Katha, part 3) prints the place as "Benanmyo", north-west of Mogok. Mogok is marked pink on the scan itself.
+- Photographs: V. C. Scott O'Connor, The Silken East, 1904 (Mogok, Capelan, the mines, the road); Sir Charles Crosthwaite, The Pacification of Burma, 1912
+  (two of them from the Chin Hills); Sir J. G. Scott, Burma, 1921 (a Lisu group, labelled so; they are not the family in this case).
+- Nobody has a face, the women are never shown hurt, and the soldier fires at something outside the picture.

@@ -25,3 +25,9 @@ Checked January 2027. Seals: record = in the sources, claim = told by one source
    https://www.tandfonline.com/doi/full/10.1080/03086534.2022.2084934
 2. Burma Gazetteer, Henzada District, Volume A. https://myanmar-law-library.org/IMG/pdf/henzada_district_volume_-a.pdf
 3. F. Bigg-Wither, "Cleaning up Burma's Murder Zone", Contemporary Review 156, 1939, 715-722. Not read.
+
+## What is on screen
+- Report on the Police Administration of Burma for 1920 (archive.org): p. 6 "three out of every four murders remain undetected", p. 8 the Commissioner of Pegu
+  (Cabell) on villagers who "suppress" small evidence and their "short-sighted selfishness", p. 14 Henzada "still leads the field with 53 cases". Shown as 1920, never as 1926.
+- District maps of Burma, 1923 (Henzada). Photographs: Max and Bertha Ferrars, Burma, 1900, dated on screen; they are not from Henzada in 1926.
+- The villages, police station, court and files are drawn. The file's cover and the UNDETECTED stamp show what the sources say, not a real cover. No person in the files is named.

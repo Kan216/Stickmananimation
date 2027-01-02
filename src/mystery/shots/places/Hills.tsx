@@ -203,7 +203,7 @@ export const HillPath = ({ shot, t }: SetProps) => {
       <directionalLight position={[5, 7, 9]} color={warmth} intensity={cold ? 0.35 : 0.5} />
       <mesh geometry={land}><meshStandardMaterial map={earth} vertexColors roughness={1} /></mesh>
       <primitive object={ferns} /><primitive object={trees} /><primitive object={pines} />
-      {state === "walk" && <><Crowd kind="hillload" n={2} a={HILL_TOP} b={HILL_SKIRT} shade pose={(i) => ({ ...go(i, -8.5, 0.85, 1.9), lean: 0.16 })} /><Crowd kind="hill" n={1} a={at(["#3E3A30"])} b={at(["#2A2420"])} shade pose={() => ({ ...go(2, -8.5, 0.85, 1.85), s: 0.82 })} /></>}
+      {state === "walk" && <><Crowd kind="hillload" n={2} a={HILL_TOP} b={HILL_SKIRT} shade pose={(i) => ({ ...go(i, -8.5, 0.85, 1.7, i ? -0.75 : 0.6), lean: 0.16 })} /><Crowd kind="hill" n={1} a={at(["#3E3A30"])} b={at(["#2A2420"])} shade pose={() => ({ ...go(1, -8.5, 0.85, 0.9, -0.1), s: 0.82 })} /></>}
       {(state === "soldier" || state === "patrol") && <Crowd kind="tommy" n={state === "patrol" ? 6 : 1} a={KHAKI} shade pose={(i) => state === "patrol" ? go(i, -7, 0.95, 1.7, i % 2 ? 0.3 : -0.3) : { at: on(-9, 0.1), turn: 0.1, lean: 0.02 }} />}
       {state === "meet" && <>
         <Crowd kind="tommy" n={1} a={KHAKI} pose={() => ({ at: on(1.4, 0.75), turn: Math.PI + 0.12, lean: 0.03 + 0.01 * Math.sin(t) })} />
@@ -391,7 +391,7 @@ export const Ravine = ({ shot, t }: SetProps) => {
         const k = ramp(t, T + i * 0.13, 0.7), a = i * 2.4;
         return k > 0.01 && <mesh key={i} geometry={leaf} position={[0.75 + 0.62 * Math.cos(a) * Math.sqrt((i + 3) / 26), mix(2.4, 0.3 + 0.014 * i, k), -2.1 + 0.55 * Math.sin(a) * Math.sqrt((i + 3) / 26)]} rotation={[-1.42 + 0.12 * rnd(i), 0.3 * (rnd(i + 4) - 0.5), a * 0.9 + 2.2 * (1 - k)]} scale={[0.6, 0.5, 0.42]}><LeafMat dim={0.5 + 0.3 * rnd(i)} /></mesh>;
       })}
-      {state === "search" && [[-5.4, -4], [5.2, -6], [-5.8, -9.5]].map(([x, z], i) => { const X = x + 0.25 * t * (i % 2 ? -1 : 1); return <group key={i}><Crowd kind="tommy" n={1} a={KHAKI} pose={() => ({ at: [X, H(X, z) - 0.05, z], turn: face(X, z, 0, z + 2), lean: 0.2 })} /><Lamp at={[X + (i % 2 ? -0.5 : 0.5), H(X, z) + 0.9, z + 0.3]} t={t + i} power={26} size={3} /></group>; })}
+      {state === "search" && [[-4.8, -6.6], [5.2, -8], [-5.4, -11]].map(([x, z], i) => { const X = x + 0.25 * t * (i % 2 ? -1 : 1); return <group key={i}><Crowd kind="tommy" n={1} a={KHAKI} pose={() => ({ at: [X, H(X, z) - 0.05, z], turn: face(X, z, 0, z + 2), lean: 0.2 })} /><Lamp at={[X + (i % 2 ? -0.5 : 0.5), H(X, z) + 0.9, z + 0.3]} t={t + i} power={9} size={2.6} /></group>; })}
       {state === "edge" && <Crowd kind="tommybare" n={1} a={KHAKI} pose={() => ({ at: [4.9, H(4.9, -5) - 0.05, -5], turn: -1.5, lean: 0.14 + 0.02 * Math.sin(t) })} />}
       <pointLight position={[1.6, 3.4, 1]} color={cold ? "#BFE2E8" : "#FFD09A"} intensity={16} distance={11} decay={1.5} />
       <Mist t={t} color={cold ? "#A9C8CC" : "#FFB878"} n={15} y={1.2} spread={9} z0={-4} z1={-30} size={11} opacity={0.15} />
