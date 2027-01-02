@@ -1,6 +1,6 @@
 # YouTube: U Thant's funeral, December 1974
 
-AI label: off. Waiting for the user's yes to the channel, title, description, thumbnail and time.
+AI label: off. The user said yes on 2 January 2027: public on Sunday 3 January 2027, 8 PM Thailand time (13:00 UTC).
 Thumbnail: A (the user's choice, 2 January 2027).
 
 ## Title
