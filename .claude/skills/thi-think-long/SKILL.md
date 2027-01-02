@@ -108,6 +108,7 @@ A place made for the story is what makes an episode look expensive.
   Burma law reports as PDFs with searchable text. It settles the facts, and its pages are the best pictures the film
   can have (`document` with `scan`). The first check of a ruling found injuries copied from another case it cites.
 - Sound: read `references/sound.md`. `compose_music.py <slug>` writes the episode's own music, and
+  `sound_roles.py <slug>` fills `sounds.json` for every role in the plan that `references/sound-roles.json` knows;
   `sounds.json` gives each role in the plan a file from the CC0 library.
   `make_standins.py <slug>` fills any gap so a draft can be timed; the final build refuses
   stand-ins, unlicensed pictures and unlicensed sounds.
@@ -163,7 +164,8 @@ change the photo, the outline of the subject and the words.
 - Look at each at 1280 and at 246 pixels wide. Under 2 MB. Keep the bottom-right corner free of
   words for YouTube's time label.
 
-With no usable photo, fill `thumb` in the shot plan and `render.py <slug> --thumb` draws a 3D one.
+With no usable photo, start from a clean frame of the film's own 3D place, recoloured hot on cold: `thumb_kit.py` has the
+tools, `episodes/nagai-camera/thumbs.py` is the example, and `thumb_sheet.py <slug>` shows the ideas large and at phone size. Or fill `thumb` in the shot plan and `render.py <slug> --thumb` draws a 3D one.
 
 ### 8. YouTube
 - Only through the YouTube Data API with the access the user gives. Never through Composio or

@@ -101,6 +101,17 @@ build stops when a phrase comes so late in its shot that nobody could read it: m
 | `ward` | A long dormitory at night; sleepers are shapes under cloths | `state`: sleep, spread (they turn red, `rise`), out (their lamps go out, `rise`), crowd (men fill the gangway from `eventAt`), empty (by day) |
 | `jail-well` | A brick well; the ground under a jail | `state`: lime (the water clouds at `eventAt`), graves (old graves show at `eventAt`) |
 | `desk` | A doctor's or clerk's desk by lamplight | `state`: medicine (a bottle falls at `eventAt`), order (a sealed letter is buried by papers), microscope, ledger (names fade from `eventAt`) |
+| `street` | Downtown Yangon | `state`: crowd (monks and people walk to the pagoda), line (soldiers, trucks behind), trucks, run (shots at `eventAt`), range, empty |
+| `camcorder` | One small camera | `state`: road (falls at `eventAt`), held, taken (lifted away at `eventAt`), table, handover, hidden (a drawer), stone (carved on a grave) |
+| `tape`, `monitor`, `papers` | A cassette; an old screen; a desk | tape: reels, ribbon (dark part from `eventAt`), erase. monitor: `show`: march, police, army, self, black, range, taken. papers: notebook (torn at `eventAt`), petition (`rise`), message |
+| `field`, `un`, `airport` | Kyaikkasan; the UN in New York; Mingaladon, 1974 | field: quiet, full, seize (`eventAt`). un: day, half (`eventAt`). airport: arrive (until `eventAt`), alone |
+| `procession`, `campus` | A coffin in a sea of people; Rangoon University | procession: march, shoulders, fire (`eventAt`). campus: day, rally, night, raid (`eventAt`) |
+| `union-ground`, `kandawmin` | The Students' Union plot; ground under the Shwedagon | union-ground: union (blown up at `eventAt`), empty, build (`rise`), tomb, break (`eventAt`). kandawmin: plot, sealed, today, cemetery |
+| `mausoleum`, `attic` | The Martyrs' Mausoleum; its roof space with three packets | `state`: calm, night, climb, ceremony, bugle (from `eventAt`), flagcar, blast (`eventAt`), ruin, new (1985), memorial |
+| `evidence` | Things on a table, close | `state`: remote (pressed at `eventAt`), bombs, camera, dollars, grenade, honour |
+| `pagoda-road`, `harbour` | The road under the Shwedagon; the Yangon river | pagoda-road: pass, window, motorcade, city. harbour: sea, dock, sneak, blocked, wait |
+| `creek`, `kawhmu` | A jetty and drinks shop at night; river bank and rice fields | creek: shop, still, swim, crowd, wade, surround, grenade (`eventAt`), caught. kawhmu: dawn, dollars, row, slip, police, blast (`eventAt`), paddy, hide, cordon, rush (`eventAt`), after |
+| `hospital`, `hut` | A large old ward; a nipa hut, a flyover, a nunnery | hospital: busy, still, theatre. hut: hut, bridge, nun, empty |
 | `court`, `cell`, `lawbooks` | A colonial courtroom; a cell or a noose; a shelf of law reports | `state`: dock, bench (scales tip at `eventAt`); bars (opens at `eventAt`), rope (falls at `eventAt`); a volume slides out at `eventAt`; its spine: `gazette`, `prisons`, or by default Upper Burma Rulings |
 
 People in these places have no faces, so keep the lamp behind them: they read as outlines. Lit from the front they look like dolls.
