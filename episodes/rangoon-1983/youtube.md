@@ -1,6 +1,7 @@
 # YouTube: the Martyrs' Mausoleum bombing, 1983
 
 AI label: off. Waiting for the user's yes to the channel, title, description, thumbnail and time.
+Thumbnail: A (the user's choice, 2 January 2027).
 
 ## Title
 ၁၉၈၃ အာဇာနည်ဗိမာန် ဗုံးခွဲမှု | မေ့လျော့ခံလိုက်ရတဲ့ မြန်မာတွေရဲ့ ဇာတ်လမ်း

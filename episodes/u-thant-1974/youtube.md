@@ -1,6 +1,7 @@
 # YouTube: U Thant's funeral, December 1974
 
 AI label: off. Waiting for the user's yes to the channel, title, description, thumbnail and time.
+Thumbnail: A (the user's choice, 2 January 2027).
 
 ## Title
 ဦးသန့်ရဲ့ ခေါင်းတလားကို ကျောင်းသားတွေ ဘာကြောင့် လုယူခဲ့လဲ? | ၁၉၇၄ ဦးသန့်အရေးအခင်း

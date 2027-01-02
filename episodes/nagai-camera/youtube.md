@@ -1,6 +1,7 @@
 # YouTube: Kenji Nagai's camera, 2007-2025
 
 AI label: off. Waiting for the user's yes to the channel, title, description, thumbnail and time.
+Thumbnail: A (the user's choice, 2 January 2027).
 
 ## Title
 ၁၅ နှစ်ကျော် ပျောက်နေတဲ့ ကင်မရာထဲက အမည်းရောင် ၁၉ စက္ကန့် | ကန်ဂျီနာဂါအိ
