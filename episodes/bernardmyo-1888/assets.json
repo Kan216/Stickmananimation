@@ -78,5 +78,10 @@
   "source": "https://archive.org/details/thibawsqueen00fieluoft (The King and Queen, facing p. 224)",
   "author": "plate signed R.S. in H. Fielding, Thibaw's Queen, 1899",
   "licence": "Public domain"
+ },
+ "title-sting.mp4": {
+  "source": "made with title_sting.py",
+  "author": "this channel",
+  "licence": "own work"
  }
 }
