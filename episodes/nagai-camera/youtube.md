@@ -1,6 +1,6 @@
 # YouTube: Kenji Nagai's camera, 2007-2025
 
-AI label: off. Waiting for the user's yes to the channel, title, description, thumbnail and time.
+AI label: off. Uploaded 2 January 2027 after the user's yes: https://youtu.be/ebfcByfxxJ8, public the same day at 8 PM Thailand time (13:00 UTC).
 Thumbnail: A (the user's choice, 2 January 2027).
 
 ## Title
