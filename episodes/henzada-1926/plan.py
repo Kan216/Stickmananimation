@@ -198,7 +198,7 @@ place('m03',70,[.5,1],'hamlet','police',**COLD,camera=H_RIGHT,text=(['ရွာ�
 place('m04',71,None,'outpost','night',**COLD,bed=NIGHT,text=(['အစိုးရကြောင့်လား?','@အစိုးရ-0.1',True],),sequence='ask')
 place('m05',72,None,'delta','birds',**WARM,eventAt=.6,sfx=[('bell-toll',1.2,-6)],sequence='ask')
 
-save('henzada-1926', title='ဟင်္သာတ "လူသတ်ဇုန်" ၁၉၂၆ | ရဲက သိရက်နဲ့ ဘာလို့ မဖမ်းနိုင်ခဲ့တာလဲ',
+save('henzada-1926', title='ဟင်္သာတ "လူသတ်ဇုန်" ၁၉၂၆ - ရဲက လူသတ်သမားကို သိရက်နဲ့ ဘာကြောင့် အပြစ်မပေးနိုင်ခဲ့တာလဲ',
      music=[('music-dread','a01','b09',0,0),('music-investigate','c01','c05',0,0),('music-dread','c06','c15',0,40),('music-investigate','d01','d08',0,30),
             ('music-theory','e01','e07',0,0),('music-dread','e08','e12',0,70),('music-theory','f01','f04',0,30),('music-dread','f05','f11',0,20),('music-dread','g01','g10',0,60),
             ('music-investigate','h01','h05',0,0),('music-theory','i01','i08',0,20),('music-investigate','j01','j06',0,50),('music-dread','k01','k11',0,0),

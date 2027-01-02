@@ -69,7 +69,7 @@ place('a04',2,[0,.5],'hill-path','soldier',**COLD,sequence='open',bed=TENSE,sfx=
 place('a05',2,[.5,1],'hill-path','meet',**COLD,sequence='open',bed=TENSE,sfx=[('heart',.2)])
 place('a06',3,[0,.45],'hill-path','empty',**WARM,sequence='open')
 place('a07',3,[.45,1],'hill-path','basket',**COLD,camera=H_BASKET,eventAt=.5,hush=.3,sequence='open',bed=TENSE,sfx=[('muffled-thud',.6),('sub-hit',.6,-2)])
-place('a08',4,None,'deserted','run',**COLD,sequence='open',text=(['အသက်ရှင် ကျန်ရစ်သူ တစ်ယောက်','@အသက်ရှင်-0.1',True],),textPos='lower-left',sfx=[('breath',.2)])
+place('a08',4,None,'deserted','run',**COLD,sequence='open',text=(['အသက်ရှင် ကျန်ရစ်သူ တစ်ယောက်','@အသက်ရှင်-0.1',True],),sfx=[('breath',.2)])
 place('a09',5,None,'court','box',**COLD,camera=C_BOX,**REC,sequence='open',text=(['သေဒဏ်','@သေဒဏ်-0.1',True],),sfx=[('sub-hit','@သေဒဏ်-0.1')])
 place('a10',[6,7],None,'cell','rope',**COLD,hush=.3,sequence='open',text=(['ကြိုးစင်ပေါ် မရောက်ခဲ့ဘူး','@ကြိုးစင်-0.1',True],),sfx=[('rope-strain',.3),('tick',.1)])
 say('a11',8,None,['ဘာကြောင့်လဲ?',.05,True],hush=.3,sfx=[('sub-hit',.05)])
@@ -216,7 +216,7 @@ place('i02',101,None,'court','scales',**COLD,camera=C_JUDGE,eventAt=2.4,sequence
 place('i03',102,None,'cantonment','parade',**COLD,sequence='ask',text=(['စစ်သားဖြစ်လို့ လွတ်သွားတာလား?','@ဗြိတိသျှစစ်သား-0.1',True],),sfx=[('march',0,-3)])
 place('i04',103,None,'hill-field','evening',**WARM,sequence='ask',sfx=[('bell-toll',1.2,-6)])
 
-save('bernardmyo-1888', title='ဘားနတ်မြို့ ၁၈၈၈ | လီဆူးသားအမိကို သတ်ခဲ့တဲ့ ဗြိတိသျှစစ်သား ဘာလို့ ကြိုးစင်မတက်ခဲ့ရတာလဲ',
+save('bernardmyo-1888', title='အမေနဲ့သမီးကို သတ်ခဲ့တဲ့ ဗြိတိသျှစစ်သား ဘာကြောင့် ကြိုးစင်မတက်ခဲ့ရတာလဲ | ဘားနတ်မြို့ ၁၈၈၈',
      music=[('music-dread','a01','a13',0,0),('music-investigate','c01','b17',0,0),('music-dread','b18','b22',0,60),('music-theory','c02','c07',0,0),('music-dread','c08','c18',0,20),('music-theory','c19','c21',0,60),
             ('music-investigate','d01','d06',0,40),('music-theory','d07','d12',0,30),('music-dread','d13','d21',0,80),('music-theory','e01','e13',0,0),('music-dread','e14','e24',0,0),
             ('music-investigate','f01','f05',0,20),('music-dread','f06','f13',0,50),('music-theory','g01','g07',0,60),('music-reveal','h01','h09',0,0),('music-theory','i01','i04',0,20)])
