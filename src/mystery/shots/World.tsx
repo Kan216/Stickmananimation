@@ -13,6 +13,8 @@ import { Desk, Jail, JailWell, JailYard, Ward } from "./places/Prison";
 import { Betel, House, Village } from "./places/Village";
 import { CameraPlace, Monitor, Papers, Tape } from "./places/Nagai";
 import { Street } from "./places/Yangon";
+import { Airport, Campus, Field, Kandawmin, Procession, UNBuilding, UnionGround } from "./places/UThant";
+import { Attic, Creek, Evidence83, Harbour, Hospital, Hut, Kawhmu, Mausoleum, PagodaRoad } from "./places/Rangoon";
 import type { P3, SetProps } from "./places/parts";
 
 // Built places lit by one lamp. To add one: write it in a file in places/ using the pieces in
@@ -47,6 +49,22 @@ const SETS: Record<WorldShot["set"], { El: (p: SetProps) => JSX.Element; from: P
   tape: { El: Tape, from: [-2.4, 3.6, 5.4], to: [-1.4, 3, 4.4], look: [0.3, 0.1, 0], fov: 40 },
   monitor: { El: Monitor, from: [-1.6, 2.6, 6.6], to: [-0.8, 2.5, 5.2], look: [0, 2.25, -1], fov: 42 },
   papers: { El: Papers, from: [2, 3.7, 5], to: [1.3, 3.3, 4.2], look: [0, 0.3, 0], fov: 40 },
+  field: { El: Field, from: [-7, 3.2, 10], to: [-5, 2.9, 7.4], look: [0, 2.1, -5], fov: 44 },
+  un: { El: UNBuilding, from: [-3, 3, 19], to: [-1.8, 3.4, 15], look: [0, 10, -20], fov: 48 },
+  airport: { El: Airport, from: [-9, 2.4, 12], to: [-7.4, 2.2, 9.6], look: [2, 2.6, -12], fov: 44 },
+  procession: { El: Procession, from: [2.6, 2.6, 6.4], to: [2.2, 2.5, 6.9], look: [-0.1, 1.9, -7], fov: 44 },
+  campus: { El: Campus, from: [-8, 2.6, 11], to: [-6, 2.5, 8], look: [0, 5.6, -24], fov: 46 },
+  "union-ground": { El: UnionGround, from: [-6, 2.6, 8.6], to: [-4.6, 2.4, 6.6], look: [0, 1.5, -7], fov: 44 },
+  kandawmin: { El: Kandawmin, from: [-5, 2.8, 10], to: [-3.6, 2.7, 7.8], look: [1.2, 6, -20], fov: 46 },
+  mausoleum: { El: Mausoleum, from: [-7, 2.6, 11], to: [-5, 2.5, 8.6], look: [0, 3.4, -10], fov: 46 },
+  attic: { El: Attic, from: [1.6, 1.25, 4.4], to: [0.9, 1.1, 3.4], look: [-0.2, 0.5, -1], fov: 46 },
+  evidence: { El: Evidence83, from: [1.5, 2.3, 4.2], to: [1, 2, 3.5], look: [0, 0.3, 0], fov: 40 },
+  "pagoda-road": { El: PagodaRoad, from: [-3, 2, 9], to: [-1.8, 2, 7.4], look: [2, 6, -30], fov: 46 },
+  harbour: { El: Harbour, from: [6, 2.6, 9], to: [4.4, 2.5, 7], look: [-2, 3, -16], fov: 46 },
+  creek: { El: Creek, from: [-2.8, 2.2, 6.6], to: [-1.8, 1.9, 5], look: [1.2, 0.4, -5], fov: 46 },
+  kawhmu: { El: Kawhmu, from: [-4, 2.2, 8], to: [-2.8, 2, 6.2], look: [1, 0.8, -4], fov: 46 },
+  hospital: { El: Hospital, from: [1.5, 2.3, 7.4], to: [0.8, 2.1, 5.4], look: [0, 1.3, -6], fov: 50 },
+  hut: { El: Hut, from: [2.6, 1.6, 5], to: [1.8, 1.5, 3.9], look: [0, 1.2, -2.4], fov: 42 },
   paya: { El: Paya, from: [-9, 1.4, 27], to: [-6, 1.8, 23], look: [0, 6, 0], fov: 42 },
 };
 

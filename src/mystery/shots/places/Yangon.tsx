@@ -89,14 +89,24 @@ const filming = (): Part[] => {
     { geo: mergeGeometries([...head().slice(0, 3), ...l.bare, ...r.bare]) },
   ];
 };
+/** A man in a shirt or jacket and long trousers; `up` raises his hands to his mouth. */
+const suited = (up: boolean, carry = false): Part[] => {
+  const [l, r] = carry ? [arm(-1, 1.3, 0.5, "#FFFFFF", SKIN), arm(1, 1.3, 0.5, "#FFFFFF", SKIN)] : up ? [arm(-1, 1.3, 0.9, "#FFFFFF", SKIN), arm(1, 1.3, 0.9, "#FFFFFF", SKIN)] : [arm(-1, 0.1, 0.15, "#FFFFFF", SKIN), arm(1, 0.1, 0.2, "#FFFFFF", SKIN)];
+  return [
+    { by: "a", geo: mergeGeometries([bit(torso(), "#FFFFFF", [0, 0, 0], [0, 0, 0], [1, 1, 0.68]), ...l.sleeve, ...r.sleeve]) },
+    { by: "b", leg: -1, geo: leg(-1) }, { by: "b", leg: 1, geo: leg(1) },
+    { geo: mergeGeometries([...head().slice(0, 3), ...l.bare, ...r.bare]) },
+  ];
+};
 const KINDS = {
+  suit: () => suited(false), band: () => suited(true), carry: () => suited(false, true),
   film: filming,
   walk: () => civilian([0.35, 0.3], [0.4, 0.5]), shout: () => civilian([0.3, 2.5], [0.5, 0.35]), run: () => civilian([0.9, 0.5], [1.3, 1.4]), stand: () => civilian([0.1, 0.1], [0.15, 0.2]),
   both: () => civilian([1.3, 1.3], [0.5, 0.5]), monk, soldier: () => soldier(false), aim: () => soldier(true),
 };
 export type Pose = { at: P3; turn: number; lean?: number; step?: number; s?: number } | null;
 /** Many people of one kind. `a` and `b` colour the top and the skirt (or the robe, or the uniform). */
-export const Crowd = ({ kind, n, pose, a, b }: { kind: keyof typeof KINDS; n: number; pose: (i: number) => Pose; a: (i: number) => string; b?: (i: number) => string }) => {
+export const Crowd = ({ kind, n, pose, a, b, shade }: { kind: keyof typeof KINDS; n: number; pose: (i: number) => Pose; a: (i: number) => string; b?: (i: number) => string; shade?: boolean }) => {
   const meshes = useMemo(() => KINDS[kind]().map((p) => {
     const m = new THREE.InstancedMesh(p.geo, new THREE.MeshStandardMaterial({ vertexColors: true, roughness: 0.95, side: THREE.DoubleSide }), n);
     if (p.by) for (let i = 0; i < n; i++) m.setColorAt(i, new THREE.Color((p.by === "a" ? a : b ?? a)(i)));
@@ -105,20 +115,22 @@ export const Crowd = ({ kind, n, pose, a, b }: { kind: keyof typeof KINDS; n: nu
   }), []);
   const o = new THREE.Object3D(), q = new THREE.Object3D();
   o.add(q);
+  const hips = meshes.some((m) => m.leg); // someone in trousers bends at the hips, a longyi leans from the ground
   for (let i = 0; i < n; i++) {
     const p = pose(i);
     for (const { m, leg: l } of meshes) {
       o.position.set(...(p?.at ?? [0, -60, 0]));
       o.rotation.set(0, p?.turn ?? 0, 0);
       o.scale.setScalar(p ? p.s ?? 1 : 0.001);
-      q.position.set(0, l ? 0.92 : 0, 0);
-      q.rotation.set((p?.lean ?? 0) + (l ? l * 0.5 * (p?.step ?? 0) : 0), 0, l ? 0 : 0.03 * (p?.step ?? 0));
+      const lean = p?.lean ?? 0;
+      q.position.set(0, l ? 0.92 : hips ? 0.92 * (1 - Math.cos(lean)) : 0, !l && hips ? -0.92 * Math.sin(lean) : 0);
+      q.rotation.set(l ? 0.15 * lean + l * 0.5 * (p?.step ?? 0) : lean, 0, l ? 0 : 0.03 * (p?.step ?? 0));
       o.updateMatrixWorld(true);
       m.setMatrixAt(i, q.matrixWorld);
     }
   }
   for (const { m } of meshes) m.instanceMatrix.needsUpdate = true;
-  return <>{meshes.map(({ m }, i) => <primitive key={i} object={m} />)}</>;
+  return <>{meshes.map(({ m }, i) => <primitive key={i} object={m} />)}{shade && Array.from({ length: n }, (_, i) => { const p = pose(i); return p && <Shade key={`s${i}`} at={[p.at[0], Math.max(0, p.at[1]) + 0.03, p.at[2]]} size={1.5} k={0.75} />; })}</>;
 };
 const pick = (list: string[], seed: number) => (i: number) => list[Math.floor(rnd(i * 3 + seed) * list.length)];
 export const SHIRTS = pick(["#B9AE9A", "#8C8474", "#6C7A80", "#9A7A5C", "#C8C0AE", "#5E5246", "#7E5A4A"], 5);

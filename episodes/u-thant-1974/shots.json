@@ -1,0 +1,5086 @@
+{
+ "title": "ဦးသန့်ရဲ့ ဈာပန | လုယူခံရတဲ့ ခေါင်းတလား",
+ "burnCaptions": true,
+ "shots": [
+  {
+   "id": "a01",
+   "say": 0,
+   "type": "world",
+   "set": "field",
+   "state": "quiet",
+   "in": "dip",
+   "tone": "cold",
+   "camera": {
+    "from": [
+     -7,
+     3.2,
+     10
+    ],
+    "to": [
+     -5,
+     2.9,
+     7.4
+    ],
+    "look": [
+     0,
+     2.1,
+     -5
+    ]
+   },
+   "sequence": "open",
+   "text": [
+    {
+     "text": "၁၉၇၄ ဒီဇင်ဘာ ၅",
+     "at": 0.3,
+     "hot": true
+    }
+   ],
+   "textPos": "upper-left",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "wind",
+     "at": 0,
+     "gain": -3
+    },
+    {
+     "role": "bell-toll",
+     "at": 0.3,
+     "gain": -4
+    }
+   ]
+  },
+  {
+   "id": "a02",
+   "say": 1,
+   "part": [
+    0,
+    0.42
+   ],
+   "type": "world",
+   "set": "field",
+   "state": "quiet",
+   "in": "cut",
+   "tone": "cold",
+   "camera": {
+    "from": [
+     3.4,
+     2.5,
+     3.2
+    ],
+    "to": [
+     2.5,
+     2.3,
+     2.2
+    ],
+    "look": [
+     0,
+     1.75,
+     -4
+    ]
+   },
+   "sequence": "open",
+   "text": [
+    {
+     "text": "ကျိုက္ကဆံကွင်း · ရန်ကုန်",
+     "at": "@ကျိုက္ကဆံ-0.1"
+    }
+   ],
+   "textPos": "upper-left",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "wind",
+     "at": 0,
+     "gain": -3
+    },
+    {
+     "role": "low-pulse",
+     "at": "@ခေါင်းတလား"
+    }
+   ]
+  },
+  {
+   "id": "a03",
+   "say": 1,
+   "part": [
+    0.42,
+    0.68
+   ],
+   "type": "world",
+   "set": "procession",
+   "state": "march",
+   "in": "cut",
+   "tone": "cold",
+   "camera": {
+    "from": [
+     -5,
+     7,
+     9
+    ],
+    "to": [
+     -4.2,
+     6.2,
+     8
+    ],
+    "look": [
+     0,
+     1.4,
+     -8
+    ]
+   },
+   "sequence": "open",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "crowd",
+     "at": 0
+    }
+   ]
+  },
+  {
+   "id": "a04",
+   "say": 1,
+   "part": [
+    0.68,
+    1
+   ],
+   "type": "world",
+   "set": "procession",
+   "state": "fire",
+   "in": "cut",
+   "tone": "cold",
+   "camera": {
+    "from": [
+     1.6,
+     1.7,
+     7
+    ],
+    "to": [
+     1,
+     1.75,
+     5.6
+    ],
+    "look": [
+     -0.6,
+     2.8,
+     -16
+    ]
+   },
+   "sequence": "open",
+   "eventAt": "@မုန်တိုင်း",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "crowd",
+     "at": 0
+    },
+    {
+     "role": "gun",
+     "at": "@မုန်တိုင်း",
+     "gain": -3
+    }
+   ]
+  },
+  {
+   "id": "a05",
+   "say": 2,
+   "type": "world",
+   "set": "un",
+   "state": "day",
+   "in": "cut",
+   "tone": "warm",
+   "camera": {
+    "from": [
+     -3,
+     3,
+     19
+    ],
+    "to": [
+     -1.8,
+     3.4,
+     15
+    ],
+    "look": [
+     0,
+     10,
+     -20
+    ]
+   },
+   "sequence": "open",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "wind",
+     "at": 0,
+     "gain": -4
+    }
+   ]
+  },
+  {
+   "id": "a06",
+   "say": 3,
+   "type": "kinetic",
+   "in": "cut",
+   "tone": "warm",
+   "lines": [
+    [
+     {
+      "text": "ကုလသမဂ္ဂ",
+      "at": 0.15
+     }
+    ],
+    [
+     {
+      "text": "အတွင်းရေးမှူးချုပ်ဟောင်း",
+      "at": 0.35
+     }
+    ],
+    [
+     {
+      "text": "ဦးသန့်",
+      "at": "@ဦးသန့်-0.1",
+      "hot": true
+     }
+    ]
+   ],
+   "sfx": [
+    {
+     "role": "sub-hit",
+     "at": "@ဦးသန့်-0.1",
+     "gain": -2
+    }
+   ]
+  },
+  {
+   "id": "a07",
+   "say": [
+    4,
+    5
+   ],
+   "part": [
+    0,
+    0.32
+   ],
+   "type": "world",
+   "set": "un",
+   "state": "half",
+   "in": "cut",
+   "tone": "cold",
+   "camera": {
+    "from": [
+     5.4,
+     3.2,
+     10.5
+    ],
+    "to": [
+     4.8,
+     3.1,
+     9.4
+    ],
+    "look": [
+     1.6,
+     7.6,
+     0
+    ],
+    "lookTo": [
+     1.2,
+     5.6,
+     0
+    ]
+   },
+   "eventAt": 1.2,
+   "sequence": "why",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "wind",
+     "at": 0,
+     "gain": -4
+    },
+    {
+     "role": "low-pulse",
+     "at": 1.2
+    }
+   ]
+  },
+  {
+   "id": "a08",
+   "say": [
+    4,
+    5
+   ],
+   "part": [
+    0.32,
+    0.6
+   ],
+   "type": "world",
+   "set": "field",
+   "state": "seize",
+   "in": "cut",
+   "tone": "cold",
+   "camera": {
+    "from": [
+     -1.8,
+     1.5,
+     9.8
+    ],
+    "to": [
+     -1.3,
+     1.5,
+     8.8
+    ],
+    "look": [
+     0,
+     1.9,
+     -4
+    ]
+   },
+   "eventAt": 0.5,
+   "sequence": "why",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "wind",
+     "at": 0,
+     "gain": -3
+    },
+    {
+     "role": "crowd",
+     "at": 0,
+     "gain": 2
+    }
+   ]
+  },
+  {
+   "id": "a09",
+   "say": [
+    4,
+    5
+   ],
+   "part": [
+    0.6,
+    0.8
+   ],
+   "type": "world",
+   "set": "street",
+   "state": "line",
+   "in": "cut",
+   "tone": "cold",
+   "camera": {
+    "from": [
+     2.2,
+     1.3,
+     2
+    ],
+    "to": [
+     1.3,
+     1.35,
+     -1.5
+    ],
+    "look": [
+     -0.6,
+     1.9,
+     -24
+    ]
+   },
+   "sequence": "why",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "city",
+     "at": 0
+    },
+    {
+     "role": "march",
+     "at": 0.1
+    },
+    {
+     "role": "march",
+     "at": 0.7
+    },
+    {
+     "role": "march",
+     "at": 1.3
+    },
+    {
+     "role": "march",
+     "at": 1.9
+    }
+   ]
+  },
+  {
+   "id": "a10",
+   "say": [
+    4,
+    5
+   ],
+   "part": [
+    0.8,
+    1
+   ],
+   "type": "kinetic",
+   "in": "cut",
+   "tone": "cold",
+   "lines": [
+    [
+     {
+      "text": "ဘာကြောင့် သွေးထွက်သံယို",
+      "at": "@သွေးထွက်-0.6"
+     }
+    ],
+    [
+     {
+      "text": "ဖြစ်ခဲ့ရတာလဲ?",
+      "at": "@ထိပ်တိုက်-0.1",
+      "hot": true
+     }
+    ]
+   ],
+   "sfx": [
+    {
+     "role": "sub-hit",
+     "at": "@ထိပ်တိုက်-0.1"
+    }
+   ]
+  },
+  {
+   "id": "a11",
+   "say": 6,
+   "type": "world",
+   "set": "procession",
+   "state": "shoulders",
+   "in": "cut",
+   "tone": "cold",
+   "camera": {
+    "from": [
+     1.5,
+     1.2,
+     6
+    ],
+    "to": [
+     1.2,
+     1.3,
+     5.6
+    ],
+    "look": [
+     0,
+     2.3,
+     -9
+    ]
+   },
+   "hush": 0.3,
+   "text": [
+    {
+     "text": "ဘာကြောင့် လုယူခဲ့ကြတာလဲ?",
+     "at": "@ဘာကြောင့်",
+     "hot": true
+    }
+   ],
+   "textPos": "upper-left",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "crowd",
+     "at": 0
+    },
+    {
+     "role": "sub-hit",
+     "at": "@ဘာကြောင့်",
+     "gain": -4
+    }
+   ]
+  },
+  {
+   "id": "b01",
+   "say": 7,
+   "type": "clip",
+   "src": "mystery/u-thant-1974/title-sting.mp4",
+   "natural": true,
+   "credit": " ",
+   "in": "dip",
+   "hush": 0.5,
+   "sfx": [
+    {
+     "role": "whoosh",
+     "at": 1.2
+    },
+    {
+     "role": "bell-toll",
+     "at": 1.6
+    }
+   ]
+  },
+  {
+   "id": "b02",
+   "say": 8,
+   "part": [
+    0,
+    0.34
+   ],
+   "type": "timeline",
+   "in": "cut",
+   "evidence": "record",
+   "events": [
+    {
+     "year": "၁၉၆၁",
+     "title": "အတွင်းရေးမှူးချုပ် ဖြစ်",
+     "at": 0.2
+    },
+    {
+     "year": "၁၉၇၁",
+     "title": "၁၀ နှစ်တိတိ",
+     "at": "@၁၀",
+     "hot": true
+    }
+   ],
+   "sfx": [
+    {
+     "role": "low-pulse",
+     "at": 0.2
+    },
+    {
+     "role": "low-pulse",
+     "at": "@၁၀"
+    }
+   ]
+  },
+  {
+   "id": "b03",
+   "say": 8,
+   "part": [
+    0.34,
+    0.56
+   ],
+   "type": "world",
+   "set": "un",
+   "state": "day",
+   "in": "cut",
+   "tone": "warm",
+   "camera": {
+    "from": [
+     6.5,
+     2.2,
+     10.5
+    ],
+    "to": [
+     5.4,
+     2.4,
+     9
+    ],
+    "look": [
+     0.8,
+     6.8,
+     0
+    ]
+   },
+   "evidence": "record",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "wind",
+     "at": 0,
+     "gain": -4
+    }
+   ]
+  },
+  {
+   "id": "b04",
+   "say": 8,
+   "part": [
+    0.56,
+    1
+   ],
+   "type": "map",
+   "from": [
+    -108,
+    10,
+    -58,
+    44
+   ],
+   "to": [
+    -94,
+    15,
+    -68,
+    32
+   ],
+   "in": "whip",
+   "evidence": "record",
+   "pins": [
+    {
+     "lon": -82.4,
+     "lat": 23.1,
+     "label": "ကျူးဘား · ဒုံးကျည်အရေးအခင်း ၁၉၆၂",
+     "at": "@ကျူးဘား-0.1",
+     "side": "top",
+     "hot": true
+    }
+   ],
+   "sfx": [
+    {
+     "role": "whoosh",
+     "at": 0.1
+    },
+    {
+     "role": "sub-hit",
+     "at": "@ကျူးဘား-0.1",
+     "gain": -4
+    }
+   ]
+  },
+  {
+   "id": "b05",
+   "say": 9,
+   "part": [
+    0,
+    0.56
+   ],
+   "type": "world",
+   "set": "un",
+   "state": "half",
+   "in": "cut",
+   "tone": "cold",
+   "camera": {
+    "from": [
+     5.4,
+     3.2,
+     10.5
+    ],
+    "to": [
+     4.8,
+     3.1,
+     9.4
+    ],
+    "look": [
+     1.6,
+     7.6,
+     0
+    ],
+    "lookTo": [
+     1.2,
+     5.6,
+     0
+    ]
+   },
+   "eventAt": 0.9,
+   "evidence": "record",
+   "text": [
+    {
+     "text": "၁၉၇၄ နိုဝင်ဘာ ၂၅",
+     "at": "@နိုဝင်ဘာ-0.1",
+     "hot": true
+    }
+   ],
+   "textPos": "upper-left",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "wind",
+     "at": 0,
+     "gain": -4
+    },
+    {
+     "role": "bell-toll",
+     "at": "@နိုဝင်ဘာ-0.1",
+     "gain": -3
+    }
+   ]
+  },
+  {
+   "id": "b06",
+   "say": 9,
+   "part": [
+    0.56,
+    1
+   ],
+   "type": "kinetic",
+   "in": "cut",
+   "tone": "cold",
+   "lines": [
+    [
+     {
+      "text": "နယူးယောက်မြို့မှာ",
+      "at": 0.15
+     }
+    ],
+    [
+     {
+      "text": "ကွယ်လွန်သွားခဲ့တယ်",
+      "at": "@ကွယ်လွန်-0.1",
+      "hot": true
+     }
+    ]
+   ],
+   "evidence": "record",
+   "sfx": [
+    {
+     "role": "low-pulse",
+     "at": "@ကွယ်လွန်-0.1"
+    }
+   ]
+  },
+  {
+   "id": "b07",
+   "say": 10,
+   "part": [
+    0,
+    0.5
+   ],
+   "type": "world",
+   "set": "street",
+   "state": "trucks",
+   "in": "cut",
+   "tone": "cold",
+   "camera": {
+    "from": [
+     -2.6,
+     1.2,
+     -4
+    ],
+    "to": [
+     -1.8,
+     1.3,
+     -5.6
+    ],
+    "look": [
+     0.8,
+     2.2,
+     -30
+    ]
+   },
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "city",
+     "at": 0
+    },
+    {
+     "role": "engine",
+     "at": 0
+    }
+   ]
+  },
+  {
+   "id": "b08",
+   "say": 10,
+   "part": [
+    0.5,
+    1
+   ],
+   "type": "board",
+   "in": "cut",
+   "items": [
+    {
+     "id": "a",
+     "x": 0.34,
+     "y": 0.5,
+     "w": 620,
+     "title": "၁၉၆၂",
+     "note": "အာဏာသိမ်း",
+     "at": 0.2
+    },
+    {
+     "id": "b",
+     "x": 0.67,
+     "y": 0.5,
+     "w": 860,
+     "title": "ဗိုလ်ချုပ်ကြီးနေဝင်း",
+     "note": "စစ်အစိုးရ",
+     "at": "@ဗိုလ်ချုပ်ကြီး-0.2",
+     "hot": true
+    }
+   ],
+   "links": [
+    {
+     "a": "a",
+     "b": "b",
+     "at": "@ဗိုလ်ချုပ်ကြီး+0.2"
+    }
+   ],
+   "focus": [
+    {
+     "at": 0,
+     "x": 0.5,
+     "y": 0.52,
+     "zoom": 0.9
+    }
+   ],
+   "evidence": "record",
+   "sfx": [
+    {
+     "role": "card-place",
+     "at": 0.2
+    },
+    {
+     "role": "card-place",
+     "at": "@ဗိုလ်ချုပ်ကြီး-0.2"
+    }
+   ]
+  },
+  {
+   "id": "b09",
+   "say": [
+    11,
+    12
+   ],
+   "part": [
+    0,
+    0.15
+   ],
+   "type": "kinetic",
+   "in": "cut",
+   "tone": "cold",
+   "lines": [
+    [
+     {
+      "text": "စိတ်ဝင်စားစရာကောင်းတာက...",
+      "at": 0.15,
+      "hot": true
+     }
+    ]
+   ],
+   "sfx": [
+    {
+     "role": "tick",
+     "at": 0.15
+    }
+   ]
+  },
+  {
+   "id": "b10",
+   "say": [
+    11,
+    12
+   ],
+   "part": [
+    0.15,
+    0.42
+   ],
+   "type": "world",
+   "set": "un",
+   "state": "day",
+   "in": "cut",
+   "tone": "warm",
+   "camera": {
+    "from": [
+     -3,
+     3,
+     19
+    ],
+    "to": [
+     -1.8,
+     3.4,
+     15
+    ],
+    "look": [
+     0,
+     10,
+     -20
+    ]
+   },
+   "evidence": "record",
+   "text": [
+    {
+     "text": "နိုင်ငံတကာက ဂါရဝပြုကြတယ်",
+     "at": "@ကုလသမဂ္ဂ"
+    }
+   ],
+   "textPos": "upper-left",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "wind",
+     "at": 0,
+     "gain": -4
+    }
+   ]
+  },
+  {
+   "id": "b11",
+   "say": [
+    11,
+    12
+   ],
+   "part": [
+    0.42,
+    0.76
+   ],
+   "type": "map",
+   "from": [
+    -90,
+    -8,
+    130,
+    62
+   ],
+   "to": [
+    -84,
+    0,
+    122,
+    58
+   ],
+   "in": "whip",
+   "evidence": "record",
+   "pins": [
+    {
+     "lon": -73.97,
+     "lat": 40.75,
+     "label": "နယူးယောက်",
+     "at": 0.1,
+     "side": "bottom"
+    },
+    {
+     "lon": 96.16,
+     "lat": 16.8,
+     "label": "ရန်ကုန်",
+     "at": 3.1,
+     "side": "bottom",
+     "hot": true
+    }
+   ],
+   "route": {
+    "points": [
+     [
+      -73.97,
+      40.75
+     ],
+     [
+      -35,
+      50
+     ],
+     [
+      5,
+      48
+     ],
+     [
+      45,
+      38
+     ],
+     [
+      75,
+      27
+     ],
+     [
+      96.16,
+      16.8
+     ]
+    ],
+    "at": 0.4,
+    "dur": 2.8
+   },
+   "sfx": [
+    {
+     "role": "whoosh",
+     "at": 0.1
+    },
+    {
+     "role": "plane",
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "id": "b12",
+   "say": [
+    11,
+    12
+   ],
+   "part": [
+    0.76,
+    1
+   ],
+   "type": "world",
+   "set": "airport",
+   "state": "arrive",
+   "in": "cut",
+   "tone": "cold",
+   "camera": {
+    "from": [
+     -9,
+     2.4,
+     12
+    ],
+    "to": [
+     -7.4,
+     2.2,
+     9.6
+    ],
+    "look": [
+     2,
+     2.6,
+     -12
+    ]
+   },
+   "evidence": "record",
+   "text": [
+    {
+     "text": "မင်္ဂလာဒုံ · ဒီဇင်ဘာ ၁",
+     "at": "@မင်္ဂလာဒုံ-0.1"
+    }
+   ],
+   "textPos": "upper-left",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "wind",
+     "at": 0
+    },
+    {
+     "role": "plane",
+     "at": 0
+    }
+   ]
+  },
+  {
+   "id": "b13",
+   "say": 13,
+   "part": [
+    0,
+    0.5
+   ],
+   "type": "world",
+   "set": "airport",
+   "state": "alone",
+   "in": "cut",
+   "tone": "cold",
+   "camera": {
+    "from": [
+     -9,
+     2.4,
+     12
+    ],
+    "to": [
+     -7.4,
+     2.2,
+     9.6
+    ],
+    "look": [
+     2,
+     2.6,
+     -12
+    ]
+   },
+   "evidence": "record",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "wind",
+     "at": 0
+    }
+   ]
+  },
+  {
+   "id": "b14",
+   "say": 13,
+   "part": [
+    0.5,
+    1
+   ],
+   "type": "kinetic",
+   "in": "cut",
+   "tone": "cold",
+   "lines": [
+    [
+     {
+      "text": "ဝန်ကြီး တစ်ယောက်မှ မလာဘူး",
+      "at": 0.15
+     }
+    ],
+    [
+     {
+      "text": "ဂုဏ်ပြုတပ်ဖွဲ့ မရှိဘူး",
+      "at": "@ဂုဏ်ပြု-0.1",
+      "hot": true
+     }
+    ]
+   ],
+   "evidence": "record",
+   "sfx": [
+    {
+     "role": "low-pulse",
+     "at": "@ဂုဏ်ပြု-0.1"
+    }
+   ]
+  },
+  {
+   "id": "b15",
+   "say": 14,
+   "type": "world",
+   "set": "airport",
+   "state": "alone",
+   "in": "cut",
+   "tone": "cold",
+   "camera": {
+    "from": [
+     2.2,
+     1.7,
+     4.9
+    ],
+    "to": [
+     1.8,
+     1.7,
+     4.3
+    ],
+    "look": [
+     -2.6,
+     1.45,
+     -0.4
+    ]
+   },
+   "evidence": "record",
+   "text": [
+    {
+     "text": "ဦးအောင်ထွန်း",
+     "at": "@ဦးအောင်ထွန်း-0.1",
+     "hot": true
+    },
+    {
+     "text": "ပညာရေး ဒုတိယဝန်ကြီး",
+     "at": "@ဦးအောင်ထွန်း+0.3"
+    }
+   ],
+   "textPos": "upper-left",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "wind",
+     "at": 0
+    }
+   ]
+  },
+  {
+   "id": "b16",
+   "say": 15,
+   "type": "document",
+   "kind": "report",
+   "masthead": "အကျဉ်းချုပ်",
+   "headline": "ဦးအောင်ထွန်း",
+   "quote": "ရာထူးကနေ ထုတ်ပယ်ခံရ",
+   "mark": {
+    "text": "ထုတ်ပယ်ခံရ",
+    "at": "@ထုတ်ပယ်-0.2"
+   },
+   "in": "cut",
+   "evidence": "claim",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "paper-slide",
+     "at": 0
+    },
+    {
+     "role": "marker",
+     "at": "@ထုတ်ပယ်-0.2"
+    }
+   ]
+  },
+  {
+   "id": "c01",
+   "say": 16,
+   "type": "chapter",
+   "number": "အခန်း ၁",
+   "title": "ဦးသန့်နဲ့ ဦးနေဝင်း",
+   "tone": "cold",
+   "in": "lantern",
+   "sfx": [
+    {
+     "role": "paper-unfold",
+     "at": 0.1
+    }
+   ]
+  },
+  {
+   "id": "c02",
+   "say": 17,
+   "part": [
+    0,
+    0.58
+   ],
+   "type": "board",
+   "in": "cut",
+   "items": [
+    {
+     "id": "a",
+     "x": 0.35,
+     "y": 0.5,
+     "w": 860,
+     "title": "ဒေါက်တာသန့်မြင့်ဦး",
+     "note": "မြေး · သမိုင်းပညာရှင်",
+     "at": "@ဒေါက်တာ-0.2"
+    },
+    {
+     "id": "b",
+     "x": 0.7,
+     "y": 0.5,
+     "w": 640,
+     "title": "၁၉၆၉",
+     "note": "မကျေနပ်ချက်ရဲ့ အစ",
+     "at": 0.2,
+     "hot": true
+    }
+   ],
+   "links": [
+    {
+     "a": "a",
+     "b": "b",
+     "at": "@ဒေါက်တာ+0.3"
+    }
+   ],
+   "focus": [
+    {
+     "at": 0,
+     "x": 0.5,
+     "y": 0.52,
+     "zoom": 0.9
+    }
+   ],
+   "evidence": "record",
+   "sfx": [
+    {
+     "role": "card-place",
+     "at": "@ဒေါက်တာ-0.2"
+    },
+    {
+     "role": "card-place",
+     "at": 0.2
+    }
+   ]
+  },
+  {
+   "id": "c03",
+   "say": 17,
+   "part": [
+    0.58,
+    1
+   ],
+   "type": "timeline",
+   "in": "cut",
+   "evidence": "record",
+   "events": [
+    {
+     "year": "၁၉၆၂",
+     "title": "အာဏာသိမ်း",
+     "at": 0
+    },
+    {
+     "year": "၁၉၆၉",
+     "title": "မကျေနပ်ချက် စတင်",
+     "at": "@၁၉၆၉-0.2",
+     "hot": true
+    }
+   ],
+   "sfx": [
+    {
+     "role": "low-pulse",
+     "at": 0
+    },
+    {
+     "role": "low-pulse",
+     "at": "@၁၉၆၉-0.2"
+    }
+   ]
+  },
+  {
+   "id": "c04",
+   "say": 18,
+   "type": "board",
+   "in": "cut",
+   "items": [
+    {
+     "id": "a",
+     "x": 0.34,
+     "y": 0.5,
+     "w": 780,
+     "title": "ဦးနု",
+     "note": "ဖြုတ်ချခံရတဲ့ ဝန်ကြီးချုပ်",
+     "at": "@ဦးနု-0.2"
+    },
+    {
+     "id": "b",
+     "x": 0.67,
+     "y": 0.5,
+     "w": 700,
+     "title": "ဦးသန့်",
+     "note": "မိတ်ဆွေဟောင်း",
+     "at": 0.2,
+     "hot": true
+    }
+   ],
+   "links": [
+    {
+     "a": "a",
+     "b": "b",
+     "at": "@မိတ်ဆွေ-0.1"
+    }
+   ],
+   "focus": [
+    {
+     "at": 0,
+     "x": 0.5,
+     "y": 0.52,
+     "zoom": 0.9
+    }
+   ],
+   "evidence": "record",
+   "sfx": [
+    {
+     "role": "card-place",
+     "at": "@ဦးနု-0.2"
+    },
+    {
+     "role": "card-place",
+     "at": 0.2
+    }
+   ]
+  },
+  {
+   "id": "c05",
+   "say": 19,
+   "part": [
+    0,
+    0.52
+   ],
+   "type": "world",
+   "set": "un",
+   "state": "day",
+   "in": "cut",
+   "tone": "cold",
+   "camera": {
+    "from": [
+     6.5,
+     2.2,
+     10.5
+    ],
+    "to": [
+     5.4,
+     2.4,
+     9
+    ],
+    "look": [
+     0.8,
+     6.8,
+     0
+    ]
+   },
+   "evidence": "record",
+   "text": [
+    {
+     "text": "နယူးယောက် · ၁၉၆၉",
+     "at": "@ပြည်ပြေး-0.1"
+    }
+   ],
+   "textPos": "upper-left",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "wind",
+     "at": 0,
+     "gain": -4
+    }
+   ]
+  },
+  {
+   "id": "c06",
+   "say": 19,
+   "part": [
+    0.52,
+    1
+   ],
+   "type": "document",
+   "kind": "report",
+   "masthead": "အကျဉ်းချုပ်",
+   "headline": "ဦးနုရဲ့ သတင်းစာရှင်းလင်းပွဲ",
+   "quote": "ဦးနေဝင်းအစိုးရကို ဖြုတ်ချဖို့",
+   "mark": {
+    "text": "ဖြုတ်ချဖို့",
+    "at": "@ဖြုတ်ချ"
+   },
+   "in": "cut",
+   "evidence": "record",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "paper-slide",
+     "at": 0
+    },
+    {
+     "role": "marker",
+     "at": "@ဖြုတ်ချ"
+    },
+    {
+     "role": "shutter",
+     "at": 1.2
+    },
+    {
+     "role": "shutter",
+     "at": 1.9
+    }
+   ]
+  },
+  {
+   "id": "c07",
+   "say": 20,
+   "part": [
+    0,
+    0.46
+   ],
+   "type": "map",
+   "from": [
+    -40,
+    -38,
+    70,
+    42
+   ],
+   "to": [
+    -26,
+    -36,
+    58,
+    38
+   ],
+   "in": "whip",
+   "evidence": "record",
+   "pins": [
+    {
+     "lon": 20,
+     "lat": 4,
+     "label": "အာဖရိက ခရီးစဉ်",
+     "at": "@အာဖရိက-0.1",
+     "side": "top",
+     "hot": true
+    }
+   ],
+   "sfx": [
+    {
+     "role": "whoosh",
+     "at": 0.1
+    },
+    {
+     "role": "low-pulse",
+     "at": "@အာဖရိက-0.1"
+    }
+   ]
+  },
+  {
+   "id": "c08",
+   "say": 20,
+   "part": [
+    0.46,
+    1
+   ],
+   "type": "kinetic",
+   "in": "cut",
+   "tone": "warm",
+   "lines": [
+    [
+     {
+      "text": "ဦးသန့်ကိုယ်တိုင်က",
+      "at": "@ဦးနုရဲ့-0.1"
+     }
+    ],
+    [
+     {
+      "text": "“မသင့်လျော်ဘူး”",
+      "at": "@မသင့်လျော်-0.1",
+      "hot": true
+     }
+    ]
+   ],
+   "evidence": "record",
+   "sfx": [
+    {
+     "role": "low-pulse",
+     "at": "@မသင့်လျော်-0.1"
+    }
+   ]
+  },
+  {
+   "id": "c09",
+   "say": 21,
+   "part": [
+    0,
+    0.64
+   ],
+   "type": "board",
+   "in": "cut",
+   "items": [
+    {
+     "id": "a",
+     "x": 0.22,
+     "y": 0.5,
+     "w": 600,
+     "title": "ဦးသန့်",
+     "note": "ကုလသမဂ္ဂ",
+     "at": 0.2
+    },
+    {
+     "id": "b",
+     "x": 0.48,
+     "y": 0.5,
+     "w": 600,
+     "title": "ဦးနု",
+     "note": "ပြည်ပြေး",
+     "at": "@ဦးနု-0.1"
+    },
+    {
+     "id": "c",
+     "x": 0.76,
+     "y": 0.5,
+     "w": 680,
+     "title": "“ရန်သူ”",
+     "note": "ဦးနေဝင်းရဲ့ အမြင်",
+     "at": "@ရန်သူ-0.2",
+     "hot": true
+    }
+   ],
+   "links": [
+    {
+     "a": "a",
+     "b": "b",
+     "at": "@ပူးပေါင်း-0.1"
+    },
+    {
+     "a": "b",
+     "b": "c",
+     "at": "@ရန်သူ"
+    }
+   ],
+   "focus": [
+    {
+     "at": 0,
+     "x": 0.5,
+     "y": 0.52,
+     "zoom": 0.8
+    }
+   ],
+   "evidence": "record",
+   "sfx": [
+    {
+     "role": "card-place",
+     "at": 0.2
+    },
+    {
+     "role": "card-place",
+     "at": "@ဦးနု-0.1"
+    },
+    {
+     "role": "card-place",
+     "at": "@ရန်သူ-0.2"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "say": 21,
+   "part": [
+    0.64,
+    1
+   ],
+   "type": "kinetic",
+   "in": "cut",
+   "tone": "cold",
+   "lines": [
+    [
+     {
+      "text": "ဘယ်တော့မှ",
+      "at": 0.2
+     }
+    ],
+    [
+     {
+      "text": "ခွင့်မလွှတ်ခဲ့ဘူး",
+      "at": "@ခွင့်မလွှတ်-0.1",
+      "hot": true
+     }
+    ]
+   ],
+   "hush": 0.3,
+   "sfx": [
+    {
+     "role": "sub-hit",
+     "at": "@ခွင့်မလွှတ်-0.1"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "say": 22,
+   "part": [
+    0,
+    0.34
+   ],
+   "type": "world",
+   "set": "airport",
+   "state": "alone",
+   "in": "cut",
+   "tone": "cold",
+   "camera": {
+    "from": [
+     -4.6,
+     1.7,
+     5.2
+    ],
+    "to": [
+     -3.9,
+     1.6,
+     4.3
+    ],
+    "look": [
+     -0.6,
+     1.1,
+     -1.5
+    ]
+   },
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "wind",
+     "at": 0
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "say": 22,
+   "part": [
+    0.34,
+    0.58
+   ],
+   "type": "kinetic",
+   "in": "cut",
+   "tone": "cold",
+   "lines": [
+    [
+     {
+      "text": "နိုင်ငံတော်ဈာပန",
+      "at": "@နိုင်ငံတော်-0.1"
+     }
+    ],
+    [
+     {
+      "text": "လုံးဝ မကျင်းပပေးဘူး",
+      "at": "@လုံးဝ-0.1",
+      "hot": true
+     }
+    ]
+   ],
+   "evidence": "record",
+   "sfx": [
+    {
+     "role": "low-pulse",
+     "at": "@လုံးဝ-0.1"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "say": 22,
+   "part": [
+    0.58,
+    1
+   ],
+   "type": "world",
+   "set": "kandawmin",
+   "state": "cemetery",
+   "in": "cut",
+   "tone": "cold",
+   "camera": {
+    "from": [
+     -4.6,
+     2.7,
+     8.6
+    ],
+    "to": [
+     -3.4,
+     2.3,
+     6
+    ],
+    "look": [
+     0.4,
+     0.9,
+     -9
+    ]
+   },
+   "evidence": "record",
+   "text": [
+    {
+     "text": "ကြံတောသုသာန်",
+     "at": "@ကြံတော-0.1",
+     "hot": true
+    }
+   ],
+   "textPos": "upper-left",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "wind",
+     "at": 0,
+     "gain": -2
+    },
+    {
+     "role": "low-pulse",
+     "at": "@ကြံတော-0.1"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "say": 23,
+   "type": "kinetic",
+   "in": "cut",
+   "tone": "cold",
+   "lines": [
+    [
+     {
+      "text": "ပြဿနာက စတာပဲ",
+      "at": 0.3,
+      "hot": true
+     }
+    ]
+   ],
+   "hush": 0.4,
+   "sfx": [
+    {
+     "role": "sub-hit",
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "say": 24,
+   "part": [
+    0,
+    0.42
+   ],
+   "type": "world",
+   "set": "kandawmin",
+   "state": "cemetery",
+   "in": "cut",
+   "tone": "cold",
+   "camera": {
+    "from": [
+     3.6,
+     1.5,
+     6.5
+    ],
+    "to": [
+     2.6,
+     1.4,
+     4.6
+    ],
+    "look": [
+     -0.4,
+     1,
+     -10
+    ]
+   },
+   "sequence": "anger",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "wind",
+     "at": 0,
+     "gain": -2
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "say": 24,
+   "part": [
+    0.42,
+    0.72
+   ],
+   "type": "world",
+   "set": "campus",
+   "state": "day",
+   "in": "cut",
+   "tone": "cold",
+   "camera": {
+    "from": [
+     -8,
+     2.6,
+     11
+    ],
+    "to": [
+     -6,
+     2.5,
+     8
+    ],
+    "look": [
+     0,
+     5.6,
+     -24
+    ]
+   },
+   "sequence": "anger",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "crowd",
+     "at": 0,
+     "gain": -5
+    },
+    {
+     "role": "crowd",
+     "at": 0
+    }
+   ]
+  },
+  {
+   "id": "c17",
+   "say": 24,
+   "part": [
+    0.72,
+    1
+   ],
+   "type": "world",
+   "set": "procession",
+   "state": "fire",
+   "in": "cut",
+   "tone": "cold",
+   "camera": {
+    "from": [
+     3.4,
+     1.9,
+     -3
+    ],
+    "to": [
+     2.6,
+     1.9,
+     -5
+    ],
+    "look": [
+     -5,
+     3.2,
+     -16
+    ]
+   },
+   "sequence": "anger",
+   "eventAt": 99,
+   "text": [
+    {
+     "text": "ဒေါသမီး",
+     "at": "@ဒေါသ-0.1",
+     "hot": true
+    }
+   ],
+   "textPos": "upper-left",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "crowd",
+     "at": 0
+    },
+    {
+     "role": "crowd",
+     "at": 0,
+     "gain": 2
+    }
+   ]
+  },
+  {
+   "id": "d01",
+   "say": 25,
+   "part": [
+    0,
+    0.3
+   ],
+   "type": "chapter",
+   "number": "အခန်း ၂",
+   "title": "လုယူခံရတဲ့ ခေါင်းတလား",
+   "tone": "cold",
+   "in": "lantern",
+   "sfx": [
+    {
+     "role": "paper-unfold",
+     "at": 0.1
+    }
+   ]
+  },
+  {
+   "id": "d02",
+   "say": 25,
+   "part": [
+    0.3,
+    0.68
+   ],
+   "type": "world",
+   "set": "field",
+   "state": "full",
+   "in": "cut",
+   "tone": "warm",
+   "camera": {
+    "from": [
+     9,
+     8.5,
+     12
+    ],
+    "to": [
+     7,
+     7,
+     9.5
+    ],
+    "look": [
+     0,
+     1.2,
+     -5
+    ]
+   },
+   "evidence": "record",
+   "sequence": "field",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "wind",
+     "at": 0,
+     "gain": -3
+    },
+    {
+     "role": "crowd",
+     "at": 0,
+     "gain": -4
+    }
+   ]
+  },
+  {
+   "id": "d03",
+   "say": 25,
+   "part": [
+    0.68,
+    1
+   ],
+   "type": "world",
+   "set": "field",
+   "state": "full",
+   "in": "cut",
+   "tone": "warm",
+   "camera": {
+    "from": [
+     3.4,
+     2.5,
+     3.2
+    ],
+    "to": [
+     2.5,
+     2.3,
+     2.2
+    ],
+    "look": [
+     0,
+     1.75,
+     -4
+    ]
+   },
+   "evidence": "record",
+   "sequence": "field",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "wind",
+     "at": 0,
+     "gain": -3
+    },
+    {
+     "role": "crowd",
+     "at": 0,
+     "gain": -5
+    }
+   ]
+  },
+  {
+   "id": "d04",
+   "say": 26,
+   "part": [
+    0,
+    0.24
+   ],
+   "type": "world",
+   "set": "field",
+   "state": "full",
+   "in": "cut",
+   "tone": "warm",
+   "camera": {
+    "from": [
+     -5.4,
+     3.1,
+     7.4
+    ],
+    "to": [
+     -4.2,
+     2.9,
+     6
+    ],
+    "look": [
+     0.3,
+     1.7,
+     -4
+    ]
+   },
+   "evidence": "claim",
+   "sequence": "field",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "wind",
+     "at": 0,
+     "gain": -3
+    },
+    {
+     "role": "crowd",
+     "at": 0,
+     "gain": -5
+    }
+   ]
+  },
+  {
+   "id": "d05",
+   "say": 26,
+   "part": [
+    0.24,
+    0.72
+   ],
+   "type": "board",
+   "in": "cut",
+   "items": [
+    {
+     "id": "a",
+     "x": 0.24,
+     "y": 0.3,
+     "w": 720,
+     "title": "ဝိဇ္ဇာနှင့်သိပ္ပံ",
+     "note": "ရန်ကုန် တက္ကသိုလ်",
+     "at": 0.2
+    },
+    {
+     "id": "b",
+     "x": 0.24,
+     "y": 0.62,
+     "w": 720,
+     "title": "စက်မှု",
+     "note": "တက္ကသိုလ်",
+     "at": "@စက်မှု-0.1"
+    },
+    {
+     "id": "c",
+     "x": 0.7,
+     "y": 0.5,
+     "w": 980,
+     "title": "ကျောင်းသား ထောင်ပေါင်းများစွာ",
+     "note": "ဝင်ခွင့် ရသွားတယ်",
+     "at": "@ကျောင်းသား-0.2",
+     "hot": true
+    }
+   ],
+   "links": [
+    {
+     "a": "a",
+     "b": "c",
+     "at": "@ကျောင်းသား"
+    },
+    {
+     "a": "b",
+     "b": "c",
+     "at": "@ကျောင်းသား+0.3"
+    }
+   ],
+   "focus": [
+    {
+     "at": 0,
+     "x": 0.5,
+     "y": 0.52,
+     "zoom": 0.72
+    }
+   ],
+   "evidence": "claim",
+   "sfx": [
+    {
+     "role": "card-place",
+     "at": 0.2
+    },
+    {
+     "role": "card-place",
+     "at": "@စက်မှု-0.1"
+    },
+    {
+     "role": "card-place",
+     "at": "@ကျောင်းသား-0.2"
+    }
+   ]
+  },
+  {
+   "id": "d06",
+   "say": 26,
+   "part": [
+    0.72,
+    1
+   ],
+   "type": "world",
+   "set": "field",
+   "state": "full",
+   "in": "cut",
+   "tone": "warm",
+   "camera": {
+    "from": [
+     -7,
+     3.2,
+     10
+    ],
+    "to": [
+     -5,
+     2.9,
+     7.4
+    ],
+    "look": [
+     0,
+     2.1,
+     -5
+    ]
+   },
+   "evidence": "claim",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "wind",
+     "at": 0,
+     "gain": -3
+    },
+    {
+     "role": "crowd",
+     "at": 0,
+     "gain": -3
+    }
+   ]
+  },
+  {
+   "id": "d07",
+   "say": 27,
+   "type": "kinetic",
+   "in": "cut",
+   "tone": "cold",
+   "lines": [
+    [
+     {
+      "text": "ဦးနေဝင်းအစိုးရရဲ့",
+      "at": 0.3
+     }
+    ],
+    [
+     {
+      "text": "အကြီးမားဆုံး အမှား",
+      "at": "@အကြီးမားဆုံး-0.1",
+      "hot": true
+     }
+    ]
+   ],
+   "sfx": [
+    {
+     "role": "sub-hit",
+     "at": "@နိုင်ငံရေးအမှား-0.1",
+     "gain": -2
+    }
+   ]
+  },
+  {
+   "id": "d08",
+   "say": 28,
+   "type": "world",
+   "set": "field",
+   "state": "full",
+   "in": "cut",
+   "tone": "warm",
+   "camera": {
+    "from": [
+     3.4,
+     2.5,
+     3.2
+    ],
+    "to": [
+     2.5,
+     2.3,
+     2.2
+    ],
+    "look": [
+     0,
+     1.75,
+     -4
+    ]
+   },
+   "hush": 0.4,
+   "sequence": "seize",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "wind",
+     "at": 0,
+     "gain": -3
+    },
+    {
+     "role": "heart",
+     "at": 0.6
+    },
+    {
+     "role": "heart",
+     "at": 2.0
+    }
+   ]
+  },
+  {
+   "id": "d09",
+   "say": 29,
+   "part": [
+    0,
+    0.5
+   ],
+   "type": "world",
+   "set": "field",
+   "state": "seize",
+   "in": "cut",
+   "tone": "warm",
+   "camera": {
+    "from": [
+     -1.8,
+     1.5,
+     9.8
+    ],
+    "to": [
+     -1.3,
+     1.5,
+     8.8
+    ],
+    "look": [
+     0,
+     1.9,
+     -4
+    ]
+   },
+   "eventAt": "@ကျောင်းသားတွေ",
+   "evidence": "record",
+   "sequence": "seize",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "wind",
+     "at": 0,
+     "gain": -3
+    },
+    {
+     "role": "crowd",
+     "at": 0,
+     "gain": 2
+    },
+    {
+     "role": "low-pulse",
+     "at": "@ကျောင်းသားတွေ"
+    }
+   ]
+  },
+  {
+   "id": "d10",
+   "say": 29,
+   "part": [
+    0.5,
+    1
+   ],
+   "type": "world",
+   "set": "field",
+   "state": "seize",
+   "in": "cut",
+   "tone": "warm",
+   "camera": {
+    "from": [
+     4.6,
+     2.2,
+     7
+    ],
+    "to": [
+     3.6,
+     2.0,
+     6.6
+    ],
+    "look": [
+     0,
+     1.7,
+     -1
+    ],
+    "lookTo": [
+     0,
+     1.7,
+     1
+    ]
+   },
+   "eventAt": -0.9,
+   "evidence": "record",
+   "sequence": "seize",
+   "text": [
+    {
+     "text": "ကြားဖြတ် လုယူလိုက်တယ်",
+     "at": "@ကြားဖြတ်-0.1",
+     "hot": true
+    }
+   ],
+   "textPos": "upper-left",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "wind",
+     "at": 0,
+     "gain": -3
+    },
+    {
+     "role": "crowd",
+     "at": 0,
+     "gain": 3
+    },
+    {
+     "role": "sub-hit",
+     "at": "@ကြားဖြတ်-0.1",
+     "gain": -3
+    }
+   ]
+  },
+  {
+   "id": "d11",
+   "say": 30,
+   "part": [
+    0,
+    0.5
+   ],
+   "type": "world",
+   "set": "procession",
+   "state": "march",
+   "in": "cut",
+   "tone": "warm",
+   "camera": {
+    "from": [
+     2.6,
+     2.6,
+     6.4
+    ],
+    "to": [
+     2.2,
+     2.5,
+     6.9
+    ],
+    "look": [
+     -0.1,
+     1.9,
+     -7
+    ],
+    "lookTo": [
+     -0.1,
+     2,
+     -4
+    ]
+   },
+   "evidence": "record",
+   "sequence": "seize",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "crowd",
+     "at": 0
+    }
+   ]
+  },
+  {
+   "id": "d12",
+   "say": 30,
+   "part": [
+    0.5,
+    1
+   ],
+   "type": "world",
+   "set": "campus",
+   "state": "day",
+   "in": "cut",
+   "tone": "warm",
+   "camera": {
+    "from": [
+     6.5,
+     3.2,
+     3
+    ],
+    "to": [
+     5,
+     3.0,
+     -0.5
+    ],
+    "look": [
+     0,
+     5.6,
+     -25
+    ]
+   },
+   "evidence": "record",
+   "sequence": "seize",
+   "text": [
+    {
+     "text": "ဘွဲ့နှင်းသဘင်ခန်းမ",
+     "at": "@ဘွဲ့နှင်း-0.1"
+    }
+   ],
+   "textPos": "upper-left",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "crowd",
+     "at": 0,
+     "gain": -5
+    },
+    {
+     "role": "crowd",
+     "at": 0
+    }
+   ]
+  },
+  {
+   "id": "d13",
+   "say": [
+    31,
+    32
+   ],
+   "part": [
+    0,
+    0.3
+   ],
+   "type": "kinetic",
+   "in": "cut",
+   "tone": "cold",
+   "lines": [
+    [
+     {
+      "text": "စဉ်းစားကြည့်ပါဦး",
+      "at": 0.15,
+      "hot": true
+     }
+    ]
+   ],
+   "sfx": [
+    {
+     "role": "tick",
+     "at": 0.15
+    }
+   ]
+  },
+  {
+   "id": "d14",
+   "say": [
+    31,
+    32
+   ],
+   "part": [
+    0.3,
+    1
+   ],
+   "type": "world",
+   "set": "campus",
+   "state": "rally",
+   "in": "cut",
+   "tone": "warm",
+   "camera": {
+    "from": [
+     -8,
+     2.6,
+     11
+    ],
+    "to": [
+     -6,
+     2.5,
+     8
+    ],
+    "look": [
+     0,
+     5.6,
+     -24
+    ]
+   },
+   "sequence": "camp",
+   "text": [
+    {
+     "text": "ဆန့်ကျင်ရေး စခန်း",
+     "at": "@စစ်အစိုးရ-0.1",
+     "hot": true
+    }
+   ],
+   "textPos": "upper-left",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "crowd",
+     "at": 0,
+     "gain": -5
+    },
+    {
+     "role": "crowd",
+     "at": 0
+    }
+   ]
+  },
+  {
+   "id": "d15",
+   "say": 33,
+   "part": [
+    0,
+    0.52
+   ],
+   "type": "world",
+   "set": "campus",
+   "state": "rally",
+   "in": "cut",
+   "tone": "warm",
+   "camera": {
+    "from": [
+     7.5,
+     2.7,
+     -3
+    ],
+    "to": [
+     6,
+     2.6,
+     -6.4
+    ],
+    "look": [
+     -0.6,
+     3.6,
+     -23
+    ]
+   },
+   "evidence": "record",
+   "sequence": "camp",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "crowd",
+     "at": 0,
+     "gain": -5
+    },
+    {
+     "role": "crowd",
+     "at": 0,
+     "gain": -2
+    }
+   ]
+  },
+  {
+   "id": "d16",
+   "say": 33,
+   "part": [
+    0.52,
+    1
+   ],
+   "type": "world",
+   "set": "campus",
+   "state": "rally",
+   "in": "cut",
+   "tone": "warm",
+   "camera": {
+    "from": [
+     -0.6,
+     2.2,
+     -10.6
+    ],
+    "to": [
+     0.2,
+     2.3,
+     -12
+    ],
+    "look": [
+     2.6,
+     3,
+     -20
+    ]
+   },
+   "evidence": "record",
+   "sequence": "camp",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "crowd",
+     "at": 0,
+     "gain": -5
+    },
+    {
+     "role": "crowd",
+     "at": 0
+    }
+   ]
+  },
+  {
+   "id": "e01",
+   "say": 34,
+   "type": "timeline",
+   "in": "dip",
+   "evidence": "record",
+   "events": [
+    {
+     "year": "၅ ရက်",
+     "title": "ဒီဇင်ဘာ · ခေါင်းတလား လုယူ",
+     "at": 0.1
+    },
+    {
+     "year": "၇ ရက်",
+     "title": "အစိုးရ ဆုတ်ပေး",
+     "at": "@၇-0.1",
+     "hot": true
+    }
+   ],
+   "sfx": [
+    {
+     "role": "low-pulse",
+     "at": 0.1
+    },
+    {
+     "role": "low-pulse",
+     "at": "@၇-0.1"
+    }
+   ]
+  },
+  {
+   "id": "e02",
+   "say": 35,
+   "part": [
+    0,
+    0.34
+   ],
+   "type": "world",
+   "set": "kandawmin",
+   "state": "plot",
+   "in": "cut",
+   "tone": "warm",
+   "camera": {
+    "from": [
+     -5,
+     2.8,
+     10
+    ],
+    "to": [
+     -3.6,
+     2.7,
+     7.8
+    ],
+    "look": [
+     1.2,
+     6,
+     -20
+    ]
+   },
+   "evidence": "record",
+   "text": [
+    {
+     "text": "ကန်တော်မင်ဥယျာဉ်",
+     "at": "@ကန်တော်မင်-0.1",
+     "hot": true
+    }
+   ],
+   "textPos": "upper-left",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "birds",
+     "at": 0,
+     "gain": -2
+    }
+   ]
+  },
+  {
+   "id": "e03",
+   "say": 35,
+   "part": [
+    0.34,
+    0.66
+   ],
+   "type": "board",
+   "in": "cut",
+   "items": [
+    {
+     "id": "a",
+     "x": 0.22,
+     "y": 0.5,
+     "w": 680,
+     "title": "စုဖုရားလတ်",
+     "note": "ဂူဗိမာန်",
+     "at": "@စုဖုရားလတ်-0.2"
+    },
+    {
+     "id": "b",
+     "x": 0.49,
+     "y": 0.5,
+     "w": 600,
+     "title": "ဦးသန့်",
+     "note": "နေရာသစ်",
+     "at": 0.1,
+     "hot": true
+    },
+    {
+     "id": "c",
+     "x": 0.76,
+     "y": 0.5,
+     "w": 700,
+     "title": "သခင်ကိုယ်တော်မှိုင်း",
+     "note": "ဂူဗိမာန်",
+     "at": "@သခင်ကိုယ်တော်မှိုင်း-0.2"
+    }
+   ],
+   "links": [
+    {
+     "a": "a",
+     "b": "b",
+     "at": "@စုဖုရားလတ်+0.2"
+    },
+    {
+     "a": "b",
+     "b": "c",
+     "at": "@သခင်ကိုယ်တော်မှိုင်း+0.2"
+    }
+   ],
+   "focus": [
+    {
+     "at": 0,
+     "x": 0.5,
+     "y": 0.52,
+     "zoom": 0.76
+    }
+   ],
+   "evidence": "record",
+   "sfx": [
+    {
+     "role": "card-place",
+     "at": "@စုဖုရားလတ်-0.2"
+    },
+    {
+     "role": "card-place",
+     "at": 0.1
+    },
+    {
+     "role": "card-place",
+     "at": "@သခင်ကိုယ်တော်မှိုင်း-0.2"
+    }
+   ]
+  },
+  {
+   "id": "e04",
+   "say": 35,
+   "part": [
+    0.66,
+    1
+   ],
+   "type": "world",
+   "set": "kandawmin",
+   "state": "plot",
+   "in": "cut",
+   "tone": "warm",
+   "camera": {
+    "from": [
+     4.4,
+     2.6,
+     5
+    ],
+    "to": [
+     3.5,
+     2.3,
+     4
+    ],
+    "look": [
+     -0.4,
+     2.2,
+     -6
+    ]
+   },
+   "evidence": "record",
+   "text": [
+    {
+     "text": "မိသားစုက လက်ခံခဲ့တယ်",
+     "at": "@မိသားစု-0.1",
+     "hot": true
+    }
+   ],
+   "textPos": "upper-left",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "birds",
+     "at": 0,
+     "gain": -2
+    }
+   ]
+  },
+  {
+   "id": "e05",
+   "say": [
+    36,
+    37
+   ],
+   "part": [
+    0,
+    0.18
+   ],
+   "type": "kinetic",
+   "in": "cut",
+   "tone": "cold",
+   "lines": [
+    [
+     {
+      "text": "ဒါပေမဲ့ ထူးဆန်းတာက...",
+      "at": 0.15,
+      "hot": true
+     }
+    ]
+   ],
+   "sfx": [
+    {
+     "role": "tick",
+     "at": 0.15
+    }
+   ]
+  },
+  {
+   "id": "e06",
+   "say": [
+    36,
+    37
+   ],
+   "part": [
+    0.18,
+    0.56
+   ],
+   "type": "world",
+   "set": "campus",
+   "state": "day",
+   "in": "cut",
+   "tone": "cold",
+   "camera": {
+    "from": [
+     -8,
+     2.6,
+     11
+    ],
+    "to": [
+     -6,
+     2.5,
+     8
+    ],
+    "look": [
+     0,
+     5.6,
+     -24
+    ]
+   },
+   "evidence": "record",
+   "text": [
+    {
+     "text": "ဒီဇင်ဘာ ၈",
+     "at": "@ဒီဇင်ဘာလ-0.1"
+    }
+   ],
+   "textPos": "upper-left",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "crowd",
+     "at": 0,
+     "gain": -5
+    }
+   ]
+  },
+  {
+   "id": "e07",
+   "say": [
+    36,
+    37
+   ],
+   "part": [
+    0.56,
+    1
+   ],
+   "type": "kinetic",
+   "in": "cut",
+   "tone": "cold",
+   "lines": [
+    [
+     {
+      "text": "ကျောင်းသားတစ်စုက",
+      "at": "@ကျောင်းသားတစ်စု-0.3"
+     }
+    ],
+    [
+     {
+      "text": "“အစိုးရကို မယုံဘူး”",
+      "at": "@အစိုးရကို-0.1",
+      "hot": true
+     }
+    ]
+   ],
+   "evidence": "record",
+   "sfx": [
+    {
+     "role": "sub-hit",
+     "at": "@အစိုးရကို-0.1",
+     "gain": -2
+    }
+   ]
+  },
+  {
+   "id": "e08",
+   "say": 38,
+   "part": [
+    0,
+    0.36
+   ],
+   "type": "world",
+   "set": "union-ground",
+   "state": "empty",
+   "in": "cut",
+   "tone": "warm",
+   "camera": {
+    "from": [
+     -6,
+     2.6,
+     8.6
+    ],
+    "to": [
+     -4.6,
+     2.4,
+     6.6
+    ],
+    "look": [
+     0,
+     1.5,
+     -7
+    ]
+   },
+   "sequence": "tomb",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "wind",
+     "at": 0,
+     "gain": -2
+    }
+   ]
+  },
+  {
+   "id": "e09",
+   "say": 38,
+   "part": [
+    0.36,
+    1
+   ],
+   "type": "world",
+   "set": "union-ground",
+   "state": "build",
+   "in": "cut",
+   "tone": "warm",
+   "camera": {
+    "from": [
+     3.9,
+     2.5,
+     4.6
+    ],
+    "to": [
+     3.1,
+     2.2,
+     3.5
+    ],
+    "look": [
+     0,
+     0.8,
+     -2.2
+    ]
+   },
+   "rise": [
+    0.04,
+    1
+   ],
+   "evidence": "record",
+   "sequence": "tomb",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "wind",
+     "at": 0,
+     "gain": -2
+    },
+    {
+     "role": "stone-work",
+     "at": 0.5
+    },
+    {
+     "role": "stone-work",
+     "at": 1.4
+    },
+    {
+     "role": "stone-work",
+     "at": 2.3
+    },
+    {
+     "role": "stone-work",
+     "at": 3.3
+    }
+   ]
+  },
+  {
+   "id": "e10",
+   "say": 39,
+   "type": "kinetic",
+   "in": "cut",
+   "tone": "cold",
+   "lines": [
+    [
+     {
+      "text": "အဲ့ဒီမြေကွက်လပ်ဟာ...",
+      "at": 0.15,
+      "hot": true
+     }
+    ]
+   ],
+   "hush": 0.4,
+   "sfx": [
+    {
+     "role": "low-pulse",
+     "at": 0.15
+    }
+   ]
+  },
+  {
+   "id": "e11",
+   "say": 40,
+   "part": [
+    0,
+    0.34
+   ],
+   "type": "world",
+   "set": "union-ground",
+   "state": "union",
+   "in": "cut",
+   "tone": "warm",
+   "camera": {
+    "from": [
+     7,
+     2.2,
+     7
+    ],
+    "to": [
+     5.6,
+     2.2,
+     5
+    ],
+    "look": [
+     0,
+     3.8,
+     -13
+    ]
+   },
+   "evidence": "record",
+   "sequence": "union",
+   "text": [
+    {
+     "text": "၁၉၆၂ ဇူလိုင် ၈",
+     "at": 0.2,
+     "hot": true
+    }
+   ],
+   "textPos": "upper-left",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "wind",
+     "at": 0,
+     "gain": -2
+    }
+   ]
+  },
+  {
+   "id": "e12",
+   "say": 40,
+   "part": [
+    0.34,
+    0.62
+   ],
+   "type": "world",
+   "set": "union-ground",
+   "state": "union",
+   "in": "cut",
+   "tone": "cold",
+   "camera": {
+    "from": [
+     7,
+     2.2,
+     7
+    ],
+    "to": [
+     5.6,
+     2.2,
+     5
+    ],
+    "look": [
+     0,
+     3.8,
+     -13
+    ]
+   },
+   "eventAt": "@ဒိုင်းနမိုက်+0.2",
+   "evidence": "record",
+   "sequence": "union",
+   "shake": {
+    "at": "@ဒိုင်းနမိုက်+0.2",
+    "dur": 1.4,
+    "power": 1
+   },
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "wind",
+     "at": 0,
+     "gain": -2
+    },
+    {
+     "role": "blast",
+     "at": "@ဒိုင်းနမိုက်+0.2"
+    },
+    {
+     "role": "debris",
+     "at": "@ဒိုင်းနမိုက်+0.5"
+    }
+   ]
+  },
+  {
+   "id": "e13",
+   "say": 40,
+   "part": [
+    0.62,
+    1
+   ],
+   "type": "world",
+   "set": "union-ground",
+   "state": "tomb",
+   "in": "cut",
+   "tone": "warm",
+   "camera": {
+    "from": [
+     -6,
+     2.6,
+     8.6
+    ],
+    "to": [
+     -4.6,
+     2.4,
+     6.6
+    ],
+    "look": [
+     0,
+     1.5,
+     -7
+    ]
+   },
+   "evidence": "record",
+   "sequence": "union",
+   "text": [
+    {
+     "text": "ကျောင်းသားသမဂ္ဂ မြေဟောင်း",
+     "at": "@RUSU-0.3",
+     "hot": true
+    }
+   ],
+   "textPos": "upper-left",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "wind",
+     "at": 0,
+     "gain": -2
+    }
+   ]
+  },
+  {
+   "id": "e14",
+   "say": 41,
+   "type": "kinetic",
+   "in": "cut",
+   "tone": "cold",
+   "lines": [
+    [
+     {
+      "text": "စစ်အစိုးရကို",
+      "at": "@စစ်အစိုးရ-0.1"
+     }
+    ],
+    [
+     {
+      "text": "တိုက်ရိုက် စိန်ခေါ်လိုက်တာ",
+      "at": "@တိုက်ရိုက်-0.1",
+      "hot": true
+     }
+    ]
+   ],
+   "sfx": [
+    {
+     "role": "sub-hit",
+     "at": "@တိုက်ရိုက်-0.1"
+    }
+   ]
+  },
+  {
+   "id": "e15",
+   "say": 42,
+   "part": [
+    0,
+    0.46
+   ],
+   "type": "timeline",
+   "in": "cut",
+   "evidence": "record",
+   "events": [
+    {
+     "year": "၁၉၆၂",
+     "title": "သမဂ္ဂ ဖြိုချခံရ",
+     "at": 0.2
+    },
+    {
+     "year": "၁၉၇၄",
+     "title": "ဦးသန့်ရဲ့ ဂူ",
+     "at": "@ကျောင်းသားသမဂ္ဂ",
+     "hot": true
+    }
+   ],
+   "sfx": [
+    {
+     "role": "low-pulse",
+     "at": 0.2
+    },
+    {
+     "role": "low-pulse",
+     "at": "@ကျောင်းသားသမဂ္ဂ"
+    }
+   ]
+  },
+  {
+   "id": "e16",
+   "say": 42,
+   "part": [
+    0.46,
+    1
+   ],
+   "type": "world",
+   "set": "union-ground",
+   "state": "tomb",
+   "in": "cut",
+   "tone": "warm",
+   "camera": {
+    "from": [
+     -4.1,
+     1.2,
+     3.8
+    ],
+    "to": [
+     -3.3,
+     1.2,
+     3.0
+    ],
+    "look": [
+     0,
+     1.0,
+     -2.2
+    ]
+   },
+   "evidence": "record",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "wind",
+     "at": 0,
+     "gain": -2
+    }
+   ]
+  },
+  {
+   "id": "f01",
+   "say": 43,
+   "type": "chapter",
+   "number": "အခန်း ၃",
+   "title": "မနက် ၂ နာရီ",
+   "tone": "cold",
+   "in": "lantern",
+   "sfx": [
+    {
+     "role": "paper-unfold",
+     "at": 0.1
+    }
+   ]
+  },
+  {
+   "id": "f02",
+   "say": 44,
+   "type": "kinetic",
+   "in": "cut",
+   "tone": "cold",
+   "lines": [
+    [
+     {
+      "text": "၁၉၇၄ ဒီဇင်ဘာ ၁၁",
+      "at": 0.15,
+      "hot": true
+     }
+    ]
+   ],
+   "evidence": "record",
+   "sfx": [
+    {
+     "role": "clock",
+     "at": 0.2
+    }
+   ]
+  },
+  {
+   "id": "f03",
+   "say": 45,
+   "part": [
+    0,
+    0.36
+   ],
+   "type": "world",
+   "set": "campus",
+   "state": "night",
+   "in": "cut",
+   "tone": "cold",
+   "camera": {
+    "from": [
+     7.5,
+     2.7,
+     -3
+    ],
+    "to": [
+     6,
+     2.6,
+     -6.4
+    ],
+    "look": [
+     -0.6,
+     3.6,
+     -23
+    ]
+   },
+   "evidence": "record",
+   "hush": 0.4,
+   "sequence": "raid",
+   "text": [
+    {
+     "text": "မနက် ၂ နာရီ",
+     "at": "@၂-0.1"
+    }
+   ],
+   "textPos": "upper-left",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "night-insects",
+     "at": 0
+    }
+   ]
+  },
+  {
+   "id": "f04",
+   "say": 45,
+   "part": [
+    0.36,
+    0.72
+   ],
+   "type": "world",
+   "set": "campus",
+   "state": "raid",
+   "in": "cut",
+   "tone": "cold",
+   "camera": {
+    "from": [
+     3,
+     2.0,
+     4.5
+    ],
+    "to": [
+     1.6,
+     2.0,
+     3.6
+    ],
+    "look": [
+     -9,
+     2.0,
+     -8
+    ]
+   },
+   "eventAt": -0.8,
+   "evidence": "record",
+   "sequence": "raid",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "engine",
+     "at": 0
+    },
+    {
+     "role": "march",
+     "at": 0.3
+    },
+    {
+     "role": "march",
+     "at": 0.9
+    },
+    {
+     "role": "march",
+     "at": 1.5
+    },
+    {
+     "role": "march",
+     "at": 2.1
+    }
+   ]
+  },
+  {
+   "id": "f05",
+   "say": 45,
+   "part": [
+    0.72,
+    1
+   ],
+   "type": "world",
+   "set": "campus",
+   "state": "raid",
+   "in": "cut",
+   "tone": "cold",
+   "camera": {
+    "from": [
+     -9,
+     1.3,
+     1.6
+    ],
+    "to": [
+     -8,
+     1.4,
+     0.8
+    ],
+    "look": [
+     -17,
+     1.9,
+     -7
+    ]
+   },
+   "eventAt": -2.2,
+   "evidence": "record",
+   "sequence": "raid",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "engine",
+     "at": 0
+    },
+    {
+     "role": "march",
+     "at": 0.2
+    },
+    {
+     "role": "march",
+     "at": 0.8
+    },
+    {
+     "role": "march",
+     "at": 1.4
+    }
+   ]
+  },
+  {
+   "id": "f06",
+   "say": 46,
+   "part": [
+    0,
+    0.5
+   ],
+   "type": "world",
+   "set": "campus",
+   "state": "raid",
+   "in": "cut",
+   "tone": "cold",
+   "camera": {
+    "from": [
+     9,
+     1.6,
+     -3
+    ],
+    "to": [
+     8,
+     1.7,
+     -4.2
+    ],
+    "look": [
+     -5,
+     2.1,
+     -11
+    ]
+   },
+   "eventAt": -3,
+   "evidence": "record",
+   "sequence": "raid",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "crowd",
+     "at": 0
+    },
+    {
+     "role": "gun-far",
+     "at": 0.3
+    },
+    {
+     "role": "gun-far",
+     "at": 1.2
+    }
+   ]
+  },
+  {
+   "id": "f07",
+   "say": 46,
+   "part": [
+    0.5,
+    1
+   ],
+   "type": "world",
+   "set": "union-ground",
+   "state": "tomb",
+   "in": "cut",
+   "tone": "cold",
+   "camera": {
+    "from": [
+     3.9,
+     2.5,
+     4.6
+    ],
+    "to": [
+     3.1,
+     2.2,
+     3.5
+    ],
+    "look": [
+     0,
+     0.8,
+     -2.2
+    ]
+   },
+   "evidence": "record",
+   "sequence": "raid",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "wind",
+     "at": 0,
+     "gain": -2
+    },
+    {
+     "role": "march",
+     "at": 0.2
+    },
+    {
+     "role": "march",
+     "at": 0.8
+    },
+    {
+     "role": "march",
+     "at": 1.4
+    }
+   ]
+  },
+  {
+   "id": "f08",
+   "say": 47,
+   "type": "world",
+   "set": "union-ground",
+   "state": "break",
+   "in": "cut",
+   "tone": "cold",
+   "camera": {
+    "from": [
+     -5,
+     2.3,
+     5.6
+    ],
+    "to": [
+     -4,
+     2.1,
+     4.6
+    ],
+    "look": [
+     0.3,
+     0.8,
+     -2
+    ]
+   },
+   "eventAt": "@ရိုက်ခွဲ-0.1",
+   "evidence": "record",
+   "sequence": "raid",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "wind",
+     "at": 0,
+     "gain": -2
+    },
+    {
+     "role": "debris",
+     "at": "@ရိုက်ခွဲ-0.1"
+    },
+    {
+     "role": "debris",
+     "at": "@ရိုက်ခွဲ+0.5",
+     "gain": -4
+    },
+    {
+     "role": "sub-hit",
+     "at": "@ဆွဲထုတ်",
+     "gain": -3
+    }
+   ]
+  },
+  {
+   "id": "f09",
+   "say": 48,
+   "part": [
+    0,
+    0.36
+   ],
+   "type": "world",
+   "set": "kandawmin",
+   "state": "sealed",
+   "in": "cut",
+   "sequence": "raid",
+   "tone": "cold",
+   "camera": {
+    "from": [
+     -5,
+     2.8,
+     10
+    ],
+    "to": [
+     -3.6,
+     2.7,
+     7.8
+    ],
+    "look": [
+     1.2,
+     6,
+     -20
+    ]
+   },
+   "evidence": "record",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "wind",
+     "at": 0
+    }
+   ]
+  },
+  {
+   "id": "f10",
+   "say": 48,
+   "part": [
+    0.36,
+    0.68
+   ],
+   "type": "world",
+   "set": "kandawmin",
+   "state": "today",
+   "in": "cut",
+   "sequence": "raid",
+   "tone": "warm",
+   "camera": {
+    "from": [
+     4.4,
+     2.6,
+     5
+    ],
+    "to": [
+     3.5,
+     2.3,
+     4
+    ],
+    "look": [
+     -0.4,
+     2.2,
+     -6
+    ]
+   },
+   "evidence": "record",
+   "text": [
+    {
+     "text": "ဒီနေ့ မြင်ရတဲ့ နေရာ",
+     "at": "@ဒီနေ့-0.1"
+    }
+   ],
+   "textPos": "upper-left",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "birds",
+     "at": 0,
+     "gain": -2
+    }
+   ]
+  },
+  {
+   "id": "f11",
+   "say": 48,
+   "part": [
+    0.68,
+    1
+   ],
+   "type": "kinetic",
+   "in": "cut",
+   "tone": "cold",
+   "lines": [
+    [
+     {
+      "text": "အစိုးရအစီအစဉ်နဲ့",
+      "at": "@အစိုးရအစီအစဉ်-0.1"
+     }
+    ],
+    [
+     {
+      "text": "ပြန်မြှုပ်လိုက်တယ်",
+      "at": "@ပြန်လည်မြှုပ်နှံ-0.1",
+      "hot": true
+     }
+    ]
+   ],
+   "evidence": "record",
+   "sfx": [
+    {
+     "role": "low-pulse",
+     "at": "@ပြန်လည်မြှုပ်နှံ-0.1"
+    }
+   ]
+  },
+  {
+   "id": "f12",
+   "say": 49,
+   "type": "world",
+   "set": "street",
+   "state": "empty",
+   "in": "cut",
+   "tone": "cold",
+   "camera": {
+    "from": [
+     -2.8,
+     1.1,
+     6
+    ],
+    "to": [
+     -2.2,
+     1.15,
+     3.4
+    ],
+    "look": [
+     0.4,
+     2.4,
+     -26
+    ]
+   },
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "city",
+     "at": 0
+    },
+    {
+     "role": "low-pulse",
+     "at": "@သတင်း"
+    }
+   ]
+  },
+  {
+   "id": "f13",
+   "say": 50,
+   "type": "kinetic",
+   "in": "cut",
+   "tone": "cold",
+   "lines": [
+    [
+     {
+      "text": "ရန်ကုန်တစ်မြို့လုံး",
+      "at": "@ရန်ကုန်"
+     }
+    ],
+    [
+     {
+      "text": "ပေါက်ကွဲကုန်တယ်",
+      "at": "@ပေါက်ကွဲ-0.1",
+      "hot": true
+     }
+    ]
+   ],
+   "hush": 0.5,
+   "sfx": [
+    {
+     "role": "sub-hit",
+     "at": "@ပေါက်ကွဲ-0.1"
+    }
+   ]
+  },
+  {
+   "id": "f14",
+   "say": 51,
+   "part": [
+    0,
+    0.36
+   ],
+   "type": "world",
+   "set": "street",
+   "state": "crowd",
+   "in": "cut",
+   "tone": "cold",
+   "camera": {
+    "from": [
+     -1.6,
+     2.6,
+     8.5
+    ],
+    "to": [
+     -0.8,
+     2.5,
+     6
+    ],
+    "look": [
+     0.3,
+     3.2,
+     -30
+    ]
+   },
+   "evidence": "record",
+   "sequence": "riot",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "crowd",
+     "at": 0
+    }
+   ]
+  },
+  {
+   "id": "f15",
+   "say": 51,
+   "part": [
+    0.36,
+    0.68
+   ],
+   "type": "world",
+   "set": "procession",
+   "state": "fire",
+   "in": "cut",
+   "tone": "cold",
+   "camera": {
+    "from": [
+     1.6,
+     1.7,
+     7
+    ],
+    "to": [
+     1,
+     1.75,
+     5.6
+    ],
+    "look": [
+     -0.6,
+     2.8,
+     -16
+    ]
+   },
+   "eventAt": 99,
+   "evidence": "record",
+   "sequence": "riot",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "crowd",
+     "at": 0
+    },
+    {
+     "role": "debris",
+     "at": 0.6,
+     "gain": -4
+    }
+   ]
+  },
+  {
+   "id": "f16",
+   "say": 51,
+   "part": [
+    0.68,
+    1
+   ],
+   "type": "world",
+   "set": "procession",
+   "state": "fire",
+   "in": "cut",
+   "tone": "cold",
+   "camera": {
+    "from": [
+     3.4,
+     1.9,
+     -3
+    ],
+    "to": [
+     2.6,
+     1.9,
+     -5
+    ],
+    "look": [
+     -5,
+     3.2,
+     -16
+    ]
+   },
+   "eventAt": 99,
+   "evidence": "record",
+   "sequence": "riot",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "crowd",
+     "at": 0
+    },
+    {
+     "role": "siren",
+     "at": 0
+    }
+   ]
+  },
+  {
+   "id": "f17",
+   "say": 52,
+   "part": [
+    0,
+    0.5
+   ],
+   "type": "document",
+   "kind": "report",
+   "masthead": "အကျဉ်းချုပ်",
+   "headline": "Martial Law",
+   "quote": "ရန်ကုန်မြို့မှာ စစ်အုပ်ချုပ်ရေး",
+   "mark": {
+    "text": "စစ်အုပ်ချုပ်ရေး",
+    "at": "@Martial"
+   },
+   "in": "cut",
+   "evidence": "record",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "paper-slide",
+     "at": 0
+    },
+    {
+     "role": "marker",
+     "at": "@Martial"
+    }
+   ]
+  },
+  {
+   "id": "f18",
+   "say": 52,
+   "part": [
+    0.5,
+    1
+   ],
+   "type": "world",
+   "set": "street",
+   "state": "run",
+   "in": "cut",
+   "tone": "cold",
+   "camera": {
+    "from": [
+     1.4,
+     1.7,
+     8.6
+    ],
+    "to": [
+     0.8,
+     1.7,
+     7.4
+    ],
+    "look": [
+     -0.4,
+     2.0,
+     -20
+    ]
+   },
+   "eventAt": "@သေနတ်-0.2",
+   "evidence": "record",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "crowd",
+     "at": 0,
+     "gain": 2
+    },
+    {
+     "role": "gun",
+     "at": "@သေနတ်-0.2"
+    },
+    {
+     "role": "gun",
+     "at": "@သေနတ်+0.6",
+     "gain": -3
+    }
+   ]
+  },
+  {
+   "id": "g01",
+   "say": 53,
+   "type": "kinetic",
+   "in": "dip",
+   "tone": "cold",
+   "lines": [
+    [
+     {
+      "text": "ဖုံးကွယ်ခံထားရတဲ့",
+      "at": 0.3
+     }
+    ],
+    [
+     {
+      "text": "မေးခွန်းကြီးတစ်ခု",
+      "at": "@မေးခွန်း-0.1",
+      "hot": true
+     }
+    ]
+   ],
+   "sfx": [
+    {
+     "role": "low-pulse",
+     "at": "@မေးခွန်း-0.1"
+    }
+   ]
+  },
+  {
+   "id": "g02",
+   "say": 54,
+   "part": [
+    0,
+    0.48
+   ],
+   "type": "timeline",
+   "in": "cut",
+   "evidence": "record",
+   "events": [
+    {
+     "year": "၁၁ ရက်",
+     "title": "ဒီဇင်ဘာ · ပစ်ခတ်မှု စတင်",
+     "at": 0.2
+    },
+    {
+     "year": "၁၅ ရက်",
+     "title": "၅ ရက်အတွင်း",
+     "at": "@၁၅-0.1",
+     "hot": true
+    }
+   ],
+   "sfx": [
+    {
+     "role": "low-pulse",
+     "at": 0.2
+    },
+    {
+     "role": "low-pulse",
+     "at": "@၁၅-0.1"
+    }
+   ]
+  },
+  {
+   "id": "g03",
+   "say": 54,
+   "part": [
+    0.48,
+    1
+   ],
+   "type": "kinetic",
+   "in": "cut",
+   "tone": "cold",
+   "lines": [
+    [
+     {
+      "text": "လူဘယ်နှစ်ယောက်",
+      "at": "@လူဘယ်-0.1"
+     }
+    ],
+    [
+     {
+      "text": "တကယ် သေဆုံးခဲ့သလဲ?",
+      "at": "@တကယ်-0.1",
+      "hot": true
+     }
+    ]
+   ],
+   "sfx": [
+    {
+     "role": "sub-hit",
+     "at": "@တကယ်-0.1",
+     "gain": -2
+    }
+   ]
+  },
+  {
+   "id": "g04",
+   "say": 55,
+   "part": [
+    0,
+    0.25
+   ],
+   "type": "number",
+   "value": 9,
+   "unit": "ဦး",
+   "label": "အစိုးရရဲ့ တရားဝင် စာရင်း",
+   "tone": "cold",
+   "in": "cut",
+   "evidence": "record",
+   "sfx": [
+    {
+     "role": "sub-hit",
+     "at": "@၉-0.3",
+     "gain": -2
+    }
+   ]
+  },
+  {
+   "id": "g05",
+   "say": 55,
+   "part": [
+    0.25,
+    0.43
+   ],
+   "type": "world",
+   "set": "street",
+   "state": "empty",
+   "in": "cut",
+   "tone": "cold",
+   "camera": {
+    "from": [
+     -2.8,
+     1.1,
+     6
+    ],
+    "to": [
+     -2.2,
+     1.15,
+     3.4
+    ],
+    "look": [
+     0.4,
+     2.4,
+     -26
+    ]
+   },
+   "evidence": "claim",
+   "text": [
+    {
+     "text": "မျက်မြင်သက်သေတွေကတော့...",
+     "at": "@မျက်မြင်"
+    }
+   ],
+   "textPos": "upper-left",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "city",
+     "at": 0
+    }
+   ]
+  },
+  {
+   "id": "g06",
+   "say": 55,
+   "part": [
+    0.43,
+    0.6
+   ],
+   "type": "world",
+   "set": "hospital",
+   "state": "busy",
+   "in": "cut",
+   "tone": "cold",
+   "evidence": "claim",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "room",
+     "at": 0
+    },
+    {
+     "role": "low-pulse",
+     "at": "@ဆေးရုံ"
+    }
+   ]
+  },
+  {
+   "id": "g07",
+   "say": 55,
+   "part": [
+    0.6,
+    0.82
+   ],
+   "type": "board",
+   "in": "cut",
+   "items": [
+    {
+     "id": "a",
+     "x": 0.2,
+     "y": 0.5,
+     "w": 520,
+     "title": "၁၃",
+     "note": "သုတေသီတစ်ဦး",
+     "at": 0.1
+    },
+    {
+     "id": "b",
+     "x": 0.47,
+     "y": 0.5,
+     "w": 700,
+     "title": "၅၀ နီးပါး",
+     "note": "ရင်ခွဲရုံ ဝန်ထမ်းတစ်ဦး",
+     "at": 0.8
+    },
+    {
+     "id": "c",
+     "x": 0.76,
+     "y": 0.5,
+     "w": 620,
+     "title": "၁၀၀ ကျော်",
+     "note": "ကျောင်းသားတွေ",
+     "at": 1.5,
+     "hot": true
+    }
+   ],
+   "focus": [
+    {
+     "at": 0,
+     "x": 0.5,
+     "y": 0.52,
+     "zoom": 0.76
+    }
+   ],
+   "evidence": "claim",
+   "sfx": [
+    {
+     "role": "card-place",
+     "at": 0.1
+    },
+    {
+     "role": "card-place",
+     "at": 0.8
+    },
+    {
+     "role": "card-place",
+     "at": 1.5
+    }
+   ]
+  },
+  {
+   "id": "g08",
+   "say": 55,
+   "part": [
+    0.82,
+    1
+   ],
+   "type": "number",
+   "value": 2887,
+   "unit": "ဦး",
+   "label": "ဖမ်းဆီးခံရသူ",
+   "tone": "warm",
+   "in": "cut",
+   "evidence": "record",
+   "sfx": [
+    {
+     "role": "sub-hit",
+     "at": 0.3,
+     "gain": -3
+    }
+   ]
+  },
+  {
+   "id": "g09",
+   "say": 56,
+   "type": "world",
+   "set": "jail",
+   "state": "wall",
+   "in": "cut",
+   "tone": "cold",
+   "eventAt": 1.4,
+   "text": [
+    {
+     "text": "အတည်မပြုနိုင်သေးဘူး",
+     "at": "@အတည်မပြု-0.1",
+     "hot": true
+    }
+   ],
+   "textPos": "upper-left",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "rain",
+     "at": 0
+    },
+    {
+     "role": "low-pulse",
+     "at": "@အတည်မပြု-0.1"
+    }
+   ]
+  },
+  {
+   "id": "h01",
+   "say": 57,
+   "part": [
+    0,
+    0.5
+   ],
+   "type": "world",
+   "set": "kandawmin",
+   "state": "cemetery",
+   "in": "dip",
+   "tone": "cold",
+   "camera": {
+    "from": [
+     -4.6,
+     2.7,
+     8.6
+    ],
+    "to": [
+     -3.4,
+     2.3,
+     6
+    ],
+    "look": [
+     0.4,
+     0.9,
+     -9
+    ]
+   },
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "wind",
+     "at": 0,
+     "gain": -2
+    }
+   ]
+  },
+  {
+   "id": "h02",
+   "say": 57,
+   "part": [
+    0.5,
+    1
+   ],
+   "type": "kinetic",
+   "in": "cut",
+   "tone": "cold",
+   "lines": [
+    [
+     {
+      "text": "သင်္ချိုင်းမြေတစ်ကွက်",
+      "at": 0.2
+     }
+    ],
+    [
+     {
+      "text": "အတွက်သက်သက် မဟုတ်ဘူး",
+      "at": "@ပြဿနာသက်သက်-0.1",
+      "hot": true
+     }
+    ]
+   ],
+   "sfx": [
+    {
+     "role": "low-pulse",
+     "at": "@ပြဿနာသက်သက်-0.1"
+    }
+   ]
+  },
+  {
+   "id": "h03",
+   "say": 58,
+   "part": [
+    0,
+    0.42
+   ],
+   "type": "world",
+   "set": "union-ground",
+   "state": "union",
+   "in": "cut",
+   "tone": "cold",
+   "camera": {
+    "from": [
+     7,
+     2.2,
+     7
+    ],
+    "to": [
+     5.6,
+     2.2,
+     5
+    ],
+    "look": [
+     0,
+     3.8,
+     -13
+    ]
+   },
+   "eventAt": "@ဖြိုခွဲ-0.1",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "wind",
+     "at": 0,
+     "gain": -2
+    },
+    {
+     "role": "blast",
+     "at": "@ဖြိုခွဲ-0.1",
+     "gain": -4
+    },
+    {
+     "role": "debris",
+     "at": "@ဖြိုခွဲ+0.2",
+     "gain": -5
+    }
+   ]
+  },
+  {
+   "id": "h04",
+   "say": 58,
+   "part": [
+    0.42,
+    1
+   ],
+   "type": "number",
+   "value": 12,
+   "unit": "နှစ်",
+   "label": "စစ်အာဏာရှင်အောက်မှာ",
+   "tone": "cold",
+   "in": "cut",
+   "evidence": "record",
+   "sfx": [
+    {
+     "role": "sub-hit",
+     "at": "@၁၂-0.1",
+     "gain": -2
+    }
+   ]
+  },
+  {
+   "id": "h05",
+   "say": 59,
+   "type": "world",
+   "set": "street",
+   "state": "line",
+   "in": "cut",
+   "tone": "cold",
+   "camera": {
+    "from": [
+     2.2,
+     1.3,
+     2
+    ],
+    "to": [
+     1.3,
+     1.35,
+     -1.5
+    ],
+    "look": [
+     -0.6,
+     1.9,
+     -24
+    ]
+   },
+   "evidence": "record",
+   "text": [
+    {
+     "text": "၁၉၇၄ အလုပ်သမားသပိတ်",
+     "at": "@အလုပ်သမား-0.1",
+     "hot": true
+    }
+   ],
+   "textPos": "upper-left",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "city",
+     "at": 0
+    },
+    {
+     "role": "march",
+     "at": 0.3
+    },
+    {
+     "role": "march",
+     "at": 1
+    },
+    {
+     "role": "march",
+     "at": 1.7
+    },
+    {
+     "role": "march",
+     "at": 2.4
+    }
+   ]
+  },
+  {
+   "id": "h06",
+   "say": 60,
+   "type": "world",
+   "set": "procession",
+   "state": "shoulders",
+   "in": "cut",
+   "tone": "warm",
+   "camera": {
+    "from": [
+     2.6,
+     2.6,
+     6.4
+    ],
+    "to": [
+     2.2,
+     2.5,
+     6.9
+    ],
+    "look": [
+     -0.1,
+     1.9,
+     -7
+    ],
+    "lookTo": [
+     -0.1,
+     2,
+     -4
+    ]
+   },
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "crowd",
+     "at": 0
+    }
+   ]
+  },
+  {
+   "id": "h07",
+   "say": 61,
+   "type": "timeline",
+   "in": "cut",
+   "evidence": "record",
+   "events": [
+    {
+     "year": "၁၉၇၄",
+     "title": "ဦးသန့် အရေးအခင်း",
+     "at": "@၁၄"
+    },
+    {
+     "year": "၁၉၈၈",
+     "title": "ရှစ်လေးလုံး",
+     "at": "@၁၉၈၈-0.1",
+     "hot": true
+    }
+   ],
+   "sfx": [
+    {
+     "role": "low-pulse",
+     "at": "@၁၄"
+    },
+    {
+     "role": "low-pulse",
+     "at": "@၁၉၈၈-0.1"
+    }
+   ]
+  },
+  {
+   "id": "h08",
+   "say": 62,
+   "part": [
+    0,
+    0.5
+   ],
+   "type": "world",
+   "set": "procession",
+   "state": "march",
+   "in": "cut",
+   "tone": "warm",
+   "camera": {
+    "from": [
+     -5,
+     7,
+     9
+    ],
+    "to": [
+     -4.2,
+     6.2,
+     8
+    ],
+    "look": [
+     0,
+     1.4,
+     -8
+    ]
+   },
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "crowd",
+     "at": 0
+    }
+   ]
+  },
+  {
+   "id": "h09",
+   "say": 62,
+   "part": [
+    0.5,
+    1
+   ],
+   "type": "kinetic",
+   "in": "cut",
+   "tone": "warm",
+   "lines": [
+    [
+     {
+      "text": "မျက်နှာချင်းဆိုင်",
+      "at": "@မျက်နှာချင်းဆိုင်-0.1"
+     }
+    ],
+    [
+     {
+      "text": "စိန်ခေါ်ခဲ့တယ်",
+      "at": "@စိန်ခေါ်-0.1",
+      "hot": true
+     }
+    ]
+   ],
+   "sfx": [
+    {
+     "role": "low-pulse",
+     "at": "@စိန်ခေါ်-0.1"
+    }
+   ]
+  },
+  {
+   "id": "h10",
+   "say": 63,
+   "part": [
+    0,
+    0.33
+   ],
+   "type": "world",
+   "set": "un",
+   "state": "day",
+   "in": "dip",
+   "tone": "warm",
+   "camera": {
+    "from": [
+     -3,
+     3,
+     19
+    ],
+    "to": [
+     -1.8,
+     3.4,
+     15
+    ],
+    "look": [
+     0,
+     10,
+     -20
+    ]
+   },
+   "sequence": "end",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "wind",
+     "at": 0,
+     "gain": -4
+    }
+   ]
+  },
+  {
+   "id": "h11",
+   "say": 63,
+   "part": [
+    0.33,
+    0.66
+   ],
+   "type": "world",
+   "set": "kandawmin",
+   "state": "today",
+   "in": "cut",
+   "tone": "warm",
+   "camera": {
+    "from": [
+     -5,
+     2.8,
+     10
+    ],
+    "to": [
+     -3.6,
+     2.7,
+     7.8
+    ],
+    "look": [
+     1.2,
+     6,
+     -20
+    ]
+   },
+   "sequence": "end",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "birds",
+     "at": 0,
+     "gain": -2
+    }
+   ]
+  },
+  {
+   "id": "h12",
+   "say": 63,
+   "part": [
+    0.66,
+    1
+   ],
+   "type": "world",
+   "set": "campus",
+   "state": "night",
+   "in": "cut",
+   "tone": "warm",
+   "camera": {
+    "from": [
+     7.5,
+     2.7,
+     -3
+    ],
+    "to": [
+     6,
+     2.6,
+     -6.4
+    ],
+    "look": [
+     -0.6,
+     3.6,
+     -23
+    ]
+   },
+   "sequence": "end",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "night-insects",
+     "at": 0
+    }
+   ]
+  },
+  {
+   "id": "h13",
+   "say": [
+    64,
+    65
+   ],
+   "part": [
+    0,
+    0.3
+   ],
+   "type": "world",
+   "set": "kandawmin",
+   "state": "plot",
+   "in": "cut",
+   "tone": "warm",
+   "camera": {
+    "from": [
+     -5,
+     2.8,
+     10
+    ],
+    "to": [
+     -3.6,
+     2.7,
+     7.8
+    ],
+    "look": [
+     1.2,
+     6,
+     -20
+    ]
+   },
+   "sequence": "end",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "birds",
+     "at": 0,
+     "gain": -2
+    }
+   ]
+  },
+  {
+   "id": "h14",
+   "say": [
+    64,
+    65
+   ],
+   "part": [
+    0.3,
+    0.66
+   ],
+   "type": "world",
+   "set": "union-ground",
+   "state": "tomb",
+   "in": "cut",
+   "tone": "warm",
+   "camera": {
+    "from": [
+     3.9,
+     2.5,
+     4.6
+    ],
+    "to": [
+     3.1,
+     2.2,
+     3.5
+    ],
+    "look": [
+     0,
+     0.8,
+     -2.2
+    ]
+   },
+   "sequence": "end",
+   "text": [
+    {
+     "text": "ကျောင်းသားသမဂ္ဂ မြေဟောင်း",
+     "at": "@ကျောင်းသားသမဂ္ဂ-0.1"
+    }
+   ],
+   "textPos": "upper-left",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "wind",
+     "at": 0,
+     "gain": -2
+    }
+   ]
+  },
+  {
+   "id": "h15",
+   "say": [
+    64,
+    65
+   ],
+   "part": [
+    0.66,
+    1
+   ],
+   "type": "kinetic",
+   "in": "cut",
+   "tone": "cold",
+   "lines": [
+    [
+     {
+      "text": "သမိုင်းဝင်",
+      "at": 0.25
+     }
+    ],
+    [
+     {
+      "text": "ရဲစွမ်းသတ္တိလား?",
+      "at": "@ရဲစွမ်းသတ္တိ-0.1",
+      "hot": true
+     }
+    ]
+   ],
+   "sfx": [
+    {
+     "role": "sub-hit",
+     "at": "@ရဲစွမ်းသတ္တိ-0.1",
+     "gain": -3
+    }
+   ]
+  },
+  {
+   "id": "h16",
+   "say": 66,
+   "type": "world",
+   "set": "kandawmin",
+   "state": "plot",
+   "in": "cut",
+   "tone": "warm",
+   "camera": {
+    "from": [
+     4.4,
+     2.6,
+     5
+    ],
+    "to": [
+     3.5,
+     2.3,
+     4
+    ],
+    "look": [
+     -0.4,
+     2.2,
+     -6
+    ]
+   },
+   "text": [
+    {
+     "text": "မိသားစုရဲ့ သဘောတူညီချက်?",
+     "at": "@မိသားစု",
+     "hot": true
+    }
+   ],
+   "textPos": "upper-left",
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "birds",
+     "at": 0,
+     "gain": -2
+    }
+   ]
+  },
+  {
+   "id": "h17",
+   "say": 67,
+   "type": "world",
+   "set": "kandawmin",
+   "state": "today",
+   "in": "dip",
+   "tone": "warm",
+   "camera": {
+    "from": [
+     -5,
+     2.8,
+     10
+    ],
+    "to": [
+     -3.6,
+     2.7,
+     7.8
+    ],
+    "look": [
+     1.2,
+     6,
+     -20
+    ]
+   },
+   "recreated": true,
+   "sfx": [
+    {
+     "role": "birds",
+     "at": 0,
+     "gain": -2
+    },
+    {
+     "role": "bell-toll",
+     "at": 0.8,
+     "gain": -6
+    }
+   ]
+  }
+ ],
+ "music": [
+  {
+   "role": "music-dread",
+   "from": "a01",
+   "to": "a11",
+   "gain": 0,
+   "offset": 0
+  },
+  {
+   "role": "music-investigate",
+   "from": "b01",
+   "to": "b08",
+   "gain": 0,
+   "offset": 0
+  },
+  {
+   "role": "music-theory",
+   "from": "b09",
+   "to": "b16",
+   "gain": 0,
+   "offset": 0
+  },
+  {
+   "role": "music-investigate",
+   "from": "c01",
+   "to": "c10",
+   "gain": 0,
+   "offset": 60
+  },
+  {
+   "role": "music-dread",
+   "from": "c11",
+   "to": "c17",
+   "gain": 0,
+   "offset": 40
+  },
+  {
+   "role": "music-investigate",
+   "from": "d01",
+   "to": "d07",
+   "gain": 0,
+   "offset": 20
+  },
+  {
+   "role": "music-reveal",
+   "from": "d08",
+   "to": "d16",
+   "gain": 0,
+   "offset": 0
+  },
+  {
+   "role": "music-theory",
+   "from": "e01",
+   "to": "e07",
+   "gain": 0,
+   "offset": 55
+  },
+  {
+   "role": "music-dread",
+   "from": "e08",
+   "to": "e16",
+   "gain": 0,
+   "offset": 80
+  },
+  {
+   "role": "music-dread",
+   "from": "f01",
+   "to": "f11",
+   "gain": 0,
+   "offset": 20
+  },
+  {
+   "role": "music-investigate",
+   "from": "f12",
+   "to": "f18",
+   "gain": 0,
+   "offset": 70
+  },
+  {
+   "role": "music-theory",
+   "from": "g01",
+   "to": "g09",
+   "gain": 0,
+   "offset": 20
+  },
+  {
+   "role": "music-reveal",
+   "from": "h01",
+   "to": "h17",
+   "gain": 0,
+   "offset": 40
+  }
+ ]
+}

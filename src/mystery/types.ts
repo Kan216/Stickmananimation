@@ -82,7 +82,9 @@ export type WorldShot = ShotBase & {
   set: "river" | "pagodas" | "forest" | "underwater" | "glass" | "great-bell" | "foundry" | "crossing" | "canal" | "paya" | "tsar" | "white-pagoda" | "gramophone"
     | "house" | "village" | "betel" | "court" | "cell" | "lawbooks"
     | "jail" | "jail-yard" | "ward" | "jail-well" | "desk"
-    | "street" | "camcorder" | "tape" | "monitor" | "papers";
+    | "street" | "camcorder" | "tape" | "monitor" | "papers"
+    | "field" | "un" | "airport" | "procession" | "campus" | "union-ground" | "kandawmin"
+    | "mausoleum" | "attic" | "evidence" | "pagoda-road" | "harbour" | "creek" | "kawhmu" | "hut" | "hospital";
   /** What a place is doing. great-bell: hung, fall, ground, bare, section, jacks, steel. foundry: offer.
    *  canal: enter, rise, drain. paya: plain, ghost, build, quake. white-pagoda: plain, quake.
    *  house: calm, foot (lamp by the bandaged foot), arrive, point, jump, shadows, morning. village: day, arrive, night. court: dock, bench. cell: bars, open, rope.
@@ -90,7 +92,8 @@ export type WorldShot = ShotBase & {
   state?: "hung" | "fall" | "ground" | "bare" | "section" | "jacks" | "steel" | "offer" | "enter" | "rise" | "drain" | "plain" | "ghost" | "build" | "quake"
     | "calm" | "foot" | "arrive" | "point" | "jump" | "shadows" | "morning" | "day" | "night" | "dock" | "bench" | "bars" | "open" | "rope"
     | "wall" | "leave" | "shut" | "yard" | "count" | "sleep" | "spread" | "out" | "crowd" | "empty" | "lime" | "graves" | "medicine" | "order" | "microscope" | "ledger" | "gazette" | "prisons"
-    | "line" | "trucks" | "run" | "range" | "road" | "held" | "taken" | "table" | "handover" | "hidden" | "stone" | "reels" | "ribbon" | "erase" | "notebook" | "petition" | "message";
+    | "line" | "trucks" | "run" | "range" | "road" | "held" | "taken" | "table" | "handover" | "hidden" | "stone" | "reels" | "ribbon" | "erase" | "notebook" | "petition" | "message"
+    | "quiet" | "full" | "seize" | "half" | "alone" | "march" | "shoulders" | "fire" | "rally" | "raid" | "union" | "tomb" | "break" | "plot" | "sealed" | "today" | "cemetery" | "climb" | "ceremony" | "busy" | "theatre" | "bugle" | "flagcar" | "blast" | "ruin" | "new" | "memorial" | "remote" | "bombs" | "camera" | "dollars" | "grenade" | "honour" | "pass" | "window" | "motorcade" | "city" | "sea" | "sneak" | "blocked" | "wait" | "shop" | "still" | "swim" | "wade" | "surround" | "caught" | "row" | "slip" | "police" | "paddy" | "hide" | "cordon" | "rush" | "after" | "dawn" | "hut" | "bridge" | "nun";
   /** monitor: what is on its screen. */
   show?: "march" | "police" | "army" | "self" | "fall" | "range" | "taken" | "black";
   /** When the thing this shot is about happens: the fall, the pour, the crack. */
